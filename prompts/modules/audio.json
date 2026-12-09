@@ -1,0 +1,7 @@
+{
+  "content_origin": "authored",
+  "fields": ["bed", "accent", "dialogue", "silence"],
+  "id": "MOD-AUDIO",
+  "notes": "Composition slot authored for this repository. Intentional silence is a valid audio direction.",
+  "role": "audio"
+}

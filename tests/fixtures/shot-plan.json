@@ -1,0 +1,77 @@
+{
+  "aspect_ratio": "16:9",
+  "duration_ms": 15000,
+  "fps_requested": 24,
+  "hooks": ["synthetic-opening-motion", "synthetic-unfinished-question"],
+  "narrative_beats": ["STOP", "STAY", "FEEL", "FINISH", "SEND"],
+  "reference_lock": {"supplied": false},
+  "shots": [
+    {
+      "action": "A paper boat slides into a shaft of light on a black table.",
+      "audio": "One dry paper scrape, then silence.",
+      "camera": "slow push in",
+      "compatible_compound": false,
+      "end_ms": 1000,
+      "framing": "close object, table filling the frame",
+      "light": "single hard shaft, no claimed real-world location",
+      "narrative_purpose": "STOP",
+      "start_ms": 0,
+      "technique_ids": ["SYNTH-PUSH"],
+      "transition": "hard cut"
+    },
+    {
+      "action": "The boat stays still while a glass moth shadow crosses it.",
+      "audio": "Soft room tone only.",
+      "camera": "static locked-off",
+      "compatible_compound": false,
+      "end_ms": 3000,
+      "framing": "same table, centered object",
+      "light": "shaft unchanged",
+      "narrative_purpose": "STAY",
+      "start_ms": 1000,
+      "technique_ids": ["SYNTH-LOCK"],
+      "transition": "hard cut"
+    },
+    {
+      "action": "The moth's glass wing taps the boat once.",
+      "audio": "Single glass tick.",
+      "camera": "pan right",
+      "compatible_compound": false,
+      "end_ms": 8000,
+      "framing": "object left of center, empty table to the right",
+      "light": "shaft narrows",
+      "narrative_purpose": "FEEL",
+      "start_ms": 3000,
+      "technique_ids": ["SYNTH-PAN"],
+      "transition": "hard cut"
+    },
+    {
+      "action": "The boat lifts one inch and holds.",
+      "audio": "Low tone rises and stops before the title space.",
+      "camera": "crane up",
+      "compatible_compound": false,
+      "end_ms": 12000,
+      "framing": "object small in a wide black field",
+      "light": "overhead pool",
+      "narrative_purpose": "FINISH",
+      "start_ms": 8000,
+      "technique_ids": ["SYNTH-CRANE"],
+      "transition": "hard cut"
+    },
+    {
+      "action": "The boat settles and the made-up title card 'GLASS WAKE' fades up.",
+      "audio": "Tone resolves and ends.",
+      "camera": "dolly out",
+      "compatible_compound": false,
+      "end_ms": 15000,
+      "framing": "title centered, no poster claimed",
+      "light": "title brighter than the boat",
+      "narrative_purpose": "SEND",
+      "start_ms": 12000,
+      "technique_ids": ["SYNTH-DOLLY"],
+      "transition": "cut to title"
+    }
+  ],
+  "style_id": "STY-11",
+  "template_version": "synthetic-v0"
+}

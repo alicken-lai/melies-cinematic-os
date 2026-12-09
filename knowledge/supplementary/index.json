@@ -1,0 +1,106 @@
+{
+  "candidate_extension_ids_are_not_part_of_424": true,
+  "license": null,
+  "link_counts": {
+    "ambiguous": 0,
+    "candidate_extension_ids": 75,
+    "candidate_extension_occurrences": 150,
+    "occurrences": 208,
+    "proposed_equivalent": 52,
+    "unresolved_group_member": 6
+  },
+  "owner": null,
+  "provenance": "source_structure_or_counts_only",
+  "publication_status": "withheld",
+  "review_status": "pending_d05",
+  "rights_evidence": null,
+  "rights_status": "unknown",
+  "schema_version": "1.0.0",
+  "sections": [
+    {
+      "bullet_count": 15,
+      "line_end": 47,
+      "line_start": 27,
+      "occurrence": 1,
+      "role": "visual-mood-and-light"
+    },
+    {
+      "bullet_count": 4,
+      "line_end": 55,
+      "line_start": 48,
+      "occurrence": 1,
+      "role": "physical-subject-motion"
+    },
+    {
+      "bullet_count": 12,
+      "line_end": 73,
+      "line_start": 56,
+      "occurrence": 1,
+      "role": "motion-and-transition-terms"
+    },
+    {
+      "bullet_count": 31,
+      "line_end": 146,
+      "line_start": 74,
+      "occurrence": 1,
+      "role": "camera-movement-formulas"
+    },
+    {
+      "bullet_count": 25,
+      "line_end": 205,
+      "line_start": 147,
+      "occurrence": 1,
+      "role": "director-craft-and-genre-presets"
+    },
+    {
+      "bullet_count": 17,
+      "line_end": 230,
+      "line_start": 206,
+      "occurrence": 1,
+      "role": "sound-and-editorial-rhythm"
+    },
+    {
+      "bullet_count": 15,
+      "line_end": 548,
+      "line_start": 528,
+      "occurrence": 2,
+      "role": "visual-mood-and-light"
+    },
+    {
+      "bullet_count": 4,
+      "line_end": 556,
+      "line_start": 549,
+      "occurrence": 2,
+      "role": "physical-subject-motion"
+    },
+    {
+      "bullet_count": 12,
+      "line_end": 574,
+      "line_start": 557,
+      "occurrence": 2,
+      "role": "motion-and-transition-terms"
+    },
+    {
+      "bullet_count": 31,
+      "line_end": 647,
+      "line_start": 575,
+      "occurrence": 2,
+      "role": "camera-movement-formulas"
+    },
+    {
+      "bullet_count": 25,
+      "line_end": 706,
+      "line_start": 648,
+      "occurrence": 2,
+      "role": "director-craft-and-genre-presets"
+    },
+    {
+      "bullet_count": 17,
+      "line_end": 732,
+      "line_start": 707,
+      "occurrence": 2,
+      "role": "sound-and-editorial-rhythm"
+    }
+  ],
+  "source_id": "SRC-002"
+}

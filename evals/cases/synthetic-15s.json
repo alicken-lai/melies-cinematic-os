@@ -1,0 +1,14 @@
+{
+  "case_id": "synthetic-15s",
+  "consent_rights": "Synthetic fixture authored for this repository. No human-subject release is required.",
+  "date": null,
+  "empirical_model_result": null,
+  "evaluation": null,
+  "model": null,
+  "output_ref": null,
+  "plan_ref": "tests/fixtures/shot-plan.json",
+  "prompt_hash": null,
+  "rubric_id": "v0.1",
+  "settings": null,
+  "version": null
+}

@@ -1,0 +1,7 @@
+{
+  "content_origin": "authored",
+  "fields": ["dominant_action", "exclusive_camera", "no_invented_facts", "no_virality_claim"],
+  "id": "MOD-CONSTRAINTS",
+  "notes": "User constraints and reference identity outrank style defaults. Shot logic outranks technique density.",
+  "role": "constraints"
+}

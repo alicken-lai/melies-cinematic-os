@@ -1,0 +1,88 @@
+{
+  "approved_technique_count": 0,
+  "categories": [
+    {
+      "approved_count": 0,
+      "category_id": "CAM",
+      "path": "dist/categories/CAM.json",
+      "slug": "camera-movement"
+    },
+    {
+      "approved_count": 0,
+      "category_id": "FRM",
+      "path": "dist/categories/FRM.json",
+      "slug": "framing-shot-size"
+    },
+    {
+      "approved_count": 0,
+      "category_id": "ANG",
+      "path": "dist/categories/ANG.json",
+      "slug": "camera-angles"
+    },
+    {
+      "approved_count": 0,
+      "category_id": "LGT",
+      "path": "dist/categories/LGT.json",
+      "slug": "lighting"
+    },
+    {
+      "approved_count": 0,
+      "category_id": "CMP",
+      "path": "dist/categories/CMP.json",
+      "slug": "composition"
+    },
+    {
+      "approved_count": 0,
+      "category_id": "OPT",
+      "path": "dist/categories/OPT.json",
+      "slug": "lenses-optics"
+    },
+    {
+      "approved_count": 0,
+      "category_id": "CLR",
+      "path": "dist/categories/CLR.json",
+      "slug": "color-film-look"
+    },
+    {
+      "approved_count": 0,
+      "category_id": "TIM",
+      "path": "dist/categories/TIM.json",
+      "slug": "time-motion"
+    },
+    {
+      "approved_count": 0,
+      "category_id": "FX",
+      "path": "dist/categories/FX.json",
+      "slug": "in-camera-optical-effects"
+    },
+    {
+      "approved_count": 0,
+      "category_id": "EDT",
+      "path": "dist/categories/EDT.json",
+      "slug": "editing-transitions"
+    },
+    {
+      "approved_count": 0,
+      "category_id": "ATM",
+      "path": "dist/categories/ATM.json",
+      "slug": "atmosphere-weather"
+    },
+    {
+      "approved_count": 0,
+      "category_id": "GEN",
+      "path": "dist/categories/GEN.json",
+      "slug": "genre-looks"
+    },
+    {
+      "approved_count": 0,
+      "category_id": "VIR",
+      "path": "dist/categories/VIR.json",
+      "slug": "viral-looks"
+    }
+  ],
+  "llms_convention": "voluntary",
+  "milestone": "v0.1.0",
+  "styles": "dist/styles.json",
+  "techniques": "dist/techniques.json",
+  "universal_agent_support": false
+}

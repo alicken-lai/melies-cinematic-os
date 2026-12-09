@@ -1,0 +1,42 @@
+{
+  "audio_dialogue_direction": null,
+  "candidate_technique_ids": [],
+  "candidate_technique_status": "not_fabricated",
+  "color_light_material": null,
+  "compatible_duration_profiles": [
+    {
+      "duration_ms": 15000,
+      "native_support": "capability_unverified",
+      "status": "editorial_target_only"
+    }
+  ],
+  "genre": null,
+  "id": "STY-07",
+  "label_origin": "owner_handoff_identity_list",
+  "license": null,
+  "medium": null,
+  "narrative_tempo": null,
+  "negative_constraints": [],
+  "owner": null,
+  "provenance": "source_identity_label_unlicensed",
+  "publication_status": "unlicensed_structural_metadata",
+  "reference_policy": "reference_identity_overrides_style_defaults; do_not_claim_inspection_without_reference",
+  "review_status": "skeleton",
+  "rights_evidence": null,
+  "rights_status": "unknown",
+  "shot_pattern": null,
+  "source_id": "SRC-002",
+  "sources": [
+    {
+      "rights_status": "unknown",
+      "source_id": "SRC-002"
+    }
+  ],
+  "template_version_refs": [
+    "TPL-STY-07-OCC1"
+  ],
+  "title_en": "CINEMATIC DREAMCORE — THE ART OF IMPOSSIBLE REALITY",
+  "title_zh": null,
+  "title_zh_status": "withheld_pending_rights",
+  "visual_dna": null
+}

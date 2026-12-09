@@ -1,0 +1,48 @@
+{
+  "decisions": [
+    {
+      "conditions": "All mandatory local security gates pass before the commit.",
+      "id": "D01",
+      "publication_permission": true,
+      "scope": "Initial local commit of the audited publication manifest.",
+      "status": "approved"
+    },
+    {
+      "conditions": "Push only feat/v0.1-knowledge-foundation after the audited commit. No force push, merge, tag, or GitHub Release.",
+      "id": "D02",
+      "publication_permission": true,
+      "scope": "Push the audited feature branch to origin.",
+      "status": "approved"
+    },
+    {
+      "id": "D03",
+      "license": "Apache-2.0",
+      "publication_permission": true,
+      "scope": "Verified project-owned software.",
+      "status": "approved"
+    },
+    {
+      "id": "D04",
+      "license": "CC-BY-4.0",
+      "publication_permission": true,
+      "scope": "Verified project-owned knowledge and prompts.",
+      "status": "approved"
+    },
+    {
+      "id": "D05",
+      "publication_permission": false,
+      "scope": "Final disposition of third-party source materials.",
+      "status": "pending"
+    },
+    {
+      "id": "D06",
+      "publication_permission": false,
+      "push_authorized": false,
+      "scope": "Local v0.2.0 AI Knowledge Interface development. No v0.2 commit or push.",
+      "status": "approved"
+    }
+  ],
+  "project": "MÉLIÈS Cinematic OS",
+  "register_version": "1.0.0",
+  "silence_is_not_permission": true
+}

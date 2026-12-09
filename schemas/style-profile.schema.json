@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title_en",
+    "title_zh",
+    "title_zh_status",
+    "genre",
+    "medium",
+    "visual_dna",
+    "color_light_material",
+    "reference_policy",
+    "narrative_tempo",
+    "candidate_technique_ids",
+    "candidate_technique_status",
+    "shot_pattern",
+    "audio_dialogue_direction",
+    "negative_constraints",
+    "compatible_duration_profiles",
+    "template_version_refs",
+    "sources",
+    "review_status",
+    "rights_status",
+    "label_origin",
+    "owner",
+    "source_id",
+    "provenance",
+    "license",
+    "publication_status",
+    "rights_evidence"
+  ],
+  "properties": {
+    "id": {"type": "string"},
+    "title_en": {"type": "string"},
+    "title_zh": {"type": ["string", "null"]},
+    "title_zh_status": {"type": "string"},
+    "genre": {"type": ["string", "null"]},
+    "medium": {"type": ["string", "null"]},
+    "visual_dna": {"type": ["string", "null"]},
+    "color_light_material": {"type": ["string", "null"]},
+    "reference_policy": {"type": "string"},
+    "narrative_tempo": {"type": ["string", "null"]},
+    "candidate_technique_ids": {"type": "array", "items": {"type": "string"}},
+    "candidate_technique_status": {"const": "not_fabricated"},
+    "shot_pattern": {"type": ["string", "null"]},
+    "audio_dialogue_direction": {"type": ["string", "null"]},
+    "negative_constraints": {"type": "array", "items": {"type": "string"}},
+    "compatible_duration_profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["duration_ms", "native_support", "status"],
+        "properties": {
+          "duration_ms": {"type": "integer"},
+          "native_support": {"type": "string"},
+          "status": {"type": "string"}
+        }
+      }
+    },
+    "template_version_refs": {"type": "array", "items": {"type": "string"}},
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source_id", "rights_status"],
+        "properties": {
+          "source_id": {"type": "string"},
+          "rights_status": {"enum": ["unknown", "approved", "restricted"]}
+        }
+      }
+    },
+    "review_status": {"type": "string"},
+    "rights_status": {"enum": ["unknown", "approved", "restricted"]},
+    "label_origin": {"type": "string"},
+    "owner": {"type": ["string", "null"]},
+    "source_id": {"type": "string"},
+    "provenance": {"type": "string"},
+    "license": {"type": ["string", "null"]},
+    "publication_status": {"type": "string"},
+    "rights_evidence": {"type": ["string", "null"]}
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "approved_count": 0,
+  "declared_heading_sum": 424,
+  "license": null,
+  "note": "Unknown-rights source rows are withheld. The canonical ID count is one ID per source row and is not a uniqueness claim.",
+  "owner": null,
+  "provenance": "source_structure_or_counts_only",
+  "publication_status": "withheld",
+  "records": [],
+  "representation": "json",
+  "review_status": "pending_d05",
+  "rights_evidence": null,
+  "rights_status": "unknown",
+  "schema_version": "1.0.0",
+  "source_id": "SRC-001",
+  "unique_technique_claim": null,
+  "withheld_row_count": 386
+}

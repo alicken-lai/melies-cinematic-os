@@ -1,0 +1,23 @@
+{
+  "aliases": [],
+  "approved_alias_count": 0,
+  "approved_variant_count": 0,
+  "canonical_ids_one_per_source_row": 386,
+  "declared_heading_sum": 424,
+  "heading_gap": 38,
+  "license": null,
+  "naive_slash_extra_labels": 39,
+  "observed_bullet_rows": 386,
+  "owner": null,
+  "provenance": "source_structure_or_counts_only",
+  "publication_status": "unlicensed_structural_metadata",
+  "review_status": "pending_d05",
+  "rights_evidence": null,
+  "rights_status": "unknown",
+  "schema_version": "1.0.0",
+  "slash_reconciliation": "unresolved",
+  "slash_rows_pending": 27,
+  "source_id": "SRC-001",
+  "unique_technique_claim": null,
+  "variants": []
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["duration_ms", "style_id", "reference_supplied", "must_not_invent_identity"],
+  "properties": {
+    "audience": {"type": "string"},
+    "duration_ms": {"type": "integer", "minimum": 1},
+    "style_id": {"type": "string"},
+    "reference_supplied": {"type": "boolean"},
+    "must_not_invent_identity": {"type": "boolean"},
+    "notes": {"type": "string"}
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "body_included": false,
+  "canonical": false,
+  "id": "MASTER-V17",
+  "license": null,
+  "owner": null,
+  "preferred": false,
+  "provenance": "source_pointer_body_withheld",
+  "publication_status": "withheld",
+  "review_status": "withheld",
+  "rights_evidence": null,
+  "rights_status": "unknown",
+  "source_id": "SRC-002",
+  "source_ref": {
+    "line_end": 2539,
+    "line_start": 2124,
+    "rights_status": "unknown",
+    "sha256": "fff41c86d7843289838b00a988c9de2e6843abafbf68556d07662303a1e9ba13",
+    "source_id": "SRC-002",
+    "url": null
+  },
+  "style_id": "STY-11",
+  "version": "V17"
+}

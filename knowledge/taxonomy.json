@@ -1,0 +1,119 @@
+{
+  "authority": "source_heading_order",
+  "categories": [
+    {
+      "category_id": "CAM",
+      "declared_count": 86,
+      "observed_bullet_rows": 64,
+      "rights_status": "unknown",
+      "slug": "camera-movement",
+      "title_en": "Camera Movement"
+    },
+    {
+      "category_id": "FRM",
+      "declared_count": 25,
+      "observed_bullet_rows": 24,
+      "rights_status": "unknown",
+      "slug": "framing-shot-size",
+      "title_en": "Framing and Shot Size"
+    },
+    {
+      "category_id": "ANG",
+      "declared_count": 19,
+      "observed_bullet_rows": 19,
+      "rights_status": "unknown",
+      "slug": "camera-angles",
+      "title_en": "Camera Angles"
+    },
+    {
+      "category_id": "LGT",
+      "declared_count": 41,
+      "observed_bullet_rows": 41,
+      "rights_status": "unknown",
+      "slug": "lighting",
+      "title_en": "Lighting"
+    },
+    {
+      "category_id": "CMP",
+      "declared_count": 32,
+      "observed_bullet_rows": 30,
+      "rights_status": "unknown",
+      "slug": "composition",
+      "title_en": "Composition"
+    },
+    {
+      "category_id": "OPT",
+      "declared_count": 17,
+      "observed_bullet_rows": 17,
+      "rights_status": "unknown",
+      "slug": "lenses-optics",
+      "title_en": "Lenses and Optics"
+    },
+    {
+      "category_id": "CLR",
+      "declared_count": 19,
+      "observed_bullet_rows": 19,
+      "rights_status": "unknown",
+      "slug": "color-film-look",
+      "title_en": "Color and Film Look"
+    },
+    {
+      "category_id": "TIM",
+      "declared_count": 21,
+      "observed_bullet_rows": 17,
+      "rights_status": "unknown",
+      "slug": "time-motion",
+      "title_en": "Time and Motion"
+    },
+    {
+      "category_id": "FX",
+      "declared_count": 57,
+      "observed_bullet_rows": 50,
+      "rights_status": "unknown",
+      "slug": "in-camera-optical-effects",
+      "title_en": "In-Camera and Optical Effects"
+    },
+    {
+      "category_id": "EDT",
+      "declared_count": 23,
+      "observed_bullet_rows": 22,
+      "rights_status": "unknown",
+      "slug": "editing-transitions",
+      "title_en": "Editing and Transitions"
+    },
+    {
+      "category_id": "ATM",
+      "declared_count": 13,
+      "observed_bullet_rows": 13,
+      "rights_status": "unknown",
+      "slug": "atmosphere-weather",
+      "title_en": "Atmosphere and Weather"
+    },
+    {
+      "category_id": "GEN",
+      "declared_count": 27,
+      "observed_bullet_rows": 27,
+      "rights_status": "unknown",
+      "slug": "genre-looks",
+      "title_en": "Genre Looks"
+    },
+    {
+      "category_id": "VIR",
+      "declared_count": 44,
+      "observed_bullet_rows": 43,
+      "rights_status": "unknown",
+      "slug": "viral-looks",
+      "title_en": "Viral Looks"
+    }
+  ],
+  "do_not_replace_with_other_category_schemes": true,
+  "license": null,
+  "owner": null,
+  "provenance": "source_structure_or_counts_only",
+  "publication_status": "unlicensed_structural_metadata",
+  "review_status": "pending_d05",
+  "rights_evidence": null,
+  "rights_status": "unknown",
+  "schema_version": "1.0.0",
+  "source_id": "SRC-001"
+}

@@ -1,0 +1,15 @@
+{
+  "dimensions": [
+    "identity_continuity",
+    "framing_motion_coherence",
+    "timeline",
+    "narrative_payoff",
+    "sound_alignment",
+    "prompt_clarity",
+    "model_suitability",
+    "evidence_quality"
+  ],
+  "empirical_claims": false,
+  "rubric_id": "v0.1",
+  "scale": "unscored_until_a_rights_cleared_output_exists"
+}

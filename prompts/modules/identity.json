@@ -1,0 +1,7 @@
+{
+  "content_origin": "authored",
+  "fields": ["reference_supplied", "locked_attributes", "forbidden_inventions"],
+  "id": "MOD-IDENTITY",
+  "notes": "If reference_supplied is false, the render must not claim that a poster or face was inspected.",
+  "role": "identity"
+}

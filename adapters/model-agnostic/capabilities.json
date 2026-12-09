@@ -1,0 +1,13 @@
+{
+  "audio_support": "unknown",
+  "evidence_url": null,
+  "exact_shot_count": "unknown",
+  "fps_support": "unknown",
+  "model": null,
+  "native_duration_support": "capability_unverified",
+  "requested_duration_behavior": "editorial_target_not_a_guarantee",
+  "status": "capability_unverified",
+  "supported_duration": "unknown",
+  "target": "model-agnostic",
+  "verified_on": null
+}

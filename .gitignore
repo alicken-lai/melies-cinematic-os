@@ -1,0 +1,20 @@
+# Local raw sources. Rights are unverified. Do not commit.
+sources/private/
+build/
+
+# Root copies of the same raw inputs, if the owner left them in place.
+/Melies Cinematic Techniques*
+/挑選模板與技法.txt
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+.mypy_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.tmp

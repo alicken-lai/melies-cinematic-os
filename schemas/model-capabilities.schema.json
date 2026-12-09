@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "audio_support",
+    "evidence_url",
+    "exact_shot_count",
+    "fps_support",
+    "model",
+    "native_duration_support",
+    "requested_duration_behavior",
+    "status",
+    "supported_duration",
+    "target",
+    "verified_on"
+  ],
+  "properties": {
+    "audio_support": {"enum": ["unknown", "supported", "unsupported"]},
+    "evidence_url": {"type": ["string", "null"]},
+    "exact_shot_count": {"enum": ["unknown"]},
+    "fps_support": {"enum": ["unknown", "supported", "unsupported"]},
+    "model": {"type": ["string", "null"]},
+    "native_duration_support": {"enum": ["capability_unverified", "verified", "incompatible"]},
+    "requested_duration_behavior": {"const": "editorial_target_not_a_guarantee"},
+    "status": {"enum": ["capability_unverified", "verified", "incompatible"]},
+    "supported_duration": {"type": ["integer", "string"]},
+    "target": {"type": "string"},
+    "verified_on": {"type": ["string", "null"]}
+  }
+}

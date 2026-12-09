@@ -1,0 +1,19 @@
+[project]
+name = "melies-cinematic-os"
+version = "0.1.0"
+description = "Auditable cinematic knowledge and prompt foundation"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "jsonschema>=4.21"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = [
+  "private: requires local sources/private inputs and is skipped in CI",
+]
+
+[tool.setuptools.packages.find]
+include = ["engine*"]

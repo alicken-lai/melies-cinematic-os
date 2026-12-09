@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "case_id",
+    "model",
+    "version",
+    "settings",
+    "prompt_hash",
+    "output_ref",
+    "evaluation",
+    "date",
+    "consent_rights",
+    "empirical_model_result"
+  ],
+  "properties": {
+    "case_id": {"type": "string"},
+    "model": {"type": ["string", "null"]},
+    "version": {"type": ["string", "null"]},
+    "settings": {"type": ["object", "null"]},
+    "prompt_hash": {"type": ["string", "null"]},
+    "output_ref": {"type": ["string", "null"]},
+    "evaluation": {"type": ["object", "null"]},
+    "date": {"type": ["string", "null"]},
+    "consent_rights": {"type": "string"},
+    "empirical_model_result": {"type": "null"},
+    "plan_ref": {"type": "string"},
+    "rubric_id": {"type": "string"}
+  }
+}

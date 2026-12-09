@@ -1,0 +1,42 @@
+# MÉLIÈS Cinematic OS
+
+Voluntary navigation file for language-model tools.
+It is a convention, not a runtime requirement, and not evidence of universal agent support.
+
+This repository is an auditable knowledge and prompt foundation (v0.1.0).
+It is not affiliated with melies.co.
+
+Approved technique records in this export: 0.
+Unknown-rights source wording is withheld.
+
+## Start here
+
+- README.md
+- docs/architecture.md
+- docs/provenance-policy.md
+- docs/licensing-policy.md
+- docs/third-party-content-policy.md
+- LICENSE
+- knowledge/taxonomy.json
+- styles/registry.json
+- dist/index.json
+- adapters/google-flow/capabilities.json
+
+## Category chunks
+
+Full exports are split by category so a reader can load one chunk instead of a whole catalog.
+- CAM camera-movement: dist/categories/CAM.json
+- FRM framing-shot-size: dist/categories/FRM.json
+- ANG camera-angles: dist/categories/ANG.json
+- LGT lighting: dist/categories/LGT.json
+- CMP composition: dist/categories/CMP.json
+- OPT lenses-optics: dist/categories/OPT.json
+- CLR color-film-look: dist/categories/CLR.json
+- TIM time-motion: dist/categories/TIM.json
+- FX in-camera-optical-effects: dist/categories/FX.json
+- EDT editing-transitions: dist/categories/EDT.json
+- ATM atmosphere-weather: dist/categories/ATM.json
+- GEN genre-looks: dist/categories/GEN.json
+- VIR viral-looks: dist/categories/VIR.json
+
+Raw source files are local and gitignored. Do not expect them at a public raw URL.

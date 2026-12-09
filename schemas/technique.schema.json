@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "category_id",
+    "name_en",
+    "name_zh_tw",
+    "aliases",
+    "variants",
+    "prompt_fragment",
+    "source_refs",
+    "rights_status",
+    "review_status",
+    "related_ids",
+    "unresolved"
+  ],
+  "properties": {
+    "id": {"type": "string"},
+    "category_id": {"type": "string"},
+    "name_en": {"type": "string"},
+    "name_zh_tw": {"type": "string"},
+    "aliases": {"type": "array", "items": {"type": "string"}},
+    "variants": {"type": "array", "items": {"type": "string"}},
+    "prompt_fragment": {"type": ["string", "null"]},
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source_id", "sha256", "line_start", "line_end", "rights_status"],
+        "properties": {
+          "source_id": {"type": "string"},
+          "sha256": {"type": "string"},
+          "line_start": {"type": "integer"},
+          "line_end": {"type": "integer"},
+          "url": {"type": ["string", "null"]},
+          "rights_status": {"enum": ["unknown", "approved", "restricted"]}
+        }
+      }
+    },
+    "rights_status": {"enum": ["unknown", "approved", "restricted"]},
+    "review_status": {"type": "string"},
+    "related_ids": {"type": "array", "items": {"type": "string"}},
+    "source_row_id": {"type": "string"},
+    "subheading": {"type": "string"},
+    "unresolved": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["slash_group", "split_decision", "token_count"],
+      "properties": {
+        "slash_group": {"type": "boolean"},
+        "split_decision": {"enum": ["pending", "not_applicable"]},
+        "token_count": {"type": "integer", "minimum": 1}
+      }
+    }
+  }
+}

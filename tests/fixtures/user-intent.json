@@ -1,0 +1,8 @@
+{
+  "audience": "synthetic acceptance fixture",
+  "duration_ms": 15000,
+  "must_not_invent_identity": true,
+  "notes": "v0.1 records this intent and does not expand it into shots.",
+  "reference_supplied": false,
+  "style_id": "STY-11"
+}

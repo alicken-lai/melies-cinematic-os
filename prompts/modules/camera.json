@@ -1,0 +1,7 @@
+{
+  "content_origin": "authored",
+  "fields": ["movement", "speed", "framing_change", "end_state"],
+  "id": "MOD-CAMERA",
+  "notes": "Composition slot authored for this repository. It does not reproduce third-party prompt text.",
+  "role": "camera"
+}
