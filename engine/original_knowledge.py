@@ -129,8 +129,22 @@ def private_overlap(root: Path, records: list[dict[str, Any]]) -> list[dict[str,
     return overlaps
 
 
+PUBLIC_INDEX_PATH = Path(__file__).resolve().parents[1] / "knowledge" / "original" / "techniques" / "catalog.json"
+
+
+def public_index_rows() -> list[dict[str, Any]]:
+    """Identity and status rows from the tracked public index. Bodies are never in these rows."""
+    if not PUBLIC_INDEX_PATH.exists():
+        return []
+    return list(load_json(PUBLIC_INDEX_PATH).get("records") or [])
+
+
 def coverage(records: list[dict[str, Any]] | None = None) -> dict[str, Any]:
-    rows = pilot_records() if records is None else records
+    """Counts. Without the gitignored catalog the tracked public index supplies the same counts.
+
+    Exports must not depend on whether private candidate bodies exist on the machine that builds them.
+    """
+    rows = (pilot_records() or public_index_rows()) if records is None else records
     by_category = {item["category_id"]: 0 for item in ORIGINAL_CATEGORIES}
     for record in rows:
         by_category[str(record["category_id"])] = by_category.get(str(record["category_id"]), 0) + 1

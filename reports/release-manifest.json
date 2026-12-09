@@ -1042,7 +1042,7 @@
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 9403,
+      "byte_length": 10027,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "engine/original_knowledge.py",
@@ -1051,7 +1051,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "fbe36670e20393e2dfa8fd87173d4bfb37632c824f0cbf8670180e7b2fb3e754",
+      "sha256": "56fda53bb3b34fa7cb4cd7a2bfa3cc2589966503ecbec5a5201c5283597e33e4",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
@@ -1168,7 +1168,7 @@
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 18882,
+      "byte_length": 19363,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "engine/release_audit.py",
@@ -1177,7 +1177,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "0a63274db74d1a9fd882996eae0ba9ba91708a8220f4ade73e13de30b81bba5f",
+      "sha256": "8d7491050e91b54e365f54d32167e3e51596a12b4cb92bbfa8a3cf7a1e2af4fd",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
@@ -2974,7 +2974,7 @@
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 4246,
+      "byte_length": 4571,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "tests/test_original.py",
@@ -2983,7 +2983,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "098e71475be957e6bf10eb6e9e078858a566aa83fccf9a280439f9f1614b82fd",
+      "sha256": "dd5da906b29b2baaf52597656dcdb8193411adc1d88aeb850666e46332a34276",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },

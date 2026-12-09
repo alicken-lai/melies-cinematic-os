@@ -236,7 +236,16 @@ def _clean_environment(root: Path) -> subprocess.CompletedProcess[str]:
             target = dest / MANIFEST_PATH
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(manifest, target)
-        return _pytest(dest, ["-m", "not private"])
+        result = _pytest(dest, ["-m", "not private"])
+        if result.returncode != 0:
+            return result
+        # CI validates after the tests ran. A test must not leave a tracked file different from its manifest hash.
+        return _validate_clean_copy(dest, result)
+
+
+def _validate_clean_copy(dest: Path, tested: subprocess.CompletedProcess[str]) -> subprocess.CompletedProcess[str]:
+    validated = _run(dest, [sys.executable, "-m", "engine", "validate"])
+    return validated if validated.returncode != 0 else tested
 
 
 def _ignore_errors(root: Path) -> list[str]:

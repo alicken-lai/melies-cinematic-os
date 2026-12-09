@@ -101,7 +101,11 @@ def test_public_retrieval_excludes_pending_original_records() -> None:
     records = seed_records()
     assert catalog["observed_source_rows"] == 386
     assert catalog["declared_source_entries"] == 424
-    assert catalog["original_candidate_count"] == len(records)
+    # Without the gitignored catalog the tracked public index supplies the same count, so exports do not
+    # depend on the machine that builds them.
+    indexed = load_json(ROOT / "knowledge" / "original" / "techniques" / "catalog.json")["records"]
+    assert catalog["original_candidate_count"] == len(records or indexed)
+    assert catalog["original_candidate_count"] == len(indexed)
     assert catalog["original_published_count"] == 0
     assert catalog["category_count"] == 13
     if records:
