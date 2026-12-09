@@ -1,10 +1,12 @@
 # Local raw sources. Rights are unverified. Do not commit.
 sources/private/
 build/
+build/review/
 
-# Root copies of the same raw inputs, if the owner left them in place.
+# Root copies of raw inputs. Rights are unverified. Do not commit.
 /Melies Cinematic Techniques*
 /挑選模板與技法.txt
+/AI武打影片製作技法與Prompt.txt
 
 # Python
 .venv/

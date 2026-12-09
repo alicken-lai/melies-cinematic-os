@@ -1,0 +1,571 @@
+{
+  "body_location": "build/private/original/pilot-records.json",
+  "body_published": false,
+  "catalog": "original",
+  "public_eligible_count": 0,
+  "records": [
+    {
+      "body_withheld": true,
+      "category_id": "ANG",
+      "content_sha256": "9d9fcd1f57e89246d65b125b5dfa0575c9206488e05b0ef12f785e982cb6a1b4",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-ANG-0001",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "YALE-NI-GLOSS"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "ANG",
+      "content_sha256": "48820e1141dd0519004f86a8ebeb0fa191f7d3960639c3aa1d52ed52b87b3968",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-ANG-0002",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "YALE-NI-GLOSS",
+        "ADOBE-CINE"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "ANG",
+      "content_sha256": "e5d4397245dd4e4eb82badaa3c9dbe7143fbe18e6794163c39e383d77a392ffb",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-ANG-0003",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "BROOKLYN-FILM-GLOSSARY",
+        "YALE-NI-GLOSS",
+        "WIKI-CAMERA-ANGLE",
+        "MIT-FILM-LEXICON"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "ANG",
+      "content_sha256": "74bf1589d5ff07008871063869251d397aa1375186d0db20598f6695519f16f7",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-ANG-0004",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "YALE-NI-GLOSS",
+        "COLUMBIA-CANTED",
+        "ADOBE-CINE"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "CAM",
+      "content_sha256": "17c412f480b7c49b718b8fe78f8884ebbc37d149cc4ec6a5b3bc59908f0046fe",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-CAM-0001",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "WIKI-PANNING",
+        "BROOKLYN-FILM-GLOSSARY",
+        "MIT-FILM-LEXICON",
+        "YALE-NI-GLOSS"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "CAM",
+      "content_sha256": "41074082be6d883c3978276bad07f45c08d34508cf7d62ae26567d741a7eed57",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-CAM-0002",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "BROOKLYN-FILM-GLOSSARY",
+        "YALE-NI-GLOSS",
+        "WIKI-TILT",
+        "MIT-FILM-LEXICON"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "CAM",
+      "content_sha256": "3e2262d5c42ac690eaa70b62e2155dbef9a8982b2e749040e0a1e25731bf6ff3",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-CAM-0003",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "MIT-FILM-LEXICON",
+        "BROOKLYN-FILM-GLOSSARY",
+        "YALE-NI-GLOSS",
+        "WIKI-PARALLAX",
+        "WIKI-PERSPECTIVE-DISTORTION",
+        "WIKI-TRACKING-SHOT"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "CAM",
+      "content_sha256": "f0693f169da65c9103007f5e661ff6e0822559aefc84b7e0de0d8f482f3925a3",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-CAM-0004",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "YALE-FILM-CINE"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "CAM",
+      "content_sha256": "f55029a1f7ab67aaa98a572fc06052ac156263990dd93f30fbac530c43de507b",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-CAM-0005",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "MIT-FILM-LEXICON",
+        "YALE-NI-GLOSS",
+        "WIKI-ZOOM-LENS",
+        "WIKI-PERSPECTIVE-DISTORTION",
+        "WIKI-DOLLY-ZOOM"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "CAM",
+      "content_sha256": "15c0add7729f2957714359d96d33a155a8955e5741567e96ce453d5b46b67c65",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-CAM-0006",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "YALE-FILM-CINE",
+        "ADOBE-CINE"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "CLR",
+      "content_sha256": "48c254ce2a04fd0e581dae83c6c28e9ca0ced08f1289eb485430481432f72974",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-CLR-0001",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "KODAK-ESSENTIAL"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "CMP",
+      "content_sha256": "0abacdb57181aaac0c0ec58651fa4045c7b8cfe45b2f6a3311e4901ee794808c",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-CMP-0001",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "ASC-BURUM",
+        "ADOBE-CINE",
+        "LIBRETEXTS-3POINT"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "CMP",
+      "content_sha256": "3a823c57ef7997f6ffabf0054f98bfd723c9dab522d76d4ffece18f8f4a69866",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-CMP-0002",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "YALE-FILM-CINE"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "EDT",
+      "content_sha256": "d2ecfb0e9fb4a5db11febdf7663b84871a3fb71b9696fb6829f454b4234301c7",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-EDT-0001",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "YALE-NI-GLOSS",
+        "COLUMBIA-INDEX"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "EDT",
+      "content_sha256": "7eb8aba77242ca0b1ceebd96202e21826d7981c24acaf71cd071e0f4360d2c2b",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-EDT-0002",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "YALE-NI-GLOSS",
+        "COLUMBIA-DISSOLVE"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "EDT",
+      "content_sha256": "f5b1103b0ce46291a44b2737eae86b4fa3ad34dfc7a830804ae6420fc46db756",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-EDT-0003",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "YALE-NI-GLOSS",
+        "COLUMBIA-INDEX"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "FRM",
+      "content_sha256": "7b689078611af1169281a8e1715c762f2f0865aca1b241eb2664f9806e7358a4",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-FRM-0001",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "MIT-FILM-LEXICON",
+        "BROOKLYN-FILM-GLOSSARY",
+        "YALE-NI-GLOSS",
+        "WIKI-SHOT"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "FRM",
+      "content_sha256": "1b7e31ba46f5a6d88874ae5921a17566bbb845d135f29caf2782a8ddf02a82c1",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-FRM-0002",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "MIT-FILM-LEXICON",
+        "BROOKLYN-FILM-GLOSSARY",
+        "YALE-NI-GLOSS",
+        "WIKI-SHOT"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "FRM",
+      "content_sha256": "e9c3b4489458772c7117f0bc255b4b618a64abeba07623b1d3ddcb0d6d9a4b43",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-FRM-0003",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "MIT-FILM-LEXICON",
+        "BROOKLYN-FILM-GLOSSARY",
+        "YALE-NI-GLOSS",
+        "WIKI-CLOSE-UP"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "LGT",
+      "content_sha256": "9cebb0a43793eb5ba53dcefbbf4c6dba66357d8aa2cf36728f4bcca287d42a58",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-LGT-0001",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "ASC-BURUM",
+        "ADOBE-CINE",
+        "LIBRETEXTS-3POINT"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "LGT",
+      "content_sha256": "24f711f16174aa6379c4cb5ad5e6079d1dfa77536637543aa38ca4ac6937b472",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-LGT-0002",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "ASC-TALKING",
+        "LIBRETEXTS-3POINT"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "LGT",
+      "content_sha256": "baa88cf4fc5b1a4a831179fb25968857bdc6ced3a8fc6b3cab1be42372bc2aa0",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-LGT-0003",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "YALE-NI-GLOSS",
+        "LIBRETEXTS-3POINT"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "LGT",
+      "content_sha256": "c0694d6c8a65213b79d8e6fa2d22bc8e4e46ecd35905a9e38d1010c8e88afb8b",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-LGT-0004",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "YALE-NI-GLOSS",
+        "LIBRETEXTS-3POINT"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "LGT",
+      "content_sha256": "054071fc68e9dfab99a0ce5689d49a0d2e36dd83e9a394b73453adaf9d7fbfb3",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-LGT-0005",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "ASC-TALKING",
+        "LIBRETEXTS-REMBRANDT"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "OFX",
+      "content_sha256": "636795c9f0968fcb79f3b0b3a417d15ec7494f653fbf021bf79ffd90b0396695",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-OFX-0001",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "BROOKLYN-FILM-GLOSSARY",
+        "YALE-NI-GLOSS",
+        "WIKI-FOCUS-PULLER",
+        "WIKI-DOF"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "OPT",
+      "content_sha256": "410ad6225e966eeb59f4bbe02020f9b3ad751612736812505ac3d3de18caf832",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-OPT-0001",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "WIKI-DOF",
+        "WIKI-COC",
+        "BROOKLYN-FILM-GLOSSARY",
+        "MIT-FILM-LEXICON"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "OPT",
+      "content_sha256": "f86336e9aba42b82486ecb3181bda6f7ecebd31fb01d413d43a85d4ba31498c7",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-OPT-0002",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "KODAK-ESSENTIAL",
+        "ARRI-SIGNATURE",
+        "ADOBE-CINE"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "OPT",
+      "content_sha256": "06c445d44ce02096ded334aa8dae0476d99d656ea2ae3e9b5a0bde241a9d31b6",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-OPT-0003",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "KODAK-ESSENTIAL",
+        "ARRI-SIGNATURE",
+        "ADOBE-CINE"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "SND",
+      "content_sha256": "6d57fab95ec60d5007069ee700ab22b7c71550cd182b2de423086ba4f7e9d3d7",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-SND-0001",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "YALE-NI-GLOSS"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    },
+    {
+      "body_withheld": true,
+      "category_id": "SND",
+      "content_sha256": "4a497b2a3c6aa1fabf0e73562afeead553412cdb4ab8c6cecf87d1c6a6b8c953",
+      "generation_method": "agent_draft",
+      "human_review": false,
+      "id": "MCO-SND-0002",
+      "license": null,
+      "originality_status": "pending_review",
+      "provenance": "independent_reconstruction_pending_human_review",
+      "publication_status": "withheld_pending_review",
+      "research_evidence": [
+        "YALE-NI-GLOSS"
+      ],
+      "rights_status": "pending_review",
+      "technical_verification_status": "evidence_located_pending_human_review"
+    }
+  ],
+  "schema_version": "1.1.0"
+}

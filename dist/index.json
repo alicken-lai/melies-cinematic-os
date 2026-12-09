@@ -1,4 +1,5 @@
 {
+  "ai_contract": "dist/ai/context-contract.json",
   "approved_technique_count": 0,
   "categories": [
     {
@@ -80,9 +81,25 @@
       "slug": "viral-looks"
     }
   ],
+  "compatibility": "dist/compatibility.json",
+  "knowledge_markdown": "dist/knowledge/README.md",
+  "knowledge_maturity_levels": [
+    "L1_CORE_KNOWLEDGE",
+    "L2_APPLIED_INTELLIGENCE",
+    "L3_EMPIRICAL_INTELLIGENCE"
+  ],
+  "l3_required_for_l1": false,
   "llms_convention": "voluntary",
-  "milestone": "v0.1.0",
+  "manifest": "dist/manifest.json",
+  "milestone": "v0.2.0",
+  "original_candidate_count": 30,
+  "original_published_count": 0,
+  "original_rights_approved_count": 0,
+  "original_technically_reviewed_count": 0,
+  "original_unresolved_count": 30,
+  "remote_publication_commit": "133188ae8da823ee388f18eebe56fe0e4473169d",
   "styles": "dist/styles.json",
   "techniques": "dist/techniques.json",
-  "universal_agent_support": false
+  "universal_agent_support": false,
+  "v02_remote_publication": false
 }

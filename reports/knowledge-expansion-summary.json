@@ -1,0 +1,278 @@
+{
+  "allocation": [
+    {
+      "actual": 6,
+      "mapped_category_id": "CAM",
+      "pm_code": "CAM",
+      "pm_suggested": 6
+    },
+    {
+      "actual": 3,
+      "mapped_category_id": "FRM",
+      "pm_code": "FRM",
+      "pm_suggested": 3
+    },
+    {
+      "actual": 2,
+      "mapped_category_id": "ANG",
+      "pm_code": "ANG",
+      "pm_suggested": 2
+    },
+    {
+      "actual": 5,
+      "mapped_category_id": "LGT",
+      "pm_code": "LGT",
+      "pm_suggested": 5
+    },
+    {
+      "actual": 4,
+      "mapped_category_id": "CMP",
+      "pm_code": "CMP",
+      "pm_suggested": 4
+    },
+    {
+      "actual": 3,
+      "mapped_category_id": "OPT",
+      "pm_code": "OPT",
+      "pm_suggested": 3
+    },
+    {
+      "actual": 3,
+      "mapped_category_id": "CLR",
+      "pm_code": "CLR",
+      "pm_suggested": 3
+    },
+    {
+      "actual": 5,
+      "mapped_category_id": "TIM",
+      "pm_code": "TIM",
+      "pm_suggested": 5
+    },
+    {
+      "actual": 4,
+      "mapped_category_id": "OFX",
+      "pm_code": "OFX",
+      "pm_suggested": 4
+    },
+    {
+      "actual": 5,
+      "mapped_category_id": "EDT",
+      "pm_code": "EDT",
+      "pm_suggested": 5
+    },
+    {
+      "actual": 3,
+      "mapped_category_id": "ATM",
+      "pm_code": "ATM",
+      "pm_suggested": 3
+    },
+    {
+      "actual": 3,
+      "mapped_category_id": "GEN",
+      "pm_code": "GEN",
+      "pm_suggested": 3
+    },
+    {
+      "actual": 3,
+      "mapped_category_id": "VIR",
+      "pm_code": "VIR",
+      "pm_suggested": 3
+    },
+    {
+      "actual": 4,
+      "mapped_category_id": "SND",
+      "pm_code": "SND",
+      "pm_suggested": 4
+    },
+    {
+      "actual": 5,
+      "mapped_category_id": "VIS",
+      "pm_code": "NAR",
+      "pm_suggested": 5
+    },
+    {
+      "actual": 4,
+      "mapped_category_id": "CHR",
+      "pm_code": "ACT",
+      "pm_suggested": 4
+    },
+    {
+      "actual": 4,
+      "mapped_category_id": "PRD",
+      "pm_code": "PRD",
+      "pm_suggested": 4
+    },
+    {
+      "actual": 4,
+      "mapped_category_id": "GFX",
+      "pm_code": "MOG",
+      "pm_suggested": 4
+    }
+  ],
+  "approval_events_recorded": 0,
+  "approvals": {
+    "locally_exported": 0,
+    "publication_eligible": 0,
+    "remotely_published": 0,
+    "rights_approved": 0,
+    "technically_approved": 0
+  },
+  "batch_sizes": {
+    "1": 10,
+    "2": 10,
+    "3": 10,
+    "4": 10,
+    "5": 10,
+    "6": 10,
+    "7": 10
+  },
+  "category_counts": {
+    "ACN": 0,
+    "ANG": 2,
+    "ATM": 3,
+    "CAM": 6,
+    "CHR": 4,
+    "CLR": 3,
+    "CMP": 4,
+    "EDT": 5,
+    "FRM": 3,
+    "GEN": 3,
+    "GFX": 4,
+    "LGT": 5,
+    "OFX": 4,
+    "OPT": 3,
+    "PRD": 4,
+    "SND": 4,
+    "TIM": 5,
+    "VIR": 3,
+    "VIS": 5
+  },
+  "category_mapping_note": "PM codes NAR, ACT and MOG map to the real categories VIS, CHR and GFX; ACN is owned by Track A and receives no PB-002G ids",
+  "existing_general_records": 30,
+  "general_candidate_total": 100,
+  "new_candidate_count": 70,
+  "new_candidate_ids_by_category": {
+    "ANG": [
+      "MCO-ANG-0005",
+      "MCO-ANG-0006"
+    ],
+    "ATM": [
+      "MCO-ATM-0001",
+      "MCO-ATM-0002",
+      "MCO-ATM-0003"
+    ],
+    "CAM": [
+      "MCO-CAM-0007",
+      "MCO-CAM-0008",
+      "MCO-CAM-0009",
+      "MCO-CAM-0010",
+      "MCO-CAM-0011",
+      "MCO-CAM-0012"
+    ],
+    "CHR": [
+      "MCO-CHR-0001",
+      "MCO-CHR-0002",
+      "MCO-CHR-0003",
+      "MCO-CHR-0004"
+    ],
+    "CLR": [
+      "MCO-CLR-0002",
+      "MCO-CLR-0003",
+      "MCO-CLR-0004"
+    ],
+    "CMP": [
+      "MCO-CMP-0003",
+      "MCO-CMP-0004",
+      "MCO-CMP-0005",
+      "MCO-CMP-0006"
+    ],
+    "EDT": [
+      "MCO-EDT-0004",
+      "MCO-EDT-0005",
+      "MCO-EDT-0006",
+      "MCO-EDT-0007",
+      "MCO-EDT-0008"
+    ],
+    "FRM": [
+      "MCO-FRM-0004",
+      "MCO-FRM-0005",
+      "MCO-FRM-0006"
+    ],
+    "GEN": [
+      "MCO-GEN-0001",
+      "MCO-GEN-0002",
+      "MCO-GEN-0003"
+    ],
+    "GFX": [
+      "MCO-GFX-0001",
+      "MCO-GFX-0002",
+      "MCO-GFX-0003",
+      "MCO-GFX-0004"
+    ],
+    "LGT": [
+      "MCO-LGT-0006",
+      "MCO-LGT-0007",
+      "MCO-LGT-0008",
+      "MCO-LGT-0009",
+      "MCO-LGT-0010"
+    ],
+    "OFX": [
+      "MCO-OFX-0002",
+      "MCO-OFX-0003",
+      "MCO-OFX-0004",
+      "MCO-OFX-0005"
+    ],
+    "OPT": [
+      "MCO-OPT-0004",
+      "MCO-OPT-0005",
+      "MCO-OPT-0006"
+    ],
+    "PRD": [
+      "MCO-PRD-0001",
+      "MCO-PRD-0002",
+      "MCO-PRD-0003",
+      "MCO-PRD-0004"
+    ],
+    "SND": [
+      "MCO-SND-0003",
+      "MCO-SND-0004",
+      "MCO-SND-0005",
+      "MCO-SND-0006"
+    ],
+    "TIM": [
+      "MCO-TIM-0001",
+      "MCO-TIM-0002",
+      "MCO-TIM-0003",
+      "MCO-TIM-0004",
+      "MCO-TIM-0005"
+    ],
+    "VIR": [
+      "MCO-VIR-0001",
+      "MCO-VIR-0002",
+      "MCO-VIR-0003"
+    ],
+    "VIS": [
+      "MCO-VIS-0001",
+      "MCO-VIS-0002",
+      "MCO-VIS-0003",
+      "MCO-VIS-0004",
+      "MCO-VIS-0005"
+    ]
+  },
+  "publication_status": "withheld",
+  "rights_status": "pending_review",
+  "semantic_deduplication": {
+    "name_or_alias_collisions": 0,
+    "pairs_flagged_at_jaccard_0_14": 18,
+    "pairs_without_declared_relation": 7
+  },
+  "technical_review_status": "pending_review",
+  "term_classification": {
+    "COMPOSITE_WORKFLOW": 2,
+    "ESTABLISHED_EDITING_TERM": 5,
+    "ESTABLISHED_FILM_TERM": 56,
+    "ESTABLISHED_SOUND_TERM": 4,
+    "PROJECT_DEFINED_CREATIVE_METHOD": 3
+  },
+  "verdict": "KNOWLEDGE_EXPANSION_LOCAL_PASS"
+}

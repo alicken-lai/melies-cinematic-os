@@ -1,0 +1,25 @@
+{
+  "input_fields": [
+    "user_creative_intent",
+    "target_model",
+    "editorial_duration_ms",
+    "preferred_style",
+    "requested_emotional_effect",
+    "knowledge_edition",
+    "retrieval_budget"
+  ],
+  "output_fields": [
+    "selected_style_candidates",
+    "retrieved_technique_ids",
+    "knowledge_descriptions",
+    "retention_framework_refs",
+    "narrative_framework_refs",
+    "compatibility_constraints",
+    "provenance",
+    "rights_status",
+    "model_capability_status",
+    "unresolved"
+  ],
+  "ranking_status": "deterministic_heuristic_not_experimentally_validated",
+  "schema_version": "1.0.0"
+}

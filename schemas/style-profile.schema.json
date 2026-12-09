@@ -81,6 +81,12 @@
     "provenance": {"type": "string"},
     "license": {"type": ["string", "null"]},
     "publication_status": {"type": "string"},
-    "rights_evidence": {"type": ["string", "null"]}
+    "rights_evidence": {"type": ["string", "null"]},
+    "technical_review_status": {"type": "string"},
+    "rights_review_status": {"type": "string"},
+    "model_verification_status": {"type": "string"},
+    "license_status": {"type": "string"},
+    "record_version": {"type": "string"},
+    "version_history": {"type": "array", "items": {"type": "object"}}
   }
 }

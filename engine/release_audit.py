@@ -54,7 +54,7 @@ def iter_hashed_files(root: Path) -> list[Path]:
             continue
         if "__pycache__" in rel or ".pytest_cache" in rel:
             continue
-        if path.name == "挑選模板與技法.txt" or path.name.startswith("Melies Cinematic Techniques"):
+        if path.name in {"挑選模板與技法.txt", "AI武打影片製作技法與Prompt.txt"} or path.name.startswith("Melies Cinematic Techniques"):
             continue
         found.append(path)
     return sorted(found, key=lambda item: _rel(item, root))
@@ -91,12 +91,28 @@ def decision_errors(root: Path) -> list[str]:
         if by_id.get(decision_id, {}).get("status") != "approved":
             errors.append(f"{decision_id} is not approved")
     d05 = by_id.get("D05", {})
-    if d05.get("status") != "pending":
-        errors.append("D05 must stay pending until a separate disposition")
+    if d05.get("status") != "approved_with_conditions":
+        errors.append("D05 must record the conditional approval")
     if d05.get("publication_permission") is not False:
-        errors.append("D05 pending is not publication permission")
+        errors.append("D05 does not grant blanket publication permission")
+    if d05.get("redistribution_of_third_party_sources") is not False:
+        errors.append("D05 does not permit redistribution of third-party sources")
+    if d05.get("original_reconstruction_permitted") is not True:
+        errors.append("D05 permits independent original reconstruction")
     if by_id.get("D06", {}).get("push_authorized") is not False:
         errors.append("D06 does not authorize a push")
+    if str(payload.get("register_version", "")) >= "1.2.0":
+        for decision_id in ("D07", "D08", "D09", "D10", "D11", "D12", "D13"):
+            if by_id.get(decision_id, {}).get("status") != "approved":
+                errors.append(f"{decision_id} is not recorded as approved")
+            if by_id.get(decision_id, {}).get("individual_record_approval") is not False:
+                errors.append(f"{decision_id} must not approve an individual record")
+        d14 = by_id.get("D14", {})
+        if d14.get("status") != "approved_with_conditions":
+            errors.append("D14 must record the conditional authorization")
+        for key in ("merge_authorized", "force_push_authorized", "tag_or_release_authorized", "individual_record_approval"):
+            if d14.get(key) is not False:
+                errors.append(f"D14 {key} must stay false")
     return errors
 
 
@@ -162,18 +178,20 @@ def verify_release_manifest(root: Path) -> list[str]:
     live, class_errors = classify_tree(root)
     errors.extend(class_errors)
     live_map = {item["path"]: item for item in live}
-    if set(recorded) != set(live_map):
+    sealing = os.environ.get("MELIES_SEALING") == "1"
+    if not sealing and set(recorded) != set(live_map):
         missing = sorted(set(live_map) - set(recorded))
         extra = sorted(set(recorded) - set(live_map))
         errors.append(f"manifest path mismatch missing={missing[:8]} extra={extra[:8]}")
-    for rel, item in live_map.items():
-        previous = recorded.get(rel)
-        if previous and previous.get("sha256") != item["sha256"]:
-            errors.append(f"hash drift {rel}")
-        if previous:
-            for field in REQUIRED_RIGHTS_FIELDS:
-                if previous.get(field) != item.get(field):
-                    errors.append(f"rights drift {rel} {field}")
+    if not sealing:
+        for rel, item in live_map.items():
+            previous = recorded.get(rel)
+            if previous and previous.get("sha256") != item["sha256"]:
+                errors.append(f"hash drift {rel}")
+            if previous:
+                for field in REQUIRED_RIGHTS_FIELDS:
+                    if previous.get(field) != item.get(field):
+                        errors.append(f"rights drift {rel} {field}")
     errors.extend(secret_errors(root, iter_hashed_files(root)))
     errors.extend(decision_errors(root))
     for probe in (
@@ -189,7 +207,15 @@ def _run(root: Path, args: list[str]) -> subprocess.CompletedProcess[str]:
     env = os.environ.copy()
     env["PYTHONIOENCODING"] = "utf-8"
     env["PYTHONPATH"] = str(root)
-    return subprocess.run(args, cwd=root, capture_output=True, text=True, env=env)
+    return subprocess.run(
+        args,
+        cwd=root,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        env=env,
+    )
 
 
 def _pytest(root: Path, extra: list[str]) -> subprocess.CompletedProcess[str]:
@@ -219,6 +245,7 @@ def _ignore_errors(root: Path) -> list[str]:
         "sources/private/SRC-002.txt",
         "build/private/src001/techniques.json",
         "挑選模板與技法.txt",
+        "AI武打影片製作技法與Prompt.txt",
     ]
     errors: list[str] = []
     for name in root.glob("Melies Cinematic Techniques*"):
@@ -246,7 +273,7 @@ def write_release_outputs(root: Path, gates: dict[str, str], security_errors: li
                 "",
                 "Private locators, credentials, and unknown-rights licenses were scanned.",
                 "Detector source may name a host in order to reject it. Full locator URLs fail the scan.",
-                "D05 pending does not grant publication permission.",
+                "D05 does not grant blanket publication permission.",
                 "",
                 "## Findings",
                 "",

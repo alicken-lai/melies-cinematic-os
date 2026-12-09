@@ -1,0 +1,30 @@
+{
+  "by_category": {
+    "ACN": 0,
+    "ANG": 4,
+    "ATM": 0,
+    "CAM": 6,
+    "CHR": 0,
+    "CLR": 1,
+    "CMP": 2,
+    "EDT": 3,
+    "FRM": 3,
+    "GEN": 0,
+    "GFX": 0,
+    "LGT": 5,
+    "OFX": 1,
+    "OPT": 3,
+    "PRD": 0,
+    "SND": 2,
+    "TIM": 0,
+    "VIR": 0,
+    "VIS": 0
+  },
+  "internal_duplicate_groups": [],
+  "original_candidate_count": 30,
+  "published_count": 0,
+  "rights_approved_count": 0,
+  "target_100_is_not_a_count": true,
+  "technically_reviewed_count": 0,
+  "unresolved_count": 30
+}

@@ -329,6 +329,23 @@ def _audit_markdown(audit: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
+def _src003_registry(root: Path) -> dict[str, Any]:
+    path = root / "sources" / "private" / "SRC-003.txt"
+    data = path.read_bytes()
+    return {
+        "byte_length": len(data),
+        "committed": False,
+        "encoding": "utf-8",
+        "logical_lines": len(data.decode("utf-8").splitlines()),
+        "newline": _newline_kind(data),
+        "private_copy": "sources/private/SRC-003.txt",
+        "sha256": _sha256(data),
+        "topic": "fictional_action_choreography_and_tool_notes",
+        "url": None,
+        **unlicensed_fields("SRC-003", "local_unapproved_source", "withheld"),
+    }
+
+
 def run_audit(root: Path, source_dir: Path) -> dict[str, Any]:
     private = source_dir
     private.mkdir(parents=True, exist_ok=True)
@@ -645,6 +662,7 @@ def run_audit(root: Path, source_dir: Path) -> dict[str, Any]:
                 "url": None,
                 **unlicensed_fields("SRC-002", "local_unapproved_source", "withheld"),
             },
+            "SRC-003": _src003_registry(root),
         },
     }
     dump_json(root / "reports" / "ingestion-audit.json", audit)
@@ -680,6 +698,7 @@ def run_audit(root: Path, source_dir: Path) -> dict[str, Any]:
                     "url": None,
                     **unlicensed_fields("SRC-002", "local_unapproved_source", "withheld"),
                 },
+                _src003_registry(root),
             ],
         },
     )

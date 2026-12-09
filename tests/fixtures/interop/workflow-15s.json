@@ -1,0 +1,25 @@
+{
+  "camera_movement": "slow push in, then static, pan, crane, and dolly out as separate shots",
+  "capability_caveat": "capability_unverified. Editorial duration is not a native model guarantee.",
+  "creative_intent": "A paper boat crosses a shaft of light and a made-up title card appears.",
+  "editing": "Hard cuts between five shots. No source transition wording is copied.",
+  "emotional_effect": "quiet tension",
+  "first_three_seconds": "The boat is already moving in the first second. This is a creative checkpoint, not a measured retention result.",
+  "knowledge_retrieval": {
+    "approved_technique_ids": [],
+    "availability_warning": "No approved public technique is available. No substitute technique was fabricated.",
+    "style_id": "STY-11"
+  },
+  "lighting": "One hard shaft of light on a black table. No real location is claimed.",
+  "live_model_call": false,
+  "models_not_called": ["ChatGPT", "Claude", "Gemini", "Grok", "Cursor"],
+  "negative_constraints": ["no source prompt body", "no claimed virality", "no native duration claim"],
+  "shot_timeline_ms": [0, 1000, 3000, 8000, 12000, 15000],
+  "sound_design": "Paper scrape, room tone, one glass tick, then a tone that ends.",
+  "stages": ["STOP", "STAY", "FEEL", "FINISH", "SEND"],
+  "style_selection": {
+    "id": "STY-11",
+    "rights_status": "unknown",
+    "status": "skeleton"
+  }
+}

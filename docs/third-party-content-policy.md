@@ -4,9 +4,11 @@ SRC-001 and SRC-002 are local, unapproved sources. Their rights status is `unkno
 
 ## D05
 
-Owner decision D05, the final disposition of third-party source materials, is pending.
+Owner decision D05 is approved with conditions. The conditions are in `reports/owner-decision-register.json`.
 
-Pending is not publication permission. Silence is not publication permission. No job in this repository may treat either as approval.
+Private research copies may remain local. General cinematic principles may be studied. Original descriptions and prompts may be written for a separate catalog.
+
+Those conditions do not approve redistribution of unlicensed third-party descriptions, prompts, images, videos, or a protected database arrangement. They do not approve a v0.2 commit or push. A drafted record stays out of the public catalog until a person reviews provenance, technical content, originality, rights, and publication.
 
 ## Rules
 

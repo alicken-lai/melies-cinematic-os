@@ -1,0 +1,26 @@
+{
+  "access_levels_of_claims": {
+    "FULL_SOURCE_VERIFIED": 612,
+    "SEARCH_EXCERPT_ONLY": 2,
+    "UNVERIFIED": 87
+  },
+  "cited_source_count": 220,
+  "claim_count": 701,
+  "claims_by_kind": {
+    "AI_HEURISTIC": 75,
+    "ESTABLISHED_PRINCIPLE": 352,
+    "ESTABLISHED_TERM": 206,
+    "PROJECT_DEFINED": 12,
+    "SOURCE_REPORTED_OBSERVATION": 56
+  },
+  "evidence_findings": {
+    "access_level_mismatch": 0,
+    "fetched_claim_on_non_fetched_source": 0,
+    "unresolved_evidence": 0
+  },
+  "source_retrieval_levels_of_cited_sources": {
+    "fetched": 218,
+    "search_excerpt": 2
+  },
+  "sources_read_without_local_cache_count": 21
+}

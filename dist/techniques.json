@@ -1,4 +1,10 @@
 {
   "approved_count": 0,
-  "records": []
+  "original_candidate_count": 30,
+  "original_published_count": 0,
+  "original_rights_approved_count": 0,
+  "original_technically_reviewed_count": 0,
+  "original_unresolved_count": 30,
+  "records": [],
+  "target_counts_are_not_achievements": true
 }

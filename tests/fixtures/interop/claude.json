@@ -1,0 +1,10 @@
+{
+  "live_integration": false,
+  "model": "Claude",
+  "request": {
+    "edition": "v0.2.0",
+    "intent": "15-second paper boat scene",
+    "task": "Use the local knowledge interface. Do not call this model."
+  },
+  "response_fixture": "tests/fixtures/interop/workflow-15s.json"
+}

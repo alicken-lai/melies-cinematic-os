@@ -1,0 +1,268 @@
+{
+  "cross_category_relations": 5,
+  "investigations": [
+    {
+      "documented": true,
+      "id": "action-match-vs-match-on-action"
+    },
+    {
+      "documented": true,
+      "id": "overlap-action-vs-overlapping-action"
+    },
+    {
+      "documented": true,
+      "id": "follow-through-vs-secondary-motion"
+    },
+    {
+      "documented": true,
+      "id": "overlapping-action-vs-follow-through"
+    },
+    {
+      "documented": true,
+      "id": "prop-insert-vs-insert-shot"
+    },
+    {
+      "documented": true,
+      "id": "accent-sync-vs-sound-and-editing-techniques"
+    }
+  ],
+  "pairs": [
+    {
+      "from": "MCO-ACN-0001",
+      "relation": "related",
+      "to": "MCO-ACN-0029"
+    },
+    {
+      "from": "MCO-ACN-0002",
+      "relation": "distinct_from",
+      "to": "MCO-ACN-0017"
+    },
+    {
+      "from": "MCO-ACN-0003",
+      "relation": "paired_with",
+      "to": "MCO-ACN-0028"
+    },
+    {
+      "from": "MCO-ACN-0003",
+      "relation": "distinct_from",
+      "to": "MCO-ACN-0010"
+    },
+    {
+      "from": "MCO-ACN-0004",
+      "relation": "variant",
+      "to": "MCO-ACN-0018"
+    },
+    {
+      "from": "MCO-ACN-0004",
+      "relation": "specialised_by",
+      "to": "MCO-ACN-0014"
+    },
+    {
+      "from": "MCO-ACN-0005",
+      "relation": "related",
+      "to": "MCO-ACN-0013"
+    },
+    {
+      "from": "MCO-ACN-0006",
+      "relation": "alias",
+      "to": "MCO-ACN-0006"
+    },
+    {
+      "from": "MCO-ACN-0006",
+      "relation": "built_on",
+      "to": "MCO-EDT-0001"
+    },
+    {
+      "from": "MCO-ACN-0007",
+      "relation": "distinct_from",
+      "to": "MCO-ACN-0020"
+    },
+    {
+      "from": "MCO-ACN-0007",
+      "relation": "related",
+      "to": "MCO-CMP-0001"
+    },
+    {
+      "from": "MCO-ACN-0008",
+      "relation": "extended_by",
+      "to": "MCO-ACN-0013"
+    },
+    {
+      "from": "MCO-ACN-0009",
+      "relation": "extends",
+      "to": "MCO-ACN-0003"
+    },
+    {
+      "from": "MCO-ACN-0009",
+      "relation": "distinct_from",
+      "to": "MCO-ACN-0010"
+    },
+    {
+      "from": "MCO-ACN-0010",
+      "relation": "distinct_from",
+      "to": "MCO-ACN-0003"
+    },
+    {
+      "from": "MCO-ACN-0010",
+      "relation": "alias",
+      "to": "MCO-ACN-0010"
+    },
+    {
+      "from": "MCO-ACN-0011",
+      "relation": "shares_concern_with",
+      "to": "MCO-ACN-0012"
+    },
+    {
+      "from": "MCO-ACN-0011",
+      "relation": "variant",
+      "to": "MCO-ACN-0019"
+    },
+    {
+      "from": "MCO-ACN-0012",
+      "relation": "alias",
+      "to": "MCO-ACN-0012"
+    },
+    {
+      "from": "MCO-ACN-0012",
+      "relation": "supports",
+      "to": "MCO-ACN-0027"
+    },
+    {
+      "from": "MCO-ACN-0013",
+      "relation": "specialises",
+      "to": "MCO-ACN-0008"
+    },
+    {
+      "from": "MCO-ACN-0013",
+      "relation": "precedes",
+      "to": "MCO-ACN-0025"
+    },
+    {
+      "from": "MCO-ACN-0014",
+      "relation": "protects",
+      "to": "MCO-ACN-0004"
+    },
+    {
+      "from": "MCO-ACN-0015",
+      "relation": "specialises",
+      "to": "MCO-EDT-0001"
+    },
+    {
+      "from": "MCO-ACN-0015",
+      "relation": "contrasts_with",
+      "to": "MCO-ACN-0006"
+    },
+    {
+      "from": "MCO-ACN-0016",
+      "relation": "alias",
+      "to": "MCO-ACN-0016"
+    },
+    {
+      "from": "MCO-ACN-0016",
+      "relation": "specialises",
+      "to": "MCO-SND-0001"
+    },
+    {
+      "from": "MCO-ACN-0017",
+      "relation": "distinct_from",
+      "to": "MCO-ACN-0002"
+    },
+    {
+      "from": "MCO-ACN-0018",
+      "relation": "variant_of",
+      "to": "MCO-ACN-0004"
+    },
+    {
+      "from": "MCO-ACN-0019",
+      "relation": "variant_of",
+      "to": "MCO-ACN-0011"
+    },
+    {
+      "from": "MCO-ACN-0019",
+      "relation": "variant_of",
+      "to": "MCO-ACN-0012"
+    },
+    {
+      "from": "MCO-ACN-0020",
+      "relation": "distinct_from",
+      "to": "MCO-ACN-0007"
+    },
+    {
+      "from": "MCO-ACN-0020",
+      "relation": "includes",
+      "to": "MCO-ACN-0022"
+    },
+    {
+      "from": "MCO-ACN-0021",
+      "relation": "follows",
+      "to": "MCO-ACN-0003"
+    },
+    {
+      "from": "MCO-ACN-0022",
+      "relation": "part_of",
+      "to": "MCO-ACN-0020"
+    },
+    {
+      "from": "MCO-ACN-0023",
+      "relation": "supports",
+      "to": "MCO-ACN-0011"
+    },
+    {
+      "from": "MCO-ACN-0024",
+      "relation": "supports",
+      "to": "MCO-ACN-0018"
+    },
+    {
+      "from": "MCO-ACN-0025",
+      "relation": "applies",
+      "to": "MCO-ACN-0028"
+    },
+    {
+      "from": "MCO-ACN-0026",
+      "relation": "applies",
+      "to": "MCO-ACN-0008"
+    },
+    {
+      "from": "MCO-ACN-0027",
+      "relation": "alias",
+      "to": "MCO-ACN-0027"
+    },
+    {
+      "from": "MCO-ACN-0027",
+      "relation": "related",
+      "to": "MCO-FRM-0003"
+    },
+    {
+      "from": "MCO-ACN-0028",
+      "relation": "paired_with",
+      "to": "MCO-ACN-0003"
+    },
+    {
+      "from": "MCO-ACN-0028",
+      "relation": "alias",
+      "to": "MCO-ACN-0028"
+    },
+    {
+      "from": "MCO-ACN-0029",
+      "relation": "related",
+      "to": "MCO-ACN-0022"
+    },
+    {
+      "from": "MCO-ACN-0030",
+      "relation": "composes",
+      "to": "MCO-ACN-0006"
+    },
+    {
+      "from": "MCO-ACN-0030",
+      "relation": "composes",
+      "to": "MCO-ACN-0009"
+    },
+    {
+      "from": "MCO-ACN-0030",
+      "relation": "composes",
+      "to": "MCO-ACN-0016"
+    }
+  ],
+  "relation_count": 47,
+  "status": "documented_for_review"
+}

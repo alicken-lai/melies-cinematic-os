@@ -1,0 +1,29 @@
+{
+  "actually_published_remote": 0,
+  "approval_events_written": 0,
+  "candidates": 30,
+  "clean_environment_deselected": [
+    "tests/test_private.py::test_private_sources_reaudit_and_do_not_leak",
+    "tests/test_retrieval.py::test_private_exact_id_does_not_leak_into_public"
+  ],
+  "clean_environment_skipped": [
+    "tests/test_original.py::test_pilot_schema_ids_and_pending_status",
+    "tests/test_original.py::test_written_catalog_matches_the_seed",
+    "tests/test_pb002c.py::test_pb002c_pack_preserves_history_and_withholds_approval"
+  ],
+  "locally_exported_approved_bodies": 0,
+  "owner_dispositions": {
+    "L1_READY_FOR_OWNER_REVIEW": 22,
+    "OWNER_REVIEW_ORIGINALITY_SIGNAL": 8
+  },
+  "publication_eligible": 0,
+  "quality_bands": {
+    "MAJOR_REVISION": 8,
+    "MINOR_REVISION": 22
+  },
+  "rights_approved": 0,
+  "technically_reviewed": 0,
+  "v0_1_commit": "133188ae8da823ee388f18eebe56fe0e4473169d",
+  "v0_2_remote_publication": false,
+  "windows_oserror_22": "Observed once on dist/techniques.json during PB-002B. It did not reproduce. Writes now use a temporary file and one retry. That is not a permanent resolution."
+}

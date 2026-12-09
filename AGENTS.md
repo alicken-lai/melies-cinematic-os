@@ -24,7 +24,30 @@ Do not attach all 12 retention hooks to one plan. The five narrative stages are 
 
 Cite style IDs, template IDs, technique IDs, and source line ranges. Do not paste unknown-rights prompt bodies into tracked files, issues, or public exports.
 
-Project-owned software is Apache-2.0. Project-owned knowledge and prompts are CC BY 4.0. Third-party material stays unlicensed while D05 is pending. Do not treat pending as permission to publish.
+Project-owned software is Apache-2.0. Project-owned knowledge and prompts are CC BY 4.0 only after the applicable record or component approval. Third-party expression stays unlicensed. D05 permits independent reconstruction and does not grant blanket publication.
+
+## Maturity
+
+L1 is core knowledge, L2 is applied guidance and is heuristic until tested, and L3 is empirical model evidence. Missing L3 does not block a reviewed L1 component. Pending candidate bodies stay under gitignored `build/` paths. A self-score is not an approval.
+
+## Retrieve
+
+Public commands read the approved catalog only. `--private` is required for the local review index and must not be copied into tracked files.
+
+```bash
+python -m engine catalog-info
+python -m engine search --query "dolly"
+python -m engine search --category camera-movement
+python -m engine get-technique --id CAM-0001
+python -m engine get-style --id STY-11
+python -m engine context --intent "paper boat" --style STY-11 --budget 4
+```
+
+`CAM-001` is not a stable id. An empty approved catalog returns a warning and does not invent a technique. Rank scores are heuristics, not measured effectiveness.
+
+Original knowledge uses `MCO-` ids and stays out of public retrieval until provenance, technical review, originality, rights, and publication are all approved. Agent drafts are not rights-cleared. The source taxonomy remains the 13 categories in `knowledge/taxonomy.json`. The independent catalog adds ACN, Action Choreography, as a nineteenth category. STY-15 through STY-20 are registered project style identities (owner decision D10), listed after the 14 source-derived identities in `styles/registry.json`. Identity registration is not a rights or publication approval, each has separate technical, rights, publication, model-verification, and license statuses, and their bodies stay private.
+
+A stable ID keeps one meaning. Never reuse an `MCO-` ID for a different concept; a newly researched concept receives a new ID (see `reports/semantic-identity-audit.json`). Semantic relations use only `alias_of`, `variant_of`, `specialization_of`, `broader_than`, `narrower_than`, `related_to`, `supersedes`, and every relation is a proposal until reviewed. Review events bind to a component hash (`component_sha256`), and a changed hash invalidates the approval.
 
 ## Validate
 

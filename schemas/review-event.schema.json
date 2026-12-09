@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "content_sha256",
+    "reviewer",
+    "reviewer_role",
+    "review_date",
+    "review_type",
+    "decision",
+    "evidence",
+    "rationale"
+  ],
+  "properties": {
+    "record_id": {"type": "string", "minLength": 1},
+    "binding": {"type": "string", "enum": ["legacy_record", "stable_record", "component"]},
+    "component": {"type": ["string", "null"], "enum": ["L1", "L2", "L3", null]},
+    "template_only": {"type": "boolean"},
+    "content_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "reviewer": {"type": "string", "minLength": 1},
+    "reviewer_role": {
+      "type": "string",
+      "enum": ["project_owner", "independent_pm_reviewer"]
+    },
+    "review_date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "review_type": {"type": "string", "enum": ["technical", "rights", "publication"]},
+    "decision": {"type": "string", "minLength": 1},
+    "evidence": {"type": "array", "items": {"type": "string"}},
+    "rationale": {"type": "string"}
+  }
+}

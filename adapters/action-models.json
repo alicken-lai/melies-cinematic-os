@@ -1,0 +1,34 @@
+{
+  "external_tools_required_for_offline_engine": false,
+  "models": [
+    {
+      "capability_status": "capability_unverified",
+      "id": "google-flow",
+      "inputs_not_assumed": ["depth", "pose", "edge", "reference"],
+      "model_specific_tokens": [],
+      "role": "editorial planning target only"
+    },
+    {
+      "capability_status": "capability_unverified",
+      "id": "seedance",
+      "inputs_not_assumed": ["depth", "pose", "edge"],
+      "model_specific_tokens": [],
+      "role": "editorial planning target only"
+    },
+    {
+      "capability_status": "capability_unverified",
+      "id": "minimax-h3",
+      "inputs_not_assumed": ["depth", "pose", "edge"],
+      "model_specific_tokens": ["wushu_action", "kungfu combat"],
+      "role": "optional local adapter; tokens stay on this adapter"
+    },
+    {
+      "capability_status": "capability_unverified",
+      "id": "wan-vace",
+      "inputs_not_assumed": ["depth", "pose", "edge"],
+      "model_specific_tokens": [],
+      "role": "editorial planning target only"
+    }
+  ],
+  "optional_tools": ["reshot", "wushu-action-lora", "director-skills", "higgsfield-seedance-skills"]
+}

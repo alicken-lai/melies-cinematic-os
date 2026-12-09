@@ -1,0 +1,3384 @@
+{
+  "access_date": "2026-12-09",
+  "ai_generated_citations": false,
+  "note": "These entries record pages that were opened or retrieved on the access date. They are citations. Their prose is not copied into technique records.",
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "id": "YALE-FILM-CINE",
+      "license": "all_rights_reserved_citation_only",
+      "publisher": "Yale University",
+      "retrieved": "fetched",
+      "title": "Yale Film Analysis, Part 3: Cinematography",
+      "url": "https://filmanalysis.yale.edu/cinematography/",
+      "used_for": [
+        "pan",
+        "tilt",
+        "crane",
+        "handheld",
+        "long shot",
+        "close-up",
+        "depth of field",
+        "aspect ratio"
+      ]
+    },
+    {
+      "id": "YALE-NI-GLOSS",
+      "license": "all_rights_reserved_citation_only",
+      "publisher": "Yale National Initiative",
+      "retrieved": "fetched",
+      "title": "Unit 06.01.09, Appendix A: Glossary of Film Terminology, Beverly Rice-Hooper, September 2006",
+      "url": "https://teachers.yale.edu/curriculum/units/2006/1/9/6",
+      "used_for": [
+        "shot scale",
+        "angles",
+        "camera movement",
+        "rack focus",
+        "high-key",
+        "low-key",
+        "cut",
+        "dissolve",
+        "crosscutting",
+        "diegetic sound"
+      ]
+    },
+    {
+      "id": "COLUMBIA-PAN",
+      "license": "all_rights_reserved_citation_only",
+      "publisher": "Columbia University, Film Language Glossary",
+      "retrieved": "search_excerpt",
+      "title": "Pan Shot",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/pan-shot/",
+      "used_for": [
+        "pan",
+        "tilt as the vertical counterpart named on the same page"
+      ]
+    },
+    {
+      "id": "COLUMBIA-DISSOLVE",
+      "license": "all_rights_reserved_citation_only",
+      "publisher": "Columbia University, Film Language Glossary",
+      "retrieved": "search_excerpt",
+      "title": "Dissolve",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/dissolve/",
+      "used_for": [
+        "dissolve"
+      ]
+    },
+    {
+      "id": "COLUMBIA-CANTED",
+      "license": "all_rights_reserved_citation_only",
+      "publisher": "Columbia University, Film Language Glossary",
+      "retrieved": "search_excerpt",
+      "title": "Canted Angle (Dutch Angle)",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/canted-angle-dutch-angle/",
+      "used_for": [
+        "canted angle"
+      ]
+    },
+    {
+      "id": "COLUMBIA-INDEX",
+      "license": "all_rights_reserved_citation_only",
+      "publisher": "Columbia University, Film Language Glossary",
+      "retrieved": "search_excerpt",
+      "title": "Term index",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/",
+      "used_for": [
+        "cut as the ordinary join named in the dissolve entry's tradition",
+        "parallel editing listed on the index"
+      ]
+    },
+    {
+      "id": "ASC-BURUM",
+      "license": "all_rights_reserved_citation_only",
+      "publisher": "American Cinematographer / American Society of Cinematographers",
+      "retrieved": "search_excerpt",
+      "title": "Lighting a Set with Stephen H. Burum, ASC",
+      "url": "https://theasc.com/article/lighting-a-set/",
+      "used_for": [
+        "shadow, separation, and fill"
+      ]
+    },
+    {
+      "id": "ASC-TALKING",
+      "license": "all_rights_reserved_citation_only",
+      "publisher": "American Cinematographer / American Society of Cinematographers",
+      "retrieved": "search_excerpt",
+      "title": "The Talking Head — Shooting Interviews",
+      "url": "https://theasc.com/post/shot-craft/the-talking-head/",
+      "used_for": [
+        "three-point lighting",
+        "Rembrandt lighting"
+      ]
+    },
+    {
+      "id": "KODAK-ESSENTIAL",
+      "license": "kodak_copyright_publisher_pdf",
+      "publisher": "Kodak",
+      "retrieved": "fetched",
+      "title": "The Essential Reference Guide for Filmmakers",
+      "url": "https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf",
+      "used_for": [
+        "color temperature",
+        "depth of field",
+        "focal length",
+        "aperture"
+      ]
+    },
+    {
+      "id": "ARRI-SIGNATURE",
+      "license": "arri_copyright_manufacturer_manual",
+      "publisher": "ARRI",
+      "retrieved": "fetched",
+      "title": "ARRI Signature Prime User Manual",
+      "url": "https://www.arri.com/resource/blob/84830/c4e821f7d020fa3b0d0d72583c7d9d24/signature-primes-manual-data.pdf",
+      "used_for": [
+        "focal length",
+        "T-stop",
+        "shallow depth of field"
+      ]
+    },
+    {
+      "id": "ARRI-DOF",
+      "license": "arri_copyright_manufacturer_table",
+      "publisher": "ARRI",
+      "retrieved": "fetched",
+      "title": "ARRI/ZEISS Master Prime depth-of-field tables, meter scale",
+      "url": "https://www.arri.com/resource/blob/31058/88ccc091c84ade9410e836390f93b71d/master-primes-depth-of-field-tables-meter-data.pdf",
+      "used_for": [
+        "depth of field varying with distance and T-stop"
+      ]
+    },
+    {
+      "id": "ADOBE-CINE",
+      "license": "adobe_copyright_citation_only",
+      "publisher": "Adobe",
+      "retrieved": "fetched",
+      "title": "What is cinematography: Basics, elements and techniques",
+      "url": "https://www.adobe.com/creativecloud/video/production/cinematography.html",
+      "used_for": [
+        "pan",
+        "tilt",
+        "handheld",
+        "tracking as camera travel",
+        "fill",
+        "backlight separation",
+        "close-up",
+        "low angle",
+        "dutch angle",
+        "rack focus",
+        "depth of field",
+        "focal length",
+        "aperture"
+      ]
+    },
+    {
+      "id": "LIBRETEXTS-REMBRANDT",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "publisher": "Humanities LibreTexts, Roslin Smith, SUNY Fredonia",
+      "retrieved": "fetched",
+      "title": "Lighting for Digital Film, Chapter 11: Rembrandt Lighting",
+      "url": "https://human.libretexts.org/Bookshelves/Theater_Film_and_Storytelling/Lighting_for_Digital_Film_(Smith)/01:_Chapters/1.11:_Rembrandt_Lighting",
+      "used_for": [
+        "rembrandt key angle",
+        "cheek triangle",
+        "restrained fill"
+      ]
+    },
+    {
+      "id": "LIBRETEXTS-3POINT",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "publisher": "Humanities LibreTexts, Roslin Smith, SUNY Fredonia",
+      "retrieved": "fetched",
+      "title": "Lighting for Digital Film, Chapter 12: Three-Point Lighting",
+      "url": "https://human.libretexts.org/Bookshelves/Theater_Film_and_Storytelling/Lighting_for_Digital_Film_(Smith)/01:_Chapters/1.12:_Three-Point_Lighting",
+      "used_for": [
+        "key fill and back light",
+        "lighting ratio as a guideline",
+        "high-key and low-key as contrast descriptions"
+      ]
+    },
+    {
+      "id": "ARRI-LIGHTING-HANDBOOK-PAGE",
+      "license": "arri_copyright_citation_only",
+      "publisher": "ARRI",
+      "retrieved": "fetched",
+      "title": "ARRI Lighting Handbook download page",
+      "url": "https://www.arri.com/en/learn/lighting/lighting-handbook",
+      "used_for": [
+        "handbook availability only; technique chapters were not opened and are not claim support"
+      ]
+    },
+    {
+      "id": "TOONBOOM-12P",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "publisher": "Toon Boom Animation, Help Centre",
+      "retrieved": "fetched",
+      "title": "About the 12 Principles of Animation (page updated 11 November 2026)",
+      "url": "https://helpcentre.toonboom.com/hc/en-ca/articles/57087608774931-About-the-12-Principles-of-Animation",
+      "used_for": [
+        "staging",
+        "anticipation",
+        "follow through and overlapping action",
+        "secondary action",
+        "timing",
+        "arcs",
+        "slow in and slow out",
+        "pose to pose"
+      ]
+    },
+    {
+      "id": "UCI-ANIM-PRINCIPLES",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "publisher": "University of California, Irvine, ICS 162 course exercise page",
+      "retrieved": "fetched",
+      "title": "Animation Principles (course exercise page)",
+      "url": "https://ics.uci.edu/~fowlkes/class/ics162/exercises/animation_principles.html",
+      "used_for": [
+        "anticipation phases",
+        "ease in and out",
+        "arcs",
+        "overlapping action and follow-through",
+        "timing",
+        "reference and planning",
+        "recovery pose"
+      ]
+    },
+    {
+      "id": "OPENALG-EDITING",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "publisher": "Film Appreciation, OpenALG (author not shown on the fetched page)",
+      "retrieved": "fetched",
+      "title": "Chapter 5: Editing",
+      "url": "https://alg.manifoldapp.org/read/film-appreciation/section/2ea7b69d-c5a0-4fed-a735-2437e98bbbba",
+      "used_for": [
+        "continuity system",
+        "180-degree rule",
+        "match-on-action",
+        "editing rhythm",
+        "impressionistic editing",
+        "Kuleshov effect",
+        "crosscutting",
+        "establishing shot"
+      ]
+    },
+    {
+      "id": "ACMI-FOLEY",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "publisher": "ACMI, Australian Centre for the Moving Image",
+      "retrieved": "fetched",
+      "title": "Foley sound (education resource)",
+      "url": "https://www.acmi.net.au/education/school-program-and-resources/foley-sound/",
+      "used_for": [
+        "Foley as sound synchronized to on-screen action"
+      ]
+    },
+    {
+      "id": "MIT-FILM-LEXICON",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "publisher": "MIT, Ramparts commentary guides (author not shown on the fetched page)",
+      "retrieved": "fetched",
+      "title": "Film Lexicon",
+      "url": "https://shea.mit.edu/ramparts/commentaryguides/glossary/filmlexicon.htm",
+      "used_for": [
+        "axis of action",
+        "blocking",
+        "camera movement",
+        "shot scale",
+        "zoom",
+        "depth of field",
+        "match on action",
+        "offscreen space",
+        "reaction shot",
+        "sound bridge",
+        "eyeline match",
+        "long take"
+      ]
+    },
+    {
+      "id": "BROOKLYN-FILM-GLOSSARY",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "publisher": "Brooklyn College, CUNY (course glossary page)",
+      "retrieved": "fetched",
+      "title": "Film Term Glossary",
+      "url": "https://userhome.brooklyn.cuny.edu/anthro/jbeatty/COURSES/glossary.htm",
+      "used_for": [
+        "insert shot",
+        "screen direction",
+        "sync",
+        "screen time",
+        "asynchronism",
+        "mise-en-scene"
+      ]
+    },
+    {
+      "id": "BISCHOFF-SYNTAX",
+      "license": "all_rights_reserved_citation_only",
+      "publisher": "Mark Bischoff and Ulrike Ordon, filmglossar.de",
+      "retrieved": "search_excerpt",
+      "title": "The Syntax of Film: A Glossary (4th edition, 2017)",
+      "url": "https://www.filmglossar.de/syntax4.pdf",
+      "used_for": [
+        "insert versus cutaway"
+      ]
+    },
+    {
+      "id": "FILMMAKERS-EYE-COMPOSITION",
+      "license": "all_rights_reserved_citation_only",
+      "publisher": "author not shown in the retrieved excerpt; copy hosted as an are.na attachment",
+      "retrieved": "search_excerpt",
+      "title": "The Filmmaker's Eye: Learning (and Breaking) the Rules of Cinematic Composition, Second Edition",
+      "url": "https://attachments.are.na/22735973/f89b99221a646e9b7c2e922de63d81f7.pdf?1689826678=",
+      "used_for": [
+        "visual weight and balance in composition"
+      ]
+    },
+    {
+      "id": "COLUMBIA-180",
+      "license": "all_rights_reserved_citation_only",
+      "publisher": "Columbia University, Film Language Glossary",
+      "retrieved": "search_excerpt",
+      "title": "180-Degree Rule",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/180-degree-rule/",
+      "used_for": [
+        "axis of action"
+      ]
+    },
+    {
+      "id": "UPSTREAM-RESHOT",
+      "license": "Apache-2.0_stated_by_upstream_not_a_technical_source",
+      "publisher": "maosika-ai (upstream repository metadata)",
+      "retrieved": "metadata_only",
+      "title": "ReShot repository description (upstream claim, not independently reproduced)",
+      "url": "https://github.com/maosika-ai/reshot",
+      "used_for": [
+        "upstream claim about depth, pose, and edge reference guides"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-PANNING",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Panning (camera)",
+      "url": "https://en.wikipedia.org/wiki/Panning_(camera)",
+      "used_for": [
+        "pan",
+        "off-screen space reveal",
+        "fixed point of view"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-TILT",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Tilt (camera)",
+      "url": "https://en.wikipedia.org/wiki/Tilt_(camera)",
+      "used_for": [
+        "tilt",
+        "pan and tilt used together"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-TRACKING-SHOT",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Tracking shot",
+      "url": "https://en.wikipedia.org/wiki/Tracking_shot",
+      "used_for": [
+        "dolly versus tracking terminology",
+        "dolly zoom pointer"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-SHOT",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Shot (filmmaking)",
+      "url": "https://en.wikipedia.org/wiki/Shot_(filmmaking)",
+      "used_for": [
+        "field size",
+        "long shot",
+        "full shot",
+        "extreme long shot",
+        "medium shot",
+        "close-up",
+        "insert shot",
+        "establishing shot"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-CAMERA-ANGLE",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Camera angle",
+      "url": "https://en.wikipedia.org/wiki/Camera_angle",
+      "used_for": [
+        "eye-level shot",
+        "high and low angle",
+        "long shot and extreme long shot"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-CLOSE-UP",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Close-up",
+      "url": "https://en.wikipedia.org/wiki/Close-up",
+      "used_for": [
+        "close-up definition",
+        "close-up use"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-ZOOM-LENS",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Zoom lens",
+      "url": "https://en.wikipedia.org/wiki/Zoom_lens",
+      "used_for": [
+        "focal length and angle of view varied"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-PERSPECTIVE-DISTORTION",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Perspective distortion",
+      "url": "https://en.wikipedia.org/wiki/Perspective_distortion",
+      "used_for": [
+        "perspective depends on distance not on lens alone",
+        "crop equivalence"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-PARALLAX",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Parallax",
+      "url": "https://en.wikipedia.org/wiki/Parallax",
+      "used_for": [
+        "near objects show larger parallax"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-DOLLY-ZOOM",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Dolly zoom",
+      "url": "https://en.wikipedia.org/wiki/Dolly_zoom",
+      "used_for": [
+        "coordinated dolly and zoom"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-DOF",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Depth of field",
+      "url": "https://en.wikipedia.org/wiki/Depth_of_field",
+      "used_for": [
+        "depth of field factors",
+        "acceptable sharpness",
+        "format size"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-COC",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Circle of confusion",
+      "url": "https://en.wikipedia.org/wiki/Circle_of_confusion",
+      "used_for": [
+        "acceptable blur criterion depends on viewing conditions"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-FOCUS-PULLER",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Focus puller",
+      "url": "https://en.wikipedia.org/wiki/Focus_puller",
+      "used_for": [
+        "pulling focus",
+        "rack focusing"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-CRANE-SHOT",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Crane shot",
+      "url": "https://en.wikipedia.org/wiki/Crane_shot",
+      "used_for": [
+        "crane shot"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-INSERT",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Insert (filmmaking)",
+      "url": "https://en.wikipedia.org/wiki/Insert_(filmmaking)",
+      "used_for": [
+        "insert shot"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-SCREEN-DIRECTION",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "Screen direction",
+      "url": "https://en.wikipedia.org/wiki/Screen_direction",
+      "used_for": [
+        "screen direction"
+      ]
+    },
+    {
+      "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "id": "WIKI-180",
+      "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
+      "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
+      "retrieved": "fetched",
+      "title": "180-degree rule",
+      "url": "https://en.wikipedia.org/wiki/180-degree_rule",
+      "used_for": [
+        "axis of action",
+        "crossing the line"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "ABELCINE-BOKEH",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "AbelCine",
+      "retrieved": "fetched",
+      "title": "Lens Bokeh Explained | Tutorials & Guides | Blog & Knowledge | AbelCinesimple logoicon accounticon cashicon carticon carticon searchmain arrowarrow checkicon cameraicon lighticon audioicon computericon storageicon discounticon facebookicon twittericon linkedinicon vimeoicon youtubeicon instagramicon google plusicon shareicon emailicon printicon timeicon phoneicon email-micon marker-micon pdficon removeicon commenticon outicon-statusicon-staricon-switchpie-chartline-charticon-usericon-user-1icon-warningexpand-arrow-1expand-arrow-2icon-uploadicon-downloadicon-noneicon-date-scheduledicon-date-availableicon-is-hazardous",
+      "url": "https://www.abelcine.com/articles/blog-and-knowledge/tutorials-and-guides/lens-bokeh-explained",
+      "used_for": [
+        "bokeh quality"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "ACTORSGYM-BUSINESS",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "The Actors Gym (acting glossary)",
+      "retrieved": "fetched",
+      "title": "Business - acting glossary | The Actors Gym",
+      "url": "https://actorsgym.co.uk/glossary/business",
+      "used_for": [
+        "business definition"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ADOBE-JL-CUTS",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "Adobe",
+      "retrieved": "fetched",
+      "title": "What is an L cut and J cut in film? (Adobe)",
+      "url": "https://www.adobe.com/creativecloud/video/discover/j-cut-and-l-cut.html",
+      "used_for": [
+        "J cut",
+        "L cut"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ADOBE-JUMP-CUT",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "Adobe",
+      "retrieved": "fetched",
+      "title": "What is a jump cut, and how to edit one in Premiere (Adobe)",
+      "url": "https://www.adobe.com/creativecloud/video/discover/jump-cut.html",
+      "used_for": [
+        "jump cut"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ADOBE-LENS-FLARE",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "Adobe",
+      "retrieved": "fetched",
+      "title": "The power of lens flare in photography - Adobe",
+      "url": "https://www.adobe.com/creativecloud/photography/discover/lens-flare.html",
+      "used_for": [
+        "lens flare types",
+        "flare vs bokeh"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ADOBE-MATCH-CUT",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "Adobe",
+      "retrieved": "fetched",
+      "title": "What is a match cut in film and how to create one (Adobe)",
+      "url": "https://www.adobe.com/creativecloud/video/discover/match-cut.html",
+      "used_for": [
+        "match cut"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ADOBE-SPEED-RAMP",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "Adobe",
+      "retrieved": "fetched",
+      "title": "Create action speed ramps with Premiere (Adobe)",
+      "url": "https://www.adobe.com/creativecloud/video/hub/guides/premiere-pro-speed-ramp.html",
+      "used_for": [
+        "speed ramp"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ADOBE-TIME-REMAP-HELP",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "Adobe",
+      "retrieved": "fetched",
+      "title": "Change clip speed and duration using Time Remapping (Adobe Premiere help)",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-speed/change-clip-speed-and-duration-using-time-remapping.html",
+      "used_for": [
+        "speed ramp",
+        "time remapping"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ADOBE-TRANSITIONS",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "Adobe",
+      "retrieved": "fetched",
+      "title": "Video transitions: Learn types of transitions in film (Adobe; URL smash-cut.html served the transitions page)",
+      "url": "https://www.adobe.com/creativecloud/video/discover/smash-cut.html",
+      "used_for": [
+        "fade"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "ARXIV-MOVIECUTS-HTML",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "arXiv (Cornell University) / ECCV 2022 paper",
+      "retrieved": "fetched",
+      "title": "MovieCuts: A New Dataset and Benchmark for Cut Type Recognition",
+      "url": "https://arxiv.org/html/2109.05569v3",
+      "used_for": [
+        "cut types",
+        "J cut",
+        "L cut",
+        "smash cut",
+        "match cut"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ASC-BLADE-RUNNER-FX",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "American Society of Cinematographers (American Cinematographer)",
+      "retrieved": "fetched",
+      "title": "Blade Runner: Special Photographic Effects (David Dryer, American Cinematographer)",
+      "url": "https://theasc.com/article/blade-runner-photographic-effects/",
+      "used_for": [
+        "rain"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ASC-DIFFUSION-CONFUSION-1",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "American Society of Cinematographers (American Cinematographer)",
+      "retrieved": "fetched",
+      "title": "Shot Craft: Diffusion Confusion Part 1 (American Cinematographer)",
+      "url": "https://theasc.com/article/shot-craft-diffusion-confusion-part-1/",
+      "used_for": [
+        "hard and soft light"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ASC-ENTRANCE-PUPIL",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "American Society of Cinematographers",
+      "retrieved": "fetched",
+      "title": "Shot Craft: The Entrance Pupil of the Lens",
+      "url": "https://theasc.com/article/shot-craft-the-entrance-pupil-of-the-lens/",
+      "used_for": [
+        "bokeh shape",
+        "entrance pupil"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ASC-JACKSON-LOTR-INTERVIEW",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "American Society of Cinematographers (American Cinematographer)",
+      "retrieved": "fetched",
+      "title": "Peter Jackson on Making The Lord of the Rings (American Cinematographer interview)",
+      "url": "https://theasc.com/article/peter-jackson-lord-of-the-rings-interview/",
+      "used_for": [
+        "forced perspective"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ASC-LIGHT-QUALITY-101",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "American Society of Cinematographers (American Cinematographer)",
+      "retrieved": "fetched",
+      "title": "Shot Craft: Light Quality 101 (American Cinematographer)",
+      "url": "https://theasc.com/article/shot-craft-light-quality-101/",
+      "used_for": [
+        "hard and soft light"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ASC-RING-BEARERS-LOTR",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "American Society of Cinematographers (American Cinematographer)",
+      "retrieved": "fetched",
+      "title": "Ring Bearers - The Lord of the Rings: The Fellowship of the Ring (American Cinematographer, Dec 2001)",
+      "url": "https://theasc.com/article/lord-of-the-rings-fellowship-of-the-ring/",
+      "used_for": [
+        "forced perspective"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ASC-SHOT-CRAFT-SMOKE-FOG",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "American Society of Cinematographers (American Cinematographer)",
+      "retrieved": "fetched",
+      "title": "Shot Craft: Smoke and Fog (Jay Holben, American Cinematographer)",
+      "url": "https://theasc.com/article/shot-craft-smoke-and-fog/",
+      "used_for": [
+        "haze",
+        "light shafts",
+        "fog"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ASC-TEMPLE-OF-DOOM-VFX",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "American Society of Cinematographers (American Cinematographer)",
+      "retrieved": "fetched",
+      "title": "Visual Effects for Indiana Jones and the Temple of Doom (American Cinematographer / ASC)",
+      "url": "https://theasc.com/article/visual-effects-for-temple-of-doom/",
+      "used_for": [
+        "miniature water scale",
+        "miniature photography"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ASC-TOLAND-CITIZEN-KANE",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "American Society of Cinematographers",
+      "retrieved": "fetched",
+      "title": "Realism for Citizen Kane (Gregg Toland, ASC)",
+      "url": "https://theasc.com/article/realism-for-citizen-kane/",
+      "used_for": [
+        "deep focus",
+        "aperture and focal length"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "BFI-10-NEOREALIST-FILMS",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "British Film Institute",
+      "retrieved": "fetched",
+      "title": "10 great Italian neorealist films | BFI",
+      "url": "https://www.bfi.org.uk/lists/10-great-italian-neorealist-films",
+      "used_for": [
+        "Italian neorealism"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "BFI-PAINTED-BACKDROPS",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "British Film Institute",
+      "retrieved": "fetched",
+      "title": "The art of the painted backdrop, from Black Narcissus to Raiders of the Lost Ark | BFI",
+      "url": "https://www.bfi.org.uk/features/painted-backdrops-black-narcissus-raiders-lost-ark",
+      "used_for": [
+        "matte painting history",
+        "glass shot"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "BFI-SAUL-BASS-TITLES",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "British Film Institute",
+      "retrieved": "fetched",
+      "title": "Celebrating Saul Bass’s centenary: 10 essential title sequences | BFI",
+      "url": "https://www.bfi.org.uk/lists/celebrating-saul-basss-centenary-10-essential-title-sequences",
+      "used_for": [
+        "Saul Bass title sequences"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "BLACKMAGIC-FUSION-TITLE-ANIM",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Blackmagic Design training book (iMaster mirror)",
+      "retrieved": "fetched",
+      "title": "L6 Addendum - Creating Title AnimationsSearch暗色模式亮色模式閱讀模式",
+      "url": "https://www.imaster.org/docs/visual-effects-guide-r20/l6-addendum---creating-title-animations",
+      "used_for": [
+        "text animation"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "BMCC-KINETIC-TYPE",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Borough of Manhattan Community College (CUNY) OER course page",
+      "retrieved": "fetched",
+      "title": "Kinetic Typography – MMP 460 | Multimedia Project Lab | OER Course Hub",
+      "url": "https://openlab.bmcc.cuny.edu/mmp460/kinetic-typography/",
+      "used_for": [
+        "kinetic type techniques"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "BRITANNICA-FILM-NOIR",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "Encyclopaedia Britannica",
+      "retrieved": "fetched",
+      "title": "film noir (Britannica)",
+      "url": "https://www.britannica.com/art/film-noir",
+      "used_for": [
+        "film noir",
+        "German Expressionism",
+        "rain"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "BRITCINE-SPLIT-FIELD",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "British Cinematographer (content by Schneider Kreuznach)",
+      "retrieved": "fetched",
+      "title": "Diopters - \"The Split Field Lens\" by Ira Tiffen - British Cinematographer",
+      "url": "https://britishcinematographer.co.uk/diopters-split-field-lens-ira-tiffen/",
+      "used_for": [
+        "split diopter"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "CDG-WHAT-IS-COSTUME-DESIGN",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Costume Designers Guild IATSE Local 892",
+      "retrieved": "fetched",
+      "title": "What Is Costume Design? - Costume Designers Guild, I.A.T.S.E. Local 892",
+      "url": "https://costumedesignersguild.com/what-is-costume-design/",
+      "used_for": [
+        "costume"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "CELTX-STATIC-SHOT",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Celtx blog",
+      "retrieved": "fetched",
+      "title": "Static Shot: When (and When Not) to Keep the Camera Still",
+      "url": "https://blog.celtx.com/what-is-a-static-shot-filmmaking/",
+      "used_for": [
+        "static shot"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "CHANDLER-GRAMMAR-TV-FILM",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Daniel Chandler (Aberystwyth/Evora mirror)",
+      "retrieved": "fetched",
+      "title": "The 'Grammar' of Television and",
+      "url": "https://home.uevora.pt/~eje/gramaticas%20da%20televisao.htm",
+      "used_for": [
+        "slow motion",
+        "accelerated motion",
+        "reverse motion",
+        "freeze frame",
+        "fade",
+        "jump cut",
+        "sound bridge"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "CINED-FILM-COLOR-SCHEMES",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "CineD (cinema5D GmbH)",
+      "retrieved": "fetched",
+      "title": "5 Common Film Color Schemes - Cinematic Color DesignCineD – Your Digital Cinema Tech ResourceCineD – Your Digital Cinema Tech ResourceCineD – Your Digital Cinema Tech ResourceJump to Comment SectionJump to Comment SectionCineD – Your Digital Cinema Tech Resource",
+      "url": "https://www.cined.com/film-color-schemes-cinematic-color-design/",
+      "used_for": [
+        "complementary colors"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "CINEMATOGRAPHY-NET-MINIATURES-WATER",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "cinematography.net (forum thread)",
+      "retrieved": "fetched",
+      "title": "filming miniatures and water",
+      "url": "https://cinematography.net/edited-pages/Miniatures-and-water.htm",
+      "used_for": [
+        "miniature cranking rule of thumb"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "CINEMATOGRAPHYNET-BLEACH",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Cinematography Mailing List (CML) archive (practitioner forum posts)",
+      "retrieved": "fetched",
+      "title": "Bleach Bypass",
+      "url": "https://www.cinematography.net/edited-pages/BLEACH.htm",
+      "used_for": [
+        "bleach bypass"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "CINEMATOGRAPHYNET-PROMIST",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Cinematography Mailing List (CML) archive (practitioner forum posts)",
+      "retrieved": "fetched",
+      "title": "ProMist_White Mist_Black Mist",
+      "url": "https://www.cinematography.net/edited-pages/ProMist_WhiteMist_BlackMist.htm",
+      "used_for": [
+        "diffusion filter glow"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "CODE-ONTARIO-BUSINESS-LESSON",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Council of Ontario Drama and Dance Educators (CODE)",
+      "retrieved": "fetched",
+      "title": "Lesson - Unit 4 Sample Lesson: Business | CODE",
+      "url": "https://www.code.on.ca/section/unit-4-sample-lesson-business-1",
+      "used_for": [
+        "business in frame",
+        "props"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "COLUMBIA-AERIAL",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Columbia University (CCNMTL)",
+      "retrieved": "fetched",
+      "title": "Columbia Film Language Glossary: Aerial Shot",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/aerial-shot/",
+      "used_for": [
+        "aerial shot"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "COLUMBIA-CIRCULAR-PAN",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Columbia University (CCNMTL)",
+      "retrieved": "fetched",
+      "title": "Columbia Film Language Glossary: Circular Pan",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/circular-pan/",
+      "used_for": [
+        "circular pan contrast"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "COLUMBIA-DEEP-FOCUS",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Columbia University CCNMTL",
+      "retrieved": "fetched",
+      "title": "Columbia Film Language Glossary: Deep Focus",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/deep-focus/",
+      "used_for": [
+        "deep focus"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "COLUMBIA-ESTABLISHING",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Columbia University (CCNMTL)",
+      "retrieved": "fetched",
+      "title": "Columbia Film Language Glossary: Establishing Shot",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/establishing-shot/",
+      "used_for": [
+        "establishing shot",
+        "aerial"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "COLUMBIA-FADE",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Columbia University CCNMTL",
+      "retrieved": "fetched",
+      "title": "Columbia Film Language Glossary: Fade",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/fade/",
+      "used_for": [
+        "fade"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "COLUMBIA-FREEZE",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Columbia University CCNMTL",
+      "retrieved": "fetched",
+      "title": "Columbia Film Language Glossary: Freeze-Frame",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/freeze-frame/",
+      "used_for": [
+        "freeze frame"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "COLUMBIA-HIGH-ANGLE",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Columbia University (CCNMTL)",
+      "retrieved": "fetched",
+      "title": "Columbia Film Language Glossary: High-Angle Shot",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/high-angle-shot/",
+      "used_for": [
+        "high angle",
+        "bird's-eye view"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "COLUMBIA-JUMPCUT",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Columbia University CCNMTL",
+      "retrieved": "fetched",
+      "title": "Columbia Film Language Glossary: Jump Cut",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/jump-cut/",
+      "used_for": [
+        "jump cut"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "COLUMBIA-SLOWMO",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Columbia University CCNMTL",
+      "retrieved": "fetched",
+      "title": "Columbia Film Language Glossary: Slow Motion",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/slow-motion/",
+      "used_for": [
+        "slow motion"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "COLUMBIA-STEADICAM",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Columbia University (CCNMTL)",
+      "retrieved": "fetched",
+      "title": "Columbia Film Language Glossary: Steadicam Shot",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/steadicam-shot/",
+      "used_for": [
+        "stabilized camera",
+        "Steadicam"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "COLUMBIA-SWISH-PAN",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Columbia University (CCNMTL)",
+      "retrieved": "fetched",
+      "title": "Columbia Film Language Glossary: Swish Pan",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/swish-pan/",
+      "used_for": [
+        "whip pan",
+        "swish pan"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "COLUMBIA-WIDE-ANGLE-LENS",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Columbia University (CCNMTL)",
+      "retrieved": "fetched",
+      "title": "Columbia Film Language Glossary: Wide-Angle Lens",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/wide-angle-lens/",
+      "used_for": [
+        "wide-angle perspective"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "COLUMBIA-ZOOM-SHOT",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Columbia University (CCNMTL)",
+      "retrieved": "fetched",
+      "title": "Columbia Film Language Glossary: Zoom Shot",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/zoom-shot/",
+      "used_for": [
+        "zoom",
+        "dolly zoom"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "COOKE-ANAMORPHIC-INTRO",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Cooke Optics",
+      "retrieved": "fetched",
+      "title": "What are anamorphic Lenses",
+      "url": "https://cookeoptics.com/news-and-events/an-introduction-to-anamorphic-lenses/",
+      "used_for": [
+        "anamorphic lenses",
+        "anamorphic flare",
+        "oval bokeh"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "CSU-COLOR-SCHEMES-VIDEO",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Colorado State University",
+      "retrieved": "fetched",
+      "title": "An Introduction to Color Schemes in Video - #CSUSocial",
+      "url": "https://social.colostate.edu/best-practices/an-introduction-to-color-schemes-in-video/",
+      "used_for": [
+        "complementary colors"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "DEBEVEC-MATRIX-SOFTIMAGE",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Softimage / Paul Debevec site (vendor press page)",
+      "retrieved": "fetched",
+      "title": "The Matrix",
+      "url": "https://pauldebevec.com/Items/SoftImage1999/",
+      "used_for": [
+        "bullet time"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "DFI-RAIN-SCENES",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "DFI Rentals (equipment vendor blog)",
+      "retrieved": "fetched",
+      "title": "How Do Filmmakers Shoot Rain Scenes? (DFI Rentals, equipment vendor blog)",
+      "url": "https://www.dfirentals.com/news/how-do-filmmakers-shoot-rain-scenes",
+      "used_for": [
+        "rain"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "DISNEY-MULTIPLANE",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "D23 (Disney A to Z)",
+      "retrieved": "fetched",
+      "title": "Multiplane camera - D23",
+      "url": "https://d23.com/a-to-z/multiplane-camera/",
+      "used_for": [
+        "multiplane camera"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "DUCKSPOOL-MACMILLAN",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Photographers at Duckspool",
+      "retrieved": "fetched",
+      "title": "Tim Macmillan main",
+      "url": "http://www.duckspool.com/duckspool/tutors/tim_macmillan/tim_macmillan_main.htm",
+      "used_for": [
+        "time-slice"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "EBIN-NAREMORE-ACTING-IN-CINEMA",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "ebin.pub mirror of James Naremore, Acting in the Cinema (University of California Press)",
+      "retrieved": "fetched",
+      "title": "Acting in the Cinema 9780520910669 - EBIN.PUB",
+      "url": "https://ebin.pub/acting-in-the-cinema-9780520910669.html",
+      "used_for": [
+        "invisible acting",
+        "silent film expression"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "EDITMENTOR-CAMERA-ANGLES",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "EditMentor",
+      "retrieved": "fetched",
+      "title": "Shot Coverage: Camera Angles | EditMentor Help CenterIntercom",
+      "url": "https://help.editmentor.com/en/articles/4761321-shot-coverage-camera-angles",
+      "used_for": [
+        "horizontal camera angles"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "FILMATLAS-CCE-ACE",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Film Atlas (Film Atlas project)",
+      "retrieved": "fetched",
+      "title": "FILM ATLAS",
+      "url": "https://www.filmatlas.com/entry/622",
+      "used_for": [
+        "bleach bypass"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "FILMDAFT-FRAME-IN-FRAME",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "FilmDaft",
+      "retrieved": "fetched",
+      "title": "Frame Within a Frame | Shot Meaning and 4 Film Examples | FilmDaft",
+      "url": "https://filmdaft.com/what-is-a-frame-within-a-frame/",
+      "used_for": [
+        "frame within a frame"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "FILMMAKERSACADEMY-AERIAL-SHOT",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Filmmakers Academy (Hurlbut Visuals)",
+      "retrieved": "fetched",
+      "title": "Aerial Shot - Filmmakers AcademySearch",
+      "url": "https://www.filmmakersacademy.com/glossary/aerial-shot/",
+      "used_for": [
+        "aerial shot"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "FILMMAKERSACADEMY-ARC-SHOT",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Filmmakers Academy (Hurlbut Visuals)",
+      "retrieved": "fetched",
+      "title": "Arc shot - Filmmakers AcademySearch",
+      "url": "https://www.filmmakersacademy.com/glossary/arc-shot/",
+      "used_for": [
+        "arc shot"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "FILMMAKERSACADEMY-STAGING",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Filmmakers Academy (Hurlbut Visuals)",
+      "retrieved": "fetched",
+      "title": "Staging Positions - Filmmakers AcademySearch",
+      "url": "https://www.filmmakersacademy.com/glossary/staging-positions/",
+      "used_for": [
+        "staging positions",
+        "profile",
+        "three-quarter"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "FILMREFERENCE-SOUND-DEBATES",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Gale / Advameg (Film Reference)",
+      "retrieved": "fetched",
+      "title": "Aesthetic debates - Sound - film, voice, director, cinema",
+      "url": "http://www.filmreference.com/encyclopedia/Romantic-Comedy-Yugoslavia/Sound-AESTHETIC-DEBATES.html",
+      "used_for": [
+        "contrapuntal sound",
+        "asynchronism",
+        "Statement on Sound 1928"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "FILMSITE-TERMS-P10",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "AMC Filmsite (Tim Dirks)",
+      "retrieved": "fetched",
+      "title": "Film Terms Glossary: F",
+      "url": "https://www.filmsite.org/filmterms10.html",
+      "used_for": [
+        "fade",
+        "fast motion",
+        "freeze frame"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "FILMSITE-TERMS-P13",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "AMC Filmsite (Tim Dirks)",
+      "retrieved": "fetched",
+      "title": "Film Terms Glossary: L-M",
+      "url": "https://www.filmsite.org/filmterms13.html",
+      "used_for": [
+        "match cut"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "FILMSITE-TERMS-P17",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "AMC Filmsite (Tim Dirks)",
+      "retrieved": "fetched",
+      "title": "Film Terms Glossary: S-1",
+      "url": "https://www.filmsite.org/filmterms17.html",
+      "used_for": [
+        "slow motion",
+        "smash cut"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "FILMSITE-TERMS-P18",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "AMC Filmsite (Tim Dirks)",
+      "retrieved": "fetched",
+      "title": "Film Terms Glossary: S-2",
+      "url": "https://www.filmsite.org/filmterms18.html",
+      "used_for": [
+        "split edit",
+        "J cut",
+        "L cut"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "FILMSITE-TERMS-P19",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "AMC Filmsite (Tim Dirks)",
+      "retrieved": "fetched",
+      "title": "Film Terms Glossary: T",
+      "url": "https://www.filmsite.org/filmterms19.html",
+      "used_for": [
+        "time lapse"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "FILMSITE-TERMS-QR",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "AMC Filmsite (Tim Dirks)",
+      "retrieved": "fetched",
+      "title": "Film Terms Glossary: Q-R",
+      "url": "https://www.filmsite.org/filmterms16.html",
+      "used_for": [
+        "reverse motion"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "FRAMEIO-ROOMTONE",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Frame.io (Adobe)",
+      "retrieved": "fetched",
+      "title": "Video Post-Production Workflow Guide | Frame.io",
+      "url": "https://workflow.frame.io/guide/roomtone",
+      "used_for": [
+        "room tone use in dialogue editing"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "GUARDIAN-BETTER-THAN-SFX",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "The Guardian",
+      "retrieved": "fetched",
+      "title": "Better than SFX | Film | The Guardian",
+      "url": "https://www.theguardian.com/film/1999/jun/05/features2",
+      "used_for": [
+        "bullet time"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "GUARDIAN-OPENING-CREDITS",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "The Guardian",
+      "retrieved": "fetched",
+      "title": "Saul Bass, Richard Williams and the fascinating history of cinema's opening credits | Film | The Guardian",
+      "url": "https://www.theguardian.com/film/2010/sep/23/bass-opening-credits",
+      "used_for": [
+        "opening credits history"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "HOUDINI-PARTICLES",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "SideFX (Houdini documentation)",
+      "retrieved": "fetched",
+      "title": "POP Solver",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/popsolver.html",
+      "used_for": [
+        "particle solver forces"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "HOWTOFILMSCHOOL-LOCK-OFF",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "HowToFilmSchool.com",
+      "retrieved": "fetched",
+      "title": "Lock Off – HowToFilmSchool.com",
+      "url": "https://howtofilmschool.com/dictionary/lock-off/",
+      "used_for": [
+        "lock off"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "HOWTOFILMSCHOOL-NOSE-ROOM",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "HowToFilmSchool",
+      "retrieved": "fetched",
+      "title": "Nose Room (Lead Room) – HowToFilmSchool.com",
+      "url": "https://howtofilmschool.com/dictionary/nose-room-lead-room/",
+      "used_for": [
+        "nose room",
+        "lead room",
+        "headroom"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "HSM-ANAMORPHIC",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "HSM University",
+      "retrieved": "fetched",
+      "title": "Anamorphic lenses · CINE-210 Lesson 7 · HSM University",
+      "url": "https://hsmuniversity.org/us/course/cine-210-lenses-and-optics-for-cinema/lesson-7-anamorphic-lenses",
+      "used_for": [
+        "anamorphic lenses"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "HSM-CINE221-MOTIVATED",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "HSM University",
+      "retrieved": "fetched",
+      "title": "Naturalism and motivated lighting · CINE-221 Lesson 1 · HSM University",
+      "url": "https://www.hsmuniversity.org/us/course/cine-221-lighting-ii-motivated-and-naturalistic-lighting/lesson-1-naturalism-and-motivated-lighting",
+      "used_for": [
+        "motivated lighting",
+        "practical lighting"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "HSM-FRAME-COMPOSITION",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "HSM University",
+      "retrieved": "fetched",
+      "title": "The frame: aspect ratio and composition · CINE-301 Lesson 2 · HSM University",
+      "url": "https://www.hsmuniversity.org/us/course/cine-301-shot-design-and-coverage/lesson-2-the-frame-aspect-ratio-and-composition",
+      "used_for": [
+        "composition principles",
+        "rule of thirds",
+        "leading lines"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "HSM-PHOT210-HARD-SOFT",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "HSM University",
+      "retrieved": "fetched",
+      "title": "Hard and soft light, size and distance · PHOT-210 Lesson 5 · HSM University",
+      "url": "https://hsmuniversity.org/us/course/phot-210-studio-lighting-i/lesson-5-hard-and-soft-light-size-and-distance",
+      "used_for": [
+        "hard and soft light"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "HSM-WEATHER-EFFECTS-LIGHTING",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "HSM University (HSMG Services and Consulting Inc.)",
+      "retrieved": "fetched",
+      "title": "Weather and effects lighting · CINE-221 Lesson 11 · HSM University",
+      "url": "https://www.hsmuniversity.org/us/course/cine-221-lighting-ii-motivated-and-naturalistic-lighting/lesson-11-weather-and-effects-lighting",
+      "used_for": [
+        "rain",
+        "fog",
+        "haze"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "INDEPTHCINE-COLOUR",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "In Depth Cine",
+      "retrieved": "fetched",
+      "title": "Using Colour To Tell A Story In Film — In Depth Cine",
+      "url": "https://www.indepthcine.com/videos/colour-theory",
+      "used_for": [
+        "complementary colors"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "KODAK-PROCESSING-TECHNIQUES",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Eastman Kodak Company",
+      "retrieved": "fetched",
+      "title": "Kodak's Motion Picture Film Processing Techniques | KodakKodak LogoSearchCloseOpenArrow RightArrow RightArrow RightArrow RightArrow RightArrow RightSearchCloseSearchArrow DownLinkedIn LogoArrow DownArrow DownYouTube LogoArrow DownArrow DownArrow DownLinkedIn LogoYouTube LogoGlobe",
+      "url": "https://www.kodak.com/en/motion/page/processing-techniques/",
+      "used_for": [
+        "bleach bypass"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "LAACTORGUIDE-GLOSSARY",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "LA Actor Guide (glossary)",
+      "retrieved": "fetched",
+      "title": "The Los Angeles Actor Glossary | LA Actor Guide",
+      "url": "https://laactorguide.com/glossary/",
+      "used_for": [
+        "business",
+        "continuity"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "LIBRETEXTS-EXTERIOR-LIGHTING",
+      "license": "cc_by_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Humanities LibreTexts / SUNY Fredonia (R. Smith)",
+      "retrieved": "fetched",
+      "title": "Chapter 7: Exterior Lighting, Day and Night - Humanities LibreTexts",
+      "url": "https://human.libretexts.org/Bookshelves/Theater_Film_and_Storytelling/Lighting_for_Digital_Film_(Smith)/01:_Chapters/1.07:_Exterior_Lighting_Day_and_Night",
+      "used_for": [
+        "silhouette lighting"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "LIBRETEXTS-LIGHT-CONTROL",
+      "license": "cc_by_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Humanities LibreTexts / SUNY Fredonia (R. Smith)",
+      "retrieved": "fetched",
+      "title": "Chapter 6: Controlling Light and Lighting Accessories - Humanities LibreTexts",
+      "url": "https://human.libretexts.org/Bookshelves/Theater_Film_and_Storytelling/Lighting_for_Digital_Film_(Smith)/01:_Chapters/1.06:_Controlling_Light_and_Lighting_Accessories",
+      "used_for": [
+        "hard and soft light",
+        "backlight",
+        "shutter angle",
+        "film grain ISO",
+        "silhouette"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "LIBRETEXTS-MOTIVATIONAL",
+      "license": "cc_by_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Humanities LibreTexts / SUNY Fredonia (R. Smith)",
+      "retrieved": "fetched",
+      "title": "Chapter 13: Motivational Lighting - Humanities LibreTexts",
+      "url": "https://human.libretexts.org/Bookshelves/Theater_Film_and_Storytelling/Lighting_for_Digital_Film_(Smith)/01:_Chapters/1.13:_Motivational_Lighting",
+      "used_for": [
+        "motivated lighting",
+        "practical lighting"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "LIBRETEXTS-VIDEO-COMPOSITION",
+      "license": "cc_by_nc_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Humanities LibreTexts",
+      "retrieved": "fetched",
+      "title": "8.5: Video Composition - Humanities LibreTexts",
+      "url": "https://human.libretexts.org/Courses/City_College_of_San_Francisco/Video_Production_Handbook_I/08%3A_Video_Aesthetics/8.05%3A_Video_Composition",
+      "used_for": [
+        "rule of thirds",
+        "headroom",
+        "nose room",
+        "lead room"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "MEDIACOLLEGE-ARC-SHOT",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "MediaCollege.com",
+      "retrieved": "fetched",
+      "title": "Arc Shot",
+      "url": "https://mediacollege.com/video/shots/arc.html",
+      "used_for": [
+        "arc shot"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "MOVIEMAKER-VFX-GUIDE",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "MovieMaker Magazine",
+      "retrieved": "fetched",
+      "title": "Perfecting Camera Movement, Angles and Lens Type for VFX: An Excerpt From The Filmmaker’s Guide to Visual Effects - MovieMaker MagazineEmailEmail",
+      "url": "https://www.moviemaker.com/the-filmmakers-guide-to-visual-effects/",
+      "used_for": [
+        "locked-off VFX"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "MSR-HYPERLAPSE-PAPER",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Microsoft Research",
+      "retrieved": "fetched",
+      "title": "First-person Hyperlapse Videos - Microsoft ResearchYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "url": "https://www.microsoft.com/en-us/research/publication/first-person-hyperlapse-videos/",
+      "used_for": [
+        "hyperlapse"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "NEWCINEMA-FORCED-PERSPECTIVE",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "new-cinema.com glossary (Pro Gear DB)",
+      "retrieved": "fetched",
+      "title": "Forced Perspective in Film: Scale, Camera Position and VFXFour times the depth and height gives the same projection ratio",
+      "url": "https://new-cinema.com/en/glossary/filmmaking/forced-perspective/",
+      "used_for": [
+        "forced perspective"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "NEWCINEMA-MOTIVATED",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "new-cinema.com Pro Gear DB glossary",
+      "retrieved": "fetched",
+      "title": "Motivated Lighting: Sources, Continuity and Practical Examples",
+      "url": "https://new-cinema.com/en/glossary/lighting/motivated-lighting/",
+      "used_for": [
+        "motivated lighting",
+        "practical lighting"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "NFI-LIGHTING-TECHNIQUES",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "National Film Institute (NFI)",
+      "retrieved": "fetched",
+      "title": "Lighting Techniques: Everything You Need to Know - NFI",
+      "url": "https://www.nfi.edu/lighting-techniques/",
+      "used_for": [
+        "motivated lighting",
+        "practical lighting",
+        "backlight"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "NOFILMSCHOOL-ACTING-TERMS",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "No Film School",
+      "retrieved": "fetched",
+      "title": "Acting Terminology For Film, TV, and Stage | No Film School",
+      "url": "https://nofilmschool.com/acting-terminology",
+      "used_for": [
+        "stage business",
+        "continuity"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "NOFILMSCHOOL-SPLIT-DIOPTER",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "No Film School",
+      "retrieved": "fetched",
+      "title": "Taking a Closer Look at the Use of Split Diopters in Film | No Film School",
+      "url": "https://nofilmschool.com/split-diopter-shot",
+      "used_for": [
+        "split diopter"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "ORLY-FILMTV-ACTING-BLOCKING-BUSINESS",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "Routledge via O'Reilly (publisher preview of Ian Bernard, Film and Television Acting)",
+      "retrieved": "fetched",
+      "title": "Film and Television Acting 2nd ed, ch.3 Blocking and Business (publisher preview)",
+      "url": "https://www.oreilly.com/library/view/film-and-television/9781136081736/010_9781136081736_chapter3.html",
+      "used_for": [
+        "business versus blocking"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "OSCARS-GREAT-COSTUME-DESIGN",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "Academy of Motion Picture Arts and Sciences",
+      "retrieved": "fetched",
+      "title": "How To Create a Great Costume Design (Academy of Motion Picture Arts and Sciences)",
+      "url": "https://www.oscars.org/news/how-create-great-costume-design",
+      "used_for": [
+        "costume design"
+      ]
+    },
+    {
+      "fetched_via": "webfetch_tool",
+      "id": "OSEMAN-SHUTTER-ANGLES",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": false,
+      "publisher": "Neil Oseman (cinematographer blog)",
+      "retrieved": "fetched",
+      "title": "Understanding Shutter Angles (Neil Oseman, blog)",
+      "url": "https://neiloseman.com/understanding-shutter-angles/",
+      "used_for": [
+        "shutter angle",
+        "motion blur"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "PACINGHOUSE-KINETIC-TYPE",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Pacing House (blog guide)",
+      "retrieved": "fetched",
+      "title": "Kinetic Typography: What It Is, Styles & How It's Built",
+      "url": "https://pacinghouse.com/guides/kinetic-typography/",
+      "used_for": [
+        "kinetic type practice"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "PBS-EADS-UNDERWATER-MINIATURE",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "PBS American Experience",
+      "retrieved": "fetched",
+      "title": "Underwater Scenes | American Experience | Official Site | PBS DefaultFacebookInstagramYouTubeDismissAmerican ExperienceSearchShare on FacebookShare On TwitterEmail LinkDismissCopy LinkDefaultFacebookInstagramYouTubeAmerican ExperienceDismiss",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/eads-underwater-scenes/",
+      "used_for": [
+        "miniature depth of field",
+        "frame rate"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "PERSPECTIVE-RESEARCH-CENTRE-FP",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Perspective Research Centre",
+      "retrieved": "fetched",
+      "title": "Forced Perspective – Perspective Research Centre",
+      "url": "https://perspectiveresearchcentre.com/forced-perspective/",
+      "used_for": [
+        "forced perspective"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "PREMIUMBEAT-FRAME-IN-FRAME",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "PremiumBeat (Shutterstock)",
+      "retrieved": "fetched",
+      "title": "How to Craft a Cinematic Frame Within a Frame",
+      "url": "https://www.premiumbeat.com/blog/how-to-craft-a-cinematic-frame-within-a-frame/",
+      "used_for": [
+        "frame within a frame"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "PROVIDEO-THREE-LENSES-BOKEH",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "ProVideo Coalition",
+      "retrieved": "fetched",
+      "title": "Three lenses: a look at bokeh, depth of field and geometry by Art Adams - ProVideo Coalitiontwitterfacebookpinterest",
+      "url": "https://www.provideocoalition.com/three-lenses-a-look-at-bokeh-depth-of-field-and-geometry/",
+      "used_for": [
+        "bokeh",
+        "anamorphic bokeh"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "RED-SHUTTER-ANGLE",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "RED Digital Cinema",
+      "retrieved": "fetched",
+      "title": "Shutter Angles & Creative Control",
+      "url": "https://www.reddigitalcinema.com/red-101/shutter-angle-tutorial",
+      "used_for": [
+        "shutter angle",
+        "motion blur"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "ROUTLEDGE-REM-NEOREALISM",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Routledge Encyclopedia of Modernism (Taylor and Francis)",
+      "retrieved": "fetched",
+      "title": "Italian Neorealism - Routledge Encyclopedia of Modernism",
+      "url": "https://www.rem.routledge.com/articles/italian-neorealism",
+      "used_for": [
+        "Italian neorealism"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "SCHNEIDER-DIOPTERS",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Schneider-Kreuznach",
+      "retrieved": "fetched",
+      "title": "Diopters | Schneider-Kreuznach",
+      "url": "https://schneiderkreuznach.com/en/cine-optics/filters/cine-filters/diopters",
+      "used_for": [
+        "split diopter"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "SCREENING-SHORTS-GLOSSARY",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Screening Shorts",
+      "retrieved": "fetched",
+      "title": "Glossary - Screening Shortssearchcaret-down",
+      "url": "https://screeningshorts.org.uk/glossary/",
+      "used_for": [
+        "motivated lighting",
+        "practical lighting"
+      ]
+    },
+    {
+      "id": "SE-CAINE-ACTING-IN-FILM",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "publisher": "Michael Caine (Acting in Film), PDF",
+      "retrieved": "search_excerpt",
+      "title": "Acting in Film (Michael Caine), PDF excerpt via web search",
+      "url": "https://users.iit.demokritos.gr/~k.palaiologos/thymeli/upd_pdf_files/Aitken%20-%20Acting%20in%20Film%20Michael%20Caine.pdf",
+      "used_for": [
+        "naturalism and scale in screen performance"
+      ]
+    },
+    {
+      "id": "SE-STATEMENT-SOUND-1928",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "publisher": "Eisenstein, Pudovkin, Alexandrov (1928), reader PDF",
+      "retrieved": "search_excerpt",
+      "title": "A Statement (1928) on sound, PDF excerpt via web search",
+      "url": "https://italiancinema525.wordpress.com/wp-content/uploads/2013/11/sound_reader.pdf",
+      "used_for": [
+        "contrapuntal use of sound"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "SHOTKIT-FACE-ANGLES",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Shotkit",
+      "retrieved": "fetched",
+      "title": "Understanding Head & Face Angles in Photography",
+      "url": "https://shotkit.com/face-angles-photography/",
+      "used_for": [
+        "face angles in portrait photography"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "SHUTTERANGLE-FILM-GRAIN",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Shutter Angle (blog)",
+      "retrieved": "fetched",
+      "title": "Cinematic Look, Part 4: Film Grain | Shutter Angle",
+      "url": "https://www.shutterangle.com/2012/cinematic-look-film-grain/",
+      "used_for": [
+        "film grain"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "SIGGRAPH-HISTORY-HYPERLAPSE",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "ACM SIGGRAPH History Archives",
+      "retrieved": "fetched",
+      "title": "“First-person hyper-lapse videos” by Kopf, Cohen and Szeliski – ACM SIGGRAPH HISTORY ARCHIVES",
+      "url": "https://history.siggraph.org/learning/first-person-hyper-lapse-videos-by-kopf-cohen-and-szeliski/",
+      "used_for": [
+        "hyperlapse"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "SMM-TIMESLICE-BLOG",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "National Science and Media Museum",
+      "retrieved": "fetched",
+      "title": "‘In the Blink of an Eye’: Installing a timeslice – National Science and Media Museum blog HomeOpen searchSubmit searchClose searchShare on facebookTweet thisShare by email",
+      "url": "https://blog.scienceandmediamuseum.org.uk/in-the-blink-of-an-eye-installing-a-timeslice/",
+      "used_for": [
+        "bullet time",
+        "time-slice"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "STILLSLAB-BLACK-PROMIST",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "StillsLab (blog)",
+      "retrieved": "fetched",
+      "title": "Diffusion Filters Decoded: What Black Pro-Mist Actually Does to Your Image | StillsLab",
+      "url": "https://stillslab.com/news/diffusion-filters-decoded-what-black-pro-mist-actually-does-to-your-image",
+      "used_for": [
+        "diffusion filter glow"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "STUDENTFILMMAKERS-CITIZEN-KANE-RAYS",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "StudentFilmmakers.com Forums",
+      "retrieved": "fetched",
+      "title": "How to Create Rays of Light Like in \"Citizen Kane\" | Lighting & Grip ForumsNoteThread starterStart date",
+      "url": "https://forums.studentfilmmakers.com/threads/how-to-create-rays-of-light-like-in-citizen-kane.3079/",
+      "used_for": [
+        "light shafts"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "STUDIOBINDER-ARC-SHOT",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "StudioBinder",
+      "retrieved": "fetched",
+      "title": "The Arc Shot in Film — Ultimate Guide",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/arc-shot/",
+      "used_for": [
+        "arc shot"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "STUDIOBINDER-FRAME-IN-FRAME",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "StudioBinder",
+      "retrieved": "fetched",
+      "title": "What is a Frame Within a Frame — Composition Techniques",
+      "url": "https://www.studiobinder.com/blog/what-is-a-frame-within-a-frame-definition/",
+      "used_for": [
+        "frame within a frame"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "STUDIOBINDER-LEADING-LINES",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "StudioBinder",
+      "retrieved": "fetched",
+      "title": "Leading Lines in Film",
+      "url": "https://www.studiobinder.com/camera-shots/composition/leading-lines-in-film/",
+      "used_for": [
+        "leading lines"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "STUDIOBINDER-LEADING-LINES-BLOG",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "StudioBinder",
+      "retrieved": "fetched",
+      "title": "What Are Leading Lines — Composition in Photography & Film",
+      "url": "https://www.studiobinder.com/blog/what-are-leading-lines-definition/",
+      "used_for": [
+        "leading lines"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "STUDIOBINDER-SET-DRESSING",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "StudioBinder (blog)",
+      "retrieved": "fetched",
+      "title": "What is Set Dressing — How Film Sets Are Brought to Life",
+      "url": "https://www.studiobinder.com/blog/what-is-set-dressing-definition/",
+      "used_for": [
+        "set dressing vs props"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "TAGG-MONACO-FILM-TERMS",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Philip Tagg (hosting teaching material after James Monaco)",
+      "retrieved": "fetched",
+      "title": "James Monaco | CINEMATOGRAPHICAL and FILM PRODUCTION TERMS (1981/2001, teaching material)",
+      "url": "https://www.tagg.org/udem/musimgmot/filmtrms.html",
+      "used_for": [
+        "fast motion",
+        "freeze frame",
+        "jump cut",
+        "match cut",
+        "reverse motion",
+        "fade"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "THEATREFOLK-STAGE-BUSINESS",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Theatrefolk (drama lesson plan)",
+      "retrieved": "fetched",
+      "title": "Stage Business: Drama Lesson Plan | DTA",
+      "url": "https://www.theatrefolk.com/dta_lesson_plans/tools-of-scene-work-stage-business",
+      "used_for": [
+        "stage business function"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "TIFFEN-BLACK-PROMIST-PRODUCT",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "The Tiffen Company",
+      "retrieved": "fetched",
+      "title": "Black Pro-Mist Filter® – The Tiffen Company American ExpressApple PayDiners ClubDiscoverGoogle PayMastercardPayPalShop PayVenmoVisa",
+      "url": "https://tiffen.com/products/black-pro-mist-filter",
+      "used_for": [
+        "diffusion filter glow"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "TIFFEN-DIFFUSION-GUIDE",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "The Tiffen Company",
+      "retrieved": "fetched",
+      "title": "Diffusion Guide – The Tiffen CompanyAmerican ExpressApple PayDiners ClubDiscoverGoogle PayMastercardPayPalShop PayVenmoVisa",
+      "url": "https://tiffen.com/pages/diffusion-guide",
+      "used_for": [
+        "diffusion filter glow"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "TIFFEN-STEADICAM-HISTORY",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "The Tiffen Company",
+      "retrieved": "fetched",
+      "title": "History of Steadicam – The Tiffen CompanyAmerican ExpressApple PayDiners ClubDiscoverGoogle PayMastercardPayPalShop PayVenmoVisa",
+      "url": "https://tiffen.com/pages/history-of-steadicam",
+      "used_for": [
+        "Steadicam history"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "TOOLSFORFILM-AERIAL-SHOT",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Tools for Film",
+      "retrieved": "fetched",
+      "title": "Aerial Shot - Glossary | Tools for Film",
+      "url": "https://www.toolsforfilm.com/glossary/aerial-shot",
+      "used_for": [
+        "aerial shot"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "TOOLSFORFILM-ARC-SHOT",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Tools for Film",
+      "retrieved": "fetched",
+      "title": "Arc Shot - Glossary | Tools for Film",
+      "url": "https://www.toolsforfilm.com/glossary/arc-shot",
+      "used_for": [
+        "arc shot"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "TOOLSFORFILM-PROP-VS-DRESSER",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Tools for Film (guild directory page)",
+      "retrieved": "fetched",
+      "title": "Affiliated Property Craftspersons (IATSE Local 44) | Film Guild | Tools for Film",
+      "url": "https://www.toolsforfilm.com/directory/guilds/affiliated-property-craftspersons",
+      "used_for": [
+        "props vs set dressing"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "UNITY-PARTICLE-SYSTEM",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Unity Technologies (manual)",
+      "retrieved": "fetched",
+      "title": "Particle effects • Visual effects • 6000.6 • Unity Editor",
+      "url": "https://docs.unity3d.com/Manual/ParticleSystems.html",
+      "used_for": [
+        "particle systems"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WALKER-MAD-BERLIN-CALIGARI",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Walker Art Center",
+      "retrieved": "fetched",
+      "title": "Mad Berlin: Revisiting <i>Dr. Caligari</i> in the Wake of Fascism | Walker Art CenterWalker ReaderWalker",
+      "url": "https://www.walkerart.org/reader/mad-berlin-revisiting-dr-caligari-in-the-wake-of-fascism/",
+      "used_for": [
+        "German Expressionism"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WALTDISNEY-MUSEUM-MATTE",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "The Walt Disney Family Museum (blog)",
+      "retrieved": "fetched",
+      "title": "Peter Ellenshaw's Matte Painting for Spartacus: The Disney Artist's Iconic Painting | The Walt Disney Family Museum",
+      "url": "https://www.waltdisney.org/blog/peter-ellenshaw-matte-painting",
+      "used_for": [
+        "matte painting definition"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WCC-PRESSBOOKS-GERMAN-EXPRESSIONISM",
+      "license": "cc_by_nc_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Pressbooks open textbook International Film",
+      "retrieved": "fetched",
+      "title": "Germany and The Cabinet of Dr. Caligari (1920) – International FilmShare on XShare on LinkedInShare via Email",
+      "url": "https://wcc.pressbooks.pub/flm150/chapter/german-expressionism/",
+      "used_for": [
+        "German Expressionism"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-ACTING",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Acting - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Acting",
+      "used_for": [
+        "acting conventions",
+        "naturalism as code"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-AERIAL-PHOTO-B1",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Aerial photography - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aerial_photography",
+      "used_for": [
+        "aerial platforms"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-AMBIENCE",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Ambience (sound recording) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ambience_(sound_recording)",
+      "used_for": [
+        "ambience",
+        "room tone vs ambience"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-ANAMORPHIC",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Anamorphic format - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Anamorphic_format",
+      "used_for": [
+        "anamorphic format"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-ATMOSPHERIC-PERSPECTIVE",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Aerial perspective - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aerial_perspective",
+      "used_for": [
+        "fog",
+        "atmospheric perspective"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-BIRDS-EYE-B1",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Bird's-eye view - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bird%27s-eye_view",
+      "used_for": [
+        "bird's-eye view"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-BLEACH-BYPASS",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Bleach bypass - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bleach_bypass",
+      "used_for": [
+        "bleach bypass"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-BOKEH",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Bokeh - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bokeh",
+      "used_for": [
+        "bokeh"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-BULLET-TIME",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Bullet time - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bullet_time",
+      "used_for": [
+        "bullet time"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-CAMERA-DOLLY-B1",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Camera dolly - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Camera_dolly",
+      "used_for": [
+        "curved track"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-CLOSEUP-FILTER",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Close-up lens - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Close-up_filter",
+      "used_for": [
+        "close-up lens and diopter"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-COLOR-GRADING",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Color grading - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Color_grading",
+      "used_for": [
+        "complementary colors",
+        "orange and teal"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-COMPLEMENTARY-COLORS",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Complementary colors - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Complementary_colors",
+      "used_for": [
+        "complementary colors"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-CONTRE-JOUR",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Contre-jour - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Contre-jour",
+      "used_for": [
+        "silhouette lighting",
+        "backlight"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-COSTUME-DESIGN",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Costume design - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Costume_design",
+      "used_for": [
+        "costume"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-CREPUSCULAR-RAYS",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Crepuscular rays - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Crepuscular_rays",
+      "used_for": [
+        "light shafts"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-CUTAWAY",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Cutaway (filmmaking) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cutaway_(filmmaking)",
+      "used_for": [
+        "cutaway"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-DEEP-FOCUS",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Deep focus - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Deep_focus",
+      "used_for": [
+        "deep focus",
+        "split diopter"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-DIFFUSION-FILTER",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Photographic filter)",
+      "retrieved": "fetched",
+      "title": "Photographic filter - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Photographic_filter",
+      "used_for": [
+        "diffusion filter glow"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-ELS-B1",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Wide shot - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Long_shot",
+      "used_for": [
+        "extreme wide shot"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-ESTABLISHING-SHOT",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Establishing shot - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Establishing_shot",
+      "used_for": [
+        "establishing shot"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-EYELINE-MATCH",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Eyeline match - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eyeline_match",
+      "used_for": [
+        "eyeline match",
+        "off-camera eyeline"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-FADE-FILM",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Dissolve (filmmaking) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fade_(filmmaking)",
+      "used_for": [
+        "fade",
+        "dissolve"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-FILM-GRAIN",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Film grain - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Film_grain",
+      "used_for": [
+        "film grain"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-FILM-NOIR",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Film noir - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Film_noir",
+      "used_for": [
+        "film noir"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-FOG",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Fog - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fog",
+      "used_for": [
+        "fog"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-FOG-MACHINE",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Fog machine - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fog_machine",
+      "used_for": [
+        "fog"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-FOLEY",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Foley (sound design) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Foley_(filmmaking)",
+      "used_for": [
+        "Foley",
+        "post-production sound"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-FORCED-PERSPECTIVE",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Forced perspective - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Forced_perspective",
+      "used_for": [
+        "forced perspective"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-FOURTH-WALL",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Fourth wall - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fourth_wall",
+      "used_for": [
+        "direct address",
+        "looking at camera"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-FREEZE-FRAME",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Freeze-frame shot - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Freeze_frame_shot",
+      "used_for": [
+        "freeze frame"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-GERMAN-EXPRESSIONISM-FILM",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Expressionism - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/German_Expressionism",
+      "used_for": [
+        "stylised acting in expressionist film"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-GERMAN-EXPRESSIONIST-CINEMA",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "German expressionist cinema - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/German_expressionist_cinema",
+      "used_for": [
+        "German Expressionism"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-HAZE-MACHINE",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Haze machine - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Haze_machine",
+      "used_for": [
+        "haze"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-HEADROOM",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Headroom (photographic framing) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Headroom_(photographic_framing)",
+      "used_for": [
+        "headroom"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-HYPERLAPSE",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Hyperlapse - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hyperlapse",
+      "used_for": [
+        "hyperlapse"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-ITALIAN-NEOREALISM",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Italian neorealism - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Italian_neorealism",
+      "used_for": [
+        "Italian neorealism"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-JUMP-CUT",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Jump cut - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jump_cut",
+      "used_for": [
+        "jump cut"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-KABUKI",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Kabuki - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kabuki",
+      "used_for": [
+        "mie pose",
+        "stylised performance"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-KINETIC-TYPOGRAPHY",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Kinetic typography - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kinetic_typography",
+      "used_for": [
+        "kinetic typography"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-LEAD-ROOM",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Lead room - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lead_room",
+      "used_for": [
+        "lead room"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-LENS-FLARE",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Lens flare - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lens_flare",
+      "used_for": [
+        "lens flare"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-MATCH-CUT",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Match cut - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Match_cut",
+      "used_for": [
+        "match cut",
+        "graphic match"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-MATTE-PAINTING",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Matte painting - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Matte_painting",
+      "used_for": [
+        "matte painting",
+        "digital matte"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-MINIATURE-EFFECT",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Miniature effect - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Miniature_effect",
+      "used_for": [
+        "miniature effect"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-MISE-EN-SCENE",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Mise-en-scène - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mise-en-sc%C3%A8ne",
+      "used_for": [
+        "performance style within mise-en-scene"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-MOTION-BLUR",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Motion blur - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motion_blur",
+      "used_for": [
+        "motion blur"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-MOTION-GRAPHICS",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Motion graphics - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motion_graphics",
+      "used_for": [
+        "motion graphics",
+        "title design"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-MULTIPLANE",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Multiplane camera - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Multiplane_camera",
+      "used_for": [
+        "multiplane camera"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-OTS-B1",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Over-the-shoulder shot - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Over-the-shoulder_shot",
+      "used_for": [
+        "over-the-shoulder"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-PARALLAX-SCROLLING",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Parallax scrolling - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Parallax_scrolling",
+      "used_for": [
+        "parallax layers"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-PARTICLE-SYSTEM",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Particle system - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Particle_system",
+      "used_for": [
+        "particle systems"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-PHOTOGRAPHIC-LIGHTING",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Photographic lighting - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Photographic_lighting",
+      "used_for": [
+        "rim light",
+        "backlight"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-POV-SHOT",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Point-of-view shot - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Point-of-view_shot",
+      "used_for": [
+        "point-of-view shot"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-PRESENTATIONAL-ACTING",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Presentational and representational acting - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Presentational_and_representational_acting",
+      "used_for": [
+        "presentational acting",
+        "audience acknowledgement"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-PROP",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Prop - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Prop",
+      "used_for": [
+        "props definition"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-REACTION-SHOT",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Reaction shot - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reaction_shot",
+      "used_for": [
+        "reaction shot"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-REVERSE-MOTION",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Reverse motion - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reverse_motion",
+      "used_for": [
+        "reverse motion"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-RIM-LIGHT",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Backlighting (lighting design))",
+      "retrieved": "fetched",
+      "title": "Backlighting (lighting design) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rim_lighting",
+      "used_for": [
+        "backlight",
+        "rim light"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-ROOM-TONE",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Presence (sound recording) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Room_tone",
+      "used_for": [
+        "room tone (page titled Presence)",
+        "dialogue edit smoothing"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-RULE-OF-THIRDS",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Rule of thirds - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rule_of_thirds",
+      "used_for": [
+        "rule of thirds",
+        "empirical studies"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-SET-DECORATOR",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Set decorator - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Set_decorator",
+      "used_for": [
+        "set dressing",
+        "set decorator"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-SHOT-REVERSE-SHOT",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Shot/reverse shot - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shot_reverse_shot",
+      "used_for": [
+        "shot/reverse shot"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-SHUTTER-ANGLE",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Rotary disc shutter)",
+      "retrieved": "fetched",
+      "title": "Rotary disc shutter - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rotary_disc_shutter",
+      "used_for": [
+        "shutter angle"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-SILENT-FILM",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Silent film - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Silent_film",
+      "used_for": [
+        "silent film acting"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-SILHOUETTE",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Silhouette - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Silhouette",
+      "used_for": [
+        "silhouette lighting"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-SLOW-MOTION",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Slow motion - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Slow_motion",
+      "used_for": [
+        "slow motion",
+        "speed ramp",
+        "time-lapse"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-SMASH-CUT",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Smash cut - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Smash_cut",
+      "used_for": [
+        "smash cut"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-SOUND-BRIDGE",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia",
+      "retrieved": "fetched",
+      "title": "Split edit - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sound_bridge",
+      "used_for": [
+        "split edit (page titled Split edit; id is a redirect label)",
+        "L-cut and J-cut relation to sound bridge"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-SPLIT-EDIT",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "J cut - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/J_cut",
+      "used_for": [
+        "J cut",
+        "split edit"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-STEADICAM-B1",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Steadicam - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Steadicam",
+      "used_for": [
+        "Steadicam"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-TIME-LAPSE",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Time-lapse photography - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Time-lapse_photography",
+      "used_for": [
+        "time-lapse",
+        "fast motion"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-TITLE-SEQUENCE",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Credits - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Title_sequence",
+      "used_for": [
+        "title sequence term"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "WIKI-WHIP-PAN-B1",
+      "license": "cc_by_sa_4_0_stated_on_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Wikipedia (Wikimedia Foundation)",
+      "retrieved": "fetched",
+      "title": "Whip pan - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Whip_pan",
+      "used_for": [
+        "whip pan"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "YALE-FILM-EDITING",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Yale University, Film Analysis",
+      "retrieved": "fetched",
+      "title": "Part 4: Editing – Film Analysis",
+      "url": "https://filmanalysis.yale.edu/editing/",
+      "used_for": [
+        "eyeline match"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "YALE-FILM-MISE",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Yale University, Film Analysis",
+      "retrieved": "fetched",
+      "title": "Part 2: Mise-en-scene – Film Analysis",
+      "url": "https://filmanalysis.yale.edu/mise-en-scene/",
+      "used_for": [
+        "frontality",
+        "direct address",
+        "decor",
+        "matte shot"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "YALE-FILM-SOUND",
+      "license": "all_rights_reserved_citation_only",
+      "locally_cached": true,
+      "publisher": "Yale University (Film Analysis site)",
+      "retrieved": "fetched",
+      "title": "Part 5: Sound – Film Analysis",
+      "url": "https://filmanalysis.yale.edu/sound/",
+      "used_for": [
+        "sound bridge",
+        "diegetic sound",
+        "sound quality and signature",
+        "direct sound",
+        "offscreen sound"
+      ]
+    },
+    {
+      "fetched_via": "python_urllib",
+      "id": "ZEISS-HORIZON-ANAMORPHIC",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "ZEISS",
+      "retrieved": "fetched",
+      "title": "ZEISS Horizon Anamorphic Lenses | Anamorphics. Reimagined.",
+      "url": "https://www.zeiss.com/photonics-and-optics/us/cinematography/lenses/horizon-anamorphic-lenses.html",
+      "used_for": [
+        "anamorphic squeeze look"
+      ]
+    }
+  ]
+}

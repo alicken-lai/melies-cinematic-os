@@ -1,0 +1,48 @@
+{
+  "body_withheld": true,
+  "identity_registration": "D10",
+  "styles": [
+    {
+      "content_publication": "withheld",
+      "id": "STY-15",
+      "identity_registered": true,
+      "rights_status": "pending_review",
+      "title": "WUXIA EPIC: LEGENDS OF THE WIND"
+    },
+    {
+      "content_publication": "withheld",
+      "id": "STY-16",
+      "identity_registered": true,
+      "rights_status": "pending_review",
+      "title": "HONG KONG ACTION CINEMA: IRON RHYTHM"
+    },
+    {
+      "content_publication": "withheld",
+      "id": "STY-17",
+      "identity_registered": true,
+      "rights_status": "pending_review",
+      "title": "SAMURAI CINEMA: THE SILENT BLADE"
+    },
+    {
+      "content_publication": "withheld",
+      "id": "STY-18",
+      "identity_registered": true,
+      "rights_status": "pending_review",
+      "title": "MECHA WARFARE: TITAN PROTOCOL"
+    },
+    {
+      "content_publication": "withheld",
+      "id": "STY-19",
+      "identity_registered": true,
+      "rights_status": "pending_review",
+      "title": "KAIJU CINEMA: AGE OF COLOSSUS"
+    },
+    {
+      "content_publication": "withheld",
+      "id": "STY-20",
+      "identity_registered": true,
+      "rights_status": "pending_review",
+      "title": "HIGH-OCTANE CHASE: VELOCITY RISING"
+    }
+  ]
+}

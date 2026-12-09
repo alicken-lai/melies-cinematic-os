@@ -1,0 +1,66 @@
+{
+  "approval_events_recorded": 0,
+  "publication_eligible": 0,
+  "records": [
+    {
+      "id": "MCO-CAM-0001",
+      "publication_status": "withheld",
+      "rights_status": "pending_review",
+      "technical_review_status": "pending_review"
+    },
+    {
+      "id": "MCO-CAM-0002",
+      "publication_status": "withheld",
+      "rights_status": "pending_review",
+      "technical_review_status": "pending_review"
+    },
+    {
+      "id": "MCO-CAM-0003",
+      "publication_status": "withheld",
+      "rights_status": "pending_review",
+      "technical_review_status": "pending_review"
+    },
+    {
+      "id": "MCO-CAM-0005",
+      "publication_status": "withheld",
+      "rights_status": "pending_review",
+      "technical_review_status": "pending_review"
+    },
+    {
+      "id": "MCO-FRM-0003",
+      "publication_status": "withheld",
+      "rights_status": "pending_review",
+      "technical_review_status": "pending_review"
+    },
+    {
+      "id": "MCO-FRM-0002",
+      "publication_status": "withheld",
+      "rights_status": "pending_review",
+      "technical_review_status": "pending_review"
+    },
+    {
+      "id": "MCO-FRM-0001",
+      "publication_status": "withheld",
+      "rights_status": "pending_review",
+      "technical_review_status": "pending_review"
+    },
+    {
+      "id": "MCO-OPT-0001",
+      "publication_status": "withheld",
+      "rights_status": "pending_review",
+      "technical_review_status": "pending_review"
+    },
+    {
+      "id": "MCO-OFX-0001",
+      "publication_status": "withheld",
+      "rights_status": "pending_review",
+      "technical_review_status": "pending_review"
+    },
+    {
+      "id": "MCO-ANG-0003",
+      "publication_status": "withheld",
+      "rights_status": "pending_review",
+      "technical_review_status": "pending_review"
+    }
+  ]
+}

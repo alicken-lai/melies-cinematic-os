@@ -1,0 +1,211 @@
+{
+  "body_withheld": true,
+  "candidates": [
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0001",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0002",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0003",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0004",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0005",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0006",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0007",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0008",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0009",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0010",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0011",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0012",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0013",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0014",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0015",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0016",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0017",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0018",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0019",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0020",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0021",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0022",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0023",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0024",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0025",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0026",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0027",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0028",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0029",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0030",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0031",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0032",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0033",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0034",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0035",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0036",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0037",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0038",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0039",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0040",
+      "rights_status": "pending_review"
+    },
+    {
+      "category_id": "ACN",
+      "id": "MCO-ACN-0041",
+      "rights_status": "pending_review"
+    }
+  ],
+  "record_version": "0.3.0-pb002f"
+}

@@ -38,6 +38,19 @@ STYLES: Final[tuple[tuple[str, str], ...]] = (
     ("STY-14", "K-POP FASHION POP — PINK SIGNAL"),
 )
 
+# Project style identities registered by owner decision D10. They are not source-derived (STYLES is) and
+# registering an identity is not a rights or publication approval of any style body.
+REGISTERED_STYLES: Final[tuple[tuple[str, str], ...]] = (
+    ("STY-15", "WUXIA EPIC: LEGENDS OF THE WIND"),
+    ("STY-16", "HONG KONG ACTION CINEMA: IRON RHYTHM"),
+    ("STY-17", "SAMURAI CINEMA: THE SILENT BLADE"),
+    ("STY-18", "MECHA WARFARE: TITAN PROTOCOL"),
+    ("STY-19", "KAIJU CINEMA: AGE OF COLOSSUS"),
+    ("STY-20", "HIGH-OCTANE CHASE: VELOCITY RISING"),
+)
+ALL_STYLES: Final[tuple[tuple[str, str], ...]] = STYLES + REGISTERED_STYLES
+SOURCE_STYLE_IDENTITY_COUNT: Final[int] = len(STYLES)
+
 NARRATIVE_STAGES: Final[tuple[str, ...]] = ("STOP", "STAY", "FEEL", "FINISH", "SEND")
 
 GUIDE_ROLES: Final[dict[str, str]] = {

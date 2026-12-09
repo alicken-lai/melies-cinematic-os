@@ -1,0 +1,41 @@
+{
+  "declared_424_is_not_a_unique_count": true,
+  "extension_candidate_count": 75,
+  "extension_dispositions_for_unique_ids": {
+    "RESEARCH_REQUIRED": 75
+  },
+  "observed_source_rows": 386,
+  "pb002g_expansion": {
+    "aliases_as_candidates_in_extension_links": 44,
+    "approvals": {
+      "locally_exported": 0,
+      "publication_eligible": 0,
+      "remotely_published": 0,
+      "rights_approved": 0,
+      "technically_approved": 0
+    },
+    "composite_workflows_new_candidates": 2,
+    "composite_workflows_source_rows": 27,
+    "declared_entries": 424,
+    "declared_entries_is_not_a_unique_count": true,
+    "existing_action_records": 30,
+    "existing_general_records": 30,
+    "extension_candidates": 75,
+    "independent_concepts_general_total": 100,
+    "new_general_candidates": 70,
+    "observed_source_rows": 386,
+    "research_candidates_source_rows_unresolved": 351,
+    "semantic_identity_additions_track_a_observed_at_build": 11,
+    "source_rows_with_exact_name_match_to_new_candidate": 25,
+    "style_identities": 20,
+    "variant_candidates_in_extension_links": 6
+  },
+  "pilot_candidate_count": 30,
+  "private_matrix": "build/review/pb002c/coverage-matrix.json",
+  "source_dispositions": {
+    "COMPOSITE_TECHNIQUE": 27,
+    "COVERED_BY_EXISTING_ORIGINAL_RECORD": 8,
+    "RESEARCH_REQUIRED": 351
+  },
+  "unique_technique_claim": null
+}

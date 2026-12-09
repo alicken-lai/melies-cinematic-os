@@ -1,0 +1,223 @@
+{
+  "claims": [
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-01",
+      "license": null,
+      "rights_status": "unknown",
+      "title_en": "ANIME EMOTIONAL CINEMA",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-02",
+      "license": null,
+      "rights_status": "unknown",
+      "title_en": "NEON NOIR — SHADOW PROTOCOL",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-03",
+      "license": null,
+      "rights_status": "unknown",
+      "title_en": "LUXURY VISUAL POETRY",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-04",
+      "license": null,
+      "rights_status": "unknown",
+      "title_en": "RETRO FUTURISM — ECHOES OF TOMORROW",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-05",
+      "license": null,
+      "rights_status": "unknown",
+      "title_en": "PSYCHOLOGICAL HORROR — THE UNSEEN",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-06",
+      "license": null,
+      "rights_status": "unknown",
+      "title_en": "MAGICAL REALISM — THE WORLD BETWEEN WORLDS",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-07",
+      "license": null,
+      "rights_status": "unknown",
+      "title_en": "CINEMATIC DREAMCORE — THE ART OF IMPOSSIBLE REALITY",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-08",
+      "license": null,
+      "rights_status": "unknown",
+      "title_en": "K-DRAMA ROMANCE — WHEN LOVE FINDS US",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-09",
+      "license": null,
+      "rights_status": "unknown",
+      "title_en": "K-DRAMA REVENGE — THE PRICE OF POWER",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-10",
+      "license": null,
+      "rights_status": "unknown",
+      "title_en": "K-DRAMA FANTASY — ETERNAL DESTINY",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-11",
+      "license": null,
+      "rights_status": "unknown",
+      "title_en": "HOLLYWOOD ACTION BLOCKBUSTER — MAXIMUM IMPACT",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-12",
+      "license": null,
+      "rights_status": "unknown",
+      "title_en": "AAA CINEMATIC HIGH-IMPACT MOTION GRAPHICS TRAILER",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-13",
+      "license": null,
+      "rights_status": "unknown",
+      "title_en": "CYBERPUNK ANIME ACTION — NEON REBELLION",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-14",
+      "license": null,
+      "rights_status": "unknown",
+      "title_en": "K-POP FASHION POP — PINK SIGNAL",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-15",
+      "identity_registered_by": "D10",
+      "license": null,
+      "license_status": "none_recorded",
+      "model_verification_status": "capability_unverified",
+      "publication_status": "withheld",
+      "rights_status": "unknown",
+      "technical_review_status": "pending_review",
+      "title_en": "WUXIA EPIC: LEGENDS OF THE WIND",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-16",
+      "identity_registered_by": "D10",
+      "license": null,
+      "license_status": "none_recorded",
+      "model_verification_status": "capability_unverified",
+      "publication_status": "withheld",
+      "rights_status": "unknown",
+      "technical_review_status": "pending_review",
+      "title_en": "HONG KONG ACTION CINEMA: IRON RHYTHM",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-17",
+      "identity_registered_by": "D10",
+      "license": null,
+      "license_status": "none_recorded",
+      "model_verification_status": "capability_unverified",
+      "publication_status": "withheld",
+      "rights_status": "unknown",
+      "technical_review_status": "pending_review",
+      "title_en": "SAMURAI CINEMA: THE SILENT BLADE",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-18",
+      "identity_registered_by": "D10",
+      "license": null,
+      "license_status": "none_recorded",
+      "model_verification_status": "capability_unverified",
+      "publication_status": "withheld",
+      "rights_status": "unknown",
+      "technical_review_status": "pending_review",
+      "title_en": "MECHA WARFARE: TITAN PROTOCOL",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-19",
+      "identity_registered_by": "D10",
+      "license": null,
+      "license_status": "none_recorded",
+      "model_verification_status": "capability_unverified",
+      "publication_status": "withheld",
+      "rights_status": "unknown",
+      "technical_review_status": "pending_review",
+      "title_en": "KAIJU CINEMA: AGE OF COLOSSUS",
+      "verification_status": "unreviewed"
+    },
+    {
+      "candidate_technique_ids": [],
+      "compatibility_status": "proposal",
+      "id": "STY-20",
+      "identity_registered_by": "D10",
+      "license": null,
+      "license_status": "none_recorded",
+      "model_verification_status": "capability_unverified",
+      "publication_status": "withheld",
+      "rights_status": "unknown",
+      "technical_review_status": "pending_review",
+      "title_en": "HIGH-OCTANE CHASE: VELOCITY RISING",
+      "verification_status": "unreviewed"
+    }
+  ],
+  "license": null,
+  "note": "Unreviewed compatibility is a proposal. Empty candidate lists are not fabricated mappings.",
+  "owner": null,
+  "provenance": "style_skeleton_without_approved_mappings",
+  "publication_status": "unlicensed_structural_metadata",
+  "review_status": "pending_d05",
+  "rights_evidence": null,
+  "rights_status": "unknown",
+  "source_id": "SRC-002"
+}

@@ -10,12 +10,15 @@ from pathlib import Path
 from typing import Any, Sequence, cast
 
 from engine.build_public import build_public
+from engine.catalog import catalog_document
+from engine.context import build_context
 from engine.ingest import run_audit
 from engine.jsonio import load_json
 from engine.plan import check_plan, editorial_frames
 from engine.release_audit import execute_release_audit, staged_path_errors, verify_release_manifest
+from engine.review_pack import build_review_pack
 from engine.render import TargetName, render_plan
-from engine.search import load_search_records, search_records
+from engine.retrieve import get_style, get_technique, retrieve
 from engine.validate import validate_repo
 
 
@@ -42,15 +45,38 @@ def main(argv: Sequence[str] | None = None) -> int:
 
     sub.add_parser("validate")
     sub.add_parser("build-public")
+    sub.add_parser("catalog-info")
 
     search = sub.add_parser("search")
-    search.add_argument("--query", required=True)
+    search.add_argument("--query", default="")
+    search.add_argument("--category")
+    search.add_argument("--emotional-intent")
+    search.add_argument("--cinematic-purpose")
+    search.add_argument("--compatible-style")
     search.add_argument("--private", action="store_true")
     search.add_argument("--limit", type=int, default=20)
+
+    technique = sub.add_parser("get-technique")
+    technique.add_argument("--id", required=True)
+    technique.add_argument("--private", action="store_true")
+
+    style = sub.add_parser("get-style")
+    style.add_argument("--id", required=True)
+
+    context = sub.add_parser("context")
+    context.add_argument("--intent", default="")
+    context.add_argument("--model", default="model-agnostic")
+    context.add_argument("--duration-ms", type=int, default=15000)
+    context.add_argument("--style")
+    context.add_argument("--emotion", default="")
+    context.add_argument("--edition", default="v0.2.0")
+    context.add_argument("--budget", type=int, default=5)
 
     plan = sub.add_parser("plan-check")
     plan.add_argument("--plan")
     plan.add_argument("--intent")
+
+    sub.add_parser("review-pack")
 
     release = sub.add_parser("release-audit")
     release.add_argument("--verify", action="store_true")
@@ -86,13 +112,54 @@ def main(argv: Sequence[str] | None = None) -> int:
         index = build_public(root)
         _print_json({"approved_technique_count": index["approved_technique_count"], "ok": True})
         return 0
+    if args.command == "catalog-info":
+        _print_json(catalog_document(root))
+        return 0
     if args.command == "search":
+        if not any((args.query, args.category, args.emotional_intent, args.cinematic_purpose, args.compatible_style)):
+            _print_json({"error": "pass a query, category, intent, purpose, or style", "ok": False})
+            return 2
         try:
-            records = load_search_records(root, private=bool(args.private))
+            payload = retrieve(
+                root,
+                query=args.query,
+                category=args.category,
+                limit=args.limit,
+                private=bool(args.private),
+                emotional_intent=args.emotional_intent,
+                cinematic_purpose=args.cinematic_purpose,
+                compatible_style=args.compatible_style,
+            )
         except FileNotFoundError as exc:
             _print_json({"error": str(exc), "ok": False})
             return 2
-        _print_json({"hits": search_records(records, args.query, limit=args.limit), "private": bool(args.private)})
+        _print_json(payload)
+        return 0 if payload.get("ok") else 2
+    if args.command == "get-technique":
+        try:
+            _print_json(get_technique(root, args.id, private=bool(args.private)))
+        except FileNotFoundError as exc:
+            _print_json({"error": str(exc), "ok": False})
+            return 2
+        return 0
+    if args.command == "get-style":
+        _print_json(get_style(root, args.id))
+        return 0
+    if args.command == "context":
+        _print_json(
+            build_context(
+                root,
+                {
+                    "editorial_duration_ms": args.duration_ms,
+                    "knowledge_edition": args.edition,
+                    "preferred_style": args.style,
+                    "requested_emotional_effect": args.emotion,
+                    "retrieval_budget": args.budget,
+                    "target_model": args.model,
+                    "user_creative_intent": args.intent,
+                },
+            )
+        )
         return 0
     if args.command == "plan-check":
         if args.intent and not args.plan:
@@ -123,6 +190,9 @@ def main(argv: Sequence[str] | None = None) -> int:
             }
         )
         return 0 if not errors else 1
+    if args.command == "review-pack":
+        _print_json(build_review_pack(root))
+        return 0
     if args.command == "release-audit":
         if args.check_staged:
             problems = staged_path_errors(root)

@@ -42,6 +42,25 @@
       "source_id": "SRC-002",
       "unlisted_locator_withheld": true,
       "url": null
+    },
+    "SRC-003": {
+      "byte_length": 8734,
+      "committed": false,
+      "encoding": "utf-8",
+      "license": null,
+      "logical_lines": 229,
+      "newline": "crlf",
+      "owner": null,
+      "private_copy": "sources/private/SRC-003.txt",
+      "provenance": "local_unapproved_source",
+      "publication_status": "withheld",
+      "review_status": "pending_d05",
+      "rights_evidence": null,
+      "rights_status": "unknown",
+      "sha256": "4d2f206121d7e5b6f22732af4a583003e5a744df547ee7441b681f07502ae10c",
+      "source_id": "SRC-003",
+      "topic": "fictional_action_choreography_and_tool_notes",
+      "url": null
     }
   },
   "src001": {

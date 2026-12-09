@@ -1,0 +1,83 @@
+{
+  "action_after": {
+    "counts": {
+      "identical_field_groups": 0,
+      "invalid_technique_references": 0,
+      "missing_individual_rights_review": 0,
+      "missing_technique_specific_content": 0,
+      "name_substitution_prompts": 0,
+      "semantic_field_errors": 0,
+      "unnecessary_duplicates": 0,
+      "unresolved_evidence": 0,
+      "unsupported_factual_claims": 0,
+      "unverified_model_claims": 0
+    },
+    "metrics": {
+      "distinct_cinematic_applications": 30,
+      "distinct_emotional_intent": 30,
+      "distinct_evidence_ids": 9,
+      "distinct_negative_constraints": 30,
+      "distinct_prompts": 30,
+      "distinct_technical_principles": 30,
+      "distinct_visual_characteristics": 30,
+      "records_with_claim_citations": 30,
+      "records_with_failure_modes": 30
+    }
+  },
+  "action_before_pb002d": {
+    "counts": {
+      "identical_field_groups": 5,
+      "invalid_technique_references": 0,
+      "missing_individual_rights_review": 0,
+      "missing_technique_specific_content": 30,
+      "name_substitution_prompts": 435,
+      "semantic_field_errors": 0,
+      "unnecessary_duplicates": 0,
+      "unresolved_evidence": 30,
+      "unsupported_factual_claims": 0,
+      "unverified_model_claims": 0
+    },
+    "metrics": {
+      "distinct_cinematic_applications": 1,
+      "distinct_emotional_intent": 1,
+      "distinct_evidence_ids": 1,
+      "distinct_negative_constraints": 1,
+      "distinct_prompts": 30,
+      "distinct_technical_principles": 1,
+      "distinct_visual_characteristics": 1,
+      "records_with_claim_citations": 0,
+      "records_with_failure_modes": 0
+    }
+  },
+  "approval": false,
+  "claim_count": 189,
+  "claims_by_kind": {
+    "AI_HEURISTIC": 19,
+    "ESTABLISHED": 64,
+    "ESTABLISHED_PRINCIPLE": 64,
+    "HEURISTIC": 30,
+    "PROJECT_DEFINED": 11,
+    "UPSTREAM_CLAIM": 1
+  },
+  "diagnostic_only": true,
+  "style_after": {
+    "distinct_technique_reference_sets": 6,
+    "distinct_visual_identities": 6,
+    "styles_repeating_one_text_across_fields": 0
+  },
+  "style_before_pb002d": {
+    "distinct_technique_reference_sets": 1,
+    "distinct_visual_identities": 6,
+    "styles_repeating_one_text_across_fields": 6
+  },
+  "term_classification": {
+    "AI_GENERATION_HEURISTIC": 2,
+    "ALIAS_OR_VARIANT": 2,
+    "COMPOSITE_WORKFLOW": 1,
+    "ESTABLISHED_ANIMATION_PRINCIPLE": 9,
+    "ESTABLISHED_EDITING_TERM": 1,
+    "ESTABLISHED_FILM_TERM": 6,
+    "ESTABLISHED_SOUND_TERM": 1,
+    "PROJECT_DEFINED_CREATIVE_METHOD": 8
+  }
+}

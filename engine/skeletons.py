@@ -6,9 +6,69 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-from engine.constants import CATEGORIES, STYLES
+from engine.constants import ALL_STYLES, CATEGORIES, REGISTERED_STYLES, STYLES
 from engine.jsonio import dump_json
-from engine.rights import unlicensed_fields
+from engine.rights import OWNER, unlicensed_fields
+
+D10_RECORD_VERSION = "0.3.0-pb002f"
+D10_PROVENANCE = "project_style_identity_registered_d10"
+D10_SOURCE_ID = "PROJECT-D10"
+D10_STATUSES = {
+    "license_status": "none_recorded",
+    "model_verification_status": "capability_unverified",
+    "publication_status": "withheld",
+    "rights_review_status": "pending_review",
+    "technical_review_status": "pending_review",
+}
+D10_VERSION_HISTORY = [
+    {
+        "approved": False,
+        "date": "2026-12-09",
+        "note": "Identity registered by owner decision D10. No style body, rights decision, or publication approval is implied.",
+        "version": D10_RECORD_VERSION,
+    }
+]
+
+
+def registered_style_entry(style_id: str, title: str) -> dict[str, Any]:
+    """Registry row for a D10 identity. Bodies stay private; every status is separate."""
+    return {
+        "id": style_id,
+        "label_origin": "owner_decision_d10_registered_identity",
+        "license": None,
+        "owner": OWNER,
+        "provenance": D10_PROVENANCE,
+        "record_version": D10_RECORD_VERSION,
+        "review_status": "registered_identity_pending_content_review",
+        "rights_evidence": None,
+        "rights_status": "unknown",
+        "source_id": D10_SOURCE_ID,
+        "title_en": title,
+        "version_history": list(D10_VERSION_HISTORY),
+        **D10_STATUSES,
+    }
+
+
+def registered_style_profile(style_id: str, title: str) -> dict[str, Any]:
+    profile = style_profile(style_id, title)
+    profile.update(
+        {
+            "label_origin": "owner_decision_d10_registered_identity",
+            "license": None,
+            "owner": OWNER,
+            "provenance": D10_PROVENANCE,
+            "publication_status": "withheld",
+            "record_version": D10_RECORD_VERSION,
+            "review_status": "registered_identity_pending_content_review",
+            "rights_evidence": None,
+            "rights_status": "unknown",
+            "source_id": D10_SOURCE_ID,
+            "sources": [{"rights_status": "unknown", "source_id": D10_SOURCE_ID}],
+            "version_history": list(D10_VERSION_HISTORY),
+            **{key: value for key, value in D10_STATUSES.items() if key != "publication_status"},
+        }
+    )
+    return profile
 
 
 def style_profile(style_id: str, title_en: str, template_refs: list[str] | None = None) -> dict[str, Any]:
@@ -64,7 +124,8 @@ def write_style_skeletons(root: Path, refs_by_style: dict[str, list[str]] | None
                 },
             }
             for style_id, title in STYLES
-        ],
+        ]
+        + [registered_style_entry(style_id, title) for style_id, title in REGISTERED_STYLES],
     }
     registry.update(unlicensed_fields("SRC-002", "source_identity_label_unlicensed"))
     dump_json(root / "styles" / "registry.json", registry)
@@ -73,6 +134,9 @@ def write_style_skeletons(root: Path, refs_by_style: dict[str, list[str]] | None
             root / "styles" / "profiles" / f"{style_id}.json",
             style_profile(style_id, title, refs_by_style.get(style_id)),
         )
+    for style_id, title in REGISTERED_STYLES:
+        dump_json(root / "styles" / "profiles" / f"{style_id}.json", registered_style_profile(style_id, title))
+    assert [item[0] for item in ALL_STYLES] == [item["id"] for item in registry["styles"]]
 
 
 def taxonomy_document(observed_by_id: dict[str, int] | None = None) -> dict[str, Any]:

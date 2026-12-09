@@ -3,11 +3,16 @@
 Voluntary navigation file for language-model tools.
 It is a convention, not a runtime requirement, and not evidence of universal agent support.
 
-This repository is an auditable knowledge and prompt foundation (v0.1.0).
+This repository is an auditable knowledge and prompt foundation.
+The local knowledge interface edition is v0.2.0. The published v0.1 commit remains the rights baseline.
 It is not affiliated with melies.co.
+llms.txt is a navigation convention. It is not a guaranteed integration with every AI platform.
 
 Approved technique records in this export: 0.
 Unknown-rights source wording is withheld.
+Pending original records are not in this public export.
+L1 core knowledge can be published without L3 model evidence after component approvals exist.
+This export has no approved component markdown until those approvals exist.
 
 ## Start here
 
@@ -16,6 +21,10 @@ Unknown-rights source wording is withheld.
 - docs/provenance-policy.md
 - docs/licensing-policy.md
 - docs/third-party-content-policy.md
+- docs/ai-knowledge-interface.md
+- docs/knowledge-maturity-levels.md
+- docs/maximum-publication-strategy.md
+- dist/ai/retrieval-protocol.md
 - LICENSE
 - knowledge/taxonomy.json
 - styles/registry.json

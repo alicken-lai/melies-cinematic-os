@@ -1,0 +1,330 @@
+{
+  "approval_events_recorded": 0,
+  "baseline_head": "133188ae8da823ee388f18eebe56fe0e4473169d",
+  "binding_decision": {
+    "authorization_hash": "component",
+    "legacy_content_sha256_note": "Kept for compatibility with earlier packages. It changes when a status mirror inside knowledge_components changes, so it is not used for new events.",
+    "lineage_hash": "stable_record"
+  },
+  "invalidation_semantics": [
+    "An L1 approval binds to the L1 component hash. Any change to an L1 field (names, definitions, principles, visual characteristics, limitations, aliases, term classification, evidence ids, claim citations, provenance) changes that hash and invalidates the L1 technical, rights, and publication approvals.",
+    "An L2 approval binds to the L2 component hash. A change to an L2 field (prompts, caveat, applications, intent, constraints, failure modes, compatibility lists, style candidates, semantic relations) invalidates only L2 approvals.",
+    "An L2 change does not invalidate an unchanged L1 approval, and an L1 change does not invalidate an unchanged L2 approval, unless a shared dependency changes. The shared dependency is the record id, which sits in both component bodies.",
+    "A rights approval also cites the individual rights-review record. If that record is re-issued for a different component hash, the earlier rights approval does not transfer.",
+    "The stable full-record hash covers every field except status mirrors. It is recorded for revision lineage and audit. It is not the authorization hash, because it would change for edits that touch neither exported component, such as version history.",
+    "Approvals are never copied between revisions. A new component hash needs new events. Stale events are rejected by review_event_errors and by verified_exportable_fields."
+  ],
+  "record_version": "0.3.0-pb002f",
+  "records": [
+    {
+      "baseline_pilot_record": {
+        "content_sha256": "0d436c93add9dbdc14ab986fd9f892e4e02e4dfc582bb6a5e55b32c9b4c5870a",
+        "version": "0.1.0-pilot"
+      },
+      "component_hashes": {
+        "L1": "37829daa765b66c1ca10efdb97d44598480e1e033d75f6af8009e9d339c999c2",
+        "L2": "ab1719c470e88950825a9dd416582dc12d326e5d417c8ace0a70e75b0f6d32f0"
+      },
+      "evidence_register": {
+        "sha256": "984740a7db17a289b5dcd3d88615cec127f4048da00fec465e54169b5ddaeb0f",
+        "version": "pb002f-evidence-1"
+      },
+      "final_candidate": {
+        "legacy_content_sha256": "17c412f480b7c49b718b8fe78f8884ebbc37d149cc4ec6a5b3bc59908f0046fe",
+        "stable_record_sha256": "d72407f3799026adbaca0f69c7965c9e3739bb43cf523521b69146efc141dc70",
+        "version": "0.3.0-pb002f"
+      },
+      "id": "MCO-CAM-0001",
+      "name_en": "Pan",
+      "pb002e_merged_candidate": {
+        "content_sha256": "5ed38ba11cdb93f793479b41265eec9238b30cba63f8d9769bb56c2b3402f511",
+        "version": "0.2.0-pb002e"
+      },
+      "pm_recommendation_on_prior_version": "approve_l1_subject_to_final_corrections",
+      "review_events_recorded": 0,
+      "revision_relationship": "revises the PB-002E merged candidate, which revised the 0.1.0 pilot record; the earlier candidates and their rights records stay as history",
+      "rights_review": {
+        "version": "pb002f-rights-1"
+      }
+    },
+    {
+      "baseline_pilot_record": {
+        "content_sha256": "9527475303c0e8a02590fcf62f4449b5d4f1e122973524664b4775e6becb1892",
+        "version": "0.1.0-pilot"
+      },
+      "component_hashes": {
+        "L1": "d9ee2aea164771ef2677975c6d384cd31d2fa22d3a644cc18d23d7cfcf34b0ea",
+        "L2": "9780f53671f411ef4815ee6a4a1fb47930c501d1984fc08f604aa148828a9320"
+      },
+      "evidence_register": {
+        "sha256": "984740a7db17a289b5dcd3d88615cec127f4048da00fec465e54169b5ddaeb0f",
+        "version": "pb002f-evidence-1"
+      },
+      "final_candidate": {
+        "legacy_content_sha256": "41074082be6d883c3978276bad07f45c08d34508cf7d62ae26567d741a7eed57",
+        "stable_record_sha256": "2d9bda5395b18fefb33ed1da3fdbc7f16f2c7e96791ee8e7e41ff48de6cdcbf1",
+        "version": "0.3.0-pb002f"
+      },
+      "id": "MCO-CAM-0002",
+      "name_en": "Tilt",
+      "pb002e_merged_candidate": {
+        "content_sha256": "3ebcd8b1673552fb4ed9904755f4e8272ac995c3da067bd1ca27fcf6b627bf4f",
+        "version": "0.2.0-pb002e"
+      },
+      "pm_recommendation_on_prior_version": "approve_l1_subject_to_final_corrections",
+      "review_events_recorded": 0,
+      "revision_relationship": "revises the PB-002E merged candidate, which revised the 0.1.0 pilot record; the earlier candidates and their rights records stay as history",
+      "rights_review": {
+        "version": "pb002f-rights-1"
+      }
+    },
+    {
+      "baseline_pilot_record": {
+        "content_sha256": "a3114a93c4c357b4118439a8061db774d04a81e4152f0142cbf7edb5ac812fd2",
+        "version": "0.1.0-pilot"
+      },
+      "component_hashes": {
+        "L1": "ff5519d54ba0ea55c6e65e21c35d09939cbdca9c6b7ef1e2df64b55d792d5343",
+        "L2": "50b1c79cf1ae4f3bf299459345f6c49ed15a3011f894bc24c691708ab111ad98"
+      },
+      "evidence_register": {
+        "sha256": "984740a7db17a289b5dcd3d88615cec127f4048da00fec465e54169b5ddaeb0f",
+        "version": "pb002f-evidence-1"
+      },
+      "final_candidate": {
+        "legacy_content_sha256": "3e2262d5c42ac690eaa70b62e2155dbef9a8982b2e749040e0a1e25731bf6ff3",
+        "stable_record_sha256": "6d27229352b8e71b1a3a0a0d5896a89c258b2e583775e5f67ca766b7795782ae",
+        "version": "0.3.0-pb002f"
+      },
+      "id": "MCO-CAM-0003",
+      "name_en": "Dolly",
+      "pb002e_merged_candidate": {
+        "content_sha256": "ddd8951d834eb4a0f9d69912277841dc8a10e2a78c2e40d1686363faff0850bb",
+        "version": "0.2.0-pb002e"
+      },
+      "pm_recommendation_on_prior_version": "approve_l1_subject_to_final_corrections",
+      "review_events_recorded": 0,
+      "revision_relationship": "revises the PB-002E merged candidate, which revised the 0.1.0 pilot record; the earlier candidates and their rights records stay as history",
+      "rights_review": {
+        "version": "pb002f-rights-1"
+      }
+    },
+    {
+      "baseline_pilot_record": {
+        "content_sha256": "2c13ad6e3ed385a1cb77d1544bf57cf452ef8cebdfefa505254d8da5268584ad",
+        "version": "0.1.0-pilot"
+      },
+      "component_hashes": {
+        "L1": "74c2cf4e9fc27cb8360d17e3c3c728ba5c7436ed6222e2a870f5209bbf59fe82",
+        "L2": "61336ec1fc3c137c7647a6210841fa7e0d8b68c43c4a3fdccbb303dcf2366711"
+      },
+      "evidence_register": {
+        "sha256": "984740a7db17a289b5dcd3d88615cec127f4048da00fec465e54169b5ddaeb0f",
+        "version": "pb002f-evidence-1"
+      },
+      "final_candidate": {
+        "legacy_content_sha256": "f55029a1f7ab67aaa98a572fc06052ac156263990dd93f30fbac530c43de507b",
+        "stable_record_sha256": "8c6b88e51c4367201909cb7021a8d63d15a7b3401e9e7a3377cd7067c33ffe93",
+        "version": "0.3.0-pb002f"
+      },
+      "id": "MCO-CAM-0005",
+      "name_en": "Zoom",
+      "pb002e_merged_candidate": {
+        "content_sha256": "e2be008ce594711858988cfade36c88882ce1344eb5b22d0dcffe1fb987b9584",
+        "version": "0.2.0-pb002e"
+      },
+      "pm_recommendation_on_prior_version": "revision_required",
+      "review_events_recorded": 0,
+      "revision_relationship": "revises the PB-002E merged candidate, which revised the 0.1.0 pilot record; the earlier candidates and their rights records stay as history",
+      "rights_review": {
+        "version": "pb002f-rights-1"
+      }
+    },
+    {
+      "baseline_pilot_record": {
+        "content_sha256": "a2873507ac5b9a06b391b88e1638389a1d8edbdbda571ea50b5c8b8d286c6671",
+        "version": "0.1.0-pilot"
+      },
+      "component_hashes": {
+        "L1": "1ff902ba1f41d67968664cc97576a22e5270f757ea1bd4206830d4e719b31edb",
+        "L2": "d6e5e5eb40989447a2fa00b27352c70160c8b698702af761072bdacf6213877f"
+      },
+      "evidence_register": {
+        "sha256": "984740a7db17a289b5dcd3d88615cec127f4048da00fec465e54169b5ddaeb0f",
+        "version": "pb002f-evidence-1"
+      },
+      "final_candidate": {
+        "legacy_content_sha256": "e9c3b4489458772c7117f0bc255b4b618a64abeba07623b1d3ddcb0d6d9a4b43",
+        "stable_record_sha256": "60f829c7d613a3dfd50e0f098c0c14b74798cd44144bb98b2c253a5ff70e018f",
+        "version": "0.3.0-pb002f"
+      },
+      "id": "MCO-FRM-0003",
+      "name_en": "Close-up",
+      "pb002e_merged_candidate": {
+        "content_sha256": "3723129f83b1f8f25e477f6b0c734629d5a997617c79fbaa5fe1c20a51132aa2",
+        "version": "0.2.0-pb002e"
+      },
+      "pm_recommendation_on_prior_version": "approve_l1_subject_to_final_corrections",
+      "review_events_recorded": 0,
+      "revision_relationship": "revises the PB-002E merged candidate, which revised the 0.1.0 pilot record; the earlier candidates and their rights records stay as history",
+      "rights_review": {
+        "version": "pb002f-rights-1"
+      }
+    },
+    {
+      "baseline_pilot_record": {
+        "content_sha256": "30ff159535caf2295f73b820fc13954626b895a77991798705592c6887aab142",
+        "version": "0.1.0-pilot"
+      },
+      "component_hashes": {
+        "L1": "f3f0719fe69d98f0ed2d41813fadadc766e1df8cc141e17014154d493ad4393c",
+        "L2": "4234674603de3cbecb88aac16e5e4ccc48d8d0c4220619605ef1ebdd419994a3"
+      },
+      "evidence_register": {
+        "sha256": "984740a7db17a289b5dcd3d88615cec127f4048da00fec465e54169b5ddaeb0f",
+        "version": "pb002f-evidence-1"
+      },
+      "final_candidate": {
+        "legacy_content_sha256": "1b7e31ba46f5a6d88874ae5921a17566bbb845d135f29caf2782a8ddf02a82c1",
+        "stable_record_sha256": "c6b199e7de289fccf52ab8e6218504c7cd255c9962d39b86719f54b46b04be8e",
+        "version": "0.3.0-pb002f"
+      },
+      "id": "MCO-FRM-0002",
+      "name_en": "Medium shot",
+      "pb002e_merged_candidate": {
+        "content_sha256": "7a94c86c6fe4b41823bcb13056e6e2ee33c40c8c8d95839ba7db8c7b99e41d33",
+        "version": "0.2.0-pb002e"
+      },
+      "pm_recommendation_on_prior_version": "approve_l1_subject_to_final_corrections",
+      "review_events_recorded": 0,
+      "revision_relationship": "revises the PB-002E merged candidate, which revised the 0.1.0 pilot record; the earlier candidates and their rights records stay as history",
+      "rights_review": {
+        "version": "pb002f-rights-1"
+      }
+    },
+    {
+      "baseline_pilot_record": {
+        "content_sha256": "1059b158e07d25876fbaa3f9ffeba4c2599185c44770bf1a054e3e9b7d45302f",
+        "version": "0.1.0-pilot"
+      },
+      "component_hashes": {
+        "L1": "ab007591181abf19650d672e63ce65088091abbccb2758daa859d60305751469",
+        "L2": "027e687ebfd974c10ccd69522043ef765022371943dec04f31a5e018b455904b"
+      },
+      "evidence_register": {
+        "sha256": "984740a7db17a289b5dcd3d88615cec127f4048da00fec465e54169b5ddaeb0f",
+        "version": "pb002f-evidence-1"
+      },
+      "final_candidate": {
+        "legacy_content_sha256": "7b689078611af1169281a8e1715c762f2f0865aca1b241eb2664f9806e7358a4",
+        "stable_record_sha256": "e6b17f5800756beac370db90928ae9f2f63a297cebfdce322096e67be3b5a9a1",
+        "version": "0.3.0-pb002f"
+      },
+      "id": "MCO-FRM-0001",
+      "name_en": "Long shot",
+      "pb002e_merged_candidate": {
+        "content_sha256": "c2125a9a223e7ec6a606d75d8bde8a7320b3c1471ea54335d14e2f4035828607",
+        "version": "0.2.0-pb002e"
+      },
+      "pm_recommendation_on_prior_version": "revision_required",
+      "review_events_recorded": 0,
+      "revision_relationship": "revises the PB-002E merged candidate, which revised the 0.1.0 pilot record; the earlier candidates and their rights records stay as history",
+      "rights_review": {
+        "version": "pb002f-rights-1"
+      }
+    },
+    {
+      "baseline_pilot_record": {
+        "content_sha256": "34addf9490232738b871c8836e7f422c45e6125522aa1efe11023ad2087b96d2",
+        "version": "0.1.0-pilot"
+      },
+      "component_hashes": {
+        "L1": "86c3890cd694046225d0aadff01bc8a01a846258666fd9a703545acfb281c08b",
+        "L2": "9bf90d456c0ad4594fd6eb92d890e37bff900c24fce65eadc0234cac04cee403"
+      },
+      "evidence_register": {
+        "sha256": "984740a7db17a289b5dcd3d88615cec127f4048da00fec465e54169b5ddaeb0f",
+        "version": "pb002f-evidence-1"
+      },
+      "final_candidate": {
+        "legacy_content_sha256": "410ad6225e966eeb59f4bbe02020f9b3ad751612736812505ac3d3de18caf832",
+        "stable_record_sha256": "5d5288723b14eeac886d87173e336a79ba86a3dd5a05c6ba9bc380052d24dd43",
+        "version": "0.3.0-pb002f"
+      },
+      "id": "MCO-OPT-0001",
+      "name_en": "Depth of field",
+      "pb002e_merged_candidate": {
+        "content_sha256": "9d49313d894bce6a70a44c0b22c8a840310a416db524c4419ad1f0e394dbbaa4",
+        "version": "0.2.0-pb002e"
+      },
+      "pm_recommendation_on_prior_version": "revision_required",
+      "review_events_recorded": 0,
+      "revision_relationship": "revises the PB-002E merged candidate, which revised the 0.1.0 pilot record; the earlier candidates and their rights records stay as history",
+      "rights_review": {
+        "version": "pb002f-rights-1"
+      }
+    },
+    {
+      "baseline_pilot_record": {
+        "content_sha256": "20b3a5da384849b703cda75d3cf321ccfd56fcc52d8577311e5b1530ad6c778f",
+        "version": "0.1.0-pilot"
+      },
+      "component_hashes": {
+        "L1": "462465e44cec6c2f0bb391ade68aba13af7007fc5dd8555f250ebfedcbe57b50",
+        "L2": "918a36e5419ddbb1c086462644b3bb99e6ae5e8c744c174c3b30926a5dcc6b2d"
+      },
+      "evidence_register": {
+        "sha256": "984740a7db17a289b5dcd3d88615cec127f4048da00fec465e54169b5ddaeb0f",
+        "version": "pb002f-evidence-1"
+      },
+      "final_candidate": {
+        "legacy_content_sha256": "636795c9f0968fcb79f3b0b3a417d15ec7494f653fbf021bf79ffd90b0396695",
+        "stable_record_sha256": "07ae743af05d67f76a332b3ac7c2a8ebb10a7ff1f5af8e67516e7df32522d508",
+        "version": "0.3.0-pb002f"
+      },
+      "id": "MCO-OFX-0001",
+      "name_en": "Rack focus",
+      "pb002e_merged_candidate": {
+        "content_sha256": "ea989dc555c0ca825f6def2665318c9d69f8891f9bc4545abbb5ad5e25ab540a",
+        "version": "0.2.0-pb002e"
+      },
+      "pm_recommendation_on_prior_version": "approve_l1_subject_to_final_corrections",
+      "review_events_recorded": 0,
+      "revision_relationship": "revises the PB-002E merged candidate, which revised the 0.1.0 pilot record; the earlier candidates and their rights records stay as history",
+      "rights_review": {
+        "version": "pb002f-rights-1"
+      }
+    },
+    {
+      "baseline_pilot_record": {
+        "content_sha256": "807d0dcf10a19e08b97003dbc795d540dfbb5e059a12dc0c1bf018b45e85deed",
+        "version": "0.1.0-pilot"
+      },
+      "component_hashes": {
+        "L1": "27dcc6ddef225918dec323f0f39142c024a4dbbacd0825ea90e2650265a18f10",
+        "L2": "6f064fa8478d2e1b625f85568d39364c3fd595f131ad409e0624e7790299ac10"
+      },
+      "evidence_register": {
+        "sha256": "984740a7db17a289b5dcd3d88615cec127f4048da00fec465e54169b5ddaeb0f",
+        "version": "pb002f-evidence-1"
+      },
+      "final_candidate": {
+        "legacy_content_sha256": "e5d4397245dd4e4eb82badaa3c9dbe7143fbe18e6794163c39e383d77a392ffb",
+        "stable_record_sha256": "5fa2e546e174af274de82a6b29c3b68b614fc542f200ae6cd0f14a090d8ca2f4",
+        "version": "0.3.0-pb002f"
+      },
+      "id": "MCO-ANG-0003",
+      "name_en": "Eye-level angle",
+      "pb002e_merged_candidate": {
+        "content_sha256": "3cbebe2a3a55ea47d9de37e7bb3aea6ac33b8fc0f3aaf2cc0f4561c1ca4b0463",
+        "version": "0.2.0-pb002e"
+      },
+      "pm_recommendation_on_prior_version": "revision_required",
+      "review_events_recorded": 0,
+      "revision_relationship": "revises the PB-002E merged candidate, which revised the 0.1.0 pilot record; the earlier candidates and their rights records stay as history",
+      "rights_review": {
+        "version": "pb002f-rights-1"
+      }
+    }
+  ]
+}

@@ -91,6 +91,20 @@ def _knowledge(provenance: str = "authored_for_this_repository") -> dict[str, An
     )
 
 
+def _pending_original() -> dict[str, Any]:
+    return _record(
+        license=None,
+        owner=OWNER,
+        provenance="original_draft_pending_review",
+        publication_status="withheld",
+        review_status="pending_review",
+        rights_evidence=None,
+        rights_status="restricted",
+        source_id="MCO",
+        spdx=None,
+    )
+
+
 def _unlicensed(source_id: str, provenance: str) -> dict[str, Any]:
     return _record(
         license=None,
@@ -136,12 +150,28 @@ def classify_path(rel: str) -> dict[str, Any]:
             "official CC BY 4.0 legal code",
             "CC-BY-4.0",
         )
-    if path.startswith("styles/") or path == "dist/styles.json":
+    if path in {f"styles/profiles/STY-{number}.json" for number in range(15, 21)}:
+        return _record(
+            license=None,
+            owner=OWNER,
+            provenance="project_style_identity_registered_d10",
+            publication_status="withheld",
+            review_status="pending_review",
+            rights_evidence=None,
+            rights_status="unknown",
+            source_id="PROJECT-D10",
+            spdx=None,
+        )
+    if path.startswith("styles/") or path in {"dist/styles.json", "dist/compatibility.json"}:
         return _unlicensed("SRC-002", "source_identity_label_unlicensed")
     if path.startswith("prompts/masters/") or path.startswith("prompts/templates/"):
         return _unlicensed("SRC-002", "source_pointer_body_withheld")
+    if path.startswith("knowledge/original/"):
+        return _pending_original()
+    if path.startswith("research/"):
+        return _knowledge("research_method_and_bibliography")
     if path == "sources/registry.json":
-        return _unlicensed("SRC-001,SRC-002", "source_registry_rights_unknown")
+        return _unlicensed("SRC-001,SRC-002,SRC-003", "source_registry_rights_unknown")
     if path.startswith("knowledge/"):
         source = "SRC-001" if "taxonomy" in path or path.endswith("aliases.json") or "techniques/" in path else "SRC-002"
         return _unlicensed(source, "source_structure_or_counts_only")
@@ -149,12 +179,7 @@ def classify_path(rel: str) -> dict[str, Any]:
         return _software("project_audit_record_without_source_wording")
     if path.startswith("frameworks/") or path.startswith("prompts/modules/") or path.startswith("evals/"):
         return _knowledge()
-    if path.startswith("tests/fixtures/"):
-        return _knowledge("synthetic_or_structural_fixture")
-    if path in {"llms.txt", "dist/llms-full.txt"} or path.startswith("dist/categories/") or path in {
-        "dist/index.json",
-        "dist/techniques.json",
-    }:
+    if path in {"llms.txt", "dist/llms-full.txt", "dist/manifest.json", "dist/index.json", "dist/techniques.json"} or path.startswith("dist/categories/") or path.startswith("dist/frameworks/") or path.startswith("dist/ai/") or path.startswith("dist/knowledge/") or path.startswith("tests/fixtures/"):
         return _knowledge("generated_project_owned_export")
     if path.startswith("engine/") or path.startswith("scripts/") or path.startswith("tests/") or path.startswith("schemas/") or path.startswith(".github/") or path.startswith("docs/") or path.startswith("adapters/") or path.startswith(".cursor/"):
         return _software()
@@ -175,6 +200,36 @@ def classify_path(rel: str) -> dict[str, Any]:
         "reports/private-workflow-validation.md",
         "reports/owner-decision-register.json",
         "reports/release-manifest.json",
+        "reports/ai-interface-validation.md",
+        "reports/pm-acceptance-v0.2.0.md",
+        "reports/knowledge-reconstruction.md",
+        "reports/originality-audit.json",
+        "reports/knowledge-coverage.json",
+        "reports/knowledge-coverage-summary.json",
+        "reports/pilot-remediation-summary.md",
+        "reports/knowledge-expansion-roadmap.md",
+        "reports/publication-qualification-summary.json",
+        "reports/pm-acceptance-pb002a.md",
+        "reports/src003-ingestion-audit.json",
+        "reports/action-knowledge-coverage.json",
+        "reports/action-tool-verification.md",
+        "reports/action-style-expansion.md",
+        "reports/pm-acceptance-pb002d.md",
+        "reports/pm-acceptance-pb002e.md",
+        "reports/content-quality-pb002e.json",
+        "reports/semantic-overlap-register.json",
+        "reports/first-public-batch-pb002e.json",
+        "reports/semantic-identity-audit.json",
+        "reports/semantic-id-migration.md",
+        "reports/first-public-batch-technical-review.md",
+        "reports/publication-version-reconciliation.json",
+        "reports/rights-review-reconciliation.json",
+        "reports/pm-acceptance-pb002f.md",
+        "reports/content-quality-pb002f.json",
+        "reports/knowledge-expansion-summary.json",
+        "reports/knowledge-quality-summary.md",
+        "reports/research-evidence-summary.json",
+        "reports/pm-acceptance-pb002g.md",
     }:
         return _software("project_documentation_or_legal_text")
     raise KeyError(path)

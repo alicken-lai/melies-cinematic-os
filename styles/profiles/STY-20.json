@@ -1,0 +1,53 @@
+{
+  "audio_dialogue_direction": null,
+  "candidate_technique_ids": [],
+  "candidate_technique_status": "not_fabricated",
+  "color_light_material": null,
+  "compatible_duration_profiles": [
+    {
+      "duration_ms": 15000,
+      "native_support": "capability_unverified",
+      "status": "editorial_target_only"
+    }
+  ],
+  "genre": null,
+  "id": "STY-20",
+  "label_origin": "owner_decision_d10_registered_identity",
+  "license": null,
+  "license_status": "none_recorded",
+  "medium": null,
+  "model_verification_status": "capability_unverified",
+  "narrative_tempo": null,
+  "negative_constraints": [],
+  "owner": "Eliyah Oren",
+  "provenance": "project_style_identity_registered_d10",
+  "publication_status": "withheld",
+  "record_version": "0.3.0-pb002f",
+  "reference_policy": "reference_identity_overrides_style_defaults; do_not_claim_inspection_without_reference",
+  "review_status": "registered_identity_pending_content_review",
+  "rights_evidence": null,
+  "rights_review_status": "pending_review",
+  "rights_status": "unknown",
+  "shot_pattern": null,
+  "source_id": "PROJECT-D10",
+  "sources": [
+    {
+      "rights_status": "unknown",
+      "source_id": "PROJECT-D10"
+    }
+  ],
+  "technical_review_status": "pending_review",
+  "template_version_refs": [],
+  "title_en": "HIGH-OCTANE CHASE: VELOCITY RISING",
+  "title_zh": null,
+  "title_zh_status": "withheld_pending_rights",
+  "version_history": [
+    {
+      "approved": false,
+      "date": "2026-12-09",
+      "note": "Identity registered by owner decision D10. No style body, rights decision, or publication approval is implied.",
+      "version": "0.3.0-pb002f"
+    }
+  ],
+  "visual_dna": null
+}

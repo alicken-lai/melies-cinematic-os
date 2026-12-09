@@ -11,7 +11,7 @@ v0.1 tracks provenance, stable IDs, and a deterministic prompt plan checker. It 
 ## What is public
 
 - 13 original technique categories, with declared and observed counts
-- 14 style identities, as skeletons without prompt bodies
+- 14 source-derived style identities, as skeletons without prompt bodies, plus 6 project style identities (STY-15 to STY-20) registered by owner decision D10 with their bodies kept private
 - V16 and V17 master pointers, stored separately, neither marked canonical
 - Google Flow capability manifest: `capability_unverified`
 - Synthetic 15-second plan fixture and tests

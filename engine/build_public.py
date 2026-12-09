@@ -6,7 +6,9 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
+from engine.export_ai import V01_COMMIT, export_ai_assets
 from engine.jsonio import dump_json, dump_text, load_json
+from engine.original_knowledge import coverage
 
 
 def approved_only(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -39,11 +41,16 @@ def _llms_text(categories: list[dict[str, Any]], approved_count: int) -> str:
         "Voluntary navigation file for language-model tools.",
         "It is a convention, not a runtime requirement, and not evidence of universal agent support.",
         "",
-        "This repository is an auditable knowledge and prompt foundation (v0.1.0).",
+        "This repository is an auditable knowledge and prompt foundation.",
+        "The local knowledge interface edition is v0.2.0. The published v0.1 commit remains the rights baseline.",
         "It is not affiliated with melies.co.",
+        "llms.txt is a navigation convention. It is not a guaranteed integration with every AI platform.",
         "",
         f"Approved technique records in this export: {approved_count}.",
         "Unknown-rights source wording is withheld.",
+        "Pending original records are not in this public export.",
+        "L1 core knowledge can be published without L3 model evidence after component approvals exist.",
+        "This export has no approved component markdown until those approvals exist.",
         "",
         "## Start here",
         "",
@@ -52,6 +59,10 @@ def _llms_text(categories: list[dict[str, Any]], approved_count: int) -> str:
         "- docs/provenance-policy.md",
         "- docs/licensing-policy.md",
         "- docs/third-party-content-policy.md",
+        "- docs/ai-knowledge-interface.md",
+        "- docs/knowledge-maturity-levels.md",
+        "- docs/maximum-publication-strategy.md",
+        "- dist/ai/retrieval-protocol.md",
         "- LICENSE",
         "- knowledge/taxonomy.json",
         "- styles/registry.json",
@@ -105,19 +116,59 @@ def build_public(root: Path) -> dict[str, Any]:
                 "slug": category["slug"],
             }
         )
-    dump_json(root / "dist" / "techniques.json", {"approved_count": len(approved), "records": approved})
+    original = coverage()
+    dump_json(
+        root / "dist" / "techniques.json",
+        {
+            "approved_count": len(approved),
+            "original_candidate_count": original["original_candidate_count"],
+            "original_published_count": original["published_count"],
+            "original_rights_approved_count": original["rights_approved_count"],
+            "original_technically_reviewed_count": original["technically_reviewed_count"],
+            "original_unresolved_count": original["unresolved_count"],
+            "records": approved,
+            "target_counts_are_not_achievements": True,
+        },
+    )
     dump_json(root / "dist" / "styles.json", registry)
     index = {
         "approved_technique_count": len(approved),
+        "original_candidate_count": original["original_candidate_count"],
+        "original_published_count": original["published_count"],
+        "original_rights_approved_count": original["rights_approved_count"],
+        "original_technically_reviewed_count": original["technically_reviewed_count"],
+        "original_unresolved_count": original["unresolved_count"],
         "categories": chunks,
         "llms_convention": "voluntary",
-        "milestone": "v0.1.0",
+        "ai_contract": "dist/ai/context-contract.json",
+        "compatibility": "dist/compatibility.json",
+        "manifest": "dist/manifest.json",
+        "milestone": "v0.2.0",
         "styles": "dist/styles.json",
         "techniques": "dist/techniques.json",
+        "knowledge_markdown": "dist/knowledge/README.md",
+        "knowledge_maturity_levels": ["L1_CORE_KNOWLEDGE", "L2_APPLIED_INTELLIGENCE", "L3_EMPIRICAL_INTELLIGENCE"],
+        "l3_required_for_l1": False,
+        "remote_publication_commit": V01_COMMIT,
+        "v02_remote_publication": False,
         "universal_agent_support": False,
     }
     dump_json(root / "dist" / "index.json", index)
     text = _llms_text(categories, len(approved))
     dump_text(root / "llms.txt", text)
     dump_text(root / "dist" / "llms-full.txt", text)
+    dump_text(
+        root / "dist" / "knowledge" / "README.md",
+        "\n".join(
+            [
+                "# Approved knowledge records",
+                "",
+                "Individual Markdown records appear here only after technical review, rights approval, and publication approval for that component.",
+                "L2 prompts and L3 model evidence are omitted when those components are unapproved.",
+                "The current approved-component count in this export is zero.",
+                "",
+            ]
+        ),
+    )
+    export_ai_assets(root)
     return index

@@ -1,0 +1,957 @@
+{
+  "byte_length": 8734,
+  "disposition_counts": {
+    "blank": 137,
+    "general_cinematic_or_workflow_note": 31,
+    "license_claim": 1,
+    "model_specific_parameter": 5,
+    "section_heading": 16,
+    "separator": 12,
+    "shot_count_claim": 1,
+    "shot_list_item": 5,
+    "targeting_assertion_not_reconstructed": 1,
+    "third_party_prompt_example": 11,
+    "tool_reference": 4,
+    "tool_specific_documentation": 2,
+    "unverified_performance_claim": 3
+  },
+  "line_count": 229,
+  "line_dispositions": [
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 1
+    },
+    {
+      "disposition": "blank",
+      "line": 2
+    },
+    {
+      "disposition": "separator",
+      "line": 3
+    },
+    {
+      "disposition": "blank",
+      "line": 4
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 5
+    },
+    {
+      "disposition": "blank",
+      "line": 6
+    },
+    {
+      "disposition": "separator",
+      "line": 7
+    },
+    {
+      "disposition": "blank",
+      "line": 8
+    },
+    {
+      "disposition": "blank",
+      "line": 9
+    },
+    {
+      "disposition": "blank",
+      "line": 10
+    },
+    {
+      "disposition": "section_heading",
+      "line": 11
+    },
+    {
+      "disposition": "blank",
+      "line": 12
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 13
+    },
+    {
+      "disposition": "blank",
+      "line": 14
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 15
+    },
+    {
+      "disposition": "blank",
+      "line": 16
+    },
+    {
+      "disposition": "targeting_assertion_not_reconstructed",
+      "line": 17
+    },
+    {
+      "disposition": "blank",
+      "line": 18
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 19
+    },
+    {
+      "disposition": "blank",
+      "line": 20
+    },
+    {
+      "disposition": "blank",
+      "line": 21
+    },
+    {
+      "disposition": "blank",
+      "line": 22
+    },
+    {
+      "disposition": "section_heading",
+      "line": 23
+    },
+    {
+      "disposition": "blank",
+      "line": 24
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 25
+    },
+    {
+      "disposition": "blank",
+      "line": 26
+    },
+    {
+      "disposition": "blank",
+      "line": 27
+    },
+    {
+      "disposition": "blank",
+      "line": 28
+    },
+    {
+      "disposition": "blank",
+      "line": 29
+    },
+    {
+      "disposition": "blank",
+      "line": 30
+    },
+    {
+      "disposition": "separator",
+      "line": 31
+    },
+    {
+      "disposition": "blank",
+      "line": 32
+    },
+    {
+      "disposition": "section_heading",
+      "line": 33
+    },
+    {
+      "disposition": "blank",
+      "line": 34
+    },
+    {
+      "disposition": "separator",
+      "line": 35
+    },
+    {
+      "disposition": "blank",
+      "line": 36
+    },
+    {
+      "disposition": "tool_reference",
+      "line": 37
+    },
+    {
+      "disposition": "blank",
+      "line": 38
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 39
+    },
+    {
+      "disposition": "blank",
+      "line": 40
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 41
+    },
+    {
+      "disposition": "blank",
+      "line": 42
+    },
+    {
+      "disposition": "blank",
+      "line": 43
+    },
+    {
+      "disposition": "blank",
+      "line": 44
+    },
+    {
+      "disposition": "section_heading",
+      "line": 45
+    },
+    {
+      "disposition": "blank",
+      "line": 46
+    },
+    {
+      "disposition": "tool_specific_documentation",
+      "line": 47
+    },
+    {
+      "disposition": "blank",
+      "line": 48
+    },
+    {
+      "disposition": "unverified_performance_claim",
+      "line": 49
+    },
+    {
+      "disposition": "blank",
+      "line": 50
+    },
+    {
+      "disposition": "blank",
+      "line": 51
+    },
+    {
+      "disposition": "blank",
+      "line": 52
+    },
+    {
+      "disposition": "section_heading",
+      "line": 53
+    },
+    {
+      "disposition": "blank",
+      "line": 54
+    },
+    {
+      "disposition": "model_specific_parameter",
+      "line": 55
+    },
+    {
+      "disposition": "blank",
+      "line": 56
+    },
+    {
+      "disposition": "model_specific_parameter",
+      "line": 57
+    },
+    {
+      "disposition": "blank",
+      "line": 58
+    },
+    {
+      "disposition": "model_specific_parameter",
+      "line": 59
+    },
+    {
+      "disposition": "blank",
+      "line": 60
+    },
+    {
+      "disposition": "blank",
+      "line": 61
+    },
+    {
+      "disposition": "blank",
+      "line": 62
+    },
+    {
+      "disposition": "shot_count_claim",
+      "line": 63
+    },
+    {
+      "disposition": "blank",
+      "line": 64
+    },
+    {
+      "disposition": "shot_list_item",
+      "line": 65
+    },
+    {
+      "disposition": "blank",
+      "line": 66
+    },
+    {
+      "disposition": "shot_list_item",
+      "line": 67
+    },
+    {
+      "disposition": "blank",
+      "line": 68
+    },
+    {
+      "disposition": "shot_list_item",
+      "line": 69
+    },
+    {
+      "disposition": "blank",
+      "line": 70
+    },
+    {
+      "disposition": "shot_list_item",
+      "line": 71
+    },
+    {
+      "disposition": "blank",
+      "line": 72
+    },
+    {
+      "disposition": "shot_list_item",
+      "line": 73
+    },
+    {
+      "disposition": "blank",
+      "line": 74
+    },
+    {
+      "disposition": "blank",
+      "line": 75
+    },
+    {
+      "disposition": "blank",
+      "line": 76
+    },
+    {
+      "disposition": "blank",
+      "line": 77
+    },
+    {
+      "disposition": "blank",
+      "line": 78
+    },
+    {
+      "disposition": "separator",
+      "line": 79
+    },
+    {
+      "disposition": "blank",
+      "line": 80
+    },
+    {
+      "disposition": "section_heading",
+      "line": 81
+    },
+    {
+      "disposition": "blank",
+      "line": 82
+    },
+    {
+      "disposition": "separator",
+      "line": 83
+    },
+    {
+      "disposition": "blank",
+      "line": 84
+    },
+    {
+      "disposition": "tool_reference",
+      "line": 85
+    },
+    {
+      "disposition": "blank",
+      "line": 86
+    },
+    {
+      "disposition": "license_claim",
+      "line": 87
+    },
+    {
+      "disposition": "blank",
+      "line": 88
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 89
+    },
+    {
+      "disposition": "blank",
+      "line": 90
+    },
+    {
+      "disposition": "blank",
+      "line": 91
+    },
+    {
+      "disposition": "blank",
+      "line": 92
+    },
+    {
+      "disposition": "model_specific_parameter",
+      "line": 93
+    },
+    {
+      "disposition": "blank",
+      "line": 94
+    },
+    {
+      "disposition": "unverified_performance_claim",
+      "line": 95
+    },
+    {
+      "disposition": "blank",
+      "line": 96
+    },
+    {
+      "disposition": "unverified_performance_claim",
+      "line": 97
+    },
+    {
+      "disposition": "blank",
+      "line": 98
+    },
+    {
+      "disposition": "blank",
+      "line": 99
+    },
+    {
+      "disposition": "blank",
+      "line": 100
+    },
+    {
+      "disposition": "section_heading",
+      "line": 101
+    },
+    {
+      "disposition": "blank",
+      "line": 102
+    },
+    {
+      "disposition": "third_party_prompt_example",
+      "line": 103
+    },
+    {
+      "disposition": "blank",
+      "line": 104
+    },
+    {
+      "disposition": "blank",
+      "line": 105
+    },
+    {
+      "disposition": "blank",
+      "line": 106
+    },
+    {
+      "disposition": "section_heading",
+      "line": 107
+    },
+    {
+      "disposition": "blank",
+      "line": 108
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 109
+    },
+    {
+      "disposition": "blank",
+      "line": 110
+    },
+    {
+      "disposition": "third_party_prompt_example",
+      "line": 111
+    },
+    {
+      "disposition": "blank",
+      "line": 112
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 113
+    },
+    {
+      "disposition": "blank",
+      "line": 114
+    },
+    {
+      "disposition": "third_party_prompt_example",
+      "line": 115
+    },
+    {
+      "disposition": "blank",
+      "line": 116
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 117
+    },
+    {
+      "disposition": "blank",
+      "line": 118
+    },
+    {
+      "disposition": "third_party_prompt_example",
+      "line": 119
+    },
+    {
+      "disposition": "blank",
+      "line": 120
+    },
+    {
+      "disposition": "blank",
+      "line": 121
+    },
+    {
+      "disposition": "blank",
+      "line": 122
+    },
+    {
+      "disposition": "blank",
+      "line": 123
+    },
+    {
+      "disposition": "blank",
+      "line": 124
+    },
+    {
+      "disposition": "separator",
+      "line": 125
+    },
+    {
+      "disposition": "blank",
+      "line": 126
+    },
+    {
+      "disposition": "section_heading",
+      "line": 127
+    },
+    {
+      "disposition": "blank",
+      "line": 128
+    },
+    {
+      "disposition": "separator",
+      "line": 129
+    },
+    {
+      "disposition": "blank",
+      "line": 130
+    },
+    {
+      "disposition": "tool_reference",
+      "line": 131
+    },
+    {
+      "disposition": "blank",
+      "line": 132
+    },
+    {
+      "disposition": "tool_specific_documentation",
+      "line": 133
+    },
+    {
+      "disposition": "blank",
+      "line": 134
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 135
+    },
+    {
+      "disposition": "blank",
+      "line": 136
+    },
+    {
+      "disposition": "blank",
+      "line": 137
+    },
+    {
+      "disposition": "blank",
+      "line": 138
+    },
+    {
+      "disposition": "section_heading",
+      "line": 139
+    },
+    {
+      "disposition": "blank",
+      "line": 140
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 141
+    },
+    {
+      "disposition": "blank",
+      "line": 142
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 143
+    },
+    {
+      "disposition": "blank",
+      "line": 144
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 145
+    },
+    {
+      "disposition": "blank",
+      "line": 146
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 147
+    },
+    {
+      "disposition": "blank",
+      "line": 148
+    },
+    {
+      "disposition": "blank",
+      "line": 149
+    },
+    {
+      "disposition": "blank",
+      "line": 150
+    },
+    {
+      "disposition": "section_heading",
+      "line": 151
+    },
+    {
+      "disposition": "blank",
+      "line": 152
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 153
+    },
+    {
+      "disposition": "blank",
+      "line": 154
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 155
+    },
+    {
+      "disposition": "blank",
+      "line": 156
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 157
+    },
+    {
+      "disposition": "blank",
+      "line": 158
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 159
+    },
+    {
+      "disposition": "blank",
+      "line": 160
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 161
+    },
+    {
+      "disposition": "blank",
+      "line": 162
+    },
+    {
+      "disposition": "blank",
+      "line": 163
+    },
+    {
+      "disposition": "blank",
+      "line": 164
+    },
+    {
+      "disposition": "section_heading",
+      "line": 165
+    },
+    {
+      "disposition": "blank",
+      "line": 166
+    },
+    {
+      "disposition": "third_party_prompt_example",
+      "line": 167
+    },
+    {
+      "disposition": "blank",
+      "line": 168
+    },
+    {
+      "disposition": "third_party_prompt_example",
+      "line": 169
+    },
+    {
+      "disposition": "blank",
+      "line": 170
+    },
+    {
+      "disposition": "third_party_prompt_example",
+      "line": 171
+    },
+    {
+      "disposition": "blank",
+      "line": 172
+    },
+    {
+      "disposition": "blank",
+      "line": 173
+    },
+    {
+      "disposition": "blank",
+      "line": 174
+    },
+    {
+      "disposition": "blank",
+      "line": 175
+    },
+    {
+      "disposition": "blank",
+      "line": 176
+    },
+    {
+      "disposition": "separator",
+      "line": 177
+    },
+    {
+      "disposition": "blank",
+      "line": 178
+    },
+    {
+      "disposition": "section_heading",
+      "line": 179
+    },
+    {
+      "disposition": "blank",
+      "line": 180
+    },
+    {
+      "disposition": "separator",
+      "line": 181
+    },
+    {
+      "disposition": "blank",
+      "line": 182
+    },
+    {
+      "disposition": "tool_reference",
+      "line": 183
+    },
+    {
+      "disposition": "blank",
+      "line": 184
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 185
+    },
+    {
+      "disposition": "blank",
+      "line": 186
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 187
+    },
+    {
+      "disposition": "blank",
+      "line": 188
+    },
+    {
+      "disposition": "blank",
+      "line": 189
+    },
+    {
+      "disposition": "blank",
+      "line": 190
+    },
+    {
+      "disposition": "section_heading",
+      "line": 191
+    },
+    {
+      "disposition": "blank",
+      "line": 192
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 193
+    },
+    {
+      "disposition": "blank",
+      "line": 194
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 195
+    },
+    {
+      "disposition": "blank",
+      "line": 196
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 197
+    },
+    {
+      "disposition": "blank",
+      "line": 198
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 199
+    },
+    {
+      "disposition": "blank",
+      "line": 200
+    },
+    {
+      "disposition": "blank",
+      "line": 201
+    },
+    {
+      "disposition": "blank",
+      "line": 202
+    },
+    {
+      "disposition": "section_heading",
+      "line": 203
+    },
+    {
+      "disposition": "blank",
+      "line": 204
+    },
+    {
+      "disposition": "third_party_prompt_example",
+      "line": 205
+    },
+    {
+      "disposition": "blank",
+      "line": 206
+    },
+    {
+      "disposition": "third_party_prompt_example",
+      "line": 207
+    },
+    {
+      "disposition": "blank",
+      "line": 208
+    },
+    {
+      "disposition": "third_party_prompt_example",
+      "line": 209
+    },
+    {
+      "disposition": "blank",
+      "line": 210
+    },
+    {
+      "disposition": "third_party_prompt_example",
+      "line": 211
+    },
+    {
+      "disposition": "blank",
+      "line": 212
+    },
+    {
+      "disposition": "blank",
+      "line": 213
+    },
+    {
+      "disposition": "blank",
+      "line": 214
+    },
+    {
+      "disposition": "blank",
+      "line": 215
+    },
+    {
+      "disposition": "blank",
+      "line": 216
+    },
+    {
+      "disposition": "separator",
+      "line": 217
+    },
+    {
+      "disposition": "blank",
+      "line": 218
+    },
+    {
+      "disposition": "section_heading",
+      "line": 219
+    },
+    {
+      "disposition": "blank",
+      "line": 220
+    },
+    {
+      "disposition": "separator",
+      "line": 221
+    },
+    {
+      "disposition": "blank",
+      "line": 222
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 223
+    },
+    {
+      "disposition": "blank",
+      "line": 224
+    },
+    {
+      "disposition": "model_specific_parameter",
+      "line": 225
+    },
+    {
+      "disposition": "blank",
+      "line": 226
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 227
+    },
+    {
+      "disposition": "blank",
+      "line": 228
+    },
+    {
+      "disposition": "general_cinematic_or_workflow_note",
+      "line": 229
+    }
+  ],
+  "newline": "crlf",
+  "prompt_text_copied": false,
+  "sequence_discrepancy": {
+    "claim_lines": [
+      63
+    ],
+    "claimed_shot_count": 6,
+    "listed_shot_count": 5,
+    "listed_shot_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "missing_shot_invented": false
+  },
+  "sha256": "4d2f206121d7e5b6f22732af4a583003e5a744df547ee7441b681f07502ae10c",
+  "source_id": "SRC-003",
+  "verified": true
+}

@@ -7,8 +7,9 @@ import json
 from pathlib import Path
 from typing import Any
 
-from engine.constants import CATEGORIES, STYLES
+from engine.constants import ALL_STYLES, CATEGORIES, REGISTERED_STYLES, STYLES
 from engine.jsonio import load_json
+from engine.publication_gate import repository_publication_errors
 from engine.release_audit import verify_release_manifest
 from engine.rights import fail_closed_errors
 from engine.scan import public_leak_errors
@@ -41,8 +42,21 @@ def validate_repo(root: Path) -> list[str]:
         errors.append("taxonomy category order does not match the 13-category source order")
     registry = load_json(root / "styles" / "registry.json")
     style_ids = [item["id"] for item in registry["styles"]]
-    if style_ids != [item[0] for item in STYLES]:
-        errors.append("style registry is not the 14 stable identities")
+    if style_ids != [item[0] for item in ALL_STYLES]:
+        errors.append("style registry is not the 14 source identities followed by the 6 D10 identities")
+    for style_id, title in REGISTERED_STYLES:
+        registered = load_json(root / "styles" / "profiles" / f"{style_id}.json")
+        _check(registered, _schema(root, "style-profile.schema.json"), style_id, errors)
+        if registered["title_en"] != title:
+            errors.append(f"{style_id} title drifted")
+        if registered["rights_status"] == "approved" or registered.get("publication_status") not in {"withheld"}:
+            errors.append(f"{style_id} was approved without a record-level review event")
+        if registered.get("candidate_technique_ids"):
+            errors.append(f"{style_id} public profile lists technique mappings; bodies stay private")
+        for status in ("technical_review_status", "rights_review_status", "model_verification_status", "license_status", "version_history"):
+            if status not in registered:
+                errors.append(f"{style_id} is missing {status}")
+        errors.extend(fail_closed_errors(registered, label=style_id))
     for style_id, title in STYLES:
         profile = load_json(root / "styles" / "profiles" / f"{style_id}.json")
         _check(profile, _schema(root, "style-profile.schema.json"), style_id, errors)
@@ -133,6 +147,7 @@ def validate_repo(root: Path) -> list[str]:
     for source in load_json(root / "sources" / "registry.json")["sources"]:
         errors.extend(fail_closed_errors(source, label=str(source.get("source_id"))))
     errors.extend(verify_release_manifest(root))
+    errors.extend(repository_publication_errors(root))
     for path in (root / "prompts").rglob("*.json"):
         text = path.read_text(encoding="utf-8")
         payload = json.loads(text)

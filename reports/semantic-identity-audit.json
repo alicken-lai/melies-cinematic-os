@@ -1,0 +1,866 @@
+{
+  "action_records": 41,
+  "audit_version": "1.0.0",
+  "checks": {
+    "alias_of_between_different_concepts": 0,
+    "historical_ids_preserved": true,
+    "relations_outside_vocabulary": 0,
+    "unresolved_relation_targets": 0
+  },
+  "classification_counts": {
+    "drift_confirmed_original_concept_restored": 12,
+    "original_name_restored_same_concept": 1,
+    "same_concept_established_name_kept": 6,
+    "unchanged": 11
+  },
+  "current_relations": {
+    "alias_of_rows": 0,
+    "by_relation": {
+      "broader_than": 14,
+      "related_to": 130,
+      "specialization_of": 14
+    },
+    "missing_inverse": [],
+    "outside_vocabulary": [],
+    "relation_rows": 158,
+    "unresolved_targets": []
+  },
+  "diagnostic_only": true,
+  "historical_identities": [
+    {
+      "classification": "unchanged",
+      "historical_id": "MCO-ACN-0001",
+      "historical_name": "Action Beat",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Action Beat",
+      "pb002f_name": "Action Beat"
+    },
+    {
+      "classification": "unchanged",
+      "historical_id": "MCO-ACN-0002",
+      "historical_name": "Anticipation",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Anticipation",
+      "pb002f_name": "Anticipation"
+    },
+    {
+      "classification": "unchanged",
+      "historical_id": "MCO-ACN-0003",
+      "historical_name": "Follow Through",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Follow Through",
+      "pb002f_name": "Follow Through"
+    },
+    {
+      "classification": "drift_confirmed_original_concept_restored",
+      "historical_id": "MCO-ACN-0004",
+      "historical_name": "Screen Geography",
+      "pb002e_concept_moved_to": "MCO-ACN-0036",
+      "pb002e_name": "Screen Direction",
+      "pb002f_name": "Screen Geography"
+    },
+    {
+      "classification": "drift_confirmed_original_concept_restored",
+      "historical_id": "MCO-ACN-0005",
+      "historical_name": "Travel Path",
+      "pb002e_concept_moved_to": "MCO-ACN-0031",
+      "pb002e_name": "Arcs",
+      "pb002f_name": "Travel Path"
+    },
+    {
+      "classification": "same_concept_established_name_kept",
+      "historical_id": "MCO-ACN-0006",
+      "historical_name": "Action Match",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Match on Action",
+      "pb002f_name": "Match on Action"
+    },
+    {
+      "classification": "drift_confirmed_original_concept_restored",
+      "historical_id": "MCO-ACN-0007",
+      "historical_name": "Visual Weight",
+      "pb002e_concept_moved_to": "MCO-ACN-0040",
+      "pb002e_name": "Visual Weight",
+      "pb002f_name": "Perceived Weight"
+    },
+    {
+      "classification": "drift_confirmed_original_concept_restored",
+      "historical_id": "MCO-ACN-0008",
+      "historical_name": "Staged Yield",
+      "pb002e_concept_moved_to": "MCO-ACN-0032",
+      "pb002e_name": "Staging",
+      "pb002f_name": "Staged Yield"
+    },
+    {
+      "classification": "unchanged",
+      "historical_id": "MCO-ACN-0009",
+      "historical_name": "Environmental Response",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Environmental Response",
+      "pb002f_name": "Environmental Response"
+    },
+    {
+      "classification": "same_concept_established_name_kept",
+      "historical_id": "MCO-ACN-0010",
+      "historical_name": "Secondary Motion",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Secondary Action",
+      "pb002f_name": "Secondary Action"
+    },
+    {
+      "classification": "same_concept_established_name_kept",
+      "historical_id": "MCO-ACN-0011",
+      "historical_name": "Character Lock",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Character Consistency",
+      "pb002f_name": "Character Consistency"
+    },
+    {
+      "classification": "drift_confirmed_original_concept_restored",
+      "historical_id": "MCO-ACN-0012",
+      "historical_name": "Prop State",
+      "pb002e_concept_moved_to": "MCO-ACN-0041",
+      "pb002e_name": "Prop Continuity",
+      "pb002f_name": "Prop State"
+    },
+    {
+      "classification": "unchanged",
+      "historical_id": "MCO-ACN-0013",
+      "historical_name": "Group Blocking",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Group Blocking",
+      "pb002f_name": "Group Blocking"
+    },
+    {
+      "classification": "drift_confirmed_original_concept_restored",
+      "historical_id": "MCO-ACN-0014",
+      "historical_name": "Partner Distance",
+      "pb002e_concept_moved_to": "MCO-ACN-0033",
+      "pb002e_name": "Axis of Action",
+      "pb002f_name": "Partner Distance"
+    },
+    {
+      "classification": "unchanged",
+      "historical_id": "MCO-ACN-0015",
+      "historical_name": "Action Punctuation",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Action Punctuation",
+      "pb002f_name": "Action Punctuation"
+    },
+    {
+      "classification": "same_concept_established_name_kept",
+      "historical_id": "MCO-ACN-0016",
+      "historical_name": "Accent Sync",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Synchronized Sound Accent",
+      "pb002f_name": "Synchronized Sound Accent"
+    },
+    {
+      "classification": "unchanged",
+      "historical_id": "MCO-ACN-0017",
+      "historical_name": "Held Pause",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Held Pause",
+      "pb002f_name": "Held Pause"
+    },
+    {
+      "classification": "drift_confirmed_original_concept_restored",
+      "historical_id": "MCO-ACN-0018",
+      "historical_name": "Exit Line",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Exit Direction",
+      "pb002f_name": "Exit Line"
+    },
+    {
+      "classification": "original_name_restored_same_concept",
+      "historical_id": "MCO-ACN-0019",
+      "historical_name": "Re-entry Match",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Re-entry Continuity",
+      "pb002f_name": "Re-entry Match"
+    },
+    {
+      "classification": "drift_confirmed_original_concept_restored",
+      "historical_id": "MCO-ACN-0020",
+      "historical_name": "Tempo Contrast",
+      "pb002e_concept_moved_to": "MCO-ACN-0034",
+      "pb002e_name": "Timing",
+      "pb002f_name": "Tempo Contrast"
+    },
+    {
+      "classification": "unchanged",
+      "historical_id": "MCO-ACN-0021",
+      "historical_name": "Recovery Pose",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Recovery Pose",
+      "pb002f_name": "Recovery Pose"
+    },
+    {
+      "classification": "drift_confirmed_original_concept_restored",
+      "historical_id": "MCO-ACN-0022",
+      "historical_name": "Closing Tableau",
+      "pb002e_concept_moved_to": "MCO-ACN-0035",
+      "pb002e_name": "Slow In and Slow Out",
+      "pb002f_name": "Closing Tableau"
+    },
+    {
+      "classification": "drift_confirmed_original_concept_restored",
+      "historical_id": "MCO-ACN-0023",
+      "historical_name": "Reference Constraint",
+      "pb002e_concept_moved_to": "MCO-ACN-0039",
+      "pb002e_name": "Reference Motion Constraint",
+      "pb002f_name": "Reference Constraint"
+    },
+    {
+      "classification": "drift_confirmed_original_concept_restored",
+      "historical_id": "MCO-ACN-0024",
+      "historical_name": "Offscreen Arrival",
+      "pb002e_concept_moved_to": "MCO-ACN-0037",
+      "pb002e_name": "Offscreen Space",
+      "pb002f_name": "Offscreen Arrival"
+    },
+    {
+      "classification": "same_concept_established_name_kept",
+      "historical_id": "MCO-ACN-0025",
+      "historical_name": "Crowd Wave",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Staggered Group Reaction",
+      "pb002f_name": "Staggered Group Reaction"
+    },
+    {
+      "classification": "unchanged",
+      "historical_id": "MCO-ACN-0026",
+      "historical_name": "Camera Clearance",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Camera Clearance",
+      "pb002f_name": "Camera Clearance"
+    },
+    {
+      "classification": "drift_confirmed_original_concept_restored",
+      "historical_id": "MCO-ACN-0027",
+      "historical_name": "Prop Insert",
+      "pb002e_concept_moved_to": "MCO-ACN-0038",
+      "pb002e_name": "Insert Shot",
+      "pb002f_name": "Prop Insert"
+    },
+    {
+      "classification": "same_concept_established_name_kept",
+      "historical_id": "MCO-ACN-0028",
+      "historical_name": "Overlap Action",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Overlapping Action",
+      "pb002f_name": "Overlapping Action"
+    },
+    {
+      "classification": "unchanged",
+      "historical_id": "MCO-ACN-0029",
+      "historical_name": "Narrative Button",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Narrative Button",
+      "pb002f_name": "Narrative Button"
+    },
+    {
+      "classification": "unchanged",
+      "historical_id": "MCO-ACN-0030",
+      "historical_name": "Staged Impact Illusion",
+      "pb002e_concept_moved_to": null,
+      "pb002e_name": "Staged Impact Illusion",
+      "pb002f_name": "Staged Impact Illusion"
+    }
+  ],
+  "new_stable_ids": [
+    {
+      "id": "MCO-ACN-0031",
+      "name": "Arcs",
+      "pb002e_location": "MCO-ACN-0005"
+    },
+    {
+      "id": "MCO-ACN-0032",
+      "name": "Staging",
+      "pb002e_location": "MCO-ACN-0008"
+    },
+    {
+      "id": "MCO-ACN-0033",
+      "name": "Axis of Action",
+      "pb002e_location": "MCO-ACN-0014"
+    },
+    {
+      "id": "MCO-ACN-0034",
+      "name": "Timing",
+      "pb002e_location": "MCO-ACN-0020"
+    },
+    {
+      "id": "MCO-ACN-0035",
+      "name": "Slow In and Slow Out",
+      "pb002e_location": "MCO-ACN-0022"
+    },
+    {
+      "id": "MCO-ACN-0036",
+      "name": "Screen Direction",
+      "pb002e_location": "MCO-ACN-0004"
+    },
+    {
+      "id": "MCO-ACN-0037",
+      "name": "Offscreen Space",
+      "pb002e_location": "MCO-ACN-0024"
+    },
+    {
+      "id": "MCO-ACN-0038",
+      "name": "Insert Shot",
+      "pb002e_location": "MCO-ACN-0027"
+    },
+    {
+      "id": "MCO-ACN-0039",
+      "name": "Reference Motion Constraint",
+      "pb002e_location": "MCO-ACN-0023"
+    },
+    {
+      "id": "MCO-ACN-0040",
+      "name": "Compositional Visual Weight",
+      "pb002e_location": "MCO-ACN-0007"
+    },
+    {
+      "id": "MCO-ACN-0041",
+      "name": "Prop Continuity",
+      "pb002e_location": "MCO-ACN-0012"
+    }
+  ],
+  "relation_audit": {
+    "counts": {
+      "corrected": 1,
+      "reclassified": 36,
+      "replaced": 4,
+      "replaced_by_alias_field": 6
+    },
+    "old_relation_count": 47,
+    "rows": [
+      {
+        "new_from": "MCO-ACN-0001",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0029",
+        "number": 1,
+        "old_from": "MCO-ACN-0001",
+        "old_relation": "related",
+        "old_to": "MCO-ACN-0029",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0002",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0017",
+        "number": 2,
+        "old_from": "MCO-ACN-0002",
+        "old_relation": "distinct_from",
+        "old_to": "MCO-ACN-0017",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0003",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0028",
+        "number": 3,
+        "old_from": "MCO-ACN-0003",
+        "old_relation": "paired_with",
+        "old_to": "MCO-ACN-0028",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0003",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0010",
+        "number": 4,
+        "old_from": "MCO-ACN-0003",
+        "old_relation": "distinct_from",
+        "old_to": "MCO-ACN-0010",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0036",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0018",
+        "number": 5,
+        "old_from": "MCO-ACN-0004",
+        "old_relation": "variant",
+        "old_to": "MCO-ACN-0018",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0036",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0033",
+        "number": 6,
+        "old_from": "MCO-ACN-0004",
+        "old_relation": "specialised_by",
+        "old_to": "MCO-ACN-0014",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0031",
+        "new_relation": null,
+        "new_to": "MCO-ACN-0013",
+        "number": 7,
+        "old_from": "MCO-ACN-0005",
+        "old_relation": "related",
+        "old_to": "MCO-ACN-0013",
+        "reason": "The pair has no direct relation in the repaired catalog; the concept at one endpoint changed or the relation was replaced by a controlled one.",
+        "verdict": "replaced"
+      },
+      {
+        "new_from": "MCO-ACN-0006",
+        "new_relation": null,
+        "new_to": "MCO-ACN-0006",
+        "number": 8,
+        "old_from": "MCO-ACN-0006",
+        "old_relation": "alias",
+        "old_to": "MCO-ACN-0006",
+        "reason": "A self-referencing alias relation is replaced by the aliases and former_names fields; alias_of is reserved for a different record.",
+        "verdict": "replaced_by_alias_field"
+      },
+      {
+        "new_from": "MCO-ACN-0006",
+        "new_relation": "specialization_of",
+        "new_to": "MCO-EDT-0001",
+        "number": 9,
+        "old_from": "MCO-ACN-0006",
+        "old_relation": "built_on",
+        "old_to": "MCO-EDT-0001",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0040",
+        "new_relation": null,
+        "new_to": "MCO-ACN-0034",
+        "number": 10,
+        "old_from": "MCO-ACN-0007",
+        "old_relation": "distinct_from",
+        "old_to": "MCO-ACN-0020",
+        "reason": "The pair has no direct relation in the repaired catalog; the concept at one endpoint changed or the relation was replaced by a controlled one.",
+        "verdict": "replaced"
+      },
+      {
+        "new_from": "MCO-ACN-0040",
+        "new_relation": "related_to",
+        "new_to": "MCO-CMP-0001",
+        "number": 11,
+        "old_from": "MCO-ACN-0007",
+        "old_relation": "related",
+        "old_to": "MCO-CMP-0001",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0032",
+        "new_relation": "broader_than",
+        "new_to": "MCO-ACN-0013",
+        "number": 12,
+        "old_from": "MCO-ACN-0008",
+        "old_relation": "extended_by",
+        "old_to": "MCO-ACN-0013",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0009",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0003",
+        "number": 13,
+        "old_from": "MCO-ACN-0009",
+        "old_relation": "extends",
+        "old_to": "MCO-ACN-0003",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0009",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0010",
+        "number": 14,
+        "old_from": "MCO-ACN-0009",
+        "old_relation": "distinct_from",
+        "old_to": "MCO-ACN-0010",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0010",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0003",
+        "number": 15,
+        "old_from": "MCO-ACN-0010",
+        "old_relation": "distinct_from",
+        "old_to": "MCO-ACN-0003",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0010",
+        "new_relation": null,
+        "new_to": "MCO-ACN-0010",
+        "number": 16,
+        "old_from": "MCO-ACN-0010",
+        "old_relation": "alias",
+        "old_to": "MCO-ACN-0010",
+        "reason": "A self-referencing alias relation is replaced by the aliases and former_names fields; alias_of is reserved for a different record.",
+        "verdict": "replaced_by_alias_field"
+      },
+      {
+        "new_from": "MCO-ACN-0011",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0041",
+        "number": 17,
+        "old_from": "MCO-ACN-0011",
+        "old_relation": "shares_concern_with",
+        "old_to": "MCO-ACN-0012",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0011",
+        "new_relation": "broader_than",
+        "new_to": "MCO-ACN-0019",
+        "number": 18,
+        "old_from": "MCO-ACN-0011",
+        "old_relation": "variant",
+        "old_to": "MCO-ACN-0019",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0041",
+        "new_relation": null,
+        "new_to": "MCO-ACN-0041",
+        "number": 19,
+        "old_from": "MCO-ACN-0012",
+        "old_relation": "alias",
+        "old_to": "MCO-ACN-0012",
+        "reason": "A self-referencing alias relation is replaced by the aliases and former_names fields; alias_of is reserved for a different record.",
+        "verdict": "replaced_by_alias_field"
+      },
+      {
+        "new_from": "MCO-ACN-0041",
+        "new_relation": null,
+        "new_to": "MCO-ACN-0038",
+        "number": 20,
+        "old_from": "MCO-ACN-0012",
+        "old_relation": "supports",
+        "old_to": "MCO-ACN-0027",
+        "reason": "The pair has no direct relation in the repaired catalog; the concept at one endpoint changed or the relation was replaced by a controlled one.",
+        "verdict": "replaced"
+      },
+      {
+        "new_from": "MCO-ACN-0013",
+        "new_relation": "specialization_of",
+        "new_to": "MCO-ACN-0032",
+        "number": 21,
+        "old_from": "MCO-ACN-0013",
+        "old_relation": "specialises",
+        "old_to": "MCO-ACN-0008",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0013",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0025",
+        "number": 22,
+        "old_from": "MCO-ACN-0013",
+        "old_relation": "precedes",
+        "old_to": "MCO-ACN-0025",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0033",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0036",
+        "number": 23,
+        "old_from": "MCO-ACN-0014",
+        "old_relation": "protects",
+        "old_to": "MCO-ACN-0004",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0015",
+        "new_relation": "related_to",
+        "new_to": "MCO-EDT-0001",
+        "number": 24,
+        "old_from": "MCO-ACN-0015",
+        "old_relation": "specialises",
+        "old_to": "MCO-EDT-0001",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0015",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0006",
+        "number": 25,
+        "old_from": "MCO-ACN-0015",
+        "old_relation": "contrasts_with",
+        "old_to": "MCO-ACN-0006",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0016",
+        "new_relation": null,
+        "new_to": "MCO-ACN-0016",
+        "number": 26,
+        "old_from": "MCO-ACN-0016",
+        "old_relation": "alias",
+        "old_to": "MCO-ACN-0016",
+        "reason": "A self-referencing alias relation is replaced by the aliases and former_names fields; alias_of is reserved for a different record.",
+        "verdict": "replaced_by_alias_field"
+      },
+      {
+        "new_from": "MCO-ACN-0016",
+        "new_relation": "related_to",
+        "new_to": "MCO-SND-0001",
+        "number": 27,
+        "old_from": "MCO-ACN-0016",
+        "old_relation": "specialises",
+        "old_to": "MCO-SND-0001",
+        "reason": "A synchronized sound accent can be diegetic or nondiegetic, so it is not a specialization of diegetic sound. It is now related_to.",
+        "verdict": "corrected"
+      },
+      {
+        "new_from": "MCO-ACN-0017",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0002",
+        "number": 28,
+        "old_from": "MCO-ACN-0017",
+        "old_relation": "distinct_from",
+        "old_to": "MCO-ACN-0002",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0018",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0036",
+        "number": 29,
+        "old_from": "MCO-ACN-0018",
+        "old_relation": "variant_of",
+        "old_to": "MCO-ACN-0004",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0019",
+        "new_relation": "specialization_of",
+        "new_to": "MCO-ACN-0011",
+        "number": 30,
+        "old_from": "MCO-ACN-0019",
+        "old_relation": "variant_of",
+        "old_to": "MCO-ACN-0011",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0019",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0041",
+        "number": 31,
+        "old_from": "MCO-ACN-0019",
+        "old_relation": "variant_of",
+        "old_to": "MCO-ACN-0012",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0034",
+        "new_relation": null,
+        "new_to": "MCO-ACN-0040",
+        "number": 32,
+        "old_from": "MCO-ACN-0020",
+        "old_relation": "distinct_from",
+        "old_to": "MCO-ACN-0007",
+        "reason": "The pair has no direct relation in the repaired catalog; the concept at one endpoint changed or the relation was replaced by a controlled one.",
+        "verdict": "replaced"
+      },
+      {
+        "new_from": "MCO-ACN-0034",
+        "new_relation": "broader_than",
+        "new_to": "MCO-ACN-0035",
+        "number": 33,
+        "old_from": "MCO-ACN-0020",
+        "old_relation": "includes",
+        "old_to": "MCO-ACN-0022",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0021",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0003",
+        "number": 34,
+        "old_from": "MCO-ACN-0021",
+        "old_relation": "follows",
+        "old_to": "MCO-ACN-0003",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0035",
+        "new_relation": "specialization_of",
+        "new_to": "MCO-ACN-0034",
+        "number": 35,
+        "old_from": "MCO-ACN-0022",
+        "old_relation": "part_of",
+        "old_to": "MCO-ACN-0020",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0039",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0011",
+        "number": 36,
+        "old_from": "MCO-ACN-0023",
+        "old_relation": "supports",
+        "old_to": "MCO-ACN-0011",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0037",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0018",
+        "number": 37,
+        "old_from": "MCO-ACN-0024",
+        "old_relation": "supports",
+        "old_to": "MCO-ACN-0018",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0025",
+        "new_relation": "specialization_of",
+        "new_to": "MCO-ACN-0028",
+        "number": 38,
+        "old_from": "MCO-ACN-0025",
+        "old_relation": "applies",
+        "old_to": "MCO-ACN-0028",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0026",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0032",
+        "number": 39,
+        "old_from": "MCO-ACN-0026",
+        "old_relation": "applies",
+        "old_to": "MCO-ACN-0008",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0038",
+        "new_relation": null,
+        "new_to": "MCO-ACN-0038",
+        "number": 40,
+        "old_from": "MCO-ACN-0027",
+        "old_relation": "alias",
+        "old_to": "MCO-ACN-0027",
+        "reason": "A self-referencing alias relation is replaced by the aliases and former_names fields; alias_of is reserved for a different record.",
+        "verdict": "replaced_by_alias_field"
+      },
+      {
+        "new_from": "MCO-ACN-0038",
+        "new_relation": "related_to",
+        "new_to": "MCO-FRM-0003",
+        "number": 41,
+        "old_from": "MCO-ACN-0027",
+        "old_relation": "related",
+        "old_to": "MCO-FRM-0003",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0028",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0003",
+        "number": 42,
+        "old_from": "MCO-ACN-0028",
+        "old_relation": "paired_with",
+        "old_to": "MCO-ACN-0003",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0028",
+        "new_relation": null,
+        "new_to": "MCO-ACN-0028",
+        "number": 43,
+        "old_from": "MCO-ACN-0028",
+        "old_relation": "alias",
+        "old_to": "MCO-ACN-0028",
+        "reason": "A self-referencing alias relation is replaced by the aliases and former_names fields; alias_of is reserved for a different record.",
+        "verdict": "replaced_by_alias_field"
+      },
+      {
+        "new_from": "MCO-ACN-0029",
+        "new_relation": "broader_than",
+        "new_to": "MCO-ACN-0022",
+        "number": 44,
+        "old_from": "MCO-ACN-0029",
+        "old_relation": "related",
+        "old_to": "MCO-ACN-0022",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0030",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0006",
+        "number": 45,
+        "old_from": "MCO-ACN-0030",
+        "old_relation": "composes",
+        "old_to": "MCO-ACN-0006",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0030",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0009",
+        "number": 46,
+        "old_from": "MCO-ACN-0030",
+        "old_relation": "composes",
+        "old_to": "MCO-ACN-0009",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      },
+      {
+        "new_from": "MCO-ACN-0030",
+        "new_relation": "related_to",
+        "new_to": "MCO-ACN-0016",
+        "number": 47,
+        "old_from": "MCO-ACN-0030",
+        "old_relation": "composes",
+        "old_to": "MCO-ACN-0016",
+        "reason": "The relation was moved into the controlled vocabulary.",
+        "verdict": "reclassified"
+      }
+    ]
+  },
+  "relation_vocabulary": [
+    "alias_of",
+    "variant_of",
+    "specialization_of",
+    "broader_than",
+    "narrower_than",
+    "related_to",
+    "supersedes"
+  ],
+  "verdict": "FIRST_PUBLIC_BATCH_READY_FOR_OWNER_APPROVAL"
+}

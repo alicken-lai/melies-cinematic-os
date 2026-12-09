@@ -1,0 +1,129 @@
+{
+  "categories": [
+    {
+      "category_id": "CAM",
+      "slug": "camera-movement",
+      "title_en": "Camera Movement",
+      "title_zh_tw": "攝影機運動"
+    },
+    {
+      "category_id": "FRM",
+      "slug": "framing-shot-size",
+      "title_en": "Framing and Shot Size",
+      "title_zh_tw": "取景與景別"
+    },
+    {
+      "category_id": "ANG",
+      "slug": "camera-angles",
+      "title_en": "Camera Angles",
+      "title_zh_tw": "攝影角度"
+    },
+    {
+      "category_id": "LGT",
+      "slug": "lighting",
+      "title_en": "Lighting",
+      "title_zh_tw": "燈光"
+    },
+    {
+      "category_id": "CMP",
+      "slug": "composition",
+      "title_en": "Composition",
+      "title_zh_tw": "構圖"
+    },
+    {
+      "category_id": "OPT",
+      "slug": "lenses-optics",
+      "title_en": "Lenses and Optics",
+      "title_zh_tw": "鏡頭與光學"
+    },
+    {
+      "category_id": "CLR",
+      "slug": "color-film-look",
+      "title_en": "Color and Film Look",
+      "title_zh_tw": "色彩與影像質感"
+    },
+    {
+      "category_id": "TIM",
+      "slug": "time-motion",
+      "title_en": "Time and Motion",
+      "title_zh_tw": "時間與運動"
+    },
+    {
+      "category_id": "OFX",
+      "slug": "optical-effects",
+      "title_en": "Optical Effects",
+      "title_zh_tw": "光學效果"
+    },
+    {
+      "category_id": "EDT",
+      "slug": "editing-transitions",
+      "title_en": "Editing and Transitions",
+      "title_zh_tw": "剪輯與轉場"
+    },
+    {
+      "category_id": "ATM",
+      "slug": "atmosphere-weather",
+      "title_en": "Atmosphere and Weather",
+      "title_zh_tw": "氣氛與天氣"
+    },
+    {
+      "category_id": "GEN",
+      "slug": "genre-aesthetics",
+      "title_en": "Genre Aesthetics",
+      "title_zh_tw": "類型美學"
+    },
+    {
+      "category_id": "VIR",
+      "slug": "viral-effects",
+      "title_en": "Viral Effects",
+      "title_zh_tw": "病毒式視覺效果"
+    },
+    {
+      "category_id": "SND",
+      "slug": "sound-design",
+      "title_en": "Sound Design",
+      "title_zh_tw": "聲音設計"
+    },
+    {
+      "category_id": "VIS",
+      "slug": "visual-storytelling",
+      "title_en": "Visual Storytelling",
+      "title_zh_tw": "視覺敘事"
+    },
+    {
+      "category_id": "CHR",
+      "slug": "character-performance",
+      "title_en": "Character Performance",
+      "title_zh_tw": "角色表演"
+    },
+    {
+      "category_id": "PRD",
+      "slug": "production-design",
+      "title_en": "Production Design",
+      "title_zh_tw": "美術設計"
+    },
+    {
+      "category_id": "GFX",
+      "slug": "motion-graphics",
+      "title_en": "Motion Graphics",
+      "title_zh_tw": "動態圖形"
+    },
+    {
+      "category_id": "ACN",
+      "slug": "action-choreography",
+      "title_en": "Action Choreography",
+      "title_zh_tw": "動作編排"
+    }
+  ],
+  "category_count": 19,
+  "expansion": "allowed",
+  "id_namespace": "MCO-{category}-{number}",
+  "preserved_source_taxonomy": "knowledge/taxonomy.json",
+  "schema_version": "1.0.0",
+  "targets_are_not_counts": {
+    "100": "future_batch_after_pilot_acceptance",
+    "1000": "future_target",
+    "250": "future_target",
+    "500": "future_target"
+  }
+}

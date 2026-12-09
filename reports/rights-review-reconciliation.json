@@ -1,0 +1,701 @@
+{
+  "approval_events_recorded": 0,
+  "evidence_reconciliation": {
+    "pb002e_reported": {
+      "claims": 190,
+      "sources": 25
+    },
+    "pb002e_zip": {
+      "claim_rows": 189,
+      "claim_rows_by_record_kind": {
+        "action": 95,
+        "pilot": 94
+      },
+      "source_extract_rows": 23,
+      "source_extract_scope": "sources cited by at least one claim"
+    },
+    "pb002f": {
+      "cited_source_count": 37,
+      "cited_source_ids": [
+        "ACMI-FOLEY",
+        "ADOBE-CINE",
+        "ARRI-SIGNATURE",
+        "ASC-BURUM",
+        "ASC-TALKING",
+        "BROOKLYN-FILM-GLOSSARY",
+        "COLUMBIA-180",
+        "COLUMBIA-CANTED",
+        "COLUMBIA-DISSOLVE",
+        "COLUMBIA-INDEX",
+        "FILMMAKERS-EYE-COMPOSITION",
+        "KODAK-ESSENTIAL",
+        "LIBRETEXTS-3POINT",
+        "LIBRETEXTS-REMBRANDT",
+        "MIT-FILM-LEXICON",
+        "OPENALG-EDITING",
+        "TOONBOOM-12P",
+        "UCI-ANIM-PRINCIPLES",
+        "UPSTREAM-RESHOT",
+        "WIKI-180",
+        "WIKI-CAMERA-ANGLE",
+        "WIKI-CLOSE-UP",
+        "WIKI-COC",
+        "WIKI-DOF",
+        "WIKI-DOLLY-ZOOM",
+        "WIKI-FOCUS-PULLER",
+        "WIKI-INSERT",
+        "WIKI-PANNING",
+        "WIKI-PARALLAX",
+        "WIKI-PERSPECTIVE-DISTORTION",
+        "WIKI-SCREEN-DIRECTION",
+        "WIKI-SHOT",
+        "WIKI-TILT",
+        "WIKI-TRACKING-SHOT",
+        "WIKI-ZOOM-LENS",
+        "YALE-FILM-CINE",
+        "YALE-NI-GLOSS"
+      ],
+      "claim_rows": 251,
+      "registry_total_before_pb002f": 25,
+      "registry_total_now": 250,
+      "sources_added_by_pb002f": 17
+    },
+    "reconciliation": {
+      "claims": "The earlier report of 190 was computed from 96 action claims and 94 pilot claims before one claim was removed in a later rebuild of one action record. The sealed PB-002E package holds the authoritative rows (95 action, 94 pilot). The package is correct and was not altered.",
+      "sources": "25 was the total registry at PB-002E. The package extract lists only sources cited by at least one claim, which is 23. The registry entries that no claim cited are listed below.",
+      "uncited_registry_entries_at_pb002e": [
+        "ARRI-LIGHTING-HANDBOOK-PAGE",
+        "BISCHOFF-SYNTAX"
+      ]
+    }
+  },
+  "higgsfield_d11": {
+    "decision": "D11",
+    "license_scope": "unverified",
+    "redistribution_of_unverified_materials": false,
+    "references_retained": true,
+    "source_id": "SRC-003"
+  },
+  "legal_caveat": "A text-similarity check is a signal for human review. It is not legal certainty and it is not an originality finding.",
+  "pb002e_rights_records_kept_as_history": 66,
+  "pb002f_rights_records": 77,
+  "records": [
+    {
+      "asset_id": "MCO-ANG-0001",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "e0b2baca38373c24c582626f9e5d06b615cee00e6fd73f437ddf45c12cf34790",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ANG-0002",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "a5bd678629ef7e5703c5dc807be84dc7cbd894a6ed43ff6dadd56735ea243330",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ANG-0003",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "5fa2e546e174af274de82a6b29c3b68b614fc542f200ae6cd0f14a090d8ca2f4",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ANG-0004",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "4a04a84181a1edf52e1da648162430a55f87fd21089d0a4eed56bb816b1f7a79",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-CAM-0001",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "d72407f3799026adbaca0f69c7965c9e3739bb43cf523521b69146efc141dc70",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-CAM-0002",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "2d9bda5395b18fefb33ed1da3fdbc7f16f2c7e96791ee8e7e41ff48de6cdcbf1",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-CAM-0003",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "6d27229352b8e71b1a3a0a0d5896a89c258b2e583775e5f67ca766b7795782ae",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-CAM-0004",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "3ff02d511e290f5f2c39570f3cc95bacf9f377cf2170ae4262acf0281de66cf2",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-CAM-0005",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "8c6b88e51c4367201909cb7021a8d63d15a7b3401e9e7a3377cd7067c33ffe93",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-CAM-0006",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "3b970dfb02c6a6303d9a6da4e9a1608ba5ed97dc7b67de46cf19e30641ebb32f",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-CLR-0001",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "0d7da6f037edd1df57be8bbbd688b318d6c0058fa31974abd2f04052e6dff992",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-CMP-0001",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "daa7ec63385443bdf09fa04050cdb882e7b49d5ce38479b2583d78132718bf93",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-CMP-0002",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "75a1916033a9157705d810eca1b1b60edc79b5038c08649ac8bde88cbf868fb3",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-EDT-0001",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "53ab0ce61460313ddaccc01f8de17fb2b0357b34a483e6b77fdbbc271e4bff98",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-EDT-0002",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "f5adf00c59d7648b7ebeec50537eca3944ffc8bd355400a3a512f9f266c21174",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-EDT-0003",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "6234378dac9e3766cca8b9ec6190db5a8a41067e39bda812d4a0f956561d0b26",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-FRM-0001",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "e6b17f5800756beac370db90928ae9f2f63a297cebfdce322096e67be3b5a9a1",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-FRM-0002",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "c6b199e7de289fccf52ab8e6218504c7cd255c9962d39b86719f54b46b04be8e",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-FRM-0003",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "60f829c7d613a3dfd50e0f098c0c14b74798cd44144bb98b2c253a5ff70e018f",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-LGT-0001",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "adac1d88c1ba789e3b8beae6a51ca58f133f810bd0a54f15d0da7a29e836414b",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-LGT-0002",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "1e61d920023dd84a31f136a3df5caf6f03ac9a19f2f33ab38c7fe8a1377be9f7",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-LGT-0003",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "c81c493a16229cdd6fb3fd2335342df3ffd9db7d208b89af4bc5d2b222b05820",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-LGT-0004",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "435f682d5e6f266b1914d97a13af0392d507e0701223f0b8580084d0289f414c",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-LGT-0005",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "698a337a226696f429c13d53319fc59fdb945522972f1bf664b86d08178f099f",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-OFX-0001",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "07ae743af05d67f76a332b3ac7c2a8ebb10a7ff1f5af8e67516e7df32522d508",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-OPT-0001",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "5d5288723b14eeac886d87173e336a79ba86a3dd5a05c6ba9bc380052d24dd43",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-OPT-0002",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "c58ae4b3d39877afe6ba54563f4d10fb186a862b279262f976bf746b25eb1fef",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-OPT-0003",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "91c3d8b8e4234c3972d7dadfd872186699f4f6bc6f782629b0a83e1475fd8fff",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-SND-0001",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "28759807eb0ea7304b49c1421304bd2f77af7eaf953c80811a8215fc64e2665d",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-SND-0002",
+      "asset_type": "pilot_technique",
+      "bound_stable_sha256": "20f0339b7e5d28ce1cc3c2710f0dc5b0e830a4391986c4e38a46a25f280b879e",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0001",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "459209f8909ffaa9dd6572d1e3ca0acae333f1f4f1822cff6c3eddfa05b9bba8",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0002",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "1fabfcb316345b82a1b1311bd10247fd224e0cb4593b3544d9caf7fb7553f8f1",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0003",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "da430eb2120a7b395ddc8f2c0ad50504f3f3be9e5ccfa97ea6184b06176b67ed",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0004",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "b1fb7df71575b21e04a02c12415615bcb5899902b3663a33db7f0555a953e789",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0005",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "e89086dfa7abe9a41ac3ee047e039f5e5ee4bf1bc24818b72930b1ca42b45688",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0006",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "de19cba2ff11d280395b2b0958b5c51fb72cdf3b98b9d5b7b2de7da31393b6b2",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0007",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "6bfba494024521b10df289b085dd9ec56d7dcfbfc17f25da4fde39dc2f0d0cbe",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0008",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "fcf9a02eacbeddfc4ed2e8201f6bb6e8b1f8cd4974eb0bc6001a84393e73f9fb",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0009",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "af6dad061eaf89ca6094f48af714553464aa2824ee417f4390897306a68edaee",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0010",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "10bcfba2d782f70d41745099ae54181ba1869f5d4b612ee6522d94cc87beda22",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0011",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "46cc4527e6c11d35517a4c3923922f89b8660fbced5d93b8d7fba539706933e3",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0012",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "bf55d0da8bcafd8e15c8052e85858c2a009143fd380453b21f7ece8268cd69e4",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0013",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "343b84eb763a77a47ed6e7b2cd9edba97f471de0b8e3cc48be02914cf14066dc",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0014",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "2d8c4ca46d38977a4a692a30ac994d1652ce58ba550d4b0df61bf82bd38619d1",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0015",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "a64f410ce816db4c87964af8c94f8c60fd4f279cdfd8d0f7cfe97068236a7c14",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0016",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "cd0e219e38b14e7a5c87da3833e3b75bf2d7b17ab5c524cbd216326e7dd1af08",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0017",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "90130d51aa85fac1b58649fb44c8877d1b84d5561dedaadadab7cc5ce6401d49",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0018",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "10f6ddc4325ac24f9aa4670bbf8f2b9ea6e4896e9b3da8c024f2208d03112872",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0019",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "da0b9de510a1890677bd5867d2617c32dcf0a38796fa3dadedcbaa1ab592a420",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0020",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "4208638b8eaeeaf806f8a3f5e6fcb6e7d7d8fe5cadb4c9ad5a09b7b858fc1657",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0021",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "a0213472289645ab8b2b89d77bb2e0ede3501e99bd1612226cb98325cabe0bef",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0022",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "d0287cd3898e5d9b72ab720713632c1229da58cc8733c5c2277b75c9b7cb8a85",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0023",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "3fad437a87f4351a77932ee10f570a8125d59334e78dab7e6cbdba3956b9cae8",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0024",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "38e3f1c38819430fd88663b2fd4997e896e4aa41f7c4ecb990446285db80385c",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0025",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "e3b8b06b4e8d554c57764f7d0a129d5c720aeb9435a836bb99bea8c639ca67d9",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0026",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "4f3a4e6cac950ccdaa805fa9597b24b2dc37a8db53ffd278286863a5db6c3cfc",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0027",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "bd766d256284b813fa8ae8f25d9d8a14208e2507050614e88cdcf588ce67a635",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0028",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "ca528c3630b51f8c40bd18baa4f335de7070b7547a17218040a1358d3d0f07dc",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0029",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "b6bf922648cd02bd188bced833c4a7589acafea94d2c2411408943ae2a8ab9d3",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0030",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "0f45db956cc12ea639d81babba0980499ae9a94b11e7c4ffe94de37f34e7e842",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "MCO-ACN-0031",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "38f35113972ea93285d5cdb4be5c948c16cf93fae0561b587edc499c4adfbfce",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": false
+    },
+    {
+      "asset_id": "MCO-ACN-0032",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "6fbb372c757e48cf9afc76da1201f82c7d0ce4f67fb59802385efac9f728241a",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": false
+    },
+    {
+      "asset_id": "MCO-ACN-0033",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "cd7ffc608b70525ade741525d728037d90bf5899a804e2d3cc179e00c3de4be3",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": false
+    },
+    {
+      "asset_id": "MCO-ACN-0034",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "a1c899d5e02ebf10ac2d5a00d2ef6b555c9a99eb30e3a00647cb8bee907f2d27",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": false
+    },
+    {
+      "asset_id": "MCO-ACN-0035",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "100d16a34a5e09179fab4aa391ca24af55a37e7e55e14a4f7677ae59d77669ec",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": false
+    },
+    {
+      "asset_id": "MCO-ACN-0036",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "d729f5c3a2be8b8972ce7d4fb8e6ac61472afb9be41b8da8898c711eb763cea3",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": false
+    },
+    {
+      "asset_id": "MCO-ACN-0037",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "bf73539a3353e22d5a290c9874eeab122bb4eec3f79af5e4f228645136aefacf",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": false
+    },
+    {
+      "asset_id": "MCO-ACN-0038",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "bffbc7664255cc3fcad08572a92e0914f67518eddccc27a5eb5b993ea07f38e9",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": false
+    },
+    {
+      "asset_id": "MCO-ACN-0039",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "088455a4e4d053206d18163c047a223ebb6ee984e55b62de9537c265aa01b9e6",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": false
+    },
+    {
+      "asset_id": "MCO-ACN-0040",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "c37dc710a548937f4dc0c583372f20b62a012e8509a7d9726c610c217cd17ec8",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": false
+    },
+    {
+      "asset_id": "MCO-ACN-0041",
+      "asset_type": "action_technique",
+      "bound_stable_sha256": "8f93227bb9e77593d7a2421d01adbef10c629856ada59025e128f163589caad5",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": false
+    },
+    {
+      "asset_id": "STY-15",
+      "asset_type": "style_profile",
+      "bound_stable_sha256": "6b89d69ddff8031798f914b571badecb164b6b1ca624c9b6000163bd1d57a120",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "STY-16",
+      "asset_type": "style_profile",
+      "bound_stable_sha256": "1d699215594bf512c463243d0afba28445df3a3061cc833d31da89f8d7f781f9",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "STY-17",
+      "asset_type": "style_profile",
+      "bound_stable_sha256": "ab304490bdb65fd3de06fac454ad5e203bfb28a217331841c158a62dd0ea5f24",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "STY-18",
+      "asset_type": "style_profile",
+      "bound_stable_sha256": "ef158460966b565cf1b2d1d1c81d0f9454ebc71ebc49a10932997888bb107261",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "STY-19",
+      "asset_type": "style_profile",
+      "bound_stable_sha256": "7048c20c2efea437a5c0b5306507764ae9fd30e9cd8cb7a1841b3a33e1b0459f",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    },
+    {
+      "asset_id": "STY-20",
+      "asset_type": "style_profile",
+      "bound_stable_sha256": "b888b35a4226a87abbc5c84cf3be69bebe9618f0d62a26d4bf7b05f416d2f85c",
+      "current_publication_status": "withheld",
+      "current_rights_status": "pending_review",
+      "supersedes_pb002e_record": true
+    }
+  ],
+  "rights_review_version": "pb002f-rights-1"
+}

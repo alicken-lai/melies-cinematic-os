@@ -1,0 +1,38 @@
+{
+  "action_after": {
+    "identical_field_groups": 0,
+    "invalid_technique_references": 0,
+    "missing_individual_rights_review": 0,
+    "missing_technique_specific_content": 0,
+    "name_substitution_prompts": 0,
+    "semantic_field_errors": 0,
+    "unnecessary_duplicates": 0,
+    "unresolved_evidence": 0,
+    "unsupported_factual_claims": 0,
+    "unverified_model_claims": 0
+  },
+  "approval": false,
+  "claim_rows": 251,
+  "diagnostic_only": true,
+  "pilot_after": {
+    "identical_field_groups": 0,
+    "invalid_technique_references": 0,
+    "missing_individual_rights_review": 0,
+    "missing_technique_specific_content": 0,
+    "name_substitution_prompts": 0,
+    "semantic_field_errors": 0,
+    "unnecessary_duplicates": 0,
+    "unresolved_evidence": 0,
+    "unsupported_factual_claims": 0,
+    "unverified_model_claims": 0
+  },
+  "term_classification": {
+    "AI_GENERATION_HEURISTIC": 3,
+    "COMPOSITE_WORKFLOW": 1,
+    "ESTABLISHED_ANIMATION_PRINCIPLE": 9,
+    "ESTABLISHED_EDITING_TERM": 1,
+    "ESTABLISHED_FILM_TERM": 6,
+    "ESTABLISHED_SOUND_TERM": 1,
+    "PROJECT_DEFINED_CREATIVE_METHOD": 20
+  }
+}
