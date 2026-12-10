@@ -1,5 +1,17 @@
 # MÉLIÈS Cinematic OS
 
+A public, AI-readable cinematic knowledge base. External AI assistants read it over the web and write the prompt; video models are the production tools.
+
+## Start here
+
+- [FACTORY.md](FACTORY.md): give this file, a concept, a target model and a duration to an AI assistant. It says which page to load for which request. No clone and no Python needed.
+- [library/README.md](library/README.md): the Markdown library. A techniques by category, B style identities, C first three seconds, D five-stage narrative, E action choreography, F Master Prompt V16/V17 note, G video-model adaptation (untested).
+- [examples/usage-example.md](examples/usage-example.md): one illustrative request and result.
+
+Public now: 141 registered technique terms (IDs, labels, categories, statuses) in 19 categories, 20 style identity names, and project-authored general principles and guidance. Not public yet: the 141 candidate bodies and the six project style profiles, pending owner confirmation ([reports/owner-batch-confirmation.md](reports/owner-batch-confirmation.md)). Approved components: 0. Model behavior is untested.
+
+## Foundation
+
 Auditable knowledge and prompt foundation, v0.1.0.
 
 This repository is not affiliated with melies.co. The public URL recorded for SRC-001 is a locator supplied by the owner. It is not an endorsement.

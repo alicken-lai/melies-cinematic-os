@@ -4,7 +4,9 @@ Read public files as the contract. Read `sources/private/` and `build/private/` 
 
 ## Read
 
-Start with `README.md`, `docs/architecture.md`, `knowledge/taxonomy.json`, `styles/registry.json`, and `reports/ingestion-audit.json`.
+An external AI that writes video prompts should start with `FACTORY.md` and load only the pages it names under `library/`. The library publishes terminology, style names and project-authored guidance; the 141 candidate bodies stay private until the owner confirms them (`reports/owner-batch-confirmation.md`).
+
+For repository work, start with `README.md`, `docs/architecture.md`, `knowledge/taxonomy.json`, `styles/registry.json`, and `reports/ingestion-audit.json`.
 
 The heading sum 424 is not a count of unique techniques. Observed SRC-001 rows are 386. Slash groups are unresolved.
 
