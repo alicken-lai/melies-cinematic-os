@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MELIES batch review manifest (D18)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["manifest_type", "manifest_version", "batch_id", "prepared_by", "prepared_date", "template_only", "entries", "confirmation"],
+  "properties": {
+    "manifest_type": {"const": "melies-batch-review-manifest"},
+    "manifest_version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "batch_id": {"type": "string", "minLength": 3},
+    "prepared_by": {"type": "string", "minLength": 1},
+    "prepared_date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "template_only": {"type": "boolean"},
+    "notes": {"type": "array", "items": {"type": "string"}},
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "asset_id", "component", "component_id", "component_sha256", "record_version", "record_stable_sha256",
+          "shared_dependency_sha256", "review_type", "proposed_decision", "supporting_evidence", "decision_rationale",
+          "reviewer_role", "review_date", "current_approval_status", "rights_record", "technical_errors"
+        ],
+        "properties": {
+          "asset_id": {"type": "string", "pattern": "^MCO-[A-Z]{3}-[0-9]{4}$"},
+          "component": {"enum": ["L1", "L2", "L3"]},
+          "component_id": {"type": "string", "pattern": "^MCO-[A-Z]{3}-[0-9]{4}#L[123]$"},
+          "component_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "record_version": {"type": ["string", "null"]},
+          "record_stable_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "shared_dependency_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "review_type": {"enum": ["technical", "rights", "publication"]},
+          "proposed_decision": {"type": "string", "minLength": 1},
+          "supporting_evidence": {"type": "array", "items": {"type": "string"}},
+          "decision_rationale": {"type": "string"},
+          "reviewer_role": {"enum": ["project_owner", "independent_pm_reviewer"]},
+          "review_date": {"type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+          "current_approval_status": {"type": "string"},
+          "rights_record": {
+            "type": ["object", "null"],
+            "additionalProperties": false,
+            "required": ["rights_review_version", "sha256"],
+            "properties": {
+              "rights_review_version": {"type": ["string", "null"]},
+              "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+            }
+          },
+          "technical_errors": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "confirmation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["confirmed", "confirmed_by", "reviewer_role", "confirmation_date", "manifest_sha256", "statement", "decisions"],
+      "properties": {
+        "confirmed": {"type": "boolean"},
+        "confirmed_by": {"type": ["string", "null"]},
+        "reviewer_role": {"enum": ["project_owner", "independent_pm_reviewer", null]},
+        "confirmation_date": {"type": ["string", "null"]},
+        "manifest_sha256": {"type": ["string", "null"]},
+        "statement": {"type": ["string", "null"]},
+        "decisions": {
+          "type": "object",
+          "propertyNames": {"pattern": "^MCO-[A-Z]{3}-[0-9]{4}#L[123]#(technical|rights|publication)$"},
+          "additionalProperties": {"type": "string"}
+        }
+      }
+    }
+  }
+}

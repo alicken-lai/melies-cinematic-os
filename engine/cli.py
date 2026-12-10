@@ -9,11 +9,13 @@ import sys
 from pathlib import Path
 from typing import Any, Sequence, cast
 
+from engine.batch_approval import validate_manifest
 from engine.build_public import build_public
 from engine.catalog import catalog_document
 from engine.context import build_context
 from engine.ingest import run_audit
 from engine.jsonio import load_json
+from engine.pb002h import catalog_groups, load_sources
 from engine.plan import check_plan, editorial_frames
 from engine.release_audit import execute_release_audit, staged_path_errors, verify_release_manifest
 from engine.review_pack import build_review_pack
@@ -77,6 +79,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     plan.add_argument("--intent")
 
     sub.add_parser("review-pack")
+
+    batch = sub.add_parser("batch-check")
+    batch.add_argument("--manifest", required=True)
+    batch.add_argument("--rights", help="JSON object of individual rights records keyed by asset id")
 
     release = sub.add_parser("release-audit")
     release.add_argument("--verify", action="store_true")
@@ -193,6 +199,23 @@ def main(argv: Sequence[str] | None = None) -> int:
     if args.command == "review-pack":
         _print_json(build_review_pack(root))
         return 0
+    if args.command == "batch-check":
+        groups = catalog_groups(root)
+        records = {str(item["id"]): item for rows in groups.values() for item in rows}
+        if not records:
+            _print_json({"error": "the private candidate catalog is absent; a batch manifest is checked against it", "ok": False})
+            return 2
+        events_path = root / "knowledge" / "original" / "review" / "events.json"
+        result = validate_manifest(
+            load_json(Path(args.manifest)),
+            records,
+            sources=load_sources(root),
+            rights_rows=load_json(Path(args.rights)) if args.rights else None,
+            existing_events=list(load_json(events_path).get("events") or []) if events_path.exists() else [],
+        )
+        result["note"] = "Nothing was written. Expanded events must be recorded by the reviewer through the normal review-event process."
+        _print_json(result)
+        return 0 if result["ok"] else 1
     if args.command == "release-audit":
         if args.check_staged:
             problems = staged_path_errors(root)

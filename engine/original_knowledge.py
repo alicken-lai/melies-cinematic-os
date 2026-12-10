@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any
 
 from engine.jsonio import dump_json, load_json
-from engine.original_records import ORIGINAL_CATEGORIES, pilot_records
+from engine.original_records import ORIGINAL_CATEGORIES, expected_category, pilot_records
 from engine.review_workflow import content_sha256
 
 try:
@@ -104,7 +104,7 @@ def id_errors(records: list[dict[str, Any]]) -> list[str]:
         parts = technique_id.split("-")
         if len(parts) != 3 or parts[0] != "MCO" or parts[1] not in categories:
             errors.append(f"id namespace {technique_id}")
-        elif record.get("category_id") != parts[1]:
+        elif record.get("category_id") not in {parts[1], expected_category(technique_id)}:
             errors.append(f"{technique_id} category does not match its id")
     return errors
 

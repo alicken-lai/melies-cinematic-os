@@ -14,6 +14,20 @@ Pending original records are not in this public export.
 L1 core knowledge can be published without L3 model evidence after component approvals exist.
 This export has no approved component markdown until those approvals exist.
 
+## Knowledge status counts
+
+- Registered terminology entries (labels only, D17): 141
+- Private candidates with pending bodies: 141
+- Approved L1 components: 0
+- Approved L2 components: 0
+- Empirically verified L3 components: 0
+- Registered style identities: 20; approved style profiles: 0
+- Locally exported knowledge components: 0
+- Remotely published knowledge components: 0
+
+dist/terminology.json is a terminology directory. An entry there is not approved knowledge, and its body stays private.
+Retrieval never falls back to private records.
+
 ## Start here
 
 - README.md
@@ -29,6 +43,7 @@ This export has no approved component markdown until those approvals exist.
 - knowledge/taxonomy.json
 - styles/registry.json
 - dist/index.json
+- dist/terminology.json
 - adapters/google-flow/capabilities.json
 
 ## Category chunks

@@ -197,7 +197,12 @@
       "rights_status": "pending_review"
     },
     {
-      "category_id": "ACN",
+      "category_id": "CMP",
+      "category_reassignment": {
+        "decision": "D16",
+        "from_category_id": "ACN",
+        "id_unchanged": true
+      },
       "id": "MCO-ACN-0040",
       "rights_status": "pending_review"
     },

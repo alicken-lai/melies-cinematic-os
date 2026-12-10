@@ -49,6 +49,14 @@ Original knowledge uses `MCO-` ids and stays out of public retrieval until prove
 
 A stable ID keeps one meaning. Never reuse an `MCO-` ID for a different concept; a newly researched concept receives a new ID (see `reports/semantic-identity-audit.json`). Semantic relations use only `alias_of`, `variant_of`, `specialization_of`, `broader_than`, `narrower_than`, `related_to`, `supersedes`, and every relation is a proposal until reviewed. Review events bind to a component hash (`component_sha256`), and a changed hash invalidates the approval.
 
+An ID prefix is a historical namespace. Owner decision D16 moved `MCO-ACN-0040` to Composition (CMP) with its ID unchanged; read the category from the record or from `dist/terminology.json`, not from the prefix.
+
+## Status counts
+
+`dist/terminology.json` (D17) lists 141 registered terminology entries: stable IDs, short labels, categories and statuses. An entry is not approved knowledge; its body is a private pending candidate. Current counts: 141 private candidates with pending bodies, 0 approved L1 components, 0 approved L2 components, 0 empirically verified L3 components, 20 registered style identities, 0 approved style profiles, 0 locally exported and 0 remotely published knowledge components. The same counts are in `dist/index.json` under `knowledge_status_counts`. Public retrieval never falls back to private records.
+
+Batch review (D18) uses one manifest per package. An agent never signs or confirms a manifest. `python -m engine batch-check --manifest <file>` checks a manifest and writes nothing; see `reports/batch-approval-policy.md`. Text files are LF on every platform (D20, `.gitattributes`); see `reports/cross-platform-reproducibility.md`.
+
 ## Validate
 
 ```bash

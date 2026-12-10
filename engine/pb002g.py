@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import zipfile
 from collections import Counter
 from pathlib import Path
@@ -49,6 +50,7 @@ PM_ALLOCATION = {
     "EDT": 5, "ATM": 3, "GEN": 3, "VIR": 3, "SND": 4, "NAR": 5, "ACT": 4, "PRD": 4, "MOG": 4,
 }
 PACK_PREFIX = "MELIES-PB-002G"
+REBUILD_ENV = "MELIES_PB002G_REBUILD"
 FINAL_PACK = f"{PACK_PREFIX}-EXPANDED-KNOWLEDGE-REVIEW-PACK.zip"
 LEGAL_CAVEAT = "A text-similarity check is a signal for human review. It is not legal certainty and it is not an originality finding."
 APPROVALS_ZERO = {
@@ -79,12 +81,18 @@ def load_candidates(root: Path) -> list[dict[str, Any]]:
     return list(document["records"]) if document else []
 
 
+def _revision_number(path: Path) -> int:
+    suffix = path.stem.rsplit("-v", 1)
+    return int(suffix[1]) if len(suffix) == 2 and suffix[1].isdigit() else 1
+
+
 def existing_action_records(root: Path) -> list[dict[str, Any]]:
-    rows: dict[str, dict[str, Any]] = {}
-    for path in sorted((root / "build" / "private" / "original").glob("action-candidates*.json")):
-        payload = load_json(path)
-        for row in payload["records"] if isinstance(payload, dict) else payload:
-            rows[row["id"]] = row
+    """The newest action revision only. Older revision files are history and must not override it."""
+    paths = list((root / "build" / "private" / "original").glob("action-candidates*.json"))
+    if not paths:
+        return []
+    payload = load_json(max(paths, key=_revision_number))
+    rows = {row["id"]: row for row in (payload["records"] if isinstance(payload, dict) else payload)}
     return [rows[key] for key in sorted(rows)]
 
 
@@ -103,8 +111,9 @@ def uniqueness_findings(new: list[dict[str, Any]], existing: list[dict[str, Any]
     old_ids = {str(item["id"]) for item in existing}
     top: dict[str, int] = {}
     for item in existing:
-        if str(item["id"]).startswith("MCO-") and item.get("category_id") != "ACN":
-            top[item["category_id"]] = max(top.get(item["category_id"], 0), int(str(item["id"])[-4:]))
+        namespace = str(item["id"])[4:7]
+        if str(item["id"]).startswith("MCO-") and namespace != "ACN":
+            top[namespace] = max(top.get(namespace, 0), int(str(item["id"])[-4:]))
     owners: dict[str, set[str]] = {}
     for item in existing + new:
         for name in _names(item):
@@ -117,7 +126,7 @@ def uniqueness_findings(new: list[dict[str, Any]], existing: list[dict[str, Any]
     below_floor = [
         str(item["id"])
         for item in new
-        if int(str(item["id"])[-4:]) <= top.get(item["category_id"], 0)
+        if int(str(item["id"])[-4:]) <= top.get(str(item["id"])[4:7], 0)
     ]
     wrong_category = [str(item["id"]) for item in new if str(item["id"])[4:7] != item["category_id"]]
     return {
@@ -597,7 +606,22 @@ def _load_backlog(root: Path) -> list[dict[str, Any]]:
     return list(load_json(path)["records"]) if path.exists() else []
 
 
+def frozen_summary(root: Path) -> dict[str, Any] | None:
+    """The sealed PB-002G packages are history. Once their hash list exists they are never rebuilt."""
+    sums = root / "build" / "review" / f"{PACK_PREFIX}-PACKS.sha256"
+    if os.environ.get(REBUILD_ENV) == "1" or not sums.exists():
+        return None
+    summary_path = private_dir(root) / "build-summary.json"
+    summary = load_json(summary_path) if summary_path.exists() else {}
+    summary["frozen"] = True
+    summary["packs_sha256"] = sums.read_text(encoding="utf-8")
+    return summary
+
+
 def build_pb002g(root: Path, replace: bool = False) -> dict[str, Any]:
+    frozen = frozen_summary(root)
+    if frozen is not None:
+        return frozen
     document = load_candidate_document(root)
     if not document:
         return {"available": False, "verdict": "BLOCKED", "reason": "private candidate catalog is missing"}

@@ -11,6 +11,7 @@ Local AI knowledge interface. This edition is not committed or pushed by the cur
 - Bind review events to component hashes (L1 and L2) and reject stale approvals. Record a stable full-record hash for lineage.
 - Apply the mandatory technical corrections to the ten first-batch candidates and separate the prompt caveat from the prompt text. No record is approved.
 - Register STY-15 to STY-20 as project style identities (owner decision D10). Bodies stay private. Record owner decisions D07 to D14 (register 1.2.0).
+- Close PB-002H (baseline 2026-12-10): 141 private candidates validate against the tracked schema; Track B evidence remediation and v2 rights records for the 70 PB-002G candidates; D16 moves `MCO-ACN-0040` to CMP with its ID unchanged; D17 terminology index (`dist/terminology.json`); D18 batch manifest check (`batch-check`); LF text files (D20); register 1.3.0 records D15 to D20 as owner-approved and keeps D01 to D14 unchanged. Historical review packages are unchanged (PB-002F first batch SHA-256 `3315afaf8c6c55dc0a6aadaf93c8422f229996c6e71a330500fb5eb6e2c5ba48`). Approved components: 0.
 
 ## 0.1.0
 

@@ -1,0 +1,3248 @@
+{
+  "categories": [
+    {
+      "category_id": "ACN",
+      "entry_count": 40,
+      "title_en": "Action Choreography",
+      "title_zh_tw": "動作編排"
+    },
+    {
+      "category_id": "ANG",
+      "entry_count": 6,
+      "title_en": "Camera Angles",
+      "title_zh_tw": "攝影角度"
+    },
+    {
+      "category_id": "ATM",
+      "entry_count": 3,
+      "title_en": "Atmosphere and Weather",
+      "title_zh_tw": "氣氛與天氣"
+    },
+    {
+      "category_id": "CAM",
+      "entry_count": 12,
+      "title_en": "Camera Movement",
+      "title_zh_tw": "攝影機運動"
+    },
+    {
+      "category_id": "CHR",
+      "entry_count": 4,
+      "title_en": "Character Performance",
+      "title_zh_tw": "角色表演"
+    },
+    {
+      "category_id": "CLR",
+      "entry_count": 4,
+      "title_en": "Color and Film Look",
+      "title_zh_tw": "色彩與影像質感"
+    },
+    {
+      "category_id": "CMP",
+      "entry_count": 7,
+      "title_en": "Composition",
+      "title_zh_tw": "構圖"
+    },
+    {
+      "category_id": "EDT",
+      "entry_count": 8,
+      "title_en": "Editing and Transitions",
+      "title_zh_tw": "剪輯與轉場"
+    },
+    {
+      "category_id": "FRM",
+      "entry_count": 6,
+      "title_en": "Framing and Shot Size",
+      "title_zh_tw": "取景與景別"
+    },
+    {
+      "category_id": "GEN",
+      "entry_count": 3,
+      "title_en": "Genre Aesthetics",
+      "title_zh_tw": "類型美學"
+    },
+    {
+      "category_id": "GFX",
+      "entry_count": 4,
+      "title_en": "Motion Graphics",
+      "title_zh_tw": "動態圖形"
+    },
+    {
+      "category_id": "LGT",
+      "entry_count": 10,
+      "title_en": "Lighting",
+      "title_zh_tw": "燈光"
+    },
+    {
+      "category_id": "OFX",
+      "entry_count": 5,
+      "title_en": "Optical Effects",
+      "title_zh_tw": "光學效果"
+    },
+    {
+      "category_id": "OPT",
+      "entry_count": 6,
+      "title_en": "Lenses and Optics",
+      "title_zh_tw": "鏡頭與光學"
+    },
+    {
+      "category_id": "PRD",
+      "entry_count": 4,
+      "title_en": "Production Design",
+      "title_zh_tw": "美術設計"
+    },
+    {
+      "category_id": "SND",
+      "entry_count": 6,
+      "title_en": "Sound Design",
+      "title_zh_tw": "聲音設計"
+    },
+    {
+      "category_id": "TIM",
+      "entry_count": 5,
+      "title_en": "Time and Motion",
+      "title_zh_tw": "時間與運動"
+    },
+    {
+      "category_id": "VIR",
+      "entry_count": 3,
+      "title_en": "Viral Effects",
+      "title_zh_tw": "病毒式視覺效果"
+    },
+    {
+      "category_id": "VIS",
+      "entry_count": 5,
+      "title_en": "Visual Storytelling",
+      "title_zh_tw": "視覺敘事"
+    }
+  ],
+  "counts": {
+    "approved_l1_components": 0,
+    "approved_l2_components": 0,
+    "approved_style_profiles": 0,
+    "categories": 19,
+    "private_candidates_with_pending_bodies": 141,
+    "registered_style_identities": 20,
+    "registered_terminology_entries": 141,
+    "verified_l3_components": 0
+  },
+  "decision": "D17",
+  "index_type": "public_terminology_index",
+  "ordering": "Categories sorted by project category code and entries sorted by stable project ID. The order is independent of any source catalog.",
+  "schema_version": "1.0.0",
+  "styles": [
+    {
+      "id": "STY-01",
+      "identity_type": "source_style_identity_label",
+      "profile_status": "no_project_profile",
+      "publication_status": "withheld",
+      "title_en": "ANIME EMOTIONAL CINEMA"
+    },
+    {
+      "id": "STY-02",
+      "identity_type": "source_style_identity_label",
+      "profile_status": "no_project_profile",
+      "publication_status": "withheld",
+      "title_en": "NEON NOIR — SHADOW PROTOCOL"
+    },
+    {
+      "id": "STY-03",
+      "identity_type": "source_style_identity_label",
+      "profile_status": "no_project_profile",
+      "publication_status": "withheld",
+      "title_en": "LUXURY VISUAL POETRY"
+    },
+    {
+      "id": "STY-04",
+      "identity_type": "source_style_identity_label",
+      "profile_status": "no_project_profile",
+      "publication_status": "withheld",
+      "title_en": "RETRO FUTURISM — ECHOES OF TOMORROW"
+    },
+    {
+      "id": "STY-05",
+      "identity_type": "source_style_identity_label",
+      "profile_status": "no_project_profile",
+      "publication_status": "withheld",
+      "title_en": "PSYCHOLOGICAL HORROR — THE UNSEEN"
+    },
+    {
+      "id": "STY-06",
+      "identity_type": "source_style_identity_label",
+      "profile_status": "no_project_profile",
+      "publication_status": "withheld",
+      "title_en": "MAGICAL REALISM — THE WORLD BETWEEN WORLDS"
+    },
+    {
+      "id": "STY-07",
+      "identity_type": "source_style_identity_label",
+      "profile_status": "no_project_profile",
+      "publication_status": "withheld",
+      "title_en": "CINEMATIC DREAMCORE — THE ART OF IMPOSSIBLE REALITY"
+    },
+    {
+      "id": "STY-08",
+      "identity_type": "source_style_identity_label",
+      "profile_status": "no_project_profile",
+      "publication_status": "withheld",
+      "title_en": "K-DRAMA ROMANCE — WHEN LOVE FINDS US"
+    },
+    {
+      "id": "STY-09",
+      "identity_type": "source_style_identity_label",
+      "profile_status": "no_project_profile",
+      "publication_status": "withheld",
+      "title_en": "K-DRAMA REVENGE — THE PRICE OF POWER"
+    },
+    {
+      "id": "STY-10",
+      "identity_type": "source_style_identity_label",
+      "profile_status": "no_project_profile",
+      "publication_status": "withheld",
+      "title_en": "K-DRAMA FANTASY — ETERNAL DESTINY"
+    },
+    {
+      "id": "STY-11",
+      "identity_type": "source_style_identity_label",
+      "profile_status": "no_project_profile",
+      "publication_status": "withheld",
+      "title_en": "HOLLYWOOD ACTION BLOCKBUSTER — MAXIMUM IMPACT"
+    },
+    {
+      "id": "STY-12",
+      "identity_type": "source_style_identity_label",
+      "profile_status": "no_project_profile",
+      "publication_status": "withheld",
+      "title_en": "AAA CINEMATIC HIGH-IMPACT MOTION GRAPHICS TRAILER"
+    },
+    {
+      "id": "STY-13",
+      "identity_type": "source_style_identity_label",
+      "profile_status": "no_project_profile",
+      "publication_status": "withheld",
+      "title_en": "CYBERPUNK ANIME ACTION — NEON REBELLION"
+    },
+    {
+      "id": "STY-14",
+      "identity_type": "source_style_identity_label",
+      "profile_status": "no_project_profile",
+      "publication_status": "withheld",
+      "title_en": "K-POP FASHION POP — PINK SIGNAL"
+    },
+    {
+      "id": "STY-15",
+      "identity_type": "project_style_identity_d10",
+      "profile_status": "pending_review_body_private",
+      "publication_status": "withheld",
+      "title_en": "WUXIA EPIC: LEGENDS OF THE WIND"
+    },
+    {
+      "id": "STY-16",
+      "identity_type": "project_style_identity_d10",
+      "profile_status": "pending_review_body_private",
+      "publication_status": "withheld",
+      "title_en": "HONG KONG ACTION CINEMA: IRON RHYTHM"
+    },
+    {
+      "id": "STY-17",
+      "identity_type": "project_style_identity_d10",
+      "profile_status": "pending_review_body_private",
+      "publication_status": "withheld",
+      "title_en": "SAMURAI CINEMA: THE SILENT BLADE"
+    },
+    {
+      "id": "STY-18",
+      "identity_type": "project_style_identity_d10",
+      "profile_status": "pending_review_body_private",
+      "publication_status": "withheld",
+      "title_en": "MECHA WARFARE: TITAN PROTOCOL"
+    },
+    {
+      "id": "STY-19",
+      "identity_type": "project_style_identity_d10",
+      "profile_status": "pending_review_body_private",
+      "publication_status": "withheld",
+      "title_en": "KAIJU CINEMA: AGE OF COLOSSUS"
+    },
+    {
+      "id": "STY-20",
+      "identity_type": "project_style_identity_d10",
+      "profile_status": "pending_review_body_private",
+      "publication_status": "withheld",
+      "title_en": "HIGH-OCTANE CHASE: VELOCITY RISING"
+    }
+  ],
+  "techniques": [
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Action Beat",
+      "label_zh_tw": "動作節拍",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Anticipation",
+      "label_zh_tw": "預備動作",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Follow Through",
+      "label_zh_tw": "跟隨動作",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Screen Geography",
+      "label_zh_tw": "畫面地理",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0005",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Travel Path",
+      "label_zh_tw": "移動路徑",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0006",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Match on Action",
+      "label_zh_tw": "動作匹配剪輯",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0007",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Perceived Weight",
+      "label_zh_tw": "感受重量",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0008",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Staged Yield",
+      "label_zh_tw": "舞台退讓",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0009",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Environmental Response",
+      "label_zh_tw": "環境回應",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0010",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Secondary Action",
+      "label_zh_tw": "次要動作",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0011",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Character Consistency",
+      "label_zh_tw": "角色一致性",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0012",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Prop State",
+      "label_zh_tw": "道具狀態",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0013",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Group Blocking",
+      "label_zh_tw": "群體走位",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0014",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Partner Distance",
+      "label_zh_tw": "對手間距",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0015",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Action Punctuation",
+      "label_zh_tw": "動作斷句",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0016",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Synchronized Sound Accent",
+      "label_zh_tw": "同步音效重音",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0017",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Held Pause",
+      "label_zh_tw": "停頓",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0018",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Exit Line",
+      "label_zh_tw": "離場路線",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0019",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Re-entry Match",
+      "label_zh_tw": "再入場銜接",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0020",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Tempo Contrast",
+      "label_zh_tw": "速度對比",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0021",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Recovery Pose",
+      "label_zh_tw": "收勢姿態",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0022",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Closing Tableau",
+      "label_zh_tw": "收束畫面",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0023",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Reference Constraint",
+      "label_zh_tw": "參考約束",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0024",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Offscreen Arrival",
+      "label_zh_tw": "畫外進入",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0025",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Staggered Group Reaction",
+      "label_zh_tw": "錯時群體反應",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0026",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Camera Clearance",
+      "label_zh_tw": "鏡頭淨空",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0027",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Prop Insert",
+      "label_zh_tw": "道具插入",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0028",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Overlapping Action",
+      "label_zh_tw": "重疊動作",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0029",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Narrative Button",
+      "label_zh_tw": "敘事收束",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0030",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Staged Impact Illusion",
+      "label_zh_tw": "舞台衝擊錯覺",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0031",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Arcs",
+      "label_zh_tw": "弧線運動",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0032",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Staging",
+      "label_zh_tw": "演出佈局",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0033",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Axis of Action",
+      "label_zh_tw": "動作軸線",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0034",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Timing",
+      "label_zh_tw": "時間節奏",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0035",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Slow In and Slow Out",
+      "label_zh_tw": "緩入緩出",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0036",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Screen Direction",
+      "label_zh_tw": "畫面方向",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0037",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Offscreen Space",
+      "label_zh_tw": "畫外空間",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0038",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Insert Shot",
+      "label_zh_tw": "插入鏡頭",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0039",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Reference Motion Constraint",
+      "label_zh_tw": "參考動態約束",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CMP",
+      "category_reassignment": {
+        "decision": "D16",
+        "from_category_id": "ACN",
+        "id_unchanged": true
+      },
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0040",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Compositional Visual Weight",
+      "label_zh_tw": "構圖視覺重量",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ACN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ACN-0041",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Prop Continuity",
+      "label_zh_tw": "道具連戲",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE03"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ANG",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ANG-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "High angle",
+      "label_zh_tw": "俯角",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ANG",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ANG-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Low angle",
+      "label_zh_tw": "仰角",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ANG",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ANG-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Eye-level angle",
+      "label_zh_tw": "平視角",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE01"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ANG",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ANG-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Canted angle",
+      "label_zh_tw": "傾斜角",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ANG",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ANG-0005",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Bird's-eye view",
+      "label_zh_tw": "鳥瞰鏡頭（俯視）",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ANG",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ANG-0006",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Profile and three-quarter view",
+      "label_zh_tw": "側面與四分之三側視",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ATM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ATM-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Atmospheric haze and light shafts",
+      "label_zh_tw": "霧霾與光束",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ATM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ATM-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Fog",
+      "label_zh_tw": "霧",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "ATM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-ATM-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Rain",
+      "label_zh_tw": "雨",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CAM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CAM-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Pan",
+      "label_zh_tw": "水平搖鏡",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE01"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CAM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CAM-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Tilt",
+      "label_zh_tw": "垂直搖鏡",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE01"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CAM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CAM-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Dolly",
+      "label_zh_tw": "推軌移動",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE01"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CAM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CAM-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Crane",
+      "label_zh_tw": "搖臂",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CAM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CAM-0005",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Zoom",
+      "label_zh_tw": "變焦",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE01"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CAM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CAM-0006",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Handheld",
+      "label_zh_tw": "手持",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CAM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CAM-0007",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Stabilized body-mounted camera shot",
+      "label_zh_tw": "穩定器隨行鏡頭",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CAM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CAM-0008",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Whip pan",
+      "label_zh_tw": "甩鏡",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CAM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CAM-0009",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Dolly zoom",
+      "label_zh_tw": "推軌變焦（希區考克變焦）",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CAM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CAM-0010",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Orbiting camera shot",
+      "label_zh_tw": "環繞鏡頭",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CAM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CAM-0011",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Locked-off camera shot",
+      "label_zh_tw": "固定機位鏡頭",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CAM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CAM-0012",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Aerial camera shot",
+      "label_zh_tw": "空拍鏡頭",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CHR",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CHR-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Naturalistic screen performance",
+      "label_zh_tw": "自然主義銀幕表演",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CHR",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CHR-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Eyeline and gaze direction",
+      "label_zh_tw": "視線與目光方向",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CHR",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CHR-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Stylized performance",
+      "label_zh_tw": "風格化表演",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CHR",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CHR-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Character business",
+      "label_zh_tw": "角色小動作（表演細節）",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CLR",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CLR-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Color temperature",
+      "label_zh_tw": "色溫",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CLR",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CLR-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Complementary color contrast",
+      "label_zh_tw": "互補色對比",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CLR",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CLR-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Bleach bypass look",
+      "label_zh_tw": "留銀（跳漂白）影像質感",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CLR",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CLR-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Film grain texture",
+      "label_zh_tw": "底片顆粒質感",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CMP",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CMP-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Tonal separation",
+      "label_zh_tw": "明暗分離",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CMP",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CMP-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Aspect ratio",
+      "label_zh_tw": "畫幅比例",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CMP",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CMP-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Rule of thirds",
+      "label_zh_tw": "三分法構圖",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CMP",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CMP-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Leading lines",
+      "label_zh_tw": "引導線",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CMP",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CMP-0005",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Frame within a frame",
+      "label_zh_tw": "框中框構圖",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "CMP",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-CMP-0006",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Headroom and lead room",
+      "label_zh_tw": "頭上空間與視線／動勢前方空間",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "EDT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-EDT-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Cut",
+      "label_zh_tw": "硬切",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "EDT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-EDT-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Dissolve",
+      "label_zh_tw": "疊化",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "EDT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-EDT-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Crosscutting",
+      "label_zh_tw": "交叉剪輯",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "EDT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-EDT-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Match cut",
+      "label_zh_tw": "匹配剪接（相似剪接）",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "EDT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-EDT-0005",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "J-cut and L-cut",
+      "label_zh_tw": "J 型剪接與 L 型剪接（聲音先行或延後的剪接）",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "EDT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-EDT-0006",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Jump cut",
+      "label_zh_tw": "跳接",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "EDT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-EDT-0007",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Smash cut",
+      "label_zh_tw": "驟切（強烈反差剪接）",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "EDT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-EDT-0008",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Fade",
+      "label_zh_tw": "淡入淡出",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "FRM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-FRM-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Long shot",
+      "label_zh_tw": "遠景",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE01"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "FRM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-FRM-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Medium shot",
+      "label_zh_tw": "中景",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE01"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "FRM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-FRM-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Close-up",
+      "label_zh_tw": "特寫",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE01"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "FRM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-FRM-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Extreme close-up",
+      "label_zh_tw": "大特寫",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "FRM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-FRM-0005",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Over-the-shoulder shot",
+      "label_zh_tw": "過肩鏡頭",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "FRM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-FRM-0006",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Extreme long shot",
+      "label_zh_tw": "大遠景",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "GEN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-GEN-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Film noir visual style",
+      "label_zh_tw": "黑色電影視覺風格",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "GEN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-GEN-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "German Expressionist cinema",
+      "label_zh_tw": "德國表現主義電影",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "GEN",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-GEN-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Italian neorealism",
+      "label_zh_tw": "義大利新寫實主義",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "GFX",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-GFX-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Kinetic typography",
+      "label_zh_tw": "動態文字排印",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "GFX",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-GFX-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Parallax layer animation",
+      "label_zh_tw": "視差分層動畫",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "GFX",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-GFX-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Title sequence",
+      "label_zh_tw": "片頭字幕序列",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "GFX",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-GFX-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Particle system effects",
+      "label_zh_tw": "粒子系統特效",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "LGT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-LGT-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Shadow, separation, and fill",
+      "label_zh_tw": "陰影、分離與補光",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "LGT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-LGT-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Three-point lighting",
+      "label_zh_tw": "三點布光",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "LGT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-LGT-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "High-key lighting",
+      "label_zh_tw": "高調光",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "LGT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-LGT-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Low-key lighting",
+      "label_zh_tw": "低調光",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "LGT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-LGT-0005",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Rembrandt lighting",
+      "label_zh_tw": "倫勃朗光",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "LGT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-LGT-0006",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Motivated lighting",
+      "label_zh_tw": "動機光源照明",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "LGT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-LGT-0007",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Practical lighting",
+      "label_zh_tw": "實景燈具照明",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "LGT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-LGT-0008",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Backlight and rim light",
+      "label_zh_tw": "逆光與輪廓光",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "LGT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-LGT-0009",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Hard and soft light quality",
+      "label_zh_tw": "硬光與柔光",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "LGT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-LGT-0010",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Silhouette lighting",
+      "label_zh_tw": "剪影",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "OFX",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-OFX-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Rack focus",
+      "label_zh_tw": "移焦",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE01"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "OFX",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-OFX-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Lens flare",
+      "label_zh_tw": "鏡頭光暈",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "OFX",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-OFX-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Bokeh",
+      "label_zh_tw": "焦外成像（散景）",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "OFX",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-OFX-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Motion blur and shutter angle",
+      "label_zh_tw": "動態模糊與快門角度",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "OFX",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-OFX-0005",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Diffusion filter glow",
+      "label_zh_tw": "柔光濾鏡光暈",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "OPT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-OPT-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Depth of field",
+      "label_zh_tw": "景深",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE01"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "OPT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-OPT-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Focal length",
+      "label_zh_tw": "焦距",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "OPT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-OPT-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Aperture and T-stop",
+      "label_zh_tw": "光圈與 T 值",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "OPT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-OPT-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Anamorphic lensing",
+      "label_zh_tw": "變形鏡頭",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "OPT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-OPT-0005",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Deep focus",
+      "label_zh_tw": "深焦攝影",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "OPT",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-OPT-0006",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Split diopter",
+      "label_zh_tw": "分焦鏡片",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "PRD",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-PRD-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Costume as characterization",
+      "label_zh_tw": "服裝塑造角色",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "PRD",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-PRD-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Set dressing and props",
+      "label_zh_tw": "佈景陳設與道具",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "PRD",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-PRD-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Matte painting",
+      "label_zh_tw": "遮罩繪景",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "PRD",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-PRD-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Miniature model photography",
+      "label_zh_tw": "縮尺模型攝影",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "SND",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-SND-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Diegetic sound",
+      "label_zh_tw": "劇情內聲音",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "SND",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-SND-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Nondiegetic sound",
+      "label_zh_tw": "劇情外聲音",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE02"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "SND",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-SND-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Foley",
+      "label_zh_tw": "擬音",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "SND",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-SND-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Sound bridge",
+      "label_zh_tw": "聲音橋接",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "SND",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-SND-0005",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Contrapuntal sound",
+      "label_zh_tw": "對位聲音",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "SND",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-SND-0006",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Room tone and ambience",
+      "label_zh_tw": "環境音與房間底噪",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "TIM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-TIM-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Slow motion",
+      "label_zh_tw": "慢動作",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "TIM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-TIM-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Time-lapse",
+      "label_zh_tw": "縮時攝影",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "TIM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-TIM-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Speed ramp",
+      "label_zh_tw": "變速（速度漸變）",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "TIM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-TIM-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Freeze frame",
+      "label_zh_tw": "定格畫面（凍結畫面）",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "TIM",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-TIM-0005",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Reverse motion",
+      "label_zh_tw": "倒放",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "VIR",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-VIR-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Bullet time",
+      "label_zh_tw": "子彈時間",
+      "primary_level": "L2",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "VIR",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-VIR-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Forced perspective illusion",
+      "label_zh_tw": "強迫透視錯覺",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "VIR",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-VIR-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Hyperlapse",
+      "label_zh_tw": "移動縮時（超延時攝影）",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "VIS",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-VIS-0001",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Establishing shot",
+      "label_zh_tw": "定場鏡頭",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "VIS",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-VIS-0002",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Shot/reverse shot",
+      "label_zh_tw": "正反打鏡頭",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "VIS",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-VIS-0003",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Reaction shot",
+      "label_zh_tw": "反應鏡頭",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "VIS",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-VIS-0004",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Cutaway",
+      "label_zh_tw": "切出鏡頭（插切）",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    },
+    {
+      "body_availability": "private_pending_review",
+      "category_id": "VIS",
+      "components": {
+        "L1": "pending_review_body_private",
+        "L2": "pending_review_body_private",
+        "L3": "absent"
+      },
+      "id": "MCO-VIS-0005",
+      "knowledge_status": "registered_terminology_private_candidate",
+      "label_en": "Point-of-view shot",
+      "label_zh_tw": "主觀視角鏡頭",
+      "primary_level": "L1",
+      "publication_status": "withheld",
+      "review_status": {
+        "publication": "withheld",
+        "rights": "pending_review",
+        "technical": "pending_review"
+      },
+      "wave": "WAVE04"
+    }
+  ],
+  "what_this_is_not": [
+    "A terminology entry is not approved knowledge. Its definition, principles and prompts are private pending bodies.",
+    "Labels are general cinematic terminology or independently authored short labels. No source description, prompt or arrangement is reproduced.",
+    "A registered style identity is not an approved style profile.",
+    "No source locator, provenance mapping or review evidence is included."
+  ]
+}

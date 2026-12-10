@@ -1,0 +1,19 @@
+# Project text is stored and checked out with LF on every platform (owner decision D20).
+# eol=lf overrides core.autocrlf, so a Windows clone produces the same bytes as CI.
+* text=auto eol=lf
+
+# Binary assets are never converted.
+*.zip binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.pdf binary
+*.mp4 binary
+*.mov binary
+*.woff binary
+*.woff2 binary
+
+# Private raw sources are gitignored. If git ever examines one, its original bytes (CRLF included) are kept.
+sources/private/** -text

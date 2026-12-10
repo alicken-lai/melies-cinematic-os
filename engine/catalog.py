@@ -16,6 +16,27 @@ SCHEMA_VERSION = "1.0.0"
 EDITION = "v0.2.0"
 
 
+TERMINOLOGY_SOURCE = Path("knowledge") / "original" / "terminology.json"
+
+
+def knowledge_status_counts(root: Path) -> dict[str, Any]:
+    """Counts from tracked files only, so a clean checkout builds the same export."""
+    path = root / TERMINOLOGY_SOURCE
+    counts = dict(load_json(path)["counts"]) if path.exists() else {}
+    approved_components = counts.get("approved_l1_components", 0) + counts.get("approved_l2_components", 0)
+    return {
+        "approved_l1_components": counts.get("approved_l1_components", 0),
+        "approved_l2_components": counts.get("approved_l2_components", 0),
+        "approved_style_profiles": counts.get("approved_style_profiles", 0),
+        "locally_exported_knowledge_components": approved_components,
+        "private_candidates_with_pending_bodies": counts.get("private_candidates_with_pending_bodies", 0),
+        "registered_style_identities": counts.get("registered_style_identities", 0),
+        "registered_terminology_entries": counts.get("registered_terminology_entries", 0),
+        "remotely_published_knowledge_components": 0,
+        "verified_l3_components": counts.get("verified_l3_components", 0),
+    }
+
+
 def _sha256(payload: dict[str, Any]) -> str:
     raw = json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()
@@ -62,6 +83,7 @@ def catalog_document(root: Path) -> dict[str, Any]:
         "original_rights_approved_count": original["rights_approved_count"],
         "original_technically_reviewed_count": original["technically_reviewed_count"],
         "original_unresolved_count": original["unresolved_count"],
+        "knowledge_status_counts": knowledge_status_counts(root),
         "ranking_status": "deterministic_heuristic_not_experimentally_validated",
         "rights_filter_status": "fail_closed",
         "schema_version": SCHEMA_VERSION,

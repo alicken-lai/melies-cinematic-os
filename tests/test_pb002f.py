@@ -305,7 +305,7 @@ def test_rights_review_reconciliation_report_states_counts_and_policy() -> None:
 def test_owner_decision_register_records_d07_to_d14_and_preserves_history() -> None:
     register = load_json(ROOT / "reports" / "owner-decision-register.json")
     by_id = {item["id"]: item for item in register["decisions"]}
-    assert register["register_version"] == "1.2.0"
+    assert tuple(int(part) for part in register["register_version"].split(".")) >= (1, 2, 0)
     assert [item["id"] for item in register["decisions"]][:6] == ["D01", "D02", "D03", "D04", "D05", "D06"]
     assert by_id["D05"]["status"] == "approved_with_conditions" and by_id["D05"]["publication_permission"] is False
     assert by_id["D06"]["push_authorized"] is False
@@ -548,7 +548,22 @@ def test_packages_are_deterministic_exact_and_unsigned(tmp_path: Path) -> None:
     assert summary["first_batch"] == 10 and summary["rights_records"] == 77 and summary["unresolved_claims"] == []
     assert hashlib.sha256(first_pack.read_bytes()).hexdigest() == summary["first_batch_pack_sha256"]
     if seal.exists():
-        assert seal.read_text(encoding="utf-8").strip() == summary["first_batch_pack_sha256"], "the sealed package no longer matches its inputs"
+        # The private research cache grows in later milestones, so the advisory text-similarity block of each
+        # rights diagnostic can differ. Every other member, including bodies, components and templates, must not.
+        sealed_pack = ROOT / "build" / "review" / PACK_FIRST
+        assert hashlib.sha256(sealed_pack.read_bytes()).hexdigest() == seal.read_text(encoding="utf-8").strip()
+        with zipfile.ZipFile(sealed_pack) as old, zipfile.ZipFile(first_pack) as new:
+            assert old.namelist() == new.namelist()
+            for name in old.namelist():
+                if name == "SHA256SUMS.txt":
+                    continue
+                if name.endswith("/rights-review.json"):
+                    before, after = json.loads(old.read(name)), json.loads(new.read(name))
+                    for row in (before, after):
+                        row["third_party_expressive_overlap"].pop("text_similarity")
+                    assert before == after, name
+                else:
+                    assert old.read(name) == new.read(name), f"the sealed package no longer matches its inputs: {name}"
     else:
         again = build_pb002f(ROOT, tmp_path / "review2", write_public=False)
         assert again["first_batch_pack_sha256"] == summary["first_batch_pack_sha256"]

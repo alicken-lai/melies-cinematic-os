@@ -1,0 +1,570 @@
+{
+  "access_levels": [
+    "FULL_SOURCE_VERIFIED",
+    "SEARCH_EXCERPT_ONLY",
+    "UNVERIFIED"
+  ],
+  "access_status_and_authority_are_separate": true,
+  "approval_events_recorded": 0,
+  "approvals": {
+    "locally_exported": 0,
+    "publication_eligible": 0,
+    "remotely_published": 0,
+    "rights_approved": 0,
+    "technically_approved": 0
+  },
+  "authority_tiers": [
+    "academic",
+    "academic_reference",
+    "archive_museum",
+    "educational_resource",
+    "forum",
+    "government_agency",
+    "manufacturer_documentation",
+    "practitioner",
+    "professional_body",
+    "publisher_resource",
+    "reference_wiki",
+    "trade_press",
+    "unverified_mirror"
+  ],
+  "claims": {
+    "after": {
+      "claim_ids": 446,
+      "claim_rows": 715,
+      "rows_by_access_level": {
+        "FULL_SOURCE_VERIFIED": 628,
+        "UNVERIFIED": 87
+      }
+    },
+    "before": {
+      "claim_ids": 441,
+      "claim_rows": 701,
+      "rows_by_access_level": {
+        "FULL_SOURCE_VERIFIED": 612,
+        "SEARCH_EXCERPT_ONLY": 2,
+        "UNVERIFIED": 87
+      }
+    },
+    "citation_rows_replaced": 0,
+    "citation_rows_withdrawn": 15,
+    "claim_outcomes": {
+      "added": 6,
+      "corrected": 7,
+      "heuristic_not_evidence": 87,
+      "narrowed": 10,
+      "removed": 1,
+      "supported": 299,
+      "supported_jointly": 21,
+      "supported_strengthened": 16
+    },
+    "claims_added": [
+      "CLM-ATM-0003-07",
+      "CLM-CHR-0001-08",
+      "CLM-CHR-0001-09",
+      "CLM-EDT-0006-08",
+      "CLM-GEN-0001-07",
+      "CLM-GEN-0001-08"
+    ],
+    "claims_corrected": [
+      "CLM-CHR-0001-05",
+      "CLM-CHR-0003-03",
+      "CLM-CHR-0003-08",
+      "CLM-EDT-0006-04",
+      "CLM-GFX-0001-05",
+      "CLM-OFX-0004-05",
+      "CLM-VIS-0005-04"
+    ],
+    "claims_narrowed": [
+      "CLM-ANG-0005-04",
+      "CLM-CAM-0007-03",
+      "CLM-CAM-0009-03",
+      "CLM-CAM-0012-02",
+      "CLM-CLR-0003-01",
+      "CLM-CLR-0003-06",
+      "CLM-GEN-0002-01",
+      "CLM-GEN-0003-05",
+      "CLM-LGT-0006-05",
+      "CLM-OFX-0005-05"
+    ],
+    "claims_removed": [
+      "CLM-SND-0005-05"
+    ],
+    "claims_reworded_for_independence": [
+      "CLM-ANG-0005-01",
+      "CLM-CAM-0009-02",
+      "CLM-CAM-0011-04",
+      "CLM-CHR-0001-01",
+      "CLM-CHR-0001-02",
+      "CLM-CHR-0001-04",
+      "CLM-CLR-0004-01",
+      "CLM-CLR-0004-03",
+      "CLM-CMP-0003-06",
+      "CLM-CMP-0004-01",
+      "CLM-CMP-0006-01",
+      "CLM-EDT-0007-05",
+      "CLM-EDT-0008-04",
+      "CLM-EDT-0008-05",
+      "CLM-FRM-0004-04",
+      "CLM-GEN-0001-08",
+      "CLM-GEN-0003-02",
+      "CLM-GFX-0002-01",
+      "CLM-GFX-0003-01",
+      "CLM-GFX-0003-04",
+      "CLM-GFX-0003-06",
+      "CLM-LGT-0007-03",
+      "CLM-LGT-0008-01",
+      "CLM-LGT-0009-01",
+      "CLM-LGT-0009-02",
+      "CLM-OFX-0003-01",
+      "CLM-OFX-0004-02",
+      "CLM-OPT-0004-06",
+      "CLM-OPT-0006-04",
+      "CLM-PRD-0002-04",
+      "CLM-PRD-0002-06",
+      "CLM-PRD-0003-01",
+      "CLM-PRD-0004-01",
+      "CLM-SND-0005-01",
+      "CLM-TIM-0004-03",
+      "CLM-VIR-0001-01",
+      "CLM-VIS-0001-03",
+      "CLM-VIS-0004-01",
+      "CLM-VIS-0004-03",
+      "CLM-VIS-0005-01"
+    ],
+    "heuristic_rows_reviewed_as_non_evidence": 87,
+    "non_heuristic_rows_reviewed_against_cached_source": 614,
+    "pending_research_components": [],
+    "row_verdicts_all_rows_including_added": {
+      "partially_supported": 192,
+      "supported": 436,
+      "unsupported": 16
+    }
+  },
+  "date": "2026-12-10",
+  "diagnostics": {
+    "claim_text_vs_cited_source_overlap_max": 0.1935,
+    "content_quality": {
+      "identical_field_groups": 0,
+      "invalid_technique_references": 0,
+      "missing_individual_rights_review": 0,
+      "missing_technique_specific_content": 0,
+      "name_substitution_prompts": 0,
+      "semantic_field_errors": 0,
+      "unnecessary_duplicates": 0,
+      "unresolved_evidence": 0,
+      "unsupported_factual_claims": 0,
+      "unverified_model_claims": 0
+    },
+    "evidence": {
+      "access_level_mismatch": 0,
+      "fetched_claim_on_non_fetched_source": 0,
+      "unresolved_evidence": 0
+    },
+    "overlap_method": "5-word shingle ratio; a screening signal, not legal clearance",
+    "record_text_vs_cited_source_overlap_max": 0.0252,
+    "relations": {
+      "alias_of_uses": 0,
+      "bad_relation_vocabulary": 0,
+      "invalid_targets": 0,
+      "missing_conditions": 0,
+      "not_marked_proposal": 0
+    },
+    "uniqueness": {
+      "acn_ids_allocated": 0,
+      "duplicate_new_ids": 0,
+      "id_category_mismatch": 0,
+      "id_collisions_with_existing": 0,
+      "id_not_after_existing_maximum": 0,
+      "name_or_alias_collisions": 0
+    }
+  },
+  "hashes": {
+    "component_hash_changes": {
+      "L1": 70,
+      "L2": 70,
+      "L3": 0
+    },
+    "ids_allocated": [],
+    "record_version": "0.2.0-pb002h",
+    "records_changed": [
+      "MCO-ANG-0005",
+      "MCO-ANG-0006",
+      "MCO-ATM-0001",
+      "MCO-ATM-0002",
+      "MCO-ATM-0003",
+      "MCO-CAM-0007",
+      "MCO-CAM-0008",
+      "MCO-CAM-0009",
+      "MCO-CAM-0010",
+      "MCO-CAM-0011",
+      "MCO-CAM-0012",
+      "MCO-CHR-0001",
+      "MCO-CHR-0002",
+      "MCO-CHR-0003",
+      "MCO-CHR-0004",
+      "MCO-CLR-0002",
+      "MCO-CLR-0003",
+      "MCO-CLR-0004",
+      "MCO-CMP-0003",
+      "MCO-CMP-0004",
+      "MCO-CMP-0005",
+      "MCO-CMP-0006",
+      "MCO-EDT-0004",
+      "MCO-EDT-0005",
+      "MCO-EDT-0006",
+      "MCO-EDT-0007",
+      "MCO-EDT-0008",
+      "MCO-FRM-0004",
+      "MCO-FRM-0005",
+      "MCO-FRM-0006",
+      "MCO-GEN-0001",
+      "MCO-GEN-0002",
+      "MCO-GEN-0003",
+      "MCO-GFX-0001",
+      "MCO-GFX-0002",
+      "MCO-GFX-0003",
+      "MCO-GFX-0004",
+      "MCO-LGT-0006",
+      "MCO-LGT-0007",
+      "MCO-LGT-0008",
+      "MCO-LGT-0009",
+      "MCO-LGT-0010",
+      "MCO-OFX-0002",
+      "MCO-OFX-0003",
+      "MCO-OFX-0004",
+      "MCO-OFX-0005",
+      "MCO-OPT-0004",
+      "MCO-OPT-0005",
+      "MCO-OPT-0006",
+      "MCO-PRD-0001",
+      "MCO-PRD-0002",
+      "MCO-PRD-0003",
+      "MCO-PRD-0004",
+      "MCO-SND-0003",
+      "MCO-SND-0004",
+      "MCO-SND-0005",
+      "MCO-SND-0006",
+      "MCO-TIM-0001",
+      "MCO-TIM-0002",
+      "MCO-TIM-0003",
+      "MCO-TIM-0004",
+      "MCO-TIM-0005",
+      "MCO-VIR-0001",
+      "MCO-VIR-0002",
+      "MCO-VIR-0003",
+      "MCO-VIS-0001",
+      "MCO-VIS-0002",
+      "MCO-VIS-0003",
+      "MCO-VIS-0004",
+      "MCO-VIS-0005"
+    ],
+    "records_changed_count": 70,
+    "version_history_entry_per_changed_record": true
+  },
+  "order_sections": [
+    "P4 research evidence remediation",
+    "P5 rights review remediation",
+    "D19 schema and content repair"
+  ],
+  "partial_review_needed_rows": {
+    "count": 31,
+    "outcomes": {
+      "narrowed": 1,
+      "supported": 20,
+      "supported_jointly": 8,
+      "supported_strengthened": 2
+    },
+    "resolved": 31
+  },
+  "public_safety": "Counts, identifiers and statuses only. No definitions, prompts, claim text or source text.",
+  "remaining_weaknesses": [
+    "73 sourced claims still rest on Wikipedia alone; Wikipedia remains the most cited source type (79 sources).",
+    "4 definition claims rest only on weak-tier sources (see definition_claims_only_weak_tiers_after).",
+    "33 practitioner and 4 forum sources remain as corroboration for some practical claims.",
+    "Verdicts were made by AI agents; no human technical review has taken place.",
+    "Source terms of use were mostly not visible in the captured text; citation-only use is assumed, not confirmed by counsel.",
+    "Legal authorship of owner-directed AI-drafted text is unresolved."
+  ],
+  "report": "PB-002H Track B evidence and rights remediation summary for the 70 PB-002G general candidates",
+  "reviewers": {
+    "human_review": false,
+    "lead": "Track B AI agent",
+    "note": "Agent review is not technical approval. Verdicts are recorded for the owner and PM.",
+    "row_review_subagents": 4
+  },
+  "rights": {
+    "basis": "CC BY 4.0 proposed only for project-held rights in project wording, effective only after an individual owner decision bound to the current hash",
+    "d11_higgsfield_references_in_records": 0,
+    "individual_rights_records": 70,
+    "previous_version_kept_as_history": "1.0.0-pb002g",
+    "rights_approved": 0,
+    "rights_review_version": "2.0.0-pb002h",
+    "source_rights_rows": {
+      "first_cached_in_pb002h": 21,
+      "new_in_pb002h": 14,
+      "withdrawn_mirrors": 6
+    }
+  },
+  "schema": {
+    "invalid_after": 0,
+    "invalid_at_session_start": 70,
+    "invalid_at_session_start_reason": "technical_metadata was not an allowed property",
+    "invalid_before_content_remediation_against_current_schema": 0,
+    "path": "schemas/original-technique.schema.json",
+    "policy_fix": "status proposal added to every semantic relation of the 70 records",
+    "relations_without_proposal_status_after": 0,
+    "schema_request": "REQ-B1 optional technical_metadata object, applied by Track A",
+    "schema_sha256_at_validation": "57497ecc4ae26a0ec235a1d71db07433d3344d55447a736b7c7029150ce088d0",
+    "validated_on": "actual JSON file on disk with jsonschema Draft 2020-12"
+  },
+  "sources": {
+    "added": [
+      "ADOBE-AE-ANIMATING-TEXT",
+      "ASC-BLACK-STALLION-RAIN",
+      "ASC-JOHN-ALTON-NOIR",
+      "ASC-SEITZ-WILDER-NOIR",
+      "CHANDLER-GRAMTV-AUTHOR",
+      "COLUMBIA-VCM",
+      "KODAK-ESSENTIAL-REFERENCE-GUIDE",
+      "METOFFICE-WHAT-IS-FOG",
+      "SCOPE-LOWE-DONAT-ACTING",
+      "SDSA-SET-DECORATION-DEPT",
+      "UARK-MOVING-PICTURES-ACTING",
+      "UW-NEWS-SCREEN-ACTING",
+      "WDFM-MULTIPLANE-EDUCATOR-GUIDE",
+      "WDFM-MULTIPLANE-PINOCCHIO"
+    ],
+    "by_access_after": {
+      "fetched": 228
+    },
+    "by_access_before": {
+      "fetched": 218,
+      "search_excerpt": 2
+    },
+    "by_tier_after": {
+      "academic": 36,
+      "academic_reference": 3,
+      "archive_museum": 10,
+      "educational_resource": 12,
+      "forum": 4,
+      "government_agency": 1,
+      "manufacturer_documentation": 21,
+      "practitioner": 36,
+      "professional_body": 16,
+      "publisher_resource": 1,
+      "reference_wiki": 79,
+      "trade_press": 9
+    },
+    "by_tier_before": {
+      "academic": 31,
+      "academic_reference": 3,
+      "archive_museum": 8,
+      "educational_resource": 12,
+      "forum": 4,
+      "manufacturer_documentation": 19,
+      "practitioner": 36,
+      "professional_body": 12,
+      "publisher_resource": 1,
+      "reference_wiki": 79,
+      "trade_press": 9,
+      "unverified_mirror": 6
+    },
+    "cached_after": 228,
+    "cached_before": 218,
+    "cited_after": 228,
+    "cited_before": 220,
+    "fetch_failures_recorded": 25,
+    "fetch_logs": "per-worker Track B logs; the shared PB-002G fetch log is kept as history and not appended to",
+    "first_cached_in_pb002h": [
+      "ADOBE-JL-CUTS",
+      "ADOBE-JUMP-CUT",
+      "ADOBE-LENS-FLARE",
+      "ADOBE-MATCH-CUT",
+      "ADOBE-SPEED-RAMP",
+      "ADOBE-TIME-REMAP-HELP",
+      "ADOBE-TRANSITIONS",
+      "ASC-BLADE-RUNNER-FX",
+      "ASC-DIFFUSION-CONFUSION-1",
+      "ASC-ENTRANCE-PUPIL",
+      "ASC-JACKSON-LOTR-INTERVIEW",
+      "ASC-LIGHT-QUALITY-101",
+      "ASC-RING-BEARERS-LOTR",
+      "ASC-SHOT-CRAFT-SMOKE-FOG",
+      "ASC-TEMPLE-OF-DOOM-VFX",
+      "ASC-TOLAND-CITIZEN-KANE",
+      "BRITANNICA-FILM-NOIR",
+      "DFI-RAIN-SCENES",
+      "ORLY-FILMTV-ACTING-BLOCKING-BUSINESS",
+      "OSCARS-GREAT-COSTUME-DESIGN",
+      "OSEMAN-SHUTTER-ANGLES"
+    ],
+    "removed": [
+      "BLACKMAGIC-FUSION-TITLE-ANIM",
+      "CHANDLER-GRAMMAR-TV-FILM",
+      "EBIN-NAREMORE-ACTING-IN-CINEMA",
+      "SE-CAINE-ACTING-IN-FILM",
+      "SE-STATEMENT-SOUND-1928",
+      "TAGG-MONACO-FILM-TERMS"
+    ]
+  },
+  "statuses": {
+    "publication_status": "withheld",
+    "rights_status": "pending_review",
+    "technical_review_status": "pending_review"
+  },
+  "unverified_mirrors": {
+    "author_copy_replacing_third_party_copy": {
+      "CHANDLER-GRAMMAR-TV-FILM": "CHANDLER-GRAMTV-AUTHOR"
+    },
+    "claim_rows_citing_mirrors_after": 0,
+    "claim_rows_citing_mirrors_before": 19,
+    "ebin_pub_replacement": {
+      "replaced_by": [
+        "UARK-MOVING-PICTURES-ACTING",
+        "WIKI-SILENT-FILM"
+      ],
+      "withdrawn": "EBIN-NAREMORE-ACTING-IN-CINEMA"
+    },
+    "withdrawn_source_ids": [
+      "BLACKMAGIC-FUSION-TITLE-ANIM",
+      "CHANDLER-GRAMMAR-TV-FILM",
+      "EBIN-NAREMORE-ACTING-IN-CINEMA",
+      "SE-CAINE-ACTING-IN-FILM",
+      "SE-STATEMENT-SOUND-1928",
+      "TAGG-MONACO-FILM-TERMS"
+    ]
+  },
+  "weak_records": {
+    "MCO-ATM-0003": {
+      "after": {
+        "by_tier": {
+          "academic_reference": 1,
+          "educational_resource": 1,
+          "practitioner": 1,
+          "professional_body": 2
+        },
+        "fully_read_sources": 5,
+        "non_weak_tier_sources": 4
+      },
+      "before": {
+        "by_tier": {
+          "academic_reference": 1,
+          "educational_resource": 1,
+          "practitioner": 1,
+          "professional_body": 1
+        },
+        "fully_read_sources": 4,
+        "non_weak_tier_sources": 3
+      }
+    },
+    "MCO-CAM-0010": {
+      "after": {
+        "by_tier": {
+          "academic": 1,
+          "educational_resource": 2,
+          "practitioner": 3,
+          "reference_wiki": 2
+        },
+        "fully_read_sources": 8,
+        "non_weak_tier_sources": 3
+      },
+      "before": {
+        "by_tier": {
+          "academic": 1,
+          "educational_resource": 1,
+          "practitioner": 3,
+          "reference_wiki": 2
+        },
+        "fully_read_sources": 7,
+        "non_weak_tier_sources": 2
+      }
+    },
+    "MCO-CHR-0001": {
+      "after": {
+        "by_tier": {
+          "academic": 4,
+          "reference_wiki": 3
+        },
+        "fully_read_sources": 7,
+        "non_weak_tier_sources": 4
+      },
+      "before": {
+        "by_tier": {
+          "academic": 1,
+          "reference_wiki": 3
+        },
+        "fully_read_sources": 4,
+        "non_weak_tier_sources": 1
+      }
+    },
+    "MCO-GEN-0001": {
+      "after": {
+        "by_tier": {
+          "academic_reference": 1,
+          "professional_body": 2,
+          "reference_wiki": 1
+        },
+        "fully_read_sources": 4,
+        "non_weak_tier_sources": 3
+      },
+      "before": {
+        "by_tier": {
+          "academic_reference": 1,
+          "reference_wiki": 1
+        },
+        "fully_read_sources": 2,
+        "non_weak_tier_sources": 1
+      }
+    }
+  },
+  "wikipedia_dependency": {
+    "after": {
+      "claim_rows": 193,
+      "claims_only_wikipedia": 73,
+      "sources": 79
+    },
+    "before": {
+      "claim_rows": 193,
+      "claims_only_wikipedia": 78,
+      "sources": 79
+    },
+    "definition_claims_only_weak_tiers_after": [
+      "CLM-ANG-0006-01",
+      "CLM-GFX-0002-01",
+      "CLM-GFX-0003-01",
+      "CLM-OFX-0003-01",
+      "CLM-PRD-0002-06"
+    ],
+    "definition_claims_only_weak_tiers_before": [
+      "CLM-ANG-0006-01",
+      "CLM-ATM-0002-01",
+      "CLM-CHR-0004-01",
+      "CLM-CLR-0004-01",
+      "CLM-CMP-0004-04",
+      "CLM-CMP-0005-01",
+      "CLM-GFX-0002-01",
+      "CLM-GFX-0003-01",
+      "CLM-LGT-0010-01",
+      "CLM-OFX-0003-01",
+      "CLM-OFX-0004-02",
+      "CLM-PRD-0002-01",
+      "CLM-PRD-0002-06",
+      "CLM-SND-0006-01",
+      "CLM-VIR-0001-01",
+      "CLM-VIR-0002-01"
+    ],
+    "records_without_non_weak_source_after": [],
+    "records_without_non_weak_source_before": [
+      "MCO-CMP-0005",
+      "MCO-GFX-0002"
+    ],
+    "weak_tiers": [
+      "forum",
+      "practitioner",
+      "reference_wiki",
+      "trade_press",
+      "unverified_mirror"
+    ]
+  }
+}

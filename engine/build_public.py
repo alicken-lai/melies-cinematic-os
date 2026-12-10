@@ -6,6 +6,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
+from engine.catalog import TERMINOLOGY_SOURCE, knowledge_status_counts
 from engine.export_ai import V01_COMMIT, export_ai_assets
 from engine.jsonio import dump_json, dump_text, load_json
 from engine.original_knowledge import coverage
@@ -34,7 +35,8 @@ def approved_only(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return sorted(exported, key=lambda item: str(item["id"]))
 
 
-def _llms_text(categories: list[dict[str, Any]], approved_count: int) -> str:
+def _llms_text(categories: list[dict[str, Any]], approved_count: int, status: dict[str, Any] | None = None) -> str:
+    status = status or {}
     lines = [
         "# MÉLIÈS Cinematic OS",
         "",
@@ -52,6 +54,20 @@ def _llms_text(categories: list[dict[str, Any]], approved_count: int) -> str:
         "L1 core knowledge can be published without L3 model evidence after component approvals exist.",
         "This export has no approved component markdown until those approvals exist.",
         "",
+        "## Knowledge status counts",
+        "",
+        f"- Registered terminology entries (labels only, D17): {status.get('registered_terminology_entries', 0)}",
+        f"- Private candidates with pending bodies: {status.get('private_candidates_with_pending_bodies', 0)}",
+        f"- Approved L1 components: {status.get('approved_l1_components', 0)}",
+        f"- Approved L2 components: {status.get('approved_l2_components', 0)}",
+        f"- Empirically verified L3 components: {status.get('verified_l3_components', 0)}",
+        f"- Registered style identities: {status.get('registered_style_identities', 0)}; approved style profiles: {status.get('approved_style_profiles', 0)}",
+        f"- Locally exported knowledge components: {status.get('locally_exported_knowledge_components', 0)}",
+        f"- Remotely published knowledge components: {status.get('remotely_published_knowledge_components', 0)}",
+        "",
+        "dist/terminology.json is a terminology directory. An entry there is not approved knowledge, and its body stays private.",
+        "Retrieval never falls back to private records.",
+        "",
         "## Start here",
         "",
         "- README.md",
@@ -67,6 +83,7 @@ def _llms_text(categories: list[dict[str, Any]], approved_count: int) -> str:
         "- knowledge/taxonomy.json",
         "- styles/registry.json",
         "- dist/index.json",
+        "- dist/terminology.json",
         "- adapters/google-flow/capabilities.json",
         "",
         "## Category chunks",
@@ -131,7 +148,12 @@ def build_public(root: Path) -> dict[str, Any]:
         },
     )
     dump_json(root / "dist" / "styles.json", registry)
+    status = knowledge_status_counts(root)
+    if (root / TERMINOLOGY_SOURCE).exists():
+        dump_json(root / "dist" / "terminology.json", load_json(root / TERMINOLOGY_SOURCE))
     index = {
+        "knowledge_status_counts": status,
+        "terminology": "dist/terminology.json",
         "approved_technique_count": len(approved),
         "original_candidate_count": original["original_candidate_count"],
         "original_published_count": original["published_count"],
@@ -154,7 +176,7 @@ def build_public(root: Path) -> dict[str, Any]:
         "universal_agent_support": False,
     }
     dump_json(root / "dist" / "index.json", index)
-    text = _llms_text(categories, len(approved))
+    text = _llms_text(categories, len(approved), status)
     dump_text(root / "llms.txt", text)
     dump_text(root / "dist" / "llms-full.txt", text)
     dump_text(

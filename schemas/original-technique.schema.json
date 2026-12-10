@@ -35,7 +35,7 @@
   ],
   "properties": {
     "id": {"type": "string", "pattern": "^MCO-[A-Z]{3}-[0-9]{4}$"},
-    "category_id": {"type": "string"},
+    "category_id": {"type": "string", "enum": ["CAM", "FRM", "ANG", "LGT", "CMP", "OPT", "CLR", "TIM", "OFX", "EDT", "ATM", "GEN", "VIR", "SND", "VIS", "CHR", "PRD", "GFX", "ACN"]},
     "name_en": {"type": "string", "minLength": 2},
     "name_zh_tw": {"type": "string", "minLength": 1},
     "definition_en": {"type": "string", "minLength": 40},
@@ -77,6 +77,31 @@
     "prompt_metadata": {"type": "object"},
     "auditory_characteristics": {"type": "array", "items": {"type": "string"}, "minItems": 1},
     "record_version": {"type": "string"},
-    "revision": {"type": "object"}
+    "revision": {"type": "object"},
+    "technical_metadata": {
+      "type": "object",
+      "properties": {
+        "controllable_parameters": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1},
+        "metadata_is_not_a_model_capability_claim": {"const": true}
+      },
+      "required": ["controllable_parameters", "metadata_is_not_a_model_capability_claim"]
+    },
+    "category_history": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["from_category_id", "to_category_id", "decision", "date", "id_unchanged"],
+        "properties": {
+          "from_category_id": {"type": "string"},
+          "to_category_id": {"type": "string"},
+          "decision": {"type": "string", "pattern": "^D[0-9]{2}$"},
+          "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+          "id_unchanged": {"const": true},
+          "note": {"type": "string"}
+        }
+      }
+    }
   }
 }

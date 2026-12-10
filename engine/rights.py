@@ -133,9 +133,26 @@ def _license_text(owner: str, source_id: str, evidence: str, spdx: str) -> dict[
     )
 
 
+def _terminology() -> dict[str, Any]:
+    """D17 index of IDs, general terminology labels and statuses. No license is claimed for general terms."""
+    return _record(
+        license=None,
+        owner=OWNER,
+        provenance="independent_terminology_index_d17",
+        publication_status="terminology_publication_d17",
+        review_status="owner_decision_d17",
+        rights_evidence="D17",
+        rights_status="public_terminology",
+        source_id=PROJECT,
+        spdx=None,
+    )
+
+
 def classify_path(rel: str) -> dict[str, Any]:
     """Return rights metadata for one repo-relative path. Unclassified paths fail closed."""
     path = rel.replace("\\", "/")
+    if path in {"knowledge/original/terminology.json", "dist/terminology.json"}:
+        return _terminology()
     if path in {"LICENSE", "LICENSES/Apache-2.0.txt"}:
         return _license_text(
             "Apache Software Foundation",
@@ -230,6 +247,10 @@ def classify_path(rel: str) -> dict[str, Any]:
         "reports/knowledge-quality-summary.md",
         "reports/research-evidence-summary.json",
         "reports/pm-acceptance-pb002g.md",
+        ".gitattributes",
+        "reports/batch-approval-policy.md",
+        "reports/cross-platform-reproducibility.md",
+        "reports/evidence-remediation-summary.json",
     }:
         return _software("project_documentation_or_legal_text")
     raise KeyError(path)
@@ -260,7 +281,9 @@ def fail_closed_errors(record: dict[str, Any], *, label: str) -> list[str]:
         errors.append(f"{label} project-owned content needs an approved license")
     if rights == "license_text" and publication != "license_text_reproduction":
         errors.append(f"{label} license text must stay a reproduction, not a relicensed work")
-    if rights not in {None, "", "unknown", "missing", "project_owned", "license_text", "restricted"}:
+    if rights == "public_terminology" and (license_name not in (None, "") or record.get("rights_evidence") != "D17"):
+        errors.append(f"{label} public terminology carries no license and needs D17")
+    if rights not in {None, "", "unknown", "missing", "project_owned", "license_text", "restricted", "public_terminology"}:
         errors.append(f"{label} unsupported rights_status {rights}")
     if publication == "licensed_publication" and license_name in (None, ""):
         errors.append(f"{label} licensed publication needs a license")

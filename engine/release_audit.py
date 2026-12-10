@@ -113,6 +113,19 @@ def decision_errors(root: Path) -> list[str]:
         for key in ("merge_authorized", "force_push_authorized", "tag_or_release_authorized", "individual_record_approval"):
             if d14.get(key) is not False:
                 errors.append(f"D14 {key} must stay false")
+    if str(payload.get("register_version", "")) >= "1.3.0":
+        for decision_id in ("D15", "D16", "D17", "D18", "D19", "D20"):
+            decision = by_id.get(decision_id, {})
+            if decision.get("status") != "approved":
+                errors.append(f"{decision_id} is not recorded as approved")
+            if decision.get("individual_record_approval") is not False:
+                errors.append(f"{decision_id} must not approve an individual record")
+            if not (decision.get("owner_confirmation") or {}).get("evidence"):
+                errors.append(f"{decision_id} lacks owner-confirmation evidence")
+        if by_id.get("D17", {}).get("publication_permission") != "terminology_and_safe_indexes_only":
+            errors.append("D17 permits terminology and safe indexes only")
+        if by_id.get("D18", {}).get("agent_may_sign_or_confirm") is not False:
+            errors.append("D18 must not let an agent sign or confirm a batch")
     return errors
 
 

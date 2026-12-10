@@ -14,9 +14,13 @@ from engine.jsonio import load_json
 
 PILOT_DATE = "2026-12-09"
 HISTORICAL_CATALOG_PATH = Path(__file__).resolve().parents[1] / "build" / "private" / "original" / "pilot-records.json"
-CURRENT_CATALOG_PATH = Path(__file__).resolve().parents[1] / "build" / "private" / "original" / "pilot-records-v2.json"
-# The current candidate version is preferred. The historical file is never modified and stays readable.
-CATALOG_PATH = CURRENT_CATALOG_PATH if CURRENT_CATALOG_PATH.exists() else HISTORICAL_CATALOG_PATH
+PB002F_CATALOG_PATH = Path(__file__).resolve().parents[1] / "build" / "private" / "original" / "pilot-records-v2.json"
+CURRENT_CATALOG_PATH = Path(__file__).resolve().parents[1] / "build" / "private" / "original" / "pilot-records-v3.json"
+# The newest candidate revision is preferred. Earlier revision files are never modified and stay readable.
+CATALOG_PATH = next(
+    (path for path in (CURRENT_CATALOG_PATH, PB002F_CATALOG_PATH) if path.exists()),
+    HISTORICAL_CATALOG_PATH,
+)
 
 ORIGINAL_CATEGORIES: tuple[dict[str, str], ...] = (
     {"category_id": "CAM", "slug": "camera-movement", "title_en": "Camera Movement", "title_zh_tw": "攝影機運動"},
@@ -39,6 +43,21 @@ ORIGINAL_CATEGORIES: tuple[dict[str, str], ...] = (
     {"category_id": "GFX", "slug": "motion-graphics", "title_en": "Motion Graphics", "title_zh_tw": "動態圖形"},
     {"category_id": "ACN", "slug": "action-choreography", "title_en": "Action Choreography", "title_zh_tw": "動作編排"},
 )
+
+
+# An ID prefix is a historical namespace. Owner decision D16 moved this concept to Composition
+# without changing its stable ID, so its category no longer equals its prefix.
+CATEGORY_REASSIGNMENTS: dict[str, dict[str, str]] = {
+    "MCO-ACN-0040": {"date": "2026-12-10", "decision": "D16", "from_category_id": "ACN", "to_category_id": "CMP"},
+}
+
+
+def expected_category(technique_id: str) -> str:
+    reassigned = CATEGORY_REASSIGNMENTS.get(technique_id)
+    if reassigned:
+        return reassigned["to_category_id"]
+    parts = technique_id.split("-")
+    return parts[1] if len(parts) == 3 else ""
 
 
 def pilot_records() -> list[dict[str, Any]]:

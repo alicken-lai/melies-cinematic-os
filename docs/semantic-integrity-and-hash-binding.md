@@ -8,6 +8,10 @@ An `MCO-` ID names one concept for its whole life. PB-002E reused five action ID
 
 `reports/semantic-identity-audit.json` lists, for each historical action ID, the PB-002D name, the PB-002E name, the PB-002F name, and the result. `reports/semantic-id-migration.md` is the readable form. The regression fixture `tests/fixtures/semantic-identity.json` checks meaning, not only string IDs: for each historical ID it holds the expected historical name, keywords that the definition must still contain, and the relationship type that must hold.
 
+## Category reassignment without a new ID
+
+An ID prefix records the namespace in which the ID was allocated. Owner decision D16 moved `MCO-ACN-0040` (Compositional Visual Weight) to Composition. Its record now has `category_id: "CMP"` and a `category_history` entry naming D16; the ID, the names and both component hashes are unchanged, and no CMP ID was allocated for it. `engine/original_records.py` lists the reassignment, and `id_errors` accepts either the prefix or the reassigned category.
+
 ## Relationship vocabulary
 
 Semantic relations use only `alias_of`, `variant_of`, `specialization_of`, `broader_than`, `narrower_than`, `related_to`, and `supersedes`. A synonym is recorded in `aliases` and `former_names`, not as a self relation. `alias_of` is reserved for a different record that carries the same concept. Every relation is a proposal. A `specialization_of` relation has a matching `broader_than` relation on the other record, and `related_to` is symmetric. `distinct: true` marks concepts that share words or neighbors but are different ideas.
@@ -31,6 +35,8 @@ An event carries `binding` (`component`, `stable_record`, or the legacy default)
 - An L2 change does not invalidate an unchanged L1 approval, and the reverse, unless a shared dependency changes. The shared dependency is the record id.
 - A rights approval cites the individual rights-review record. A rights record issued for a different component hash does not transfer.
 - Approvals are never copied between revisions. A stale approval is rejected.
+- A batch manifest (D18) lists exact component hashes and a shared-dependency hash. A confirmed batch decision expands into one ordinary event per component; see `reports/batch-approval-policy.md`.
+- Relations between records of the same review generation are mirrored (`related_to` both ways, `specialization_of` with `broader_than`). A relation from a newer record to an earlier one is not mirrored into the earlier record until that record's next revision, so unchanged components under review keep their hashes.
 
 ## Style identities
 

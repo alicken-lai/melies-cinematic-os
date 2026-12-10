@@ -145,6 +145,99 @@
       "scope": "Conditional authorization to commit and push the audited feature branch.",
       "status": "approved_with_conditions",
       "tag_or_release_authorized": false
+    },
+    {
+      "conditions": [
+        "Names and knowledge bodies of the 12 restored historical concepts and the 11 newly allocated semantic IDs remain subject to individual review.",
+        "Governance approval is not an individual technical, rights or publication approval of any record or component."
+      ],
+      "id": "D15",
+      "individual_record_approval": false,
+      "owner_confirmation": {
+        "evidence": "Project owner order MELIES-PB-002H Rev.2, dated 2026-12-10",
+        "recorded_from": "the owner order text, not from an agent self-approval"
+      },
+      "scope": "Accept the 12 restored historical concepts and the 11 newly allocated semantic IDs.",
+      "status": "approved"
+    },
+    {
+      "conditions": [
+        "The stable ID MCO-ACN-0040 and its semantic identity are preserved; the ID prefix is a historical namespace.",
+        "No duplicate CMP ID is created.",
+        "Governance approval is not an individual technical, rights or publication approval of any record or component."
+      ],
+      "id": "D16",
+      "individual_record_approval": false,
+      "owner_confirmation": {
+        "evidence": "Project owner order MELIES-PB-002H Rev.2, dated 2026-12-10",
+        "recorded_from": "the owner order text, not from an agent self-approval"
+      },
+      "scope": "Reclassify MCO-ACN-0040 under Composition (CMP) while preserving its original stable ID and semantic identity.",
+      "status": "approved"
+    },
+    {
+      "conditions": [
+        "Public metadata may contain stable IDs, general cinematic terminology, independently authored short labels, registered style identities, category navigation, maturity, review and availability statuses, and safe counts.",
+        "Pending knowledge bodies, source descriptions, private provenance mappings, protected database arrangements, third-party prompt bodies, private source locators and sensitive review evidence stay private.",
+        "Public indexes are structured independently and do not recreate a third-party catalog arrangement.",
+        "A terminology entry is not approved knowledge.",
+        "Governance approval is not an individual technical, rights or publication approval of any record or component."
+      ],
+      "id": "D17",
+      "individual_record_approval": false,
+      "owner_confirmation": {
+        "evidence": "Project owner order MELIES-PB-002H Rev.2, dated 2026-12-10",
+        "recorded_from": "the owner order text, not from an agent self-approval"
+      },
+      "publication_permission": "terminology_and_safe_indexes_only",
+      "scope": "Permit publication of general cinematic terminology, registered style names and safe catalog indexes. Pending knowledge bodies remain private.",
+      "status": "approved"
+    },
+    {
+      "agent_may_sign_or_confirm": false,
+      "conditions": [
+        "A batch manifest enumerates each component with its exact hash; a confirmed batch decision expands into individual auditable review events.",
+        "Unlisted assets, unauthorized roles, missing rights evidence, hash mismatches, stale content, unsigned templates, modified shared dependencies and unresolved mandatory technical errors are rejected.",
+        "A ZIP checksum alone is not approval.",
+        "Governance approval is not an individual technical, rights or publication approval of any record or component."
+      ],
+      "id": "D18",
+      "individual_record_approval": false,
+      "owner_confirmation": {
+        "evidence": "Project owner order MELIES-PB-002H Rev.2, dated 2026-12-10",
+        "recorded_from": "the owner order text, not from an agent self-approval"
+      },
+      "scope": "Implement manifest-based batch review and approval, eliminating unnecessary repetitive manual approval forms while preserving individual auditable decisions.",
+      "status": "approved"
+    },
+    {
+      "conditions": [
+        "No fabricated citations or verification results; unsupported claims are narrowed, corrected, removed or marked pending research.",
+        "Governance approval is not an individual technical, rights or publication approval of any record or component."
+      ],
+      "id": "D19",
+      "individual_record_approval": false,
+      "owner_confirmation": {
+        "evidence": "Project owner order MELIES-PB-002H Rev.2, dated 2026-12-10",
+        "recorded_from": "the owner order text, not from an agent self-approval"
+      },
+      "scope": "Repair schemas, strengthen research evidence and replace unverified mirror-source dependencies for the 70 new technique candidates.",
+      "status": "approved"
+    },
+    {
+      "conditions": [
+        "Original private source bytes, including CRLF sources, and historical review package hashes are preserved.",
+        "No unaudited mass rewriting; any renormalization is audited file by file.",
+        "Governance approval is not an individual technical, rights or publication approval of any record or component."
+      ],
+      "id": "D20",
+      "individual_record_approval": false,
+      "owner_confirmation": {
+        "evidence": "Project owner order MELIES-PB-002H Rev.2, dated 2026-12-10",
+        "recorded_from": "the owner order text, not from an agent self-approval"
+      },
+      "scope": "Implement cross-platform Git newline and deterministic hash consistency safeguards.",
+      "status": "approved"
     }
   ],
   "history": [
@@ -156,9 +249,14 @@
       "change": "D07 to D14 recorded from the owner PB-002F Rev.2 order. D01 to D06 unchanged.",
       "date": "2026-12-09",
       "version": "1.2.0"
+    },
+    {
+      "change": "D15 to D20 recorded from the owner PB-002H Rev.2 order. D01 to D14 unchanged.",
+      "date": "2026-12-10",
+      "version": "1.3.0"
     }
   ],
   "project": "MÉLIÈS Cinematic OS",
-  "register_version": "1.2.0",
+  "register_version": "1.3.0",
   "silence_is_not_permission": true
 }

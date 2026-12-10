@@ -18,6 +18,8 @@
     "binding": {"type": "string", "enum": ["legacy_record", "stable_record", "component"]},
     "component": {"type": ["string", "null"], "enum": ["L1", "L2", "L3", null]},
     "template_only": {"type": "boolean"},
+    "batch_id": {"type": "string", "minLength": 1},
+    "batch_manifest_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
     "content_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
     "reviewer": {"type": "string", "minLength": 1},
     "reviewer_role": {

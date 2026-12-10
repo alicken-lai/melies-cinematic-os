@@ -5,6 +5,7 @@
   "schema_version": "1.0.0",
   "sources": [
     {
+      "authority_tier": "academic",
       "id": "YALE-FILM-CINE",
       "license": "all_rights_reserved_citation_only",
       "publisher": "Yale University",
@@ -23,6 +24,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "id": "YALE-NI-GLOSS",
       "license": "all_rights_reserved_citation_only",
       "publisher": "Yale National Initiative",
@@ -186,6 +188,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "id": "LIBRETEXTS-3POINT",
       "license": "license_not_stated_on_fetched_page_citation_only",
       "publisher": "Humanities LibreTexts, Roslin Smith, SUNY Fredonia",
@@ -245,6 +248,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "id": "OPENALG-EDITING",
       "license": "license_not_stated_on_fetched_page_citation_only",
       "publisher": "Film Appreciation, OpenALG (author not shown on the fetched page)",
@@ -263,6 +267,7 @@
       ]
     },
     {
+      "authority_tier": "archive_museum",
       "id": "ACMI-FOLEY",
       "license": "license_not_stated_on_fetched_page_citation_only",
       "publisher": "ACMI, Australian Centre for the Moving Image",
@@ -274,6 +279,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "id": "MIT-FILM-LEXICON",
       "license": "license_not_stated_on_fetched_page_citation_only",
       "publisher": "MIT, Ramparts commentary guides (author not shown on the fetched page)",
@@ -296,6 +302,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "id": "BROOKLYN-FILM-GLOSSARY",
       "license": "license_not_stated_on_fetched_page_citation_only",
       "publisher": "Brooklyn College, CUNY (course glossary page)",
@@ -384,6 +391,7 @@
     },
     {
       "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "authority_tier": "reference_wiki",
       "id": "WIKI-TRACKING-SHOT",
       "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
       "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
@@ -416,6 +424,7 @@
     },
     {
       "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "authority_tier": "reference_wiki",
       "id": "WIKI-CAMERA-ANGLE",
       "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
       "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
@@ -430,6 +439,7 @@
     },
     {
       "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "authority_tier": "reference_wiki",
       "id": "WIKI-CLOSE-UP",
       "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
       "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
@@ -480,6 +490,7 @@
     },
     {
       "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "authority_tier": "reference_wiki",
       "id": "WIKI-DOLLY-ZOOM",
       "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
       "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
@@ -543,6 +554,7 @@
     },
     {
       "access_method": "plain text of the page source read through the MediaWiki raw action on 2026-12-09; cached privately under build/",
+      "authority_tier": "reference_wiki",
       "id": "WIKI-INSERT",
       "license": "cc_by_sa_4.0_stated_by_publisher_citation_only_no_text_reused",
       "publisher": "Wikipedia, the free encyclopedia (Wikimedia Foundation); text under CC BY-SA 4.0 per the page footer",
@@ -579,6 +591,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "ABELCINE-BOKEH",
       "license": "all_rights_reserved_citation_only",
@@ -592,6 +605,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "ACTORSGYM-BUSINESS",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -605,10 +619,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "manufacturer_documentation",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ADOBE-JL-CUTS",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "Adobe",
       "retrieved": "fetched",
       "title": "What is an L cut and J cut in film? (Adobe)",
@@ -619,10 +635,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "manufacturer_documentation",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ADOBE-JUMP-CUT",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "Adobe",
       "retrieved": "fetched",
       "title": "What is a jump cut, and how to edit one in Premiere (Adobe)",
@@ -632,10 +650,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "manufacturer_documentation",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ADOBE-LENS-FLARE",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "Adobe",
       "retrieved": "fetched",
       "title": "The power of lens flare in photography - Adobe",
@@ -646,10 +666,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "manufacturer_documentation",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ADOBE-MATCH-CUT",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "Adobe",
       "retrieved": "fetched",
       "title": "What is a match cut in film and how to create one (Adobe)",
@@ -659,10 +681,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "manufacturer_documentation",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ADOBE-SPEED-RAMP",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "Adobe",
       "retrieved": "fetched",
       "title": "Create action speed ramps with Premiere (Adobe)",
@@ -672,10 +696,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "manufacturer_documentation",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ADOBE-TIME-REMAP-HELP",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "Adobe",
       "retrieved": "fetched",
       "title": "Change clip speed and duration using Time Remapping (Adobe Premiere help)",
@@ -686,10 +712,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "manufacturer_documentation",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ADOBE-TRANSITIONS",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "Adobe",
       "retrieved": "fetched",
       "title": "Video transitions: Learn types of transitions in film (Adobe; URL smash-cut.html served the transitions page)",
@@ -699,6 +727,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "ARXIV-MOVIECUTS-HTML",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -716,10 +745,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "professional_body",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ASC-BLADE-RUNNER-FX",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "American Society of Cinematographers (American Cinematographer)",
       "retrieved": "fetched",
       "title": "Blade Runner: Special Photographic Effects (David Dryer, American Cinematographer)",
@@ -729,10 +760,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "professional_body",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ASC-DIFFUSION-CONFUSION-1",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "American Society of Cinematographers (American Cinematographer)",
       "retrieved": "fetched",
       "title": "Shot Craft: Diffusion Confusion Part 1 (American Cinematographer)",
@@ -742,10 +775,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "professional_body",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ASC-ENTRANCE-PUPIL",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "American Society of Cinematographers",
       "retrieved": "fetched",
       "title": "Shot Craft: The Entrance Pupil of the Lens",
@@ -756,10 +791,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "professional_body",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ASC-JACKSON-LOTR-INTERVIEW",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "American Society of Cinematographers (American Cinematographer)",
       "retrieved": "fetched",
       "title": "Peter Jackson on Making The Lord of the Rings (American Cinematographer interview)",
@@ -769,10 +806,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "professional_body",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ASC-LIGHT-QUALITY-101",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "American Society of Cinematographers (American Cinematographer)",
       "retrieved": "fetched",
       "title": "Shot Craft: Light Quality 101 (American Cinematographer)",
@@ -782,10 +821,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "professional_body",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ASC-RING-BEARERS-LOTR",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "American Society of Cinematographers (American Cinematographer)",
       "retrieved": "fetched",
       "title": "Ring Bearers - The Lord of the Rings: The Fellowship of the Ring (American Cinematographer, Dec 2001)",
@@ -795,10 +836,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "professional_body",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ASC-SHOT-CRAFT-SMOKE-FOG",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "American Society of Cinematographers (American Cinematographer)",
       "retrieved": "fetched",
       "title": "Shot Craft: Smoke and Fog (Jay Holben, American Cinematographer)",
@@ -810,10 +853,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "professional_body",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ASC-TEMPLE-OF-DOOM-VFX",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "American Society of Cinematographers (American Cinematographer)",
       "retrieved": "fetched",
       "title": "Visual Effects for Indiana Jones and the Temple of Doom (American Cinematographer / ASC)",
@@ -824,10 +869,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "professional_body",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ASC-TOLAND-CITIZEN-KANE",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "American Society of Cinematographers",
       "retrieved": "fetched",
       "title": "Realism for Citizen Kane (Gregg Toland, ASC)",
@@ -838,6 +885,7 @@
       ]
     },
     {
+      "authority_tier": "archive_museum",
       "fetched_via": "python_urllib",
       "id": "BFI-10-NEOREALIST-FILMS",
       "license": "all_rights_reserved_citation_only",
@@ -851,6 +899,7 @@
       ]
     },
     {
+      "authority_tier": "archive_museum",
       "fetched_via": "python_urllib",
       "id": "BFI-PAINTED-BACKDROPS",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -865,6 +914,7 @@
       ]
     },
     {
+      "authority_tier": "archive_museum",
       "fetched_via": "python_urllib",
       "id": "BFI-SAUL-BASS-TITLES",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -878,6 +928,8 @@
       ]
     },
     {
+      "authority_tier": "unverified_mirror",
+      "citation_status": "withdrawn_pb002h_unverified_mirror",
       "fetched_via": "python_urllib",
       "id": "BLACKMAGIC-FUSION-TITLE-ANIM",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -888,9 +940,11 @@
       "url": "https://www.imaster.org/docs/visual-effects-guide-r20/l6-addendum---creating-title-animations",
       "used_for": [
         "text animation"
-      ]
+      ],
+      "withdrawal_reason": "copy of a Blackmagic Design training book on a third-party documentation mirror"
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "BMCC-KINETIC-TYPE",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -904,10 +958,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "academic_reference",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "BRITANNICA-FILM-NOIR",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "Encyclopaedia Britannica",
       "retrieved": "fetched",
       "title": "film noir (Britannica)",
@@ -919,6 +975,7 @@
       ]
     },
     {
+      "authority_tier": "trade_press",
       "fetched_via": "python_urllib",
       "id": "BRITCINE-SPLIT-FIELD",
       "license": "all_rights_reserved_citation_only",
@@ -932,6 +989,7 @@
       ]
     },
     {
+      "authority_tier": "professional_body",
       "fetched_via": "python_urllib",
       "id": "CDG-WHAT-IS-COSTUME-DESIGN",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -945,6 +1003,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "CELTX-STATIC-SHOT",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -958,6 +1017,8 @@
       ]
     },
     {
+      "authority_tier": "unverified_mirror",
+      "citation_status": "withdrawn_pb002h_unverified_mirror",
       "fetched_via": "python_urllib",
       "id": "CHANDLER-GRAMMAR-TV-FILM",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -974,9 +1035,11 @@
         "fade",
         "jump cut",
         "sound bridge"
-      ]
+      ],
+      "withdrawal_reason": "copy of Daniel Chandler's page on another person's university directory; the author's own copy (CHANDLER-GRAMTV-AUTHOR) states no unauthorized use"
     },
     {
+      "authority_tier": "trade_press",
       "fetched_via": "python_urllib",
       "id": "CINED-FILM-COLOR-SCHEMES",
       "license": "all_rights_reserved_citation_only",
@@ -990,6 +1053,7 @@
       ]
     },
     {
+      "authority_tier": "forum",
       "fetched_via": "python_urllib",
       "id": "CINEMATOGRAPHY-NET-MINIATURES-WATER",
       "license": "all_rights_reserved_citation_only",
@@ -1003,6 +1067,7 @@
       ]
     },
     {
+      "authority_tier": "forum",
       "fetched_via": "python_urllib",
       "id": "CINEMATOGRAPHYNET-BLEACH",
       "license": "all_rights_reserved_citation_only",
@@ -1016,6 +1081,7 @@
       ]
     },
     {
+      "authority_tier": "forum",
       "fetched_via": "python_urllib",
       "id": "CINEMATOGRAPHYNET-PROMIST",
       "license": "all_rights_reserved_citation_only",
@@ -1029,6 +1095,7 @@
       ]
     },
     {
+      "authority_tier": "educational_resource",
       "fetched_via": "python_urllib",
       "id": "CODE-ONTARIO-BUSINESS-LESSON",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1043,6 +1110,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "COLUMBIA-AERIAL",
       "license": "all_rights_reserved_citation_only",
@@ -1056,6 +1124,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "COLUMBIA-CIRCULAR-PAN",
       "license": "all_rights_reserved_citation_only",
@@ -1069,6 +1138,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "COLUMBIA-DEEP-FOCUS",
       "license": "all_rights_reserved_citation_only",
@@ -1082,6 +1152,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "COLUMBIA-ESTABLISHING",
       "license": "all_rights_reserved_citation_only",
@@ -1096,6 +1167,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "COLUMBIA-FADE",
       "license": "all_rights_reserved_citation_only",
@@ -1109,6 +1181,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "COLUMBIA-FREEZE",
       "license": "all_rights_reserved_citation_only",
@@ -1122,6 +1195,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "COLUMBIA-HIGH-ANGLE",
       "license": "all_rights_reserved_citation_only",
@@ -1136,6 +1210,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "COLUMBIA-JUMPCUT",
       "license": "all_rights_reserved_citation_only",
@@ -1149,6 +1224,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "COLUMBIA-SLOWMO",
       "license": "all_rights_reserved_citation_only",
@@ -1162,6 +1238,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "COLUMBIA-STEADICAM",
       "license": "all_rights_reserved_citation_only",
@@ -1176,6 +1253,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "COLUMBIA-SWISH-PAN",
       "license": "all_rights_reserved_citation_only",
@@ -1190,6 +1268,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "COLUMBIA-WIDE-ANGLE-LENS",
       "license": "all_rights_reserved_citation_only",
@@ -1203,6 +1282,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "COLUMBIA-ZOOM-SHOT",
       "license": "all_rights_reserved_citation_only",
@@ -1217,6 +1297,7 @@
       ]
     },
     {
+      "authority_tier": "manufacturer_documentation",
       "fetched_via": "python_urllib",
       "id": "COOKE-ANAMORPHIC-INTRO",
       "license": "all_rights_reserved_citation_only",
@@ -1232,6 +1313,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "CSU-COLOR-SCHEMES-VIDEO",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1245,6 +1327,7 @@
       ]
     },
     {
+      "authority_tier": "manufacturer_documentation",
       "fetched_via": "python_urllib",
       "id": "DEBEVEC-MATRIX-SOFTIMAGE",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1258,10 +1341,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "practitioner",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "DFI-RAIN-SCENES",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "DFI Rentals (equipment vendor blog)",
       "retrieved": "fetched",
       "title": "How Do Filmmakers Shoot Rain Scenes? (DFI Rentals, equipment vendor blog)",
@@ -1271,6 +1356,7 @@
       ]
     },
     {
+      "authority_tier": "trade_press",
       "fetched_via": "python_urllib",
       "id": "DISNEY-MULTIPLANE",
       "license": "all_rights_reserved_citation_only",
@@ -1284,6 +1370,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "DUCKSPOOL-MACMILLAN",
       "license": "all_rights_reserved_citation_only",
@@ -1297,6 +1384,8 @@
       ]
     },
     {
+      "authority_tier": "unverified_mirror",
+      "citation_status": "withdrawn_pb002h_unverified_mirror",
       "fetched_via": "python_urllib",
       "id": "EBIN-NAREMORE-ACTING-IN-CINEMA",
       "license": "all_rights_reserved_citation_only",
@@ -1308,9 +1397,11 @@
       "used_for": [
         "invisible acting",
         "silent film expression"
-      ]
+      ],
+      "withdrawal_reason": "full text of a University of California Press book on a third-party e-book site; no authorization shown"
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "EDITMENTOR-CAMERA-ANGLES",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1324,6 +1415,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "FILMATLAS-CCE-ACE",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1337,6 +1429,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "FILMDAFT-FRAME-IN-FRAME",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1350,6 +1443,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "FILMMAKERSACADEMY-AERIAL-SHOT",
       "license": "all_rights_reserved_citation_only",
@@ -1363,6 +1457,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "FILMMAKERSACADEMY-ARC-SHOT",
       "license": "all_rights_reserved_citation_only",
@@ -1376,6 +1471,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "FILMMAKERSACADEMY-STAGING",
       "license": "all_rights_reserved_citation_only",
@@ -1391,6 +1487,7 @@
       ]
     },
     {
+      "authority_tier": "academic_reference",
       "fetched_via": "python_urllib",
       "id": "FILMREFERENCE-SOUND-DEBATES",
       "license": "all_rights_reserved_citation_only",
@@ -1406,6 +1503,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "FILMSITE-TERMS-P10",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1421,6 +1519,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "FILMSITE-TERMS-P13",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1434,6 +1533,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "FILMSITE-TERMS-P17",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1448,6 +1548,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "FILMSITE-TERMS-P18",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1463,6 +1564,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "FILMSITE-TERMS-P19",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1476,6 +1578,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "FILMSITE-TERMS-QR",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1489,6 +1592,7 @@
       ]
     },
     {
+      "authority_tier": "manufacturer_documentation",
       "fetched_via": "python_urllib",
       "id": "FRAMEIO-ROOMTONE",
       "license": "all_rights_reserved_citation_only",
@@ -1502,6 +1606,7 @@
       ]
     },
     {
+      "authority_tier": "trade_press",
       "fetched_via": "python_urllib",
       "id": "GUARDIAN-BETTER-THAN-SFX",
       "license": "all_rights_reserved_citation_only",
@@ -1515,6 +1620,7 @@
       ]
     },
     {
+      "authority_tier": "trade_press",
       "fetched_via": "python_urllib",
       "id": "GUARDIAN-OPENING-CREDITS",
       "license": "all_rights_reserved_citation_only",
@@ -1528,6 +1634,7 @@
       ]
     },
     {
+      "authority_tier": "manufacturer_documentation",
       "fetched_via": "python_urllib",
       "id": "HOUDINI-PARTICLES",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1541,6 +1648,7 @@
       ]
     },
     {
+      "authority_tier": "educational_resource",
       "fetched_via": "python_urllib",
       "id": "HOWTOFILMSCHOOL-LOCK-OFF",
       "license": "all_rights_reserved_citation_only",
@@ -1554,6 +1662,7 @@
       ]
     },
     {
+      "authority_tier": "educational_resource",
       "fetched_via": "python_urllib",
       "id": "HOWTOFILMSCHOOL-NOSE-ROOM",
       "license": "all_rights_reserved_citation_only",
@@ -1569,6 +1678,7 @@
       ]
     },
     {
+      "authority_tier": "educational_resource",
       "fetched_via": "python_urllib",
       "id": "HSM-ANAMORPHIC",
       "license": "all_rights_reserved_citation_only",
@@ -1582,6 +1692,7 @@
       ]
     },
     {
+      "authority_tier": "educational_resource",
       "fetched_via": "python_urllib",
       "id": "HSM-CINE221-MOTIVATED",
       "license": "all_rights_reserved_citation_only",
@@ -1596,6 +1707,7 @@
       ]
     },
     {
+      "authority_tier": "educational_resource",
       "fetched_via": "python_urllib",
       "id": "HSM-FRAME-COMPOSITION",
       "license": "all_rights_reserved_citation_only",
@@ -1611,6 +1723,7 @@
       ]
     },
     {
+      "authority_tier": "educational_resource",
       "fetched_via": "python_urllib",
       "id": "HSM-PHOT210-HARD-SOFT",
       "license": "all_rights_reserved_citation_only",
@@ -1624,6 +1737,7 @@
       ]
     },
     {
+      "authority_tier": "educational_resource",
       "fetched_via": "python_urllib",
       "id": "HSM-WEATHER-EFFECTS-LIGHTING",
       "license": "all_rights_reserved_citation_only",
@@ -1639,6 +1753,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "INDEPTHCINE-COLOUR",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1652,6 +1767,7 @@
       ]
     },
     {
+      "authority_tier": "manufacturer_documentation",
       "fetched_via": "python_urllib",
       "id": "KODAK-PROCESSING-TECHNIQUES",
       "license": "all_rights_reserved_citation_only",
@@ -1665,6 +1781,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "LAACTORGUIDE-GLOSSARY",
       "license": "all_rights_reserved_citation_only",
@@ -1679,6 +1796,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "LIBRETEXTS-EXTERIOR-LIGHTING",
       "license": "cc_by_4_0_stated_on_page_citation_only",
@@ -1692,6 +1810,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "LIBRETEXTS-LIGHT-CONTROL",
       "license": "cc_by_4_0_stated_on_page_citation_only",
@@ -1709,6 +1828,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "LIBRETEXTS-MOTIVATIONAL",
       "license": "cc_by_4_0_stated_on_page_citation_only",
@@ -1723,6 +1843,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "LIBRETEXTS-VIDEO-COMPOSITION",
       "license": "cc_by_nc_4_0_stated_on_page_citation_only",
@@ -1739,6 +1860,7 @@
       ]
     },
     {
+      "authority_tier": "educational_resource",
       "fetched_via": "python_urllib",
       "id": "MEDIACOLLEGE-ARC-SHOT",
       "license": "all_rights_reserved_citation_only",
@@ -1752,6 +1874,7 @@
       ]
     },
     {
+      "authority_tier": "trade_press",
       "fetched_via": "python_urllib",
       "id": "MOVIEMAKER-VFX-GUIDE",
       "license": "all_rights_reserved_citation_only",
@@ -1765,6 +1888,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "MSR-HYPERLAPSE-PAPER",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1778,6 +1902,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "NEWCINEMA-FORCED-PERSPECTIVE",
       "license": "all_rights_reserved_citation_only",
@@ -1791,6 +1916,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "NEWCINEMA-MOTIVATED",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1805,6 +1931,7 @@
       ]
     },
     {
+      "authority_tier": "educational_resource",
       "fetched_via": "python_urllib",
       "id": "NFI-LIGHTING-TECHNIQUES",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1820,6 +1947,7 @@
       ]
     },
     {
+      "authority_tier": "trade_press",
       "fetched_via": "python_urllib",
       "id": "NOFILMSCHOOL-ACTING-TERMS",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1834,6 +1962,7 @@
       ]
     },
     {
+      "authority_tier": "trade_press",
       "fetched_via": "python_urllib",
       "id": "NOFILMSCHOOL-SPLIT-DIOPTER",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1847,10 +1976,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "publisher_resource",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "ORLY-FILMTV-ACTING-BLOCKING-BUSINESS",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "Routledge via O'Reilly (publisher preview of Ian Bernard, Film and Television Acting)",
       "retrieved": "fetched",
       "title": "Film and Television Acting 2nd ed, ch.3 Blocking and Business (publisher preview)",
@@ -1860,10 +1991,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "professional_body",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "OSCARS-GREAT-COSTUME-DESIGN",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "Academy of Motion Picture Arts and Sciences",
       "retrieved": "fetched",
       "title": "How To Create a Great Costume Design (Academy of Motion Picture Arts and Sciences)",
@@ -1873,10 +2006,12 @@
       ]
     },
     {
-      "fetched_via": "webfetch_tool",
+      "authority_tier": "practitioner",
+      "cache_access_date": "2026-12-10",
+      "fetched_via": "webfetch_tool_cached",
       "id": "OSEMAN-SHUTTER-ANGLES",
       "license": "license_not_stated_on_fetched_page_citation_only",
-      "locally_cached": false,
+      "locally_cached": true,
       "publisher": "Neil Oseman (cinematographer blog)",
       "retrieved": "fetched",
       "title": "Understanding Shutter Angles (Neil Oseman, blog)",
@@ -1887,6 +2022,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "PACINGHOUSE-KINETIC-TYPE",
       "license": "all_rights_reserved_citation_only",
@@ -1900,6 +2036,7 @@
       ]
     },
     {
+      "authority_tier": "archive_museum",
       "fetched_via": "python_urllib",
       "id": "PBS-EADS-UNDERWATER-MINIATURE",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1914,6 +2051,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "PERSPECTIVE-RESEARCH-CENTRE-FP",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1927,6 +2065,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "PREMIUMBEAT-FRAME-IN-FRAME",
       "license": "all_rights_reserved_citation_only",
@@ -1940,6 +2079,7 @@
       ]
     },
     {
+      "authority_tier": "trade_press",
       "fetched_via": "python_urllib",
       "id": "PROVIDEO-THREE-LENSES-BOKEH",
       "license": "all_rights_reserved_citation_only",
@@ -1954,6 +2094,7 @@
       ]
     },
     {
+      "authority_tier": "manufacturer_documentation",
       "fetched_via": "python_urllib",
       "id": "RED-SHUTTER-ANGLE",
       "license": "all_rights_reserved_citation_only",
@@ -1968,6 +2109,7 @@
       ]
     },
     {
+      "authority_tier": "academic_reference",
       "fetched_via": "python_urllib",
       "id": "ROUTLEDGE-REM-NEOREALISM",
       "license": "all_rights_reserved_citation_only",
@@ -1981,6 +2123,7 @@
       ]
     },
     {
+      "authority_tier": "manufacturer_documentation",
       "fetched_via": "python_urllib",
       "id": "SCHNEIDER-DIOPTERS",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -1994,6 +2137,7 @@
       ]
     },
     {
+      "authority_tier": "educational_resource",
       "fetched_via": "python_urllib",
       "id": "SCREENING-SHORTS-GLOSSARY",
       "license": "all_rights_reserved_citation_only",
@@ -2008,6 +2152,8 @@
       ]
     },
     {
+      "authority_tier": "unverified_mirror",
+      "citation_status": "withdrawn_pb002h_unverified_mirror",
       "id": "SE-CAINE-ACTING-IN-FILM",
       "license": "license_not_stated_on_fetched_page_citation_only",
       "publisher": "Michael Caine (Acting in Film), PDF",
@@ -2016,9 +2162,12 @@
       "url": "https://users.iit.demokritos.gr/~k.palaiologos/thymeli/upd_pdf_files/Aitken%20-%20Acting%20in%20Film%20Michael%20Caine.pdf",
       "used_for": [
         "naturalism and scale in screen performance"
-      ]
+      ],
+      "withdrawal_reason": "book PDF on a personal university directory; no authorization shown; seen only as a search excerpt"
     },
     {
+      "authority_tier": "unverified_mirror",
+      "citation_status": "withdrawn_pb002h_unverified_mirror",
       "id": "SE-STATEMENT-SOUND-1928",
       "license": "license_not_stated_on_fetched_page_citation_only",
       "publisher": "Eisenstein, Pudovkin, Alexandrov (1928), reader PDF",
@@ -2027,9 +2176,11 @@
       "url": "https://italiancinema525.wordpress.com/wp-content/uploads/2013/11/sound_reader.pdf",
       "used_for": [
         "contrapuntal use of sound"
-      ]
+      ],
+      "withdrawal_reason": "course-reader PDF on a personal blog host; no authorization shown; seen only as a search excerpt"
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "SHOTKIT-FACE-ANGLES",
       "license": "all_rights_reserved_citation_only",
@@ -2043,6 +2194,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "SHUTTERANGLE-FILM-GRAIN",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -2056,6 +2208,7 @@
       ]
     },
     {
+      "authority_tier": "professional_body",
       "fetched_via": "python_urllib",
       "id": "SIGGRAPH-HISTORY-HYPERLAPSE",
       "license": "all_rights_reserved_citation_only",
@@ -2069,6 +2222,7 @@
       ]
     },
     {
+      "authority_tier": "archive_museum",
       "fetched_via": "python_urllib",
       "id": "SMM-TIMESLICE-BLOG",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -2083,6 +2237,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "STILLSLAB-BLACK-PROMIST",
       "license": "all_rights_reserved_citation_only",
@@ -2096,6 +2251,7 @@
       ]
     },
     {
+      "authority_tier": "forum",
       "fetched_via": "python_urllib",
       "id": "STUDENTFILMMAKERS-CITIZEN-KANE-RAYS",
       "license": "all_rights_reserved_citation_only",
@@ -2109,6 +2265,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "STUDIOBINDER-ARC-SHOT",
       "license": "all_rights_reserved_citation_only",
@@ -2122,6 +2279,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "STUDIOBINDER-FRAME-IN-FRAME",
       "license": "all_rights_reserved_citation_only",
@@ -2135,6 +2293,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "STUDIOBINDER-LEADING-LINES",
       "license": "all_rights_reserved_citation_only",
@@ -2148,6 +2307,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "STUDIOBINDER-LEADING-LINES-BLOG",
       "license": "all_rights_reserved_citation_only",
@@ -2161,6 +2321,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "STUDIOBINDER-SET-DRESSING",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -2174,6 +2335,8 @@
       ]
     },
     {
+      "authority_tier": "unverified_mirror",
+      "citation_status": "withdrawn_pb002h_unverified_mirror",
       "fetched_via": "python_urllib",
       "id": "TAGG-MONACO-FILM-TERMS",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -2189,9 +2352,11 @@
         "match cut",
         "reverse motion",
         "fade"
-      ]
+      ],
+      "withdrawal_reason": "glossary text attributed to James Monaco's book, hosted as teaching material by a third party; publisher authorization not shown"
     },
     {
+      "authority_tier": "educational_resource",
       "fetched_via": "python_urllib",
       "id": "THEATREFOLK-STAGE-BUSINESS",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -2205,6 +2370,7 @@
       ]
     },
     {
+      "authority_tier": "manufacturer_documentation",
       "fetched_via": "python_urllib",
       "id": "TIFFEN-BLACK-PROMIST-PRODUCT",
       "license": "all_rights_reserved_citation_only",
@@ -2218,6 +2384,7 @@
       ]
     },
     {
+      "authority_tier": "manufacturer_documentation",
       "fetched_via": "python_urllib",
       "id": "TIFFEN-DIFFUSION-GUIDE",
       "license": "all_rights_reserved_citation_only",
@@ -2231,6 +2398,7 @@
       ]
     },
     {
+      "authority_tier": "manufacturer_documentation",
       "fetched_via": "python_urllib",
       "id": "TIFFEN-STEADICAM-HISTORY",
       "license": "all_rights_reserved_citation_only",
@@ -2244,6 +2412,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "TOOLSFORFILM-AERIAL-SHOT",
       "license": "all_rights_reserved_citation_only",
@@ -2257,6 +2426,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "TOOLSFORFILM-ARC-SHOT",
       "license": "all_rights_reserved_citation_only",
@@ -2270,6 +2440,7 @@
       ]
     },
     {
+      "authority_tier": "practitioner",
       "fetched_via": "python_urllib",
       "id": "TOOLSFORFILM-PROP-VS-DRESSER",
       "license": "all_rights_reserved_citation_only",
@@ -2283,6 +2454,7 @@
       ]
     },
     {
+      "authority_tier": "manufacturer_documentation",
       "fetched_via": "python_urllib",
       "id": "UNITY-PARTICLE-SYSTEM",
       "license": "all_rights_reserved_citation_only",
@@ -2296,6 +2468,7 @@
       ]
     },
     {
+      "authority_tier": "archive_museum",
       "fetched_via": "python_urllib",
       "id": "WALKER-MAD-BERLIN-CALIGARI",
       "license": "all_rights_reserved_citation_only",
@@ -2309,6 +2482,7 @@
       ]
     },
     {
+      "authority_tier": "archive_museum",
       "fetched_via": "python_urllib",
       "id": "WALTDISNEY-MUSEUM-MATTE",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -2322,6 +2496,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "WCC-PRESSBOOKS-GERMAN-EXPRESSIONISM",
       "license": "cc_by_nc_sa_4_0_stated_on_page_citation_only",
@@ -2335,6 +2510,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-ACTING",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2349,6 +2525,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-AERIAL-PHOTO-B1",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2362,6 +2539,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-AMBIENCE",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2376,6 +2554,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-ANAMORPHIC",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2389,6 +2568,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-ATMOSPHERIC-PERSPECTIVE",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2403,6 +2583,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-BIRDS-EYE-B1",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2416,6 +2597,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-BLEACH-BYPASS",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2429,6 +2611,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-BOKEH",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2442,6 +2625,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-BULLET-TIME",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2455,6 +2639,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-CAMERA-DOLLY-B1",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2468,6 +2653,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-CLOSEUP-FILTER",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2481,6 +2667,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-COLOR-GRADING",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2495,6 +2682,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-COMPLEMENTARY-COLORS",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2508,6 +2696,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-CONTRE-JOUR",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2522,6 +2711,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-COSTUME-DESIGN",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2535,6 +2725,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-CREPUSCULAR-RAYS",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2548,6 +2739,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-CUTAWAY",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2561,6 +2753,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-DEEP-FOCUS",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2575,6 +2768,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-DIFFUSION-FILTER",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2588,6 +2782,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-ELS-B1",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2601,6 +2796,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-ESTABLISHING-SHOT",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2614,6 +2810,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-EYELINE-MATCH",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2628,6 +2825,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-FADE-FILM",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2642,6 +2840,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-FILM-GRAIN",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2655,6 +2854,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-FILM-NOIR",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2668,6 +2868,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-FOG",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2681,6 +2882,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-FOG-MACHINE",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2694,6 +2896,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-FOLEY",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2708,6 +2911,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-FORCED-PERSPECTIVE",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2721,6 +2925,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-FOURTH-WALL",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2735,6 +2940,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-FREEZE-FRAME",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2748,6 +2954,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-GERMAN-EXPRESSIONISM-FILM",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2761,6 +2968,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-GERMAN-EXPRESSIONIST-CINEMA",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2774,6 +2982,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-HAZE-MACHINE",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2787,6 +2996,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-HEADROOM",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2800,6 +3010,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-HYPERLAPSE",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2813,6 +3024,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-ITALIAN-NEOREALISM",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2826,6 +3038,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-JUMP-CUT",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2839,6 +3052,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-KABUKI",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2853,6 +3067,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-KINETIC-TYPOGRAPHY",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2866,6 +3081,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-LEAD-ROOM",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2879,6 +3095,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-LENS-FLARE",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2892,6 +3109,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-MATCH-CUT",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2906,6 +3124,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-MATTE-PAINTING",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2920,6 +3139,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-MINIATURE-EFFECT",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2933,6 +3153,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-MISE-EN-SCENE",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2946,6 +3167,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-MOTION-BLUR",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2959,6 +3181,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-MOTION-GRAPHICS",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2973,6 +3196,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-MULTIPLANE",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2986,6 +3210,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-OTS-B1",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -2999,6 +3224,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-PARALLAX-SCROLLING",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3012,6 +3238,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-PARTICLE-SYSTEM",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3025,6 +3252,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-PHOTOGRAPHIC-LIGHTING",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3039,6 +3267,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-POV-SHOT",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3052,6 +3281,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-PRESENTATIONAL-ACTING",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3066,6 +3296,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-PROP",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3079,6 +3310,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-REACTION-SHOT",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3092,6 +3324,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-REVERSE-MOTION",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3105,6 +3338,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-RIM-LIGHT",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3119,6 +3353,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-ROOM-TONE",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3133,6 +3368,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-RULE-OF-THIRDS",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3147,6 +3383,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-SET-DECORATOR",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3161,6 +3398,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-SHOT-REVERSE-SHOT",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3174,6 +3412,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-SHUTTER-ANGLE",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3187,6 +3426,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-SILENT-FILM",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3200,6 +3440,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-SILHOUETTE",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3213,6 +3454,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-SLOW-MOTION",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3228,6 +3470,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-SMASH-CUT",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3241,6 +3484,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-SOUND-BRIDGE",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3255,6 +3499,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-SPLIT-EDIT",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3269,6 +3514,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-STEADICAM-B1",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3282,6 +3528,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-TIME-LAPSE",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3296,6 +3543,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-TITLE-SEQUENCE",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3309,6 +3557,7 @@
       ]
     },
     {
+      "authority_tier": "reference_wiki",
       "fetched_via": "python_urllib",
       "id": "WIKI-WHIP-PAN-B1",
       "license": "cc_by_sa_4_0_stated_on_page_citation_only",
@@ -3322,6 +3571,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "YALE-FILM-EDITING",
       "license": "all_rights_reserved_citation_only",
@@ -3335,6 +3585,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "YALE-FILM-MISE",
       "license": "all_rights_reserved_citation_only",
@@ -3351,6 +3602,7 @@
       ]
     },
     {
+      "authority_tier": "academic",
       "fetched_via": "python_urllib",
       "id": "YALE-FILM-SOUND",
       "license": "all_rights_reserved_citation_only",
@@ -3368,6 +3620,7 @@
       ]
     },
     {
+      "authority_tier": "manufacturer_documentation",
       "fetched_via": "python_urllib",
       "id": "ZEISS-HORIZON-ANAMORPHIC",
       "license": "license_not_stated_on_fetched_page_citation_only",
@@ -3378,6 +3631,229 @@
       "url": "https://www.zeiss.com/photonics-and-optics/us/cinematography/lenses/horizon-anamorphic-lenses.html",
       "used_for": [
         "anamorphic squeeze look"
+      ]
+    },
+    {
+      "access_date": "2026-12-10",
+      "authority_tier": "academic",
+      "fetched_via": "python_urllib",
+      "id": "CHANDLER-GRAMTV-AUTHOR",
+      "license": "author_copyright_notice_no_unauthorized_use_citation_only",
+      "locally_cached": true,
+      "publisher": "Daniel Chandler (author's own site)",
+      "retrieved": "fetched",
+      "title": "The 'Grammar' of Television and Film",
+      "url": "http://visual-memory.co.uk/daniel/Documents/short/gramtv.html",
+      "used_for": [
+        "jump cut",
+        "fade",
+        "slow motion",
+        "freeze frame",
+        "reverse motion",
+        "sound bridge"
+      ]
+    },
+    {
+      "access_date": "2026-12-10",
+      "authority_tier": "professional_body",
+      "fetched_via": "websearch_fulltext_cached",
+      "id": "ASC-SEITZ-WILDER-NOIR",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "American Society of Cinematographers (American Cinematographer)",
+      "retrieved": "fetched",
+      "title": "A Pair of Aces: John F. Seitz, ASC and Billy Wilder",
+      "url": "https://theasc.com/article/pair-of-aces-seitz-and-wilder/",
+      "used_for": [
+        "film noir lighting",
+        "venetian blind shadows"
+      ]
+    },
+    {
+      "access_date": "2026-12-10",
+      "authority_tier": "professional_body",
+      "fetched_via": "websearch_fulltext_cached",
+      "id": "ASC-JOHN-ALTON-NOIR",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "American Society of Cinematographers (American Cinematographer)",
+      "retrieved": "fetched",
+      "title": "John Alton: Master of the Film Noir Mood",
+      "url": "https://theasc.com/article/john-alton-master-of-the-film-noir-mood/",
+      "used_for": [
+        "film noir lighting",
+        "negative space"
+      ]
+    },
+    {
+      "access_date": "2026-12-10",
+      "authority_tier": "professional_body",
+      "fetched_via": "websearch_fulltext_cached",
+      "id": "ASC-BLACK-STALLION-RAIN",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "American Society of Cinematographers (American Cinematographer archive seminar)",
+      "retrieved": "fetched",
+      "title": "ShotDeck Drop: The Black Stallion",
+      "url": "https://theasc.com/article/shotdeck-drops-the-black-stallion/",
+      "used_for": [
+        "backlit rain"
+      ]
+    },
+    {
+      "access_date": "2026-12-10",
+      "authority_tier": "academic",
+      "fetched_via": "websearch_fulltext_cached",
+      "id": "SCOPE-LOWE-DONAT-ACTING",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Scope: An Online Journal of Film and Television Studies (University of Nottingham); author Victoria Lowe",
+      "retrieved": "fetched",
+      "title": "'Performing Hitchcock': Robert Donat, Film Acting and The 39 Steps (1935)",
+      "url": "https://www.nottingham.ac.uk/scope/documents/2009/june-2009/lowe.pdf",
+      "used_for": [
+        "screen acting as coded technique"
+      ]
+    },
+    {
+      "access_date": "2026-12-10",
+      "authority_tier": "academic",
+      "fetched_via": "websearch_fulltext_cached",
+      "id": "UARK-MOVING-PICTURES-ACTING",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "University of Arkansas Pressbooks (Moving Pictures open textbook)",
+      "retrieved": "fetched",
+      "title": "Acting - Moving Pictures",
+      "url": "https://uark.pressbooks.pub/movingpictures/chapter/acting/",
+      "used_for": [
+        "silent-era theatrical acting",
+        "naturalistic acting"
+      ]
+    },
+    {
+      "access_date": "2026-12-10",
+      "authority_tier": "academic",
+      "fetched_via": "webfetch_tool_cached",
+      "id": "UW-NEWS-SCREEN-ACTING",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "University of Washington (UW News)",
+      "retrieved": "fetched",
+      "title": "Close to you: UW student actors learn to transfer stage technique to screen",
+      "url": "https://www.washington.edu/news/2007/10/11/close-to-you-uw-student-actors-learn-to-transfer-stage-technique-to-screen/",
+      "used_for": [
+        "stage versus screen acting scale"
+      ]
+    },
+    {
+      "access_date": "2026-12-10",
+      "authority_tier": "manufacturer_documentation",
+      "fetched_via": "webfetch_tool_cached",
+      "id": "ADOBE-AE-ANIMATING-TEXT",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Adobe (After Effects user guide)",
+      "retrieved": "fetched",
+      "title": "Animating text (After Effects)",
+      "url": "https://helpx.adobe.com/after-effects/using/animating-text.html",
+      "used_for": [
+        "text animators and selectors"
+      ]
+    },
+    {
+      "access_date": "2026-12-10",
+      "authority_tier": "government_agency",
+      "fetched_via": "webfetch_tool_cached",
+      "id": "METOFFICE-WHAT-IS-FOG",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Met Office (UK national weather service)",
+      "retrieved": "fetched",
+      "title": "What is fog? - Met Office",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog",
+      "used_for": [
+        "fog definition",
+        "fog and mist visibility"
+      ]
+    },
+    {
+      "access_date": "2026-12-10",
+      "authority_tier": "professional_body",
+      "fetched_via": "webfetch_tool_cached",
+      "id": "SDSA-SET-DECORATION-DEPT",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Set Decorators Society of America",
+      "retrieved": "fetched",
+      "title": "The Set Decoration Department - Set Decorators Society of America",
+      "url": "https://www.setdecorators.org/pages/the-set-decoration-department",
+      "used_for": [
+        "set decoration",
+        "set decorator"
+      ]
+    },
+    {
+      "access_date": "2026-12-10",
+      "authority_tier": "archive_museum",
+      "fetched_via": "webfetch_tool_cached",
+      "id": "WDFM-MULTIPLANE-PINOCCHIO",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "The Walt Disney Family Museum",
+      "retrieved": "fetched",
+      "title": "A Machine for the Imagination: Walt Disney's Pinocchio and the Multiplane Camera",
+      "url": "https://www.waltdisney.org/blog/machine-imagination-walt-disneys-pinocchio-and-multiplane-camera",
+      "used_for": [
+        "multiplane camera"
+      ]
+    },
+    {
+      "access_date": "2026-12-10",
+      "authority_tier": "archive_museum",
+      "fetched_via": "websearch_fulltext_cached",
+      "id": "WDFM-MULTIPLANE-EDUCATOR-GUIDE",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "The Walt Disney Family Museum (educator guide)",
+      "retrieved": "fetched",
+      "title": "Multiplane Educator Guide",
+      "url": "https://www.waltdisney.org/sites/default/files/2018-08/WDFMMultiplaneEducatorGuide.pdf",
+      "used_for": [
+        "multiplane camera",
+        "layer motion and depth"
+      ]
+    },
+    {
+      "access_date": "2026-12-10",
+      "authority_tier": "manufacturer_documentation",
+      "fetched_via": "websearch_fulltext_cached",
+      "id": "KODAK-ESSENTIAL-REFERENCE-GUIDE",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Eastman Kodak Company",
+      "retrieved": "fetched",
+      "title": "The Essential Reference Guide for Filmmakers",
+      "url": "https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf",
+      "used_for": [
+        "film grain",
+        "graininess"
+      ]
+    },
+    {
+      "access_date": "2026-12-10",
+      "authority_tier": "academic",
+      "fetched_via": "python_urllib",
+      "id": "COLUMBIA-VCM",
+      "license": "license_not_stated_on_fetched_page_citation_only",
+      "locally_cached": true,
+      "publisher": "Columbia University (CCNMTL)",
+      "retrieved": "fetched",
+      "title": "Columbia Film Language Glossary: Virtual Camera Movement",
+      "url": "https://filmglossary.ccnmtl.columbia.edu/term/virtual-camera-movement/",
+      "used_for": [
+        "virtual camera movement",
+        "bullet time"
       ]
     }
   ]
