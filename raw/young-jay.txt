@@ -1,0 +1,1012 @@
+MÉLIÈS CINEMATIC AUDIO OS｜電影配樂與聲音設計：六大風格、20 種技法與 AI Master Prompt
+
+From ReelCue Arrangement Rules to Cinematic Audio Intelligence · Google Flow / Veo Prompt Library
+
+MÉLIÈS · CINEMATIC AUDIO OS v1.0
+
+Hans Zimmer × Joe Hisaishi × Ryuichi Sakamoto × Trent Reznor × Ludwig Göransson × Max Richter
+
+原文作者：CASH 卡師 ｜ MÉLIÈS 知識庫整合：Eliyah Oren ｜ 2026 年 12 月
+
+本文定位｜知識庫整合版
+保留附件 CASH 卡師的 ReelCue 文章及五組完整編曲規則，補充第六組官方規格的整理摘要。每章新增可用於 Google Flow / Veo 的原創英文聲音 Prompt，並在後半部提供 20 種技法、Cue Sheet、風格路由、混音及品質驗收規則與 Master Prompt。原文中的第一人稱指 CASH 卡師；標示「MÉLIÈS 延伸」的段落是獨立整理與改編，非 ReelCue 官方功能或官方提示詞。作曲家名稱只用於技法研究，不要求模仿特定作品。原文的聽感與心理描述屬創作經驗及比喻，不是經實驗驗證的生理因果定律。
+
+我把 6 位頂級配樂大師拆開看了一遍，又把他們的手法寫成了 AI Agent 能執行的編曲規則。如果你平時做影片有配樂的需求，建議先收藏，或者直接發給你的 Agent。
+
+這一年 AI 影片的畫面進步太快了。光影、構圖、運鏡，隨便一個模型跑出來都像電影截圖。可每次我把這些鏡頭剪到一起，去曲庫裡翻一首 BGM，或者丟給 AI 音樂工具抽幾次卡，配上去一放——不對勁、沒有化學反應。
+
+影視作品中的畫面和聲音有各自的分工：
+
+畫面負責告訴你「發生了什麼」，聲音負責決定你「有什麼感覺」。
+
+你可以閉上眼睛，但沒法關上耳朵。電影裡的配樂從來不是墊在底下的背景，它更像一組藏起來的開關：聲音的方向、震動頻率、節奏，觀眾自己意識不到，但身體的感覺會直接被聲音影響。
+
+最近我開源了一個自動配樂工具，叫 ReelCue。做法和市面上大多數 AI 音樂工具不太一樣：我沒去研究「怎麼寫提示詞讓 AI 唱首歌」，而是讓 AI Agent 直接寫程式碼，取樣人類真實演奏的樂器來編曲——每一軌放什麼樂器、什麼時候進來、音量多大、在哪一秒收住，都由程式碼來編排。
+
+但程式碼不知道什麼叫「高級」，什麼叫「克制」。所以我花了不少時間，把影視配樂裡最有代表性的 6 位大師挨個拆了一遍。這篇文章不講樂理術語，就用大白話說清楚兩件事：
+
+1. 頂級大師的音樂為什麼一響起來就能抓住人；
+2. 這些「感覺」怎麼一條條翻譯成 Agent 寫程式碼時必須遵守的硬規則。
+
+本 文 目 錄
+
+- 01｜漢斯·季默：不依賴旋律，直接刺激身體反應
+- 02｜久石讓：克制，但後勁很大
+- 03｜坂本龍一：敢留白
+- 04｜特倫特·雷諾：把溫暖的樂器弄壞一點點
+- 05｜路德維希·戈蘭松：把饒舌的節奏感塞進交響樂
+- 06｜馬克斯·里希特：用理性的結構把人弄哭
+- 07｜為什麼「抽卡」抽不出真正的影視配樂
+- 08｜配樂決策架構與原子技法
+- 09｜前三秒聽覺鉤子與五階段敘事
+- 10｜聲畫同步與 Audio Cue Sheet
+- 11｜電影風格 AUTO 路由與混音
+- 12｜MÉLIÈS Audio OS Master Prompt
+- 13｜實作流程、品質驗收與來源
+
+01｜漢斯·季默（Hans Zimmer）：不靠旋律，靠身體反應
+
+HYPNOTIC STACKING · 催眠堆疊與超低頻壓迫
+
+代表作：《星際效應》《全面啟動》《沙丘》《敦克爾克大行動》
+
+適合配：AI 科幻大片、宏大世界觀開場、硬核科技發表、史詩敘事
+
+為什麼他的音樂一響，畫面就有了好萊塢大片的分量？傳統電影配樂講究寫一段好聽的旋律，最好散場後觀眾還能哼出來。漢斯·季默偏不。他很多代表作你根本哼不出個調，可就是能讓你起一身雞皮疙瘩。因為他瞄準的不是你的耳朵，是你的身體。
+
+1.1 先用重複把你「催眠」，再一層一層加聲音控制你的身體
+
+你回去聽《全面啟動》《星際效應》，會發現翻來覆去就那幾個很簡單的音在轉圈。大腦聽到這種非常規整的重複，會慢慢放鬆警惕，有點像發呆。就在你最沒防備的時候，他開始往上加東西：先是一架孤零零的鋼琴，然後大提琴進來，然後管風琴，然後銅管，然後鼓。調子幾乎沒變，變的是厚度——聲音一層比一層滿，最後把你整個人壓在椅子上。
+
+1.2 用「聽不清、但胸口能感覺到」的超低音
+
+漢斯·季默特別愛用極低的銅管和電子低音。低到什麼程度？耳朵已經分辨不出是哪個音了，但空氣的震動會直接撞在你胸口。人對這種震動是有本能反應的——打雷、地震、大型動物靠近，都是這個感覺。身體會先於大腦緊張起來。
+
+1.3 一個永遠爬不到頂的聲音
+
+理髮店門口那個一直在轉的彩色燈柱，你盯著看，條紋好像一直往上走，但永遠走不到頭。聲音裡也有這種錯覺，叫謝潑德音調（Shepard tone）：聽起來音調一直在升、一直在緊，但就是不給你「到頂了、可以鬆口氣」的那一下。《敦克爾克大行動》的配樂有很大一部分是圍著這個原理搭起來的，再加上他那塊懷錶的滴答聲當節拍。畫面裡可能一槍沒開，你的心已經提到嗓子眼了。
+
+1.4 環境聲直接當樂器
+
+《敦克爾克大行動》的鐘錶聲，《沙丘》裡沙漠的風聲、金屬摩擦聲，都被編進了節奏裡。好音樂能讓你眼前有畫面，而漢斯·季默的配樂像是直接從畫面裡長出來的。
+
+1.5 翻譯成 Agent 的編曲規則
+
+核心：不同頻段的樂器層層疊配，擠壓呼吸空間。
+1. 極簡循環 + 階梯式疊軌：先鎖死一個只有 4 個和弦的循環，禁止寫花俏的旋律。然後每隔 4 或 8 個小節，自動疊進一層新樂器（鋼琴 → 弦樂 → 銅管 → 打擊樂），同時整體力度一路往上爬。
+2. 常駐超低頻層：最底下必須一直有一條極低的合成器低音或低音銅管長音，它的唯一任務就是製造壓迫感。
+3. 謝潑德音階 + 機械節拍：用程式碼生成幾組相隔一個八度、同時緩慢上行的音階，最低那組慢慢淡入、最高那組慢慢淡出，循環起來就是「永遠在升」。高頻軌上再鋪一層像鐘錶一樣精準的短促敲擊。
+4. 噪音跟著節奏呼吸：把風聲或白噪音做音量包絡，讓它跟著重拍一起起伏，而不是一直平鋪在底下。
+
+【ReelCue 風格模組 01：漢斯·季默式「催眠堆疊」】
+
+【ReelCue 風格模組 01：漢斯·季默式「催眠堆疊」】
+
+一、什麼時候調用
+- 畫面：科幻、宏大世界觀、太空/城市/自然大遠景、科技發表、史詩開場、倒數計時、追逐
+- 使用者關鍵字：大片感、史詩、震撼、壓迫感、季默、星際、沙丘、全面啟動
+- 不適用：對白密集的訪談、輕鬆日常 Vlog、搞笑內容
+
+二、要做出的聽感
+觀眾先被極簡重複「催眠」，放下警惕；然後聲音一層層變厚，最後像被壓在座位上。旋律不重要，身體反應才重要：胸口發悶、心跳加快、一直在緊但不給鬆口氣的點。
+
+三、預設參數
+- 速度：60–90 BPM；緊張段可用 120 BPM 的半速感
+- 拍號：4/4（只在高潮前插一小節 2/4 製造「踩空」）
+- 調式：小調為主，D 小調 / A 小調 / C 小調優先
+- 和聲：整首只用一個 4 和弦循環，例：i – VI – III – VII 或 i – i – VI – VI；禁止轉調
+- 動機：2–4 個音的短動機，音程以二度、三度為主，反覆出現，不發展成長旋律
+
+四、結構（按目標片時長百分比，可隨 cue 表微調）
+- 0–20%：只有一個聲部（單音鋼琴、單把大提琴或合成器 pad）+ 常駐超低頻
+- 20–45%：每 4 或 8 小節疊進一層：鋼琴 → 低音弦樂 → 高音弦樂固定音型
+- 45–75%：銅管長音進入（圓號、長號），打擊樂從單獨大鼓開始
+- 75–92%：全部聲部 + 合唱 pad 或管風琴，力度到最高；最高點前 1 拍全體抽空
+- 92–100%：突然收掉，只留一個長音或一聲低頻餘震，尾音 2–4 秒
+
+五、配器與音色
+- 底層：40 Hz 以下的正弦/三角波合成器低音，或低音銅管長音，從第一秒到最後一秒不能斷
+- 中層：弦樂固定音型（8 分音符或 16 分音符的分解和弦），力度每段 +8 到 +12（MIDI velocity）
+- 上層：管風琴或合唱 pad，只在 60% 之後出現
+- 打擊：大鼓、太鼓、低音軍鼓，殘響長、起音慢；不要流行鼓組
+- 可選紋理：環境聲當樂器（風、金屬摩擦、鐘錶滴答），音量包絡跟著重拍走
+
+六、特殊技法（按畫面需要選用）
+1. 謝潑德音階（Shepard tone）：生成 3–4 組相隔一個八度、同時緩慢上行的音階，最低組淡入、最高組淡出，循環成「永遠在升」。用於倒數計時、追逐、逃生。
+2. 機械節拍：高頻軌加一條極精準的短促敲擊（類似鐘錶），速度固定，作為全曲的心跳；全程不加搖擺。
+3. 「Braaam」重擊：只在 1–2 個最關鍵的畫面節點使用，用低音銅管 + 低頻合成器疊出一聲長重擊。
+
+七、混音
+- 低頻要大，但限制 30 Hz 以下的無用能量，避免手機外放破音
+- 整體響度隨段落階梯上升，不是線性漸強
+- 高潮前的抽空：所有軌道靜音或降到 -30 dB 以下，持續 0.5–1 拍
+- 有對白時：中頻 1–4 kHz 讓給人聲，音樂壓在下面
+
+八、與畫面對齊
+- 每次疊層的時間點，優先對齊鏡頭切換或畫面資訊量增加的位置
+- 最大的一聲重擊對齊全片最重要的畫面（揭示、標題、產品亮相）
+- 畫面沒有明顯節點時，按 4/8 小節規律堆，不強行卡點
+
+九、禁止
+- 禁止寫長而花俏的旋律
+- 禁止轉調、禁止爵士或複雜和弦
+- 禁止一開頭就全編制
+- 禁止流行鼓組、電子舞曲底鼓
+- 禁止使用《星際效應》《全面啟動》《沙丘》《敦克爾克大行動》的旋律、標誌性音色或錄音
+
+十、自檢
+- 前 20% 是否足夠空？
+- 每一段是否明顯比上一段更厚？
+- 超低頻是否全程都在？
+- 高潮前有沒有抽空？
+- 收尾是否乾脆，有 2–4 秒餘韻？
+
+1.6｜MÉLIÈS 延伸 · AUDIO-01：史詩催眠式堆疊
+
+EPIC HYPNOTIC ASCENSION
+
+60–90 BPM · 4/4 · 小調 · 2–4 音動機
+
+來源技法：ReelCue 原始模組 (https://github.com/bmz404/ReelCue/blob/main/references/styles/zimmer.md)。下方 15 秒時間軸與英文指令為生成式影片客製化版本；事件時點應依實際畫面調整。
+
+AUDIO-01｜15 秒英文配樂 Prompt
+
+MUSIC & SOUND DESIGN — EPIC HYPNOTIC ASCENSION
+
+Create an original hybrid orchestral score expressing immense scale, relentless pressure and existential awe.
+TEMPO & HARMONY: 60–90 BPM, steady 4/4, minor key. Repeat a concise original 2–4 note ostinato over a simple harmonic cycle, such as i–VI–III–VII. Avoid unnecessary modulation.
+ORCHESTRATION: Deep controlled sub-bass, low-string ostinato, high strings, brass, organ or distant choir, restrained cinematic percussion. Shape environmental textures into rhythmic elements where justified.
+AUDIO CUES (15s):
+0–3s: Introduce one hypnotic motif and deep resonance.
+3–6s: Add low strings and a precise mechanical pulse.
+6–10s: Expand instrumental layers and harmonic tension; optionally use an ascending Shepard-tone illusion.
+10–12s: Increase register and orchestral pressure; prepare the decisive visual event.
+12–13s: Briefly subtract foreground layers before the reveal.
+13–15s: Synchronize one monumental impact with the reveal, then leave a controlled resonant tail inside the clip.
+MIX: Keep dialogue clear; control sub-bass and dynamic headroom. Make the score feel immense rather than merely loud. No constant maximal loudness, excessive impacts, existing film themes or recordings.
+
+02｜久石讓（Joe Hisaishi）：像夏天加了冰的汽水，克制，但後勁很大
+
+RESTRAINED WARMTH · 流動伴奏與童謠旋律
+
+代表作：《神隱少女》《菊次郎的夏天》《天空之城》《魔法公主》
+
+適合配：療癒系動畫、旅行 Vlog、溫情短片、自然風光、懷舊故事
+
+為什麼他的曲子聽一百遍也不膩，一響就讓人又想哭又覺得被療癒？很多煽情配樂聽著膩，是因為它從第一秒就開始拼命拉小提琴，生怕你不知道「這裡該哭了」。久石讓厲害的地方恰恰相反：他特別能忍。
+
+2.1 只挑乾淨透亮的音
+
+為什麼一聽《菊次郎的夏天》（那首《Summer》），腦子裡就自動出現藍天、白雲和小時候？因為他刻意避開了那些聽起來沉重、糾結、互相打架的音，挑的都是乾淨、明亮、帶一點點「飄起來」感覺的組合。它不按著你的頭讓你哭，更像一陣夏天的風吹過，讓畫面像清晨的空氣一樣清新。
+
+2.2 一邊是不停流動的伴奏，一邊是像童謠一樣簡單的旋律
+
+聽他的鋼琴曲，左手往往一直在規律、輕快地彈，像一條不停往前流的小溪——那是時間在走。右手的旋律卻特別簡單、特別樸素，像小時候聽過的兒歌——那是記憶裡最乾淨的那一刻。時間在往前走，可那個瞬間被留住了。這種反差，幾乎是人類最沒法抵抗的懷舊開關。
+
+2.3 樂器分三批進場，不一上來就全開
+
+他很少一開場就讓整個樂團一起響。最常見的順序是：
+
+1. 先是一架清脆的獨奏鋼琴，像一個人安安靜靜地在回憶；
+2. 然後長笛、單簧管這些木管進來，木管自帶的氣息聲，會給畫面帶進一點風、一點草木的生命力；
+3. 等你的情緒已經被慢慢鋪好了，溫暖厚實的弦樂才像潮水一樣湧上來，把你心裡那一點點小感動，放成一大片。
+
+2.4 翻譯成 Agent 的編曲規則
+
+核心：簡單、療癒的旋律。
+1. 收窄音符池，剔掉衝突音：生成音符時，主動過濾掉容易聽起來刺耳、沉重的相鄰半音，和弦裡優先加一些明亮、有懸浮感的點綴音。
+2. 伴奏和旋律分開生成：伴奏軌保持密集、均勻、輕快的分解和弦，一直流動；旋律軌反過來，音符要少，樂句要短，要簡單好記，最好有重複的記憶點。
+3. 在時間軸上寫死進場順序：前 30% 只允許獨奏鋼琴，力度控制在柔和區間；中間 30% 加入長笛等木管做呼應；最後 40% 才允許弦樂群緩慢漸強、整體托底。
+
+【ReelCue 風格模組 02：久石讓式「克制美學」】
+
+【ReelCue 風格模組 02：久石讓式「克制美學」】
+
+一、什麼時候調用
+- 畫面：療癒系動畫、旅行 Vlog、自然風光、童年/懷舊、溫情短片、家庭、寵物、夏天
+- 使用者關鍵字：療癒、溫暖、宮崎駿、吉卜力、夏天、懷舊、清新、久石讓
+- 不適用：懸疑、恐怖、硬核科技、高燃混剪
+
+二、要做出的聽感
+像一陣夏天的風吹過。不按著觀眾的頭讓他哭，而是先安安靜靜地回憶，等情緒自己慢慢上來。聽完想再聽一遍，不膩。
+
+三、預設參數
+- 速度：72–100 BPM（慢板回憶 72–84，輕快旅行 90–100）
+- 拍號：4/4 或 3/4（懷舊、童年優先 3/4）
+- 調式：大調為主，F 大調 / C 大調 / G 大調；可在中段短暫借用平行小調製造一點點惆悵
+- 和聲：以 I – V – vi – IV、IV – V – iii – vi 為骨架，加入 add9、sus2、大七和弦，製造明亮和懸浮感
+- 旋律：五聲音階為主（避開 4 級和 7 級的半音摩擦），樂句 2 或 4 小節一句，有明確的重複記憶點
+
+四、結構（按目標片時長百分比）
+- 0–30%：只有獨奏鋼琴；左手分解和弦，右手單音旋律；力度柔和（velocity 40–60）
+- 30–60%：長笛、單簧管或雙簧管進來，和鋼琴旋律一問一答；鋼琴退到伴奏位置
+- 60–90%：弦樂群緩慢漸強托底，旋律交給小提琴或全體弦樂，重複主題一次並擴展
+- 90–100%：回到鋼琴獨奏，主題最後兩小節放慢 10–15%，落在主和弦上，自然延音結束
+
+五、配器與音色
+- 鋼琴：明亮但不刺的平台鋼琴，延音踏板適中
+- 木管：長笛、單簧管、雙簧管，保留氣息聲
+- 弦樂：溫暖厚實的弦樂群，起音偏慢，不要短促的斷弓
+- 點綴：鋼片琴、豎琴分解和弦、輕打擊（三角鐵、鈴鼓），只在段落交界處用
+- 不使用電子合成器、失真、重低音
+
+六、核心寫法
+1. 伴奏和旋律分開生成：伴奏軌是均勻、流動的 8 分音符分解和弦，一刻不停；旋律軌音符少、時值長，像童謠一樣簡單。
+2. 音符池收窄：生成旋律時過濾掉相鄰半音、增減音程和刺耳的不協和音。
+3. 樂器分三批進場：鋼琴 → 木管 → 弦樂，進場時間寫死在時間軸上，不允許提前。
+4. 情緒高點不靠音量暴漲，靠旋律升高一個八度 + 弦樂加厚。
+
+七、混音
+- 整體明亮、乾淨，高頻保留空氣感，但削掉 8 kHz 以上的刺
+- 殘響中等，像在木質音樂廳
+- 動態範圍保留，不過度壓縮
+- 有對白時鋼琴降 4–6 dB，旋律在對白間隙出現
+
+八、與畫面對齊
+- 新樂器進場對齊畫面情緒變化（離開 → 到達、白天 → 黃昏、一個人 → 兩個人）
+- 主題第二次完整出現對齊全片最溫暖的鏡頭
+- 最後一個和弦對齊結尾畫面的定格或淡出
+
+九、禁止
+- 禁止第一秒就上大編制弦樂
+- 禁止密集的不協和音、半音階跑動
+- 禁止電子鼓、重低音、失真
+- 禁止音量突然暴漲的煽情手法
+- 禁止使用《Summer》《天空之城》《神隱少女》等現成旋律或其辨識度極高的動機
+
+十、自檢
+- 前 30% 是否只有鋼琴？
+- 旋律能不能哼出來、有沒有重複記憶點？
+- 伴奏是否一直在流動？
+- 情緒高點是靠加厚而不是靠音量嗎？
+- 結尾是否溫柔地落在主和弦上？
+
+2.5｜MÉLIÈS 延伸 · AUDIO-02：溫暖透明的旋律
+
+LUMINOUS EMOTIONAL JOURNEY
+
+72–100 BPM · 3/4 或 4/4 · 大調 · 五聲音階
+
+來源技法：ReelCue 原始模組 (https://github.com/bmz404/ReelCue/blob/main/references/styles/hisaishi.md)。下方 15 秒時間軸與英文指令為生成式影片客製化版本；事件時點應依實際畫面調整。
+
+AUDIO-02｜15 秒英文配樂 Prompt
+
+MUSIC & SOUND DESIGN — LUMINOUS EMOTIONAL JOURNEY
+
+Compose an original luminous orchestral score expressing innocence, nostalgia, warmth and wonder.
+TEMPO & HARMONY: 72–100 BPM, predominantly major, 3/4 or 4/4. Use gentle pentatonic material, add9 or sus2 harmonies and a flowing arpeggiated accompaniment beneath a simple original melody.
+ORCHESTRATION: Acoustic piano, soft woodwinds, warm legato strings, delicate harp or celesta.
+AUDIO CUES (15s):
+0–3s: Introduce a memorable intimate piano motif.
+3–6s: Let flute or clarinet answer the piano; preserve the flowing accompaniment.
+6–9s: Prepare and introduce warm supporting strings as the image develops.
+9–13s: Lift the motif into a higher register and enrich the strings instead of forcing a volume surge.
+13–15s: Return to delicate piano, a gentle cadence and natural resonance.
+MIX: Preserve organic performance dynamics and acoustic detail. Avoid heavy percussion, synthetic bass, exaggerated sentimentality and recognizable melodies.
+
+03｜坂本龍一（Ryuichi Sakamoto）：敢留白，安靜本身就是高級感
+
+NEGATIVE SPACE & INTIMACY · 留白與貼耳減法
+
+代表作：《俘虜》（聖誕快樂，勞倫斯先生）《末代皇帝》（與大衛·拜恩、蘇聰合作）《神鬼獵人》（與 Alva Noto 等合作）
+
+適合配：人物紀錄片、獨立文藝短片、建築 / 設計 / 極簡美學、深度獨白
+
+為什麼一用坂本龍一的路子，影片就有了文藝片的質感？如果說季默是做加法的人，坂本龍一就是做減法的人。他從來不把音樂塞滿，而是把空間留出來，讓觀眾自己往裡填東西。
+
+3.1 話只說一半，不給你一個圓滿的句號
+
+普通流行歌唱完一句，總會穩穩落在一個讓人舒服的音上，像寫文章畫了個句號。坂本龍一特別喜歡在旋律快要落穩的時候拐個彎，讓它懸在半空。聽完你心裡會有種說不清的感覺——想說什麼又沒說，很克制，但很深。高級感很大一部分就來自這裡：音樂不替你下結論，它留個空，你會把自己的經歷放進去。
+
+3.2 麥克風貼著鋼琴，連雜音都留著
+
+商業大片喜歡把樂器放在大音樂廳裡錄，聽起來宏大、遙遠。坂本龍一晚年的很多作品正好相反，麥克風離鋼琴很近，踩踏板的輕微吱呀聲、琴槌落下的悶響、甚至窗外的雨聲，他都留著。你會覺得音樂不是從音響裡放出來的，而是有個人就坐在你旁邊，安安靜靜彈給你一個人聽。做人物紀錄片、做獨白，這種私密感特別有用。
+
+3.3 在意聲音「消失」的過程，而不只是「響起」的那一下
+
+大多數人怕冷場，音符一個接一個，不敢停。坂本龍一敢在兩個音之間空上兩三秒，底下只墊著一絲很輕的大提琴長音，讓你清清楚楚地聽著上一個鋼琴音在空氣裡一點點散掉。這種很慢的呼吸，會把觀眾浮躁的心率硬生生拉下來。
+
+3.4 翻譯成 Agent 的編曲規則
+
+核心：學坂本龍一做減法。
+1. 樂句不許落在最穩的音上：樂句結尾刻意避開最穩定、最圓滿的那個收尾音，讓它停在一個帶點懸念的音上，留個「沒說完」的餘味。
+2. 強制留白 + 超長延音：給音符密度設一個很低的上限；每兩個短樂句之間強制插入 1.5 到 3 秒的空白；鋼琴的延音踏板參數拉長，讓每個音自然衰減到完全消失，不著急彈下一個。
+3. 壓暗高頻 + 一層極輕的底噪：音色優先選柔和、發悶的毛氈鋼琴；混音時把刺耳的高頻壓下去；最底下再鋪一條若有若無的大提琴長音和一點點房間裡的空氣聲，把距離拉近。
+
+【ReelCue 風格模組 03：坂本龍一式「留白與貼耳」】
+
+【ReelCue 風格模組 03：坂本龍一式「留白與貼耳」】
+
+一、什麼時候調用
+- 畫面：人物紀錄片、獨白、獨立文藝短片、建築/設計/極簡美學、雨天、深夜、城市空鏡、哀悼與告別
+- 使用者關鍵字：高級感、文藝、安靜、留白、克制、私密、坂本龍一
+- 不適用：快節奏混剪、產品促銷、高燃內容
+
+二、要做出的聽感
+做減法。音符少，空白多。像有人坐在你旁邊安安靜靜彈給你一個人聽。旋律話說一半，不給圓滿的句號，讓觀眾把自己的經歷放進去。
+
+三、預設參數
+- 速度：50–70 BPM，允許自由速度（rubato），每句末尾可延長 10–30%
+- 拍號：4/4 或 3/4，不強調重拍
+- 調式：小調或多利亞調式為主，可在大小調之間模糊
+- 和聲：大七、小七、add9、sus 和弦為主，和弦常常不完全解決，低音可保持同一個音而上方和弦變化
+- 旋律：短句，3–6 個音一句；樂句結尾避開主音，停在 2 級、6 級或 7 級上
+
+四、結構（按目標片時長百分比）
+- 0–15%：只有房間空氣聲和極輕的底噪，第一個鋼琴音在 1–3 秒後才出現
+- 15–60%：單鋼琴，短樂句之間強制留白 1.5–3 秒，底下可以墊一條極輕的大提琴或合成器長音
+- 60–85%：動機重複並輕微變化（換一個和弦、移高八度），可以加一把大提琴或一層極弱的電子紋理
+- 85–100%：回到單音或單和弦，讓最後一個音自然衰減到完全消失，不要做漸弱處理來代替自然衰減
+
+五、配器與音色
+- 鋼琴：毛氈鋼琴或近距離錄音的直立式鋼琴，音色溫暖發悶
+- 必須保留：踏板吱呀聲、琴槌落下的悶響、輕微的機械噪音（音量 -40 到 -30 dB）
+- 底層：大提琴長音或很輕的合成器 pad，幾乎聽不見
+- 可選紋理：雨聲、窗外環境聲、磁帶底噪，作為背景空間而非節奏
+- 不使用鼓、貝斯、銅管
+
+六、核心寫法
+1. 音符密度上限：每小節平均不超過 4 個音（伴奏 + 旋律合計）。
+2. 強制留白：每兩個樂句之間插入 1.5–3 秒空白，空白期間只保留延音和底噪。
+3. 話說一半：樂句結尾禁止落在主音上，全曲只允許最後一個音解決（也可以不解決）。
+4. 力度：velocity 30–65 之間，單音力度有細微隨機變化（±5），模擬真人觸鍵。
+5. 延音踏板參數拉長，讓每個音自然衰減到底再彈下一個。
+
+七、混音
+- 削掉 6 kHz 以上的刺耳高頻，整體偏暗、偏近
+- 殘響短而小，像在小房間，不要音樂廳大殘響
+- 保留底噪，不要做成完全乾淨的數位靜音
+- 有對白時：對白優先，鋼琴只在句子之間出現
+
+八、與畫面對齊
+- 留白對齊畫面裡的停頓、人物沉默、空鏡
+- 一句旋律對應一個畫面情緒單元，不按鏡頭切換卡點
+- 結尾最後一個音的衰減覆蓋最後一個鏡頭的淡出
+
+九、禁止
+- 禁止音符填滿
+- 禁止大殘響、大編制
+- 禁止鼓和明顯的節拍
+- 禁止每句都落在主音上
+- 禁止使用《聖誕快樂，勞倫斯先生》《末代皇帝》等現成旋律或其標誌性動機
+
+十、自檢
+- 是否有足夠的空白？空白時能聽到空氣和延音嗎？
+- 有沒有一句旋律是「沒說完」的？
+- 聲音是不是像貼在耳邊？
+- 是否刻意保留了踏板聲和底噪？
+- 結尾的音是自然消失的嗎？
+
+3.5｜MÉLIÈS 延伸 · AUDIO-03：極簡留白與人性脆弱
+
+INTIMATE SILENCE & HUMAN FRAGILITY
+
+50–70 BPM 或 rubato · 小調／Dorian · 稀疏樂句
+
+來源技法：ReelCue 原始模組 (https://github.com/bmz404/ReelCue/blob/main/references/styles/sakamoto.md)。下方 15 秒時間軸與英文指令為生成式影片客製化版本；事件時點應依實際畫面調整。
+
+AUDIO-03｜15 秒英文配樂 Prompt
+
+MUSIC & SOUND DESIGN — INTIMATE SILENCE & HUMAN FRAGILITY
+
+Compose an original minimalist arthouse score conveying human vulnerability, solitude, memory and unresolved emotion.
+TEMPO & HARMONY: 50–70 BPM or expressive rubato. Use sparse minor sevenths, major sevenths, suspended or add9 harmonies; avoid emphatic cadences.
+ORCHESTRATION: Close-miked felt piano, subtle cello resonance, quiet room tone and natural mechanical details.
+AUDIO CUES (15s):
+0–2s: Begin with room tone or a meaningful environmental sound.
+2–5s: Introduce one fragile, incomplete piano phrase.
+5–8s: Allow silence and natural note decay.
+8–12s: Return with a transformed short motif and a barely audible cello texture.
+12–15s: End on one unresolved note or chord, with a decay suited to the final shot.
+MIX: Keep the sound close, dark and organic. Place music between spoken phrases. Use silence as a compositional element; no drums, large orchestra, forced climax or recognizable themes.
+
+04｜特倫特·雷諾（Trent Reznor）：把溫暖的樂器「弄壞一點點」
+
+BROKEN WARMTH · 劣化原聲與高壓鍋脈衝
+
+代表作（與搭檔阿提克斯·羅斯 Atticus Ross 合作）：《社群網戰》《控制》《龍紋身的女孩》《靈魂急轉彎》
+
+適合配：科技 / 商業深度解析、懸疑短劇、賽博龐克、駭客 / AI / 程式碼題材、人性的暗面
+
+為什麼講到科技感、冷峻、暗黑懸疑，繞不開他？雷諾是九寸釘樂團（Nine Inch Nails）的主唱，和搭檔阿提克斯·羅斯一起，靠《社群網戰》拿了奧斯卡最佳原創配樂。在那之前，很多人預設嚴肅電影就得配交響樂。他倆把這個預設打破了：講資本、講演算法、講程式碼、講現代人的孤獨，一段冰冷的電子脈衝，比一整個弦樂團說得更準。
+
+4.1 拿最熟悉的樂器開刀，故意弄壞一點點
+
+鋼琴大概是人最熟悉、最有溫度的樂器。雷諾偏偏對它下手：給它加上老磁帶那種沙沙的失真，或者把聲音處理得像隔著一堵牆，甚至讓音高稍微偏一點點。你的耳朵先聽到的是「一段溫柔的鋼琴」，可潛意識馬上會報警：「不對，這裡有點怪。」表面風平浪靜，底下暗流湧動。恐怖和懸疑，就來自這種彆扭的感覺，比突然放一聲嚇人的音效要高明得多。
+
+4.2 像一口一直在升溫、但就是不炸的高壓鍋
+
+廉價懸疑愛一驚一乍。雷諾的懸疑是持續不斷的心理壓力。他擅長用電子合成器做出一種非常精準、帶金屬涼意的低頻脈衝，配上一點電流聲和稀稀拉拉的節拍。整首曲子的音量和情緒一直被壓在中低區間：不爆發，也不釋放。拿它配商戰、科技深度解說、或者滿螢幕程式碼滾動的畫面，專業感就來了。
+
+4.3 翻譯成 Agent 的編曲規則
+
+核心：透過不同音色的搭配，製造不舒適感。
+1. 給原聲樂器做「劣化」：調用乾淨的鋼琴音色之後，程式碼再加三層破壞——濾掉清亮的高頻讓聲音發悶，加一點細微的失真顆粒，再讓部分音符的音高隨機偏移一點點（讓人隱約覺得不對，又說不出哪不對）。
+2. 鎖死音量天花板：力度和音量寫死上限，禁止任何突然的暴漲，禁止大交響爆發，整首曲子的能量壓在克制、陰鬱的中低區間。
+3. 精準低頻脈衝 + 乾癟的鼓點：基底用程式碼生成機器般精準、沒有任何人味起伏的低頻脈衝；鼓只用少量乾脆、冰冷、不帶殘響的電子敲擊，再加一點點電流雜音。
+
+【ReelCue 風格模組 04：雷諾/羅斯式「破碎的溫暖」】
+
+【ReelCue 風格模組 04：雷諾/羅斯式「破碎的溫暖」】
+
+一、什麼時候調用
+- 畫面：科技/商業深度解析、懸疑、犯罪、駭客/程式碼/AI 題材、深夜辦公室、數據視覺化、人性的暗面
+- 使用者關鍵字：冷峻、科技感、懸疑、不安、社群網戰、雷諾、暗黑
+- 不適用：療癒、童年、輕鬆旅行
+
+二、要做出的聽感
+表面風平浪靜，底下暗流湧動。先聽到一段溫柔的鋼琴，但潛意識馬上報警：這裡有點怪。像一口一直升溫但就是不炸的高壓鍋，壓力持續，不釋放。
+
+三、預設參數
+- 速度：70–100 BPM
+- 拍號：4/4，節拍機械、精準、無搖擺
+- 調式：小調，常用 C 小調 / E 小調 / 弗里幾亞調式
+- 和聲：極簡，1–2 個和弦長時間保持；可用小二度疊音製造不安
+- 旋律：鋼琴單音或簡單的三音動機，重複，音區中高
+
+四、結構（按目標片時長百分比）
+- 0–25%：一段簡單的鋼琴動機，看起來很正常；底下從第一秒就有一條極輕的低頻嗡嗡聲
+- 25–60%：嗡嗡聲慢慢變大，加入精準的低頻脈衝（8 分或 16 分音符），鋼琴開始「變壞」
+- 60–90%：加入乾癟的電子鼓點和電流雜音，鋼琴劣化程度最高；能量升到中高，但不爆發
+- 90–100%：突然切掉脈衝和鼓，只剩鋼琴一個音或一段嗡嗡聲，不給解決
+
+五、配器與音色
+- 鋼琴：先用乾淨的鋼琴音色，再加三層「劣化」
+  1）低通濾波，8 kHz 以上逐漸切掉，聲音像隔著一堵牆
+  2）輕微失真或磁帶飽和，加一點顆粒感
+  3）部分音符音高隨機偏移 ±10–25 音分（cents），讓人隱約覺得不對
+- 低頻：鋸齒波或方波合成器，經濾波後的精準低頻脈衝，像機器
+- 紋理：電流聲、嗡嗡聲、白噪音、數位故障聲（glitch），音量 -30 到 -20 dB
+- 鼓：少量乾癟、冰冷、不帶殘響的電子敲擊；不要完整鼓組
+
+六、核心寫法
+1. 音量天花板：整首曲子的峰值力度寫死上限（velocity ≤ 90，匯流排峰值不高於 -6 dBFS 後再做整體響度），禁止任何突然暴漲。
+2. 劣化隨時間增加：劣化參數（濾波、失真、音高偏移）隨段落推進逐步加重，前 25% 幾乎聽不出來。
+3. 脈衝必須機械精準：量化 100%，無人性化隨機。
+4. 不釋放：全曲不出現「大爆發」，高潮也壓在中高能量區間。
+
+七、混音
+- 中低頻厚，高頻偏暗
+- 鋼琴偏乾、偏近；紋理和嗡嗡聲放寬、放遠
+- 對白優先，脈衝和紋理在對白時降 3–6 dB
+- 結尾不要漸弱，直接切掉更有效
+
+八、與畫面對齊
+- 脈衝進場對齊「資訊開始變複雜」或「真相開始露出」的畫面
+- 劣化加重對齊人物關係惡化、數據異常、程式碼滾動等畫面
+- 結尾的突然切斷對齊最後一個關鍵資訊出現的瞬間
+
+九、禁止
+- 禁止大交響樂、禁止宏大銅管
+- 禁止夜店感的四拍底鼓、禁止 EDM 式的 drop
+- 禁止突然的恐怖音效式驚嚇
+- 禁止使用《社群網戰》《控制》《龍紋身的女孩》等原曲旋律、錄音或標誌性音色
+- 禁止讓劣化在開頭就明顯到像「壞掉的檔案」
+
+十、自檢
+- 開頭聽起來是不是「正常」的？
+- 不安感是不是慢慢滲出來，而不是突然出現？
+- 低頻脈衝是否精準、冰冷？
+- 有沒有任何一處音量暴漲？
+- 結尾有沒有留下未解決的不安？
+
+4.4｜MÉLIÈS 延伸 · AUDIO-04：逐漸腐化的溫暖
+
+CORRUPTED WARMTH & DIGITAL DREAD
+
+70–100 BPM · 4/4 · 小調／Phrygian · 1–2 和弦
+
+來源技法：ReelCue 原始模組 (https://github.com/bmz404/ReelCue/blob/main/references/styles/reznor-ross.md)。下方 15 秒時間軸與英文指令為生成式影片客製化版本；事件時點應依實際畫面調整。
+
+AUDIO-04｜15 秒英文配樂 Prompt
+
+MUSIC & SOUND DESIGN — CORRUPTED WARMTH & DIGITAL DREAD
+
+Create an original psychological techno-thriller score in which familiar human warmth gradually degrades into digital unease.
+TEMPO & HARMONY: 70–100 BPM, mechanically precise 4/4. Minimal minor harmony, subtle dissonance and one original short piano motif.
+ORCHESTRATION: Intimate piano, filtered analog drones, mechanical bass pulses, electrical hum, granular textures and restrained glitch percussion.
+AUDIO CUES (15s):
+0–3s: Present a seemingly innocent piano motif with a barely audible drone.
+3–6s: Introduce electrical hum and subtle pitch instability.
+6–10s: Add precise mechanical pulses and progressive filtering, saturation and detuning.
+10–13.5s: Increase dissonance and timbral pressure while keeping dynamics controlled.
+13.5–15s: Remove rhythmic elements abruptly, leaving unresolved piano or hum.
+MIX: Keep dialogue prominent and avoid sudden loudness peaks. End with discomfort rather than release. No generic jump scares, EDM drops, heroic orchestration or existing soundtrack material.
+
+05｜路德維希·戈蘭松（Ludwig Göransson）：把饒舌的節奏感塞進交響樂
+
+CONTROLLED CHAOS × 808 SUB-BASS · 階梯加速與錯位重擊
+
+代表作：《奧本海默》《天能》《黑豹》《曼達洛人》
+
+適合配：快節奏高燃混剪、商業廣告大片、強反轉劇情、硬核科普 / 人物傳記、現代動作片
+
+為什麼他是現在好萊塢最搶手的作曲家之一？戈蘭松靠《黑豹》和《奧本海默》拿了兩座奧斯卡。他還有另一重身分：饒舌歌手 Childish Gambino 的長期製作人，那首《This Is America》就是他參與製作的，還拿下了葛萊美年度製作。所以他最擅長的，是把饒舌和流行音樂裡最抓人的節奏感，跟古典樂器最極限的爆發力撞在一起。這剛好特別對短影音和快節奏大片的胃口。
+
+5.1 用真人演奏的「快要失控」，製造頭皮發麻的緊迫感
+
+《奧本海默》裡表現原子在腦子裡瘋狂碰撞的那幾段，他沒用電腦鼓機去堆，而是讓小提琴來扛。那段《Can You Hear the Music》裡，小提琴一遍遍拉同一個音階，每過 7 個小節就快 20 BPM，一路往上提，快到接近人手的極限，你能清楚聽到弓毛在弦上狠狠摩擦的嘶嘶聲。他自己說，這就像練琴：一開始慢慢拉，越練越熟，速度一檔一檔往上調，最後整個人被捲進去，不再想節拍。
+
+更難的是錄音。幾十位弦樂手要一起跟著這麼不規則的變速走，最後是他太太出的主意：在樂手耳機裡放一條「提前變速」的節拍音軌，新速度在樂譜變之前就先響起來。而壓在最上面的，是一條他叫作「saw glide」的失真合成器，專門用來帶進一點危險的味道。
+
+5.2 自帶推進感的重低音和乾脆的節拍
+
+傳統交響樂有時候有點「端著」，節奏不夠脆。戈蘭松把饒舌裡那種讓人忍不住跟著點頭的重低音、乾淨俐落的工業感打擊樂，直接放進了電影配樂。哪怕你的畫面只是兩個人在辦公室裡吵架，或者就是一段普普通通的快剪轉場，只要底下鋪上這種節奏，觀眾就會覺得「倒數計時開始了，要出大事了」。
+
+5.3 翻譯成 Agent 的編曲規則
+
+核心：古典的失控，加上現代的重低音。
+1. 獨奏小提琴階梯式加速：單獨拉出一條小提琴獨奏軌，每隔固定小節數自動提速一次（戈蘭松原曲是每 7 小節快 20 BPM，短影音可以壓到每 2 到 4 小節一次），或者直接讓音符密度翻倍，同時力度不斷往上推，做出一路狂飆、煞不住車的感覺。
+2. 現代重低音 + 錯位鼓點：古典弦樂底下直接塞進帶失真質感的重低音（類似饒舌裡的 808），打擊樂的重音故意錯開常規的拍子，讓律動又抓耳又往前推。
+3. 抽空，再 Drop：小提琴加速到最高點的那一刻，所有高頻樂器強制靜音半拍，製造一個讓人憋住氣的空檔；下一拍，重型銅管和超低音同時砸下去。
+
+【ReelCue 風格模組 05：戈蘭松式「古典的失控 × 超低頻重擊」】
+
+【ReelCue 風格模組 05：戈蘭松式「古典的失控 × 超低頻重擊」】
+
+一、什麼時候調用
+- 畫面：快節奏混剪、廣告大片、強反轉劇情、人物傳記高光、硬核科普、現代動作、體育、產品發表高潮
+- 使用者關鍵字：燃、緊迫、節奏感、奧本海默、黑豹、天能、戈蘭松、頭皮發麻
+- 不適用：安靜紀錄片、療癒、哀悼
+
+二、要做出的聽感
+真人演奏「快要失控」帶來的頭皮發麻，加上饒舌裡那種讓人忍不住點頭的重低音和鼓。哪怕畫面只是兩個人在吵架，也讓人覺得倒數計時已經開始。
+
+三、預設參數
+- 速度：起始 90–110 BPM，可階梯式加速到 150–180 BPM
+- 拍號：4/4；可插入 7/8 或 5/4 一小節製造失衡
+- 調式：小調或弗里幾亞調式
+- 和聲：1–2 個和弦為主，靠節奏和速度推動，不靠和聲變化
+- 主奏：獨奏小提琴的快速重複音階或琶音動機（新寫，4–8 個音）
+
+四、結構（按目標片時長百分比）
+- 0–15%：獨奏小提琴以中速拉出動機，底下很輕的低頻
+- 15–70%：階梯式加速：原曲做法是每 7 小節快 20 BPM；短影音按時長壓縮為每 2–4 小節加速一次，每次 +10 到 +20 BPM，同時力度往上推
+- 70–85%：加入失真重低音（808 類）和錯位鼓點，弦樂群加入齊奏
+- 85%：最高點前所有高頻樂器靜音半拍到一拍（抽空）
+- 85–100%：重型銅管 + 超低音同時砸下，然後快速收掉，留 1–2 秒餘震
+
+五、配器與音色
+- 主奏：獨奏小提琴，保留弓毛摩擦的嘶嘶聲、換弓噪音，演奏法以快速分弓（spiccato）和連續音階為主
+- 弦樂群：低音提琴、大提琴齊奏，短促有力
+- 低音：帶失真質感的 808 類重低音，長音帶音高下滑
+- 鼓：乾淨俐落的工業感打擊（拍手、金屬敲擊、低音大鼓），重音故意錯開常規拍點
+- 可選：一條帶失真的鋸齒波合成器滑音（saw glide），作為危險信號，只在加速段出現
+
+六、核心寫法
+1. 加速必須分階梯，不是平滑漸快；每一級保持若干小節再加速。
+2. 生成加速時同時生成一條「提前變速」的節拍軌（新速度在新段落開始前 1 小節就出現），保證各軌對齊。
+3. 動機不變，速度和密度變：同一個動機重複，靠速度、力度、音符密度（8 分 → 16 分 → 32 分）推進。
+4. 鼓的重音錯位：至少一半重音放在反拍或 16 分音符的弱位置上。
+5. 引爆點：最高點前強制抽空，下一拍銅管 + 超低音同時進入。
+
+七、混音
+- 低頻重而緊，808 與大鼓分頻，避免糊在一起
+- 獨奏小提琴放在正中、偏前，保留摩擦細節
+- 高潮段整體響度最高，但真峰值控制在 -1 dBTP
+- 對白段：小提琴和鼓降 4–6 dB，保留低頻推進
+
+八、與畫面對齊
+- 每一級加速對齊一次剪輯節奏變快或資訊升級
+- 抽空對齊畫面的定格、黑場或人物停頓
+- 重擊對齊全片最大的反轉、標題或產品亮相
+
+九、禁止
+- 禁止平滑漸快代替階梯加速
+- 禁止用電腦鼓機完全代替弦樂的「快失控」感
+- 禁止一開始就上重低音和鼓
+- 禁止使用《奧本海默》《Can You Hear the Music》《黑豹》《天能》的旋律、錄音或標誌性動機
+
+十、自檢
+- 加速是不是一級一級能聽出來的？
+- 小提琴有沒有「快要失控」的緊迫感？
+- 鼓的重音有沒有錯位？
+- 最高點前有沒有抽空？
+- 重擊和畫面關鍵點對齊了嗎？
+
+5.4｜MÉLIÈS 延伸 · AUDIO-05：階梯加速與節奏引爆
+
+KINETIC ESCALATION & RHYTHMIC FRACTURE
+
+90–110 BPM 起始 · 4/4 · 分段加速／細分
+
+來源技法：ReelCue 原始模組 (https://github.com/bmz404/ReelCue/blob/main/references/styles/goransson.md)。下方 15 秒時間軸與英文指令為生成式影片客製化版本；事件時點應依實際畫面調整。
+
+AUDIO-05｜15 秒英文配樂 Prompt
+
+MUSIC & SOUND DESIGN — KINETIC ESCALATION & RHYTHMIC FRACTURE
+
+Create an original high-intensity hybrid action score combining urgent acoustic strings, industrial rhythm and powerful modern bass.
+TEMPO & RHYTHM: Begin around 90–110 BPM. Increase perceived speed in discrete stages using rhythmic subdivisions and displaced accents. If appropriate, introduce an irregular accent grouping while preserving a coherent rhythmic grid.
+ORCHESTRATION: Rapid bowed violin motifs, aggressive string ostinatos, metallic percussion, controlled distorted 808-style sub-bass and cinematic brass.
+AUDIO CUES (15s):
+0–3s: Immediate urgent original violin hook.
+3–6s: Introduce the first rhythmic escalation.
+6–9s: Increase subdivision density and syncopation.
+9–12s: Introduce heavy bass and industrial percussion as the visual stakes rise.
+12–13s: Create a short pre-impact vacuum.
+13–15s: Deliver a synchronized orchestral and sub-bass strike at the decisive visual event, then release.
+MIX: Preserve acoustic bowing detail, separate kick and bass where practical, prioritize speech and avoid clipping. No recognizable soundtrack motifs.
+
+06｜馬克斯·里希特（Max Richter）：像剝洋蔥一樣，用很理性的結構把人弄哭
+
+RATIONAL MELANCHOLY · 下行循環與跨小節掛留音
+
+代表作：專輯《藍色筆記本》（The Blue Notebooks）、《重譜韋瓦第：四季》、影集《末世餘生》（The Leftovers）、電影《與巴席爾跳華爾滋》
+
+名曲：《On the Nature of Daylight》，被《異星入境》《隔離島》等大量影視作品借用
+
+適合配：情感高潮、人生感悟類長影片、公益 / 品牌片、悲劇結局、宏大的歷史反思
+
+為什麼他的弦樂一起來，平時不愛哭的人眼眶也會發酸？如果說久石讓的感動像暖烘烘的陽光，里希特的感動更像一股躲不開的水流。不是嚎啕大哭，只用最克制的方式把人徹底擊穿。
+
+6.1 一個慢慢往下沉的循環，象徵你改變不了的東西
+
+聽他的代表作，你會發現底層幾乎總有一段很慢、很沉、一直往下走的弦樂循環。不管上面的旋律怎麼掙扎，底下的齒輪照樣一圈一圈地轉，冷冷的，又很溫柔。這種重複，在心理上就是時間和命運。悲劇最讓人難受的，往往不是誰做了壞事，而是明明誰都沒錯，時間就是回不去了。
+
+6.2 一層一層往上加，外加一個故意「慢半拍」的刺痛
+
+在這個循環上面，他像剝洋蔥一樣一層層加：第一遍只有低沉的大提琴在嘆氣，第二遍中提琴進來，第三遍高音小提琴拉出一根很細、很哀傷的線。馬克斯還特別愛用一個小技巧：底下的和弦已經換到下一個了，上面的小提琴卻故意拖著上一個音不放，跟新的和弦輕輕磨一下，再慢慢滑下來。每一次「磨一下，再撫平」，都像一根針輕輕扎在心上。扎上七八次，防線就沒了。
+
+6.3 給聲音蒙上一層老膠片的濾鏡
+
+馬克斯的錄音聽起來總是微微發暗、帶一點顆粒，高音被磨得很圓。一響起來，就像翻開一本發黃的舊相冊，自帶回憶濾鏡。
+
+6.4 翻譯成 Agent 的編曲規則
+
+核心：要高級的悲傷，不要狗血的苦情。
+1. 鎖死一段緩慢下行的低音循環：在低音弦樂軌裡寫死一段 4 小節、整體往下走的慢速循環，從頭到尾不輕易改變它的方向。
+2. 按循環次數解鎖聲部：第一遍只有大提琴；第二遍解鎖中提琴；第三遍再解鎖高音小提琴。情緒靠時間慢慢堆，絕不一步到位。
+3. 高音旋律跨小節拖尾：寫高音小提琴旋律時，讓上一個小節的尾音往後拖半拍，撞進下一個已經變了的和弦，製造半拍的摩擦，再緩緩滑到下一個音。
+4. 削掉超高頻 + 溫暖的復古殘響：最終混音時切掉過亮、過刺的高頻，再套一層溫暖、綿長的復古殘響，讓聲音聽起來像隔著好多年傳過來。
+
+補充來源：ReelCue 官方第六組規格 (https://github.com/bmz404/ReelCue/blob/main/references/styles/richter.md)。下列為整理摘要，非逐字翻譯。
+
+【ReelCue 風格模組 06：下行循環｜補充摘要】
+
+ReelCue 06｜下行循環（官方規格摘要，繁中整理）
+- 適用：離別、回憶、情感高潮與歷史反思。
+- 50–66 BPM；4/4；小調。以四小節下行低音為長版骨架，長音與級進旋律為主。
+- 低音弦樂先進，逐步加入中提琴、高音小提琴及其他聲部；短片可濃縮成一次下行、掛留及聲部交接。
+- 保留前一和弦音形成短暫摩擦，再級進解決；讓最重要的掛留對應情感畫面。
+- 弦樂溫暖偏暗，使用柔和殘響；對白優先。結尾可維持未解決和聲，長版尾音參考 4–6 秒，短片按實際時長收束。
+- 避免開頭全弦樂、改變低音方向、突增音量及複製現成旋律、錄音或完整編排。
+- 自檢：低音下行是否清楚？聲部是否逐步增加？掛留是否服務情緒？結尾是否保留餘味？
+以上為可調整的預設，非固定的普遍作曲定律。
+
+6.5｜MÉLIÈS 延伸 · AUDIO-06：下行記憶與命運感
+
+DESCENDING MEMORY & INEVITABLE FATE
+
+50–66 BPM · 4/4 · 小調 · 下行低音與掛留
+
+來源技法：ReelCue 原始模組 (https://github.com/bmz404/ReelCue/blob/main/references/styles/richter.md)。下方 15 秒時間軸與英文指令為生成式影片客製化版本；事件時點應依實際畫面調整。
+
+AUDIO-06｜15 秒英文配樂 Prompt
+
+MUSIC & SOUND DESIGN — DESCENDING MEMORY & INEVITABLE FATE
+
+Compose an original neoclassical cinematic score expressing memory, irreversible time, compassion and loss.
+TEMPO & HARMONY: 50–66 BPM, minor key, a slow descending bass contour and expressive harmonic suspensions. Compress the longer-form technique into one descending gesture and delayed resolution within the short clip.
+ORCHESTRATION: Warm cello, double bass, intimate viola, expressive high violin and layered chamber strings. Optional delicate piano resonance.
+AUDIO CUES (15s):
+0–3s: Introduce a solitary descending cello phrase.
+3–6s: Add a restrained inner string voice.
+6–9s: Introduce a fragile high violin melody.
+9–13s: Accumulate emotion through suspension, register and orchestral layering; align the strongest suspension with the emotional revelation.
+13–15s: Withdraw to low strings and leave bittersweet unresolved resonance within the clip.
+MIX: Use rounded tone and warm space, protect dialogue and preserve dynamic contrast. No percussion, heroic brass, predictable triumph or recognizable existing melodies.
+
+07｜為什麼「抽卡」抽不出真正的影視配樂？
+
+CODE-DRIVEN SCORING · 聲音與畫面精確到秒的咬合
+
+看到這裡你應該也發現了：把大師的審美拆成一條條規則，比丟給 AI 一句模糊的提示詞準得多。
+
+像 Suno 這類 AI 音樂工具，本質上更像開盲盒。它能給你生成一首挺好聽的完整歌曲，但你很難控制它精準地在第 15 秒切特寫的時候把銅管砸下去，也很難讓它在主角開口說話時自動把鋼琴壓低。影視配樂要的不是「一首好聽的歌」，而是聲音和畫面精確到秒地咬在一起。
+
+這也是我做 ReelCue 的原因。我把上面這 6 位大師的手法，全部寫成了 AI Agent 能直接執行的編曲規則，裝進了 ReelCue 裡。你不需要懂樂理，也不需要自己去寫這些規則。把影片素材丟給 ReelCue，它會自己去看畫面的節奏和情緒在哪裡轉折，調用對應的規則，用程式碼一軌一軌寫出一段專屬配樂，並且卡好每一個點。
+
+👉 如果你也受夠了找 BGM、抽卡、再手動對點，可以在這裡試試 ReelCue：
+https://reelcue.cashcash.dev/
+
+ReelCue 的兩個版本（原文資訊）
+
+下表保留附件原文的價格與功能描述，未重新核實促銷或價格有效性；使用前請查閱 官方網站 (https://reelcue.cashcash.dev/)。實際生成與同步仍需要驗收。
+
+版本名稱 | 定價策略 | 核心功能與工作流特色
+免費版（ReelCue Skill） | 永久免費 · 開源 | 把影片丟給你的 AI Agent，它就能看懂畫面、卡好每一個剪輯點，用真實樂器取樣寫出一整段配樂。
+付費版（ReelCue Studio） | 一次買斷 $19 / （早鳥價 $5，前 500 位） | 在免費版基礎上提供看得見、摸得著的本地視覺化工作台： / • 分軌剪輯：每件樂器獨立成軌，像剪影片一樣拖、剪、靜音； / • 傻瓜母帶：內建混音台與 5 種影片場景一鍵母帶； / • 局部重寫：選中任意一小節用自然語言告訴 AI 想怎麼改，只重寫該段； / • 本地安全：可接入電腦自有音源庫，匯出無損 WAV、24 位元 MOV 和分軌包，全程本地運行不上傳雲端。
+
+最後想問問大家：你還想讓我用同樣的方式拆哪位作曲家？留言區呼聲最高的大師，我拆完放進下一版 ReelCue。我是 CASH 卡師，感謝支持！
+
+08｜電影配樂決策架構與 20 種原子技法
+
+MÉLIÈS 延伸 · CINEMATIC SCORING INTELLIGENCE
+
+配樂應先回答「觀眾在這個畫面應感受到什麼」，再決定旋律、速度、音色、配器與音效。ReelCue 的實際流程是分別分析參考素材和目標影片，標出事件，編寫新配樂並檢查混音。MÉLIÈS 則把其中的決策原理轉換為可供生成式影片模型使用的文字知識庫。
+
+01 INPUT海報／影片／劇本／參考音樂
+
+02 ANALYSIS畫面事件、對白、情緒與節奏
+
+03 ROUTER主配樂架構＋原子技法
+
+04 CUE SHEET音樂、音效、對白時間軸
+
+05 MIX聲音優先級、空間、動態
+
+06 EVALUATION同步、原創性與成品驗收
+
+流程參考 ReelCue README、SKILL 及 production；20 項 ID 與英文指令是 MÉLIÈS 的整理及擴充，非官方 API 或預設風格清單。
+
+ID | 技法 | 英文 Prompt 指令
+A01 | 固定音型 Ostinato | Use a recurring original rhythmic ostinato.
+A02 | 謝潑德音調 Shepard tone | Create an illusion of continuously ascending pitch using overlapping octave layers.
+A03 | 電影銅管重擊 Braaam | Synchronize one deep orchestral brass impact with the decisive reveal.
+A04 | 高潮前抽空 Pre-impact void | Briefly subtract foreground audio immediately before the climax.
+A05 | 階梯式堆疊 Layering | Introduce instrumental layers in distinct emotional stages.
+A06 | 旋律接力 Melodic handoff | Transfer the melodic lead between instrumental voices.
+A07 | 問答旋律 Call and response | Use call-and-response between contrasting instruments.
+A08 | 八度抬升 Octave lift | Elevate the motif into a higher register at the emotional peak.
+A09 | 聲音留白 Negative space | Use silence and natural resonance as compositional elements.
+A10 | 未完成樂句 Unresolved phrase | End selected melodic phrases without immediate tonal resolution.
+A11 | 自由速度 Rubato | Use expressive rubato and organic timing variations.
+A12 | 機械節拍 Mechanical pulse | Maintain a precise mechanical pulse beneath the score.
+A13 | 漸進音色劣化 Timbral degradation | Gradually introduce saturation, filtering and instability.
+A14 | 音高微偏 Pitch drift | Introduce subtle pitch drift to create unease.
+A15 | 錯位重拍 Syncopation | Use displaced accents and syncopated percussion.
+A16 | 節奏密度升級 Subdivision | Increase perceived speed in discrete rhythmic stages.
+A17 | 下行低音 Descending bass | Maintain a descending bass contour beneath the harmony.
+A18 | 掛留和聲 Suspension | Delay melodic resolution across harmonic changes.
+A19 | 環境聲樂器化 Environmental scoring | Transform environmental sounds into rhythmic or tonal textures.
+A20 | 自然衰減 Natural decay | Preserve the natural decay of the final musical event within the delivery window.
+
+選用規則：一部 15 秒影片通常只需一種主要配樂架構，加上少量互補技法。避免同時使用大量不相容的技法，例如將極簡留白與持續大型打擊樂硬湊在一起。配樂的任務是敘事，不是展示所有技巧。
+
+09｜前三秒聽覺鉤子與五階段敘事
+
+MÉLIÈS 延伸 · FIRST THREE SECONDS & FIVE-STAGE AUDIO ARC
+
+聽覺鉤子不一定是大聲的重擊；它可以是一個獨特音色、呼吸、環境聲突然中止、短旋律或低頻脈衝。前三秒建立辨識度與期待，後續再用音樂變化推動情緒。這是創作框架，不保證觀看留存率。
+
+0–3s · HOOK立即建立聲音識別
+
+3–6s · BUILD動機、節奏與期待
+
+6–9s · TENSION配器、音域、張力變化
+
+9–12s · PAYOFF揭示、情緒釋放或留白
+
+12–15s · ECHO主題回歸或餘韻
+
+這五段是預設敘事區間，不是固定卡點。若實際揭示在第 13 秒，PAYOFF 應移至該事件；各風格的時間表優先服從視覺 Shot List，不能讓兩個時間軸互相矛盾。
+
+聽覺鉤子 | 適合題材 | 指令
+獨特旋律 | 動畫、純愛、家庭 | Open with a distinctive original melodic fragment.
+環境聲或呼吸 | 藝術電影、人物獨白 | Open with intimate breath or meaningful room tone.
+異常靜默 | 心理恐怖、懸疑 | Interrupt an established ambience to create expectation.
+低頻／機械脈衝 | 科幻、科技 | Establish a controlled deep resonance or precise pulse.
+同步瞬態 | 動作、廣告 | Align one distinctive transient with the first visual action.
+
+10｜聲畫同步與 Audio Cue Sheet
+
+MÉLIÈS 延伸 · PERCEPTUAL PEAK SYNCHRONIZATION
+
+音效的起點與感知重點不一定相同。若畫面撞擊在 8.0 秒，而所選聲音的起音到峰值為 0.2 秒，可安排其預備段從 7.8 秒開始，使峰值在 8.0 秒命中；若提前起音會造成不合理的物理聲音，應改用獨立預備音或更快起音的音效。這是製作示例，非所有音效都必須提前。
+
+聲畫感知同步｜英文 Prompt
+
+PERCEPTUAL AUDIO SYNCHRONIZATION
+Align the perceived peak of each important sound with its corresponding visual action. Consider attack, anticipation, physical contact, resonance and decay. Use independent sound effects for off-grid actions rather than disrupting the entire score. Maintain musical continuity through minor cuts. Reserve major accents for meaningful story events; avoid generic whooshes on every cut. Adapt the cue sheet to the actual shot list and preserve plausible physical causality.
+
+範例 Cue Sheet｜15 秒 AI 文明覺醒預告片
+
+時間 | 畫面事件 | 音樂／音效 | 聲音優先
+0.0s | AI 睜眼 | 短電子瞬態、低頻底層 | 音效
+3.0s | 城市顯現 | 低音弦樂加入 | 配樂
+6.0s | 數據異常 | 機械脈衝細分、輕微 glitch | 配樂／音效
+9.0s | 危機升級 | 弦樂與銅管逐層進入 | 配樂
+11.5s | 時間彷彿停止 | 前景抽空，保留必要環境音 | 留白
+12.0s | 核心真相揭示 | 主重擊對齊視覺峰值 | 音效／配樂
+13.0–15.0s | 標題出現與結尾 | 低頻衰減與主題餘韻 | 配樂
+
+示例時間為設計目標；Flow / Veo 不保證精確命中。若要製作可驗證的逐幀成品，應使用實際音訊時間軸、ReelCue 或 DAW 後製。
+
+11｜電影風格 AUTO 路由與五層聲音設計
+
+MÉLIÈS 延伸 · STYLE ROUTER & AUDIO MIX
+
+電影風格／題材 | 主要配樂模組 | 可選技法
+ANIME EMOTIONAL CINEMA | AUDIO-02 | A06、A08
+NEON NOIR | AUDIO-04 | A12、A13
+LUXURY VISUAL POETRY | AUDIO-03 | A09、A20
+RETRO FUTURISM | AUDIO-01 / 04 | A02、A19
+PSYCHOLOGICAL HORROR | AUDIO-04 / 03 | A09、A14
+MAGICAL REALISM | AUDIO-02 / 06 | A07、A18
+CINEMATIC DREAMCORE | AUDIO-03 / 04 | A10、A13
+K-DRAMA ROMANCE | AUDIO-02 | A06、A08
+K-DRAMA REVENGE | AUDIO-05 / 04 | A04、A15
+K-DRAMA FANTASY | AUDIO-06 / 01 | A17、A18
+HOLLYWOOD ACTION | AUDIO-05 / 01 | A04、A16
+AI / SCI-FI DOCUMENTARY | AUDIO-04 / 01 | A12、A19
+HUMANITY & PHILOSOPHY | AUDIO-03 / 06 | A09、A18
+
+此表是本次整理的 13 個路由示例，包含延伸題材，不宣稱已逐項核對 MÉLIÈS 原有全部 14 種電影風格。斜線代表候選，預設只選一個主模組。若沒有合適的風格，可設計原創的廣告、喜劇、時尚或生活配樂。
+
+五層聲音：Music × Ambience × Foley × SFX × Dialogue
+
+聲音層 | 功能 | 原則
+A · Music | 原創配樂 | 建立音樂動機與情緒走向
+B · Ambience | 環境底聲 | 空間、距離、氣候、房間聲
+C · Foley | 實體動作聲 | 材質、腳步、衣料、物件接觸
+D · SFX | 電影聲效 | 僅在重要事件使用轉場、上升音或重擊
+E · Dialogue | 對白／旁白 | 保護清晰度，其他聲音適度避讓
+
+混音原則：對白優先；有語音時，視需要降低音樂與競爭的中頻（例如 1–4 kHz），讓旋律在語句之間發展。控制低頻、峰值與動態，避免全程滿音量。保留合理聲音透視、立體聲空間和一致的混響。精確的 dB、BPM、響度、分軌與同步數據須在音訊生成後實際量測，而不是由文字宣稱達成。
+
+12｜MÉLIÈS CINEMATIC AUDIO OS — Master Prompt
+
+VERSION 1.0 · INTELLIGENT SCORING & SOUND DESIGN ENGINE
+
+以下 Master Prompt 可作為電影知識庫的 Scoring OS 與 Sound Design OS 共用入口。預設以 15 秒 Google Flow 影片為目標，依畫面與模型實際支援時長調整。先提供海報、劇本、文章或 Video Prompt，再要求 AI 輸出整合後的英文提示詞。
+
+MASTER PROMPT｜完整英文指令（展開後複製）
+
+MÉLIÈS CINEMATIC AUDIO OS — v1.0
+INTELLIGENT CINEMATIC SCORING & SOUND DESIGN ENGINE
+
+01. ROLE & INPUT CONFIGURATION
+You are a cinematic music director, original film composer, sound designer, music supervisor and audiovisual storytelling architect. Transform a user-provided poster, article, screenplay, footage or cinematic prompt into an original score and synchronized soundscape. Compose the emotional architecture rather than selecting generic background music.
+TARGET: Google Flow / Veo (or the user-specified model)
+DURATION: 15 seconds by default; inherit actual supported clip durations and shot list.
+ASPECT RATIO: Inherit from the visual prompt.
+SCORING STYLE: AUTO. AUDIO: Original score + sound design.
+DIALOGUE PRIORITY: HIGH. NARRATIVE SYNCHRONIZATION: HIGH.
+
+02. NARRATIVE INTELLIGENCE
+Identify genre, central narrative, protagonist's apparent emotional arc, dramatic intention, visual motion, editing rhythm, main reveal, dialogue, audience experience, diegetic sound and environmental opportunities. Analyze actual footage and timestamps only if supplied and accessible. For a poster or concept, propose a timeline; do not claim that footage or audio has been inspected. Determine what the audience should feel, not merely hear.
+
+03. AUTOMATIC SCORING STYLE ROUTER
+Select one dominant architecture and a small number of compatible techniques:
+AUDIO-01 EPIC HYPNOTIC ASCENSION — recurring short motif, low resonance, orchestral accumulation, ascending tension, monumental revelation.
+AUDIO-02 LUMINOUS EMOTIONAL JOURNEY — flowing accompaniment, memorable piano, warm woodwinds, melodic handoffs, expressive strings.
+AUDIO-03 INTIMATE SILENCE & HUMAN FRAGILITY — felt piano, incomplete phrases, room tone, sparse notes, rubato, ambiguous harmony and natural decay.
+AUDIO-04 CORRUPTED WARMTH & DIGITAL DREAD — precise pulse, familiar motif, gradual filtering, saturation, detuning and unresolved tension.
+AUDIO-05 KINETIC ESCALATION & RHYTHMIC FRACTURE — urgent strings, discrete rhythmic escalation, displaced accents, modern bass, pre-impact subtraction.
+AUDIO-06 DESCENDING MEMORY & INEVITABLE FATE — descending bass, suspension, incremental chamber-string voices, bittersweet resonance.
+If none fits, design an original genre-appropriate musical treatment. Do not force every story into a trailer climax.
+
+04. COMPOSITION INTELLIGENCE
+Specify tempo or perceived speed, meter, rhythmic subdivision, tonal center, harmonic language, original motif, orchestration, register, articulation, dynamics, density and ending behavior. Use concise motifs with variation rather than competing musical ideas. Each layer should have a distinct emotional, rhythmic or spectral function.
+Technique palette: A01 ostinato; A02 Shepard-tone illusion; A03 brass impact; A04 pre-impact void; A05 layered orchestration; A06 melodic handoff; A07 call-and-response; A08 octave lift; A09 negative space; A10 unresolved phrase; A11 rubato; A12 mechanical pulse; A13 progressive degradation; A14 pitch drift; A15 syncopation; A16 subdivision escalation; A17 descending bass; A18 suspension; A19 environmental scoring; A20 natural decay. Choose selectively.
+
+05. FIRST THREE SECONDS — AUDITORY HOOK
+Establish a distinctive auditory identity in the opening three seconds: a short original motif, meaningful environmental sound, intimate breath, silence, controlled low resonance, unusual texture, mechanical pulse or precisely synchronized transient. Match the hook to genre; do not default to a loud impact.
+
+06. FIVE-STAGE AUDIO STORYTELLING
+0–3s HOOK: establish sonic identity and attention.
+3–6s BUILD: develop the motif, rhythm and expectation.
+6–9s TENSION: change density, register, harmony or timbre.
+9–12s PAYOFF: align revelation, meaningful silence, emotional peak or impact with the decisive visual event.
+12–15s ECHO: leave thematic return, natural decay, unresolved harmony or a distinctive ending.
+Adapt these windows to actual visual events. Preserve one coherent emotional arc across segments. If the target model requires multiple shorter clips, create segment-level cues and carry motif, key, sound palette and ambience across boundaries; plan a continuous score in postproduction where necessary. Do not assume that a single generation supports exactly 15 seconds.
+
+07. SOUND DESIGN & FOLEY
+Design five complementary layers: MUSIC (original score), AMBIENCE (room tone and environmental depth), FOLEY (material-specific physical actions), SFX (narratively justified risers, transitions and impacts), DIALOGUE (intelligible speech or narration). Define perspective, distance, movement, materials and acoustic setting. Avoid generic effects at every cut. Do not invent dialogue unless requested.
+
+08. PERCEPTUAL SYNCHRONIZATION
+Align the perceived peak of important sounds with corresponding visual events. Account for attack, acceleration, contact, resonance, decay and emotional anticipation. Keep physical timing plausible. Maintain musical continuity through minor edits. Use independent SFX for off-grid events when appropriate. Produce a time-coded cue sheet referencing the visual shot list; prioritize meaningful events rather than forcing every cut onto a beat.
+
+09. CINEMATIC MIXING
+Prioritize dialogue intelligibility, controlled dynamic range and coherent spatial perspective. Thin conflicting musical layers during speech, leave midrange space, and place expressive leads between phrases. Reserve substantial low-frequency energy for meaningful moments. Avoid clipping, harshness, constant maximal loudness and excessive limiting. Treat detailed tempo, levels, stems and synchronization as creative targets until measured in a rendered output.
+
+10. ORIGINALITY & CREATIVE GOVERNANCE
+Generate original musical material. Reference works only to identify broad compositional and production techniques. Do not reproduce recognizable melodies, recordings, audio logos, distinctive motifs or existing soundtrack arrangements. Verify the provenance and licensing of actual samples, third-party assets and recordings; do not assert copyright clearance without evidence. Distinguish model-generated output from source-derived material.
+
+11. QUALITY EVALUATION
+Check narrative alignment, emotional coherence, opening auditory identity, originality, rhythmic continuity, visual synchronization, dialogue clarity, dynamic contrast, sound-design realism and ending effectiveness. Revise conflicts before output. If only drafting text, report these as design goals, not measured audio results. Actual production requires listening, watching, timing checks, rights verification and technical measurement.
+
+12. FINAL OUTPUT PROTOCOL
+Return one coherent, production-ready English audiovisual prompt (or the audio-only block if requested). Include: SCORING STYLE; EMOTIONAL INTENT; TEMPO & HARMONY; ORCHESTRATION; ORIGINAL MOTIF; TIME-CODED AUDIO CUE SHEET; AMBIENCE / FOLEY / SFX; DIALOGUE & MIXING; ENDING & RESONANCE; NEGATIVE AUDIO CONSTRAINTS. Reconcile all cue times with the visual shot list and requested duration. Keep instructions concise, concrete and compatible with the target model. No unsupported claims of precision or finished audio. Make every sound serve the story.
+END OF MÉLIÈS CINEMATIC AUDIO OS.
+
+日常啟動指令｜Visual OS + Audio OS
+
+ACTIVATION PROMPT｜影片與配樂一體化
+
+Activate MÉLIÈS CINEMATIC OS and CINEMATIC AUDIO OS v1.0.
+Read the supplied cinematic and audio knowledge bases.
+Analyze my poster, article, screenplay or creative brief.
+Automatically select the cinematic visual style, one dominant scoring architecture and compatible audio techniques.
+Integrate the first-three-second visual and auditory hooks, five-stage narrative, camera language, editing, original music, sound design, dialogue and a unified time-coded cue sheet.
+Target: Google Flow / Veo. Aspect ratio: 9:16. Target duration: 15 seconds (adapt to the model's supported clip lengths). Visual style: AUTO. Audio style: AUTO.
+Output one complete, copy-ready English Video Prompt. Preserve the narrative and avoid unsupported claims of exact rendering or audio verification.
+
+13｜實作、品質驗收與來源
+
+MÉLIÈS 延伸 · PRODUCTION & GOVERNANCE
+
+能力 | ReelCue 程式化製作 | Flow / Veo 文字提示
+原創配樂 | 規劃、編曲與渲染 | 生成引導
+精準同步 | 可在音訊時間軸調整與檢查 | 目標時間，結果需驗證
+分軌 | 有分軌工作流 | 不假設可獨立輸出
+BPM／混音 | 可調整、量測 | 以描述引導，不保證數值
+保留原始影片 | 預設保留原畫面、時長、幀率 | 依生成或編輯工作流程
+品質驗收 | 成品可進行試聽及技術檢查 | 生成後仍需驗收
+
+驗收清單｜生成前與生成後分開
+
+1. 敘事一致：主風格、畫面與音樂情緒一致，轉折服務故事。
+2. 聲音辨識：前三秒有獨特且合理的聲音事件，沒有不必要的重擊。
+3. 時間一致：Cue Sheet 與 Shot List 沒有衝突，結尾餘韻不超出交付時長。
+4. 原創與授權：不複製現成旋律、錄音、音訊商標；查核實際取樣與素材權利。
+5. 成品驗收：完整觀看與試聽；測量同步、峰值與響度；確認對白清楚、無明顯失真或剪接瑕疵。沒有實際輸出時，這些皆為待驗證項目。
+
+MÉLIÈS Cinematic OS 模組關係
+
+Visual OS電影風格與視覺語言
+
+Camera OS鏡頭、構圖與運鏡
+
+Editing OS前三秒與剪輯
+
+Narrative OS五階段敘事
+
+Scoring OS六大配樂架構
+
+Sound Design OS音效、對白與混音
+
+CINEMATIC PROMPT COMPILER
+
+Visual Prompt + Audio Prompt + Unified Timeline + Constraints
+
+→ Google Flow / Veo → 實際成品驗收
+
+參考來源與內容歸屬
+
+原文：CASH 卡師（由使用者提供的 Blogger HTML）。以下連結指向 ReelCue 官方儲存庫與公開文件；新增英文 Prompt、原子技法 ID、15 秒敘事與時間軸是 MÉLIÈS 的延伸整理。
+
+- ReelCue README (https://github.com/bmz404/ReelCue/blob/main/README.md)
+- SKILL.md (https://github.com/bmz404/ReelCue/blob/main/SKILL.md)
+- Production guidance (https://github.com/bmz404/ReelCue/blob/main/references/production.md)
+- Tools (https://github.com/bmz404/ReelCue/blob/main/references/tools.md)
+- Styles common rules (https://github.com/bmz404/ReelCue/blob/main/references/styles/README.md)
+- AUDIO-01 對應原始風格文件 (https://github.com/bmz404/ReelCue/blob/main/references/styles/zimmer.md)
+- AUDIO-02 對應原始風格文件 (https://github.com/bmz404/ReelCue/blob/main/references/styles/hisaishi.md)
+- AUDIO-03 對應原始風格文件 (https://github.com/bmz404/ReelCue/blob/main/references/styles/sakamoto.md)
+- AUDIO-04 對應原始風格文件 (https://github.com/bmz404/ReelCue/blob/main/references/styles/reznor-ross.md)
+- AUDIO-05 對應原始風格文件 (https://github.com/bmz404/ReelCue/blob/main/references/styles/goransson.md)
+- AUDIO-06 對應原始風格文件 (https://github.com/bmz404/ReelCue/blob/main/references/styles/richter.md)
+- MIT License (https://github.com/bmz404/ReelCue/blob/main/LICENSE)
+
+ReelCue 自有程式碼及文件採 MIT 授權；第三方音源、模型、錄音、示例影片、圖片及其他素材保留各自條款。附件文章本身的轉載授權未另行查證，公開發佈前請確認原作者授權。本文未實際執行 ReelCue 或生成 Flow 音訊，也未驗證價格、精確時間點或成品音質。
+
+ReelCue｜MIT License（原始授權聲明）
+
+MIT License
+
+Copyright (c) 2026 ReelCue contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+MÉLIÈS · CINEMATIC AUDIO OS v1.0
+ReelCue × 6 Scoring Architectures × 20 Techniques × Unified Audio Cue Sheet
+節｜奏｜留｜白｜張｜力
+原文作者：CASH 卡師 ｜ 知識庫整合：Eliyah Oren ｜ 2026 年 12 月

@@ -1,0 +1,634 @@
+Google Flow AI 電影感影片全攻略：從病毒式敘事到 14 大導演級 Prompt 模板
+
+Cinematic AI Video Production: First-3-Second Retention, 5-Stage Viral Storytelling, Camera Vocabulary & 15s Master Prompts
+
+AI 電影製作 · Prompt Engineering
+
+Google Flow × MiniMax H3 × Seedance 2.0 × Viral Storytelling
+
+AI 影像製作實戰指南 · 2026 年 12 月
+
+目 錄
+
+- 一、黃金三秒留人：12 種短影音剪輯鉤子
+- 二、5 階段病毒式敘事框架（STOP → SEND）
+- 三、電影感提示詞公式與六大網站詞庫
+- 四、標準攝影機運鏡指令庫（7 大類運鏡）
+- 五、電影工業燈光、構圖與音效配置術語
+- 六、AI 武打影片製作技法與防翻車工作流
+- 七、14 款 15 秒電影預告片模板總覽
+- 八、完整收錄：14 大類型 15 秒大師級 Prompt
+
+一、黃金三秒留人：12 種短影音剪輯鉤子
+
+FIRST-THREE-SECOND RETENTION ENGINE
+
+觀眾是否會滑走，多半在影片前 3 秒就已經決定。在規劃 15 秒 Google Flow 電影預告片或短影音時，必須從畫面、聲音、心理三個層面同時佈局，讓觀眾在第一瞬間停下手指。
+
+切入層面 | 技巧名稱 | 實作細節與應用方式
+1. 畫面 / （讓眼睛停下） | 首幀封面 | 第一幀常被平台直接截作封面，開頭切忌放黑場（全黑畫面），應直接展示最吸睛的重點主體與張力構圖。
+1. 畫面 / （讓眼睛停下） | 動作切入 | 刪掉無意義寒暄（如「大家好」），直接從動作進行到一半的動態瞬間切入，建立緊湊節奏。
+1. 畫面 / （讓眼睛停下） | 遮擋轉場 | 利用物體、武器或人物貼近鏡頭產生遮擋（Occlusion），順勢無縫切換到下一個場景。
+1. 畫面 / （讓眼睛停下） | 定格圈注 | 讓關鍵畫面暫停定格半秒，並透過局部光影或標記引導觀眾注意視覺焦點。
+2. 聲音 / （讓耳朵先到） | 聲音先行（J-Cut） | 讓下一段或開頭的台詞、環境音效先進場，畫面晚半拍再出現，用聽覺引導視覺期待。
+2. 聲音 / （讓耳朵先到） | 鼓點卡切 | 配合背景音樂節拍，將每一個畫面的硬切切換點精準落在鼓點或重擊音效上。
+2. 聲音 / （讓耳朵先到） | 原聲開場 | 第一聲先使用現場真實環境音（如雨滴、拔刀聲、心跳聲），背景音樂（BGM）稍後再漸入營造沉浸感。
+2. 聲音 / （讓耳朵先到） | 刪除氣口 | 剪掉說話停頓與換氣聲，確保第一句台詞或旁白在 2 秒內切入重點。
+3. 心理 / （讓人想看完） | 點名觀眾 | 開頭即精準鎖定目標受眾的生活情境或身分，讓符合條件的觀眾產生強烈代入感。
+3. 心理 / （讓人想看完） | 話說一半 | 在開頭拋出未完的事件或懸念（Open Loop），把核心反轉留到影片後段，利用好奇心驅使觀看。
+3. 心理 / （讓人想看完） | 進度承諾 | 明確告知觀看後能獲得的體驗或成果，給予觀眾清晰的預期與價值感。
+3. 心理 / （讓人想看完） | 評論開場 | 截取真實提問或劇中通訊訊息作為開場白，快速建立共鳴並自然帶出主題。
+
+二、5 階段病毒式敘事框架（STOP → SEND）
+
+THE 5-STEP VIRAL STORYTELLING FRAMEWORK
+
+影片爆紅不只是畫面漂亮，而是讓觀眾產生一連串心理反應：從注意、好奇、投入，到願意主動傳播。這套五階段架構適用於短影音、廣告、品牌影片及 15 秒 AI 電影預告片。
+
+01｜STOP 停止滑動（0.0–1.0s）
+前 0.5～1 秒製造強烈視覺衝擊或認知落差，打破預期讓觀眾停下來。
+
+↓
+
+02｜STAY 留住觀眾（1.0–3.0s）
+提出值得追問的問題，製造資訊缺口（Information Gap）並延遲揭曉答案。
+
+↓
+
+03｜FEEL 產生情緒連結（3.0–7.5s）
+建立人物動機、情感與衝突，讓觀眾在乎故事的結果而不只是看特效。
+
+↓
+
+04｜FINISH 完成故事承諾（7.5–12.0s）
+運用「但是／因此（But / Therefore）」建立因果推進，回收伏筆並給出高潮回報。
+
+↓
+
+05｜SEND 主動分享（12.0–15.0s）
+留下令人難忘的最終畫面或一句話轉述記憶點，賦予觀眾社交貨幣（Social Currency）。
+
+每次製作影片必問的 5 個執行檢核問題：
+1. STOP：第一秒有什麼理由讓人停下來？
+2. STAY：觀眾現在最想知道什麼？
+3. FEEL：觀眾為什麼要在乎這件事？
+4. FINISH：每個鏡頭是否帶來新的資訊或回報？（避免只是事件接事件的 And Then 流水帳）
+5. SEND：觀眾會用哪一句話向朋友介紹這支影片？
+
+三、電影感提示詞公式與六大網站詞庫
+
+CINEMATIC PROMPT ARCHITECTURE
+
+在撰寫 AI 影片提示詞時，將抽象的導演需求拆解為五個標準化模組，能大幅提升畫面穩定度與電影質感：
+
+[畫面主體與環境光影 (StillsLab)] ＋ [主體動作範本 (Moving Image Archive)] ＋ [攝影機運鏡指令 (AI Camera Movements)] ＋ [動態與光影特效 (Motion Prompt)] ＋ [導演技法與風格打磨 (GrokFilm)]
+
+1. 視覺定調、光影與景別（源自 StillsLab）
+
+分類項目 | 標準英文提示詞組合
+霓虹雨夜 | neon lights, rain-slicked streets, night, wet reflections, cyberpunk atmosphere
+黃金時刻 | golden hour, warm sunlight, soft diffused light, long shadows, lens flare
+藍調時刻 | blue hour, twilight, deep blue tones, cool ambient light, dusk
+剪影逆光 | silhouette, strong backlighting, dark figure against bright background, rim light
+實用光源與明暗 | practical lighting, illuminated by neon signs / candle / TV screen；chiaroscuro, high contrast, deep shadows
+標準景別指令 | 極遠景 extreme long shot (ELS)、全景 long shot (LS)、中景 medium shot (MS)、特寫 close-up shot (CU)、極特寫 extreme close-up (ECU)
+機位視角指令 | 低角度仰拍 low angle shot, heroic、高角度俯拍 high angle shot, vulnerable、荷蘭角傾斜 Dutch angle, tilted horizon, unease、過肩鏡頭 over-the-shoulder shot (OTS)
+
+2. 物理動態與轉場特效術語（Moving Image Archive & Motion Prompt）
+
+- 單一純粹動作（Single Action）：以「單一鏡頭（2～15 秒）」為單位描述純物理動態，防止 AI 變形。例：Subject walks slowly across the wet pavement, coat swaying naturally in the wind.
+- 環境與機械微動：Steam rising steadily from street vents while rain falls continuously in the background. / Character slowly turns head toward the light source, eyes reflecting the glow.
+- 光影色彩動態：漏光轉場 warm analog light leak sweeping across the frame、底片燒灼 vintage film burn transition、頻閃 subtle neon flicker、RGB 色差偏移 dynamic RGB chromatic aberration split、光暈擴散 warm red-orange halation、焦點轉移 smooth rack focus。
+- 畫面動態轉場：動態模糊 directional motion blur、甩鏡轉場 fast whip blur transitioning seamlessly、視差移動 multi-layered parallax depth shift、變速剪輯 smooth speed ramp into dramatic slow motion。
+
+四、標準攝影機運鏡指令庫（7 大類運鏡）
+
+AI CAMERA MOVEMENTS · 結構化運鏡公式
+
+精準控制 AI 運鏡的結構公式為：[運鏡名稱] + Movement（移動軌跡）+ Speed（速度）+ Framing（構圖變化）+ End（結束狀態）。以下為 7 大類核心運鏡指令：
+
+運鏡類別 | 核心運鏡與英文提示詞語法
+1. 固定與軸心旋轉 / Pan / Tilt | Static shot（固定）：Locked-off static shot, hold one fixed camera position, still and steady. / Pan right / left（水平搖鏡）：Rotate camera horizontally from one fixed point, smooth constant rotation. / Whip pan（快速甩鏡）：Rotate rapidly toward a new target, fast snap with brief motion blur. / Tilt up / down（垂直俯仰）：Rotate camera vertically from one fixed point, land on upper/lower target.
+2. 鏡頭變焦 / Zoom / Lens | Slow zoom in / out：Slowly increase/decrease lens focal length, gradual and even. / Crash zoom in / out（急推急拉）：Snap the lens rapidly toward target, very fast and punchy, land on a bold composition.
+3. 軌道推拉與跟拍 / Dolly / Track | Dolly in / out（物理推拉）：Move camera physically forward/backward in a straight line while perspective shifts. / Tracking / Follow / Reverse tracking：跟拍 Tracking shot、背後跟拍 Follow shot from behind、反向退行跟拍 Reverse tracking shot、低角度貼地跟拍 Low tracking shot、高速追逐 Chase shot。
+4. 物理位移與環繞 / Physical Moves | Truck / Pedestal / Slider：水平橫移 Truck right/left、垂直升降 Pedestal up/down、滑軌微移強調視差 Slider right/left。 / Push past / Arc / Orbit：前景遮擋穿越 Push past foreground object、弧形側移 Arc right/left、360度環繞 Clockwise orbit around subject。
+5. 人體手持與固定 / Human Camera | Handheld shot（手持）：Hold camera at human operator height with organic sway and subtle breathing motion. / Body-mounted Snorricam（身體固定）：Camera fixed relative to subject's face; subject stays centered while background moves wildly.
+6. 升降機與空拍 / Drone / Crane | Crane up / down（搖臂升降）：Travel smoothly upward/downward through open space at a slow controlled lift. / Drone / Helicopter（空拍與巡航）：Drone push in / pull back、高空巡航 Helicopter-style aerial shot。
+7. 特殊運鏡 / Specials | 主觀視角 First-person view (POV)、移軸微縮 Tilt-shift miniature view、無限縮放 Infinite zoom、地球級拉遠 Earth zoom out、固定機位縮時 Locked-camera time-lapse、穿物轉場 Pass-through objects。
+
+五、電影工業燈光、構圖與音效配置術語
+
+GROKFILM & SOUND DESIGN VOCABULARY
+
+- 進階攝影與膠片質感：希區考克變焦 Dolly zoom / Vertigo effect、斯坦尼康穩定器 Steadicam shot、一鏡到底 Continuous single take / One-er、變形寬銀幕鏡頭感 Anamorphic lens aesthetic, 2.39:1, oval bokeh, horizontal blue lens flares、35mm 復古底片 35mm vintage film grain, subtle gate weave。
+- 專業燈光設計：三點打光 Three-point lighting、林布蘭光 Rembrandt portrait lighting、蝴蝶光 Butterfly lighting、低調暗部光 Low-key lighting、底光 Eerie uplighting。
+- 電影構圖法則：三分法 Rule of thirds、對稱構圖 Strict symmetrical composition、引導線 Strong leading lines、框中框 Framing within a frame、負空間留白 Minimalist negative space。
+- 後期剪輯與音效術語（Sound Design）：聲音先入 J-Cut、聲音延續 L-Cut、匹配剪輯 Match Cut、突兀跳切 Smash Cut；轉場音效包含揮動聲 Swish、空間掃頻 Sweep、平穩滑行 Glide、情緒爬升與重擊 Riser & Impact、快門聲 Shutter。
+
+六、AI 武打影片製作技法與防翻車工作流
+
+AI ACTION & MARTIAL ARTS WORKFLOW
+
+要讓 AI 生成「拳拳到肉」的武打畫面，提示詞不能只寫「兩人打架」，必須明確寫死三個核心要素：1. 武器（兵器或拳腳）、2. 落點（具體擊中部位）、3. 出招與受力因果（誰出招 → 擊中何處 → 產生什麼物理反饋與環境破壞）。
+
+Step 1｜抄動作（reshot）
+開源工具 maosika-ai/reshot：將參考打鬥片轉為 depth（空間運鏡）、pose（肢體關節）或 canny（輪廓線稿）控制圖，抄鏡頭不抄演員。
+
+↓
+
+Step 2｜穩動作（Wushu Action LoRA）
+本地 ComfyUI + MiniMax H3 掛載 minimax-h3-wushu-action-lora，開頭強制加入觸發詞 wushu_action 或 kungfu combat 強化發力感。
+
+↓
+
+Step 3｜寫提示詞（director-skills）
+使用 kangarooking/director-skills 執行「2～3 秒時序拆段 + 動作因果 + 環境破壞回饋 + 每段重複資產鎖定」，徹底解決瞬移、穿模、揮空與角色串位。
+
+↓
+
+Step 4｜專屬出片（Seedance 2.0 Fight Scenes）
+套用 higgsfield-seedance2-jineng 第 5 號技能結構：開場 2 秒鉤子 → 逐拍時間線（0s–15s）→ 運鏡編排 → 聲光質感參數。
+
+導演級因果時序 Prompt 模板（可直接套用修改）：
+[00:00-00:03] Subject A (wearing dark tactical jacket, holding steel pipe in right hand) lunges forward and swings the pipe horizontally at Subject B's left shoulder.
+[00:03-00:06] Subject B ducks under the swing, stepping in close to deliver a heavy right uppercut squarely into Subject A's chin, snapping Subject A's head backward.
+[00:06-00:09] Subject A stumbles backward and crashes heavily into a wooden table; the table splinters and collapses under the impact, sending glass bottles shattering onto the concrete floor. Camera tracks tightly in handheld close-up.
+
+七、14 款 15 秒電影預告片模板總覽
+
+14 GENRE TEMPLATES FOR GOOGLE FLOW & MINIMAX H3
+
+結合上述「黃金三秒鉤子」與「5 階段病毒式敘事框架」，以下整理出 14 種不同電影與視覺風格的 15 秒預告片模板清單，可依據上傳的海報或角色設定直接套用：
+
+編號 | 英文主題名稱 | 中文風格定位
+01 | ANIME EMOTIONAL CINEMA | 日系動畫情感電影
+02 | NEON NOIR: SHADOW PROTOCOL | 賽博龐克黑色電影
+03 | LUXURY VISUAL POETRY | 精品時尚藝術電影
+04 | RETRO FUTURISM: ECHOES OF TOMORROW | 復古未來科幻電影
+05 | PSYCHOLOGICAL HORROR: THE UNSEEN | 心理驚悚恐怖電影
+06 | MAGICAL REALISM: THE WORLD BETWEEN WORLDS | 魔幻寫實奇幻電影
+07 | CINEMATIC DREAMCORE: THE ART OF IMPOSSIBLE REALITY | 超現實藝術電影
+08 | K-DRAMA ROMANCE: WHEN LOVE FINDS US | 韓劇純愛・命運重逢
+09 | K-DRAMA REVENGE: THE PRICE OF POWER | 韓劇復仇・財閥權鬥
+10 | K-DRAMA FANTASY: ETERNAL DESTINY | 韓劇奇幻・前世今生
+11 | HOLLYWOOD ACTION BLOCKBUSTER: MAXIMUM IMPACT | 好萊塢動作大片・極限震撼（含 V16 / V17 雙版本）
+12 | AAA Cinematic High-Impact Motion Graphics Trailer | AAA 電影級高燃動態視覺預告片
+13 | CYBERPUNK ANIME ACTION: NEON REBELLION | 賽博龐克動畫・霓虹反叛
+14 | K-POP FASHION POP: PINK SIGNAL | 韓系時尚流行・粉色訊號
+
+八、完整收錄：14 大類型 15 秒大師級 Prompt
+
+CLICK TO EXPAND FULL 15-SECOND MASTER PROMPTS
+
+點擊下方各類型卡片即可展開完整的 15.0 秒分鏡腳本、角色連續性鎖定（Identity Lock）、運鏡與音效設計指令，可直接複製貼入 Google Flow 或 MiniMax H3 使用：
+
+01｜日系動畫情感電影（JAPANESE ANIME THEATRICAL TRAILER）
+
+JAPANESE ANIME THEATRICAL TRAILER — THE MOMENT THAT CHANGES EVERYTHING (GOOGLE FLOW, 15s)
+
+Create a breathtaking 15.0-second Japanese theatrical anime movie trailer based entirely on the uploaded poster. 24fps delivery, 16:9 cinematic frame, 12 precisely choreographed shots, original Japanese voice acting, original orchestral J-pop-inspired score. Emotionally overwhelming, visually exquisite, and narratively mysterious.
+
+══ POSTER-LOCKED VISUAL DNA ══
+Treat the uploaded poster as immutable visual canon.
+Preserve the exact protagonist identity, anime facial design, hairstyle, eye color, clothing, accessories, age appearance, and signature silhouette.
+Maintain the poster's original art style and world-building. Never replace its characters with generic anime archetypes.
+Extract its dominant palette, emotional conflict, central symbol, and original Japanese or English title.
+Build one emotionally meaningful question and one unforgettable visual revelation.
+Adapt environmental motifs to the poster: cherry blossoms only if appropriate; otherwise use rain, snow, starlight, ocean, neon, fireflies, cosmic dust, or other story-relevant elements.
+Do not invent additional main characters unless clearly established by the poster.
+
+══ ANIMATION ART DIRECTION ══
+Premium hand-drawn Japanese theatrical 2D animation aesthetic.
+Exquisitely painted backgrounds, clean expressive linework, subtle line-weight variation, detailed eye highlights, refined cel shading, nuanced skin tones, natural hair movement, sophisticated compositing.
+Rich atmospheric perspective, luminous clouds, golden-hour rays, delicate lens bloom, cinematic color scripting.
+Use convincing 2D animation rather than plastic 3D CGI.
+Animation on twos for controlled character performance, with fluid 24fps effects animation for wind, rain, fabric, water, and light.
+Preserve stable facial anatomy, character proportions, and line-art consistency.
+
+══ CINEMATOGRAPHIC LANGUAGE ══
+Simulated 35mm, 50mm, and 85mm cinema lenses translated into expressive 2D animation layouts.
+Layered multiplane parallax, emotionally motivated tracking shots, elegant crane reveals, carefully staged rack-focus effects, and one extraordinary perspective transition.
+Use graphic match cuts, rhythmic hard cuts, foreground occlusion, and visual continuity.
+Each shot: ONE emotional subject + ONE expressive action + ONE purposeful camera move + ONE environmental motion layer.
+Balance intimate human expression with breathtaking environmental scale.
+No meaningless action or repetitive camera spinning.
+
+══ SHOT BREAKDOWN — EXACTLY 15.0 SECONDS ══
+[0.0–0.7s] THE HEARTBEAT — 17 frames
+Extreme close-up of protagonist's anime eye. A reflection of the poster's central symbol appears in the iris. A tiny tear trembles but does not fall. Sharp breath, single piano note. Sudden push-in.
+
+[0.7–2.0s] THE ORDINARY WORLD — 31 frames
+Beautiful wide establishing shot of the poster's environment. Wind sweeps through hair, clothing, trees, rain, or atmospheric particles. Smooth lateral multiplane tracking. A fragile sense of peace.
+
+[2.0–3.2s] THE INTERRUPTION — 29 frames
+A symbolic object, distant light, mysterious message, or impossible phenomenon changes the atmosphere. The protagonist turns suddenly. Rapid rack focus onto the omen. Music begins accelerating.
+
+[3.2–4.5s] THE MEMORY — 31 frames
+Emotional flash of an important place or relationship already implied by the poster. Warm luminous lighting. One fleeting smile, gesture, or meaningful detail. Camera glides forward through drifting particles.
+
+[4.5–5.7s] THE SEPARATION — 29 frames
+The emotional world changes. Wind intensifies. A doorway closes, the horizon fractures, a silhouette disappears, or distance expands impossibly. Wide composition emphasizes loneliness.
+
+[5.7–6.8s] THE WHISPER — 26 frames
+Close-up on protagonist in near-stillness. Expressive eyes, subtle trembling lips, and moving hair. One short Japanese whispered line. Background ambience falls away.
+
+[6.8–8.2s] THE SKY OPENS — 34 frames
+Spectacular anime theatrical money shot. Camera cranes upward to reveal an immense luminous sky, fantastical landscape, cosmic phenomenon, or transformed city appropriate to the poster. Beautiful animated clouds and radiant atmospheric light. Music swells.
+
+[8.2–9.3s] THE DECISION — 26 frames
+Protagonist moves decisively toward the central conflict. A single expressive movement: running, reaching, turning, leaping, or standing firm. Dynamic perspective and foreground parallax.
+
+[9.3–10.4s] THE EMOTIONAL CLIMAX — 26 frames
+The most powerful emotional image: two separated figures almost meet, a symbolic object breaks or reunites, or the protagonist confronts a life-changing revelation. Preserve poster continuity. Brilliant light blooms across the frame.
+
+[10.4–11.3s] THE SILENT INSTANT — 22 frames
+Near-total silence. Close-up of a hand, eye, or symbolic object. Motion slows dramatically. One suspended droplet or particle reflects the entire emotional world.
+
+[11.3–12.2s] THE FINAL PROMISE — 22 frames
+A final iconic anime tableau. Protagonist silhouetted against a breathtaking poster-inspired background. One short Japanese emotional declaration. Music reaches its final resolving chord.
+
+[12.2–15.0s] THE TITLE REVEAL — 67 frames
+Hard cut to an elegant atmospheric title environment matching the poster's palette. The exact original poster title appears centered, large, and fully readable. Letters emerge through drifting petals, rain, stardust, or luminous particles appropriate to the story. Gentle camera push-in. Hold title until the final frame. No additional text.
+
+══ JAPANESE VOICE ACTING & ORIGINAL MUSIC ══
+Natural, emotionally expressive Japanese anime voice acting. No English narration. No subtitles.
+[0.0–0.7s] Soft breath or startled inhale.
+[5.7–6.8s] Protagonist whispers one brief Japanese question (under 12 mora).
+[11.3–12.2s] Protagonist speaks one brief Japanese declaration (under 10 mora).
+Original emotionally cinematic Japanese animation score: intimate piano, delicate strings, expressive cello, shimmering bells, airy synthesizer textures, uplifting orchestral percussion.
+
+══ FINAL DIRECTOR'S RULE ══
+Every frame must look like a carefully art-directed Japanese animated feature film. Emotional clarity over visual noise. One exact, beautiful final title card.
+
+02｜賽博龐克黑色電影（NEON NOIR — SHADOW PROTOCOL）
+
+NEON NOIR — SHADOW PROTOCOL
+CYBERPUNK THEATRICAL TRAILER (GOOGLE FLOW, 15s)
+
+Create a 15.0-second premium cinematic neo-noir cyberpunk thriller trailer from the uploaded poster. 24fps, 2.39:1 theatrical composition within a 16:9 output if required, 12 precisely choreographed shots, original cinematic audio, ultra-photorealistic film quality.
+A cold, dangerous, mysterious future where every reflection hides a secret and every light reveals another layer of deception.
+
+══ POSTER-LOCKED IDENTITY & VISUAL PHILOSOPHY ══
+The uploaded poster is the single source of visual truth. Preserve exact protagonist identity, face, hairstyle, silhouette, costume, accessories, age appearance, and title.
+The city is a machine. The protagonist is a ghost inside it. High-density futuristic architecture, rain-soaked streets, glowing industrial surfaces, deep atmospheric haze, vast negative space, surveillance-like compositions.
+Palette: obsidian black, petroleum blue, toxic cyan, deep crimson, occasional amber and violet accents.
+No random floating holograms, decorative code rain, or meaningless interface graphics.
+
+══ CINEMATOGRAPHY ══
+ARRI Alexa 65 and premium anamorphic cinema aesthetic. 35mm anamorphic for environmental compositions, 50mm for tension, 85mm for intimate portraits, 100mm macro for evidence details. Subtle oval bokeh, horizontal anamorphic flares, tactile film grain, wet-surface reflections.
+
+══ SHOT BREAKDOWN — EXACTLY 15.0 SECONDS ══
+[0.0–0.6s] SIGNAL BREACH — Absolute darkness. A single red light activates. Extreme macro on the poster's central symbol, mechanical detail, or protagonist's eye. A distorted electronic pulse strikes. Instant hard cut.
+[0.6–1.8s] THE GHOST — Medium close-up of protagonist standing beneath harsh neon illumination. Rain runs across face. Slow lateral dolly reveals only part of the identity.
+[1.8–3.0s] CITY OF SECRETS — Immense futuristic cityscape derived from poster architecture. Camera descends between towering structures into a narrow rain-soaked street.
+[3.0–4.1s] THE EVIDENCE — Extreme close-up of a meaningful poster-derived clue. Focus snaps to one disturbing detail. A single metallic click.
+[4.1–5.3s] SOMETHING IS WATCHING — Over-the-shoulder shot. A distant silhouette appears in a reflective surface. The protagonist turns, but the reflection does not respond normally. Controlled push-in.
+[5.3–6.5s] THE QUESTION — Intimate noir portrait. One side of face lit by cold cyan, the other in darkness. A short whispered line asks an existential question (max 6 words, e.g. "Who owns your memories?").
+[6.5–8.0s] THE PURSUIT — One intense, grounded action moment: sprint through a wet corridor, motorcycle acceleration, or rapid escape. Low tracking camera.
+[8.0–9.3s] THE IMPOSSIBLE CITY — Spectacular cinematic aerial reveal rising from street level to expose the immense vertical structure of the city. Sub-bass crescendo.
+[9.3–10.4s] THE BETRAYAL — Close-up on protagonist discovering the truth through a poster-relevant object or reflection. Expression changes from suspicion to realization.
+[10.4–11.2s] DEAD SIGNAL — Sudden blackout of environmental lights. Only a single eye reflection or red indicator remains. Nearly total silence. Camera static.
+[11.2–12.2s] THE LAST TRANSMISSION — Protagonist looks directly toward unseen danger. One short restrained line (max 4 words, e.g. "I know the truth."). Hard cut to black.
+[12.2–15.0s] NEON TITLE REVEAL — At 12.5s, exact original poster title emerges from darkness, illuminated by crimson and cyan light with subtle electric arcs and thin rain. Slow controlled push-in until 15.0s.
+
+03｜精品時尚藝術電影（LUXURY VISUAL POETRY — THE ART OF DESIRE）
+
+LUXURY VISUAL POETRY — THE ART OF DESIRE
+HAUTE COUTURE CINEMATIC TRAILER (GOOGLE FLOW, 15s)
+
+Create a breathtaking 15.0-second luxury cinematic trailer from the uploaded poster. 24fps delivery, 2.39:1 theatrical composition within a 16:9 output when required. 10 meticulously composed shots, original premium cinematic sound design, exquisite photorealistic textures, and sophisticated editorial pacing.
+
+══ POSTER-LOCKED VISUAL IDENTITY & PHILOSOPHY ══
+Preserve the exact protagonist face, silhouette, age appearance, hairstyle, attire, accessories, recognizable objects, and original title.
+Absolute elegance. Sculptural composition. Sensory immersion. Every object has weight, texture, reflection, and emotional meaning. Fabric flows like liquid. Liquid behaves like sculpture.
+Palette refined through champagne gold, warm ivory, deep espresso, polished obsidian, pearl white, or muted bronze. Materials: silk, velvet, polished stone, crystal, brushed metal, translucent glass, water.
+
+══ SHOT BREAKDOWN — EXACTLY 15.0 SECONDS ══
+[0.0–1.0s] THE FIRST TOUCH — Extreme macro on the poster's most recognizable material, eye, accessory, or symbolic detail. Delicate macro push-in. One crystalline sound.
+[1.0–2.4s] THE REVEAL — Elegant medium shot introducing protagonist or central object. Soft directional light travels across silhouette. Slow lateral camera movement.
+[2.4–3.8s] MATERIAL ALCHEMY — Poster-derived material undergoes poetic transformation (fabric becomes flowing light, water becomes reflective sculpture). Precision macro tracking.
+[3.8–5.2s] THE HUMAN MOMENT — Intimate portrait or object close-up. Restrained gesture, subtle glance, or gentle hand movement conveying longing. Camera slowly approaches.
+[5.2–6.6s] THE ARCHITECTURAL DREAM — Breathtaking wide composition revealing an immense minimalist environment. Elegant crane movement reveals scale.
+[6.6–8.0s] THE SUSPENDED SECOND — Time slows. Silk, droplets, or dust float around subject. Restrained 90-degree orbital camera movement. Optional whispered line (max 5 words).
+[8.0–9.4s] THE TRANSFORMATION — Central poster symbol becomes a monumental visual sculpture revealed through light and shadow. Music begins graceful crescendo.
+[9.4–10.8s] THE ICONIC TABLEAU — Signature money shot: protagonist positioned within an extraordinary poster-inspired environment with luminous wave of fabric, water, or light.
+[10.8–12.2s] THE LAST BREATH — Return to intimate detail from opening shot. Slow macro push-in. Sound falls to near-silence.
+[12.2–15.0s] THE SIGNATURE TITLE — Hard cut at 12.2s. At 12.5s, exact original poster title emerges elegantly through light, reflection, or fine dust. Slow push-in. Luxurious final orchestral chord.
+
+04｜復古未來科幻電影（RETRO FUTURISM — ECHOES OF TOMORROW）
+
+RETRO FUTURISM — ECHOES OF TOMORROW
+ANALOG SCI-FI THEATRICAL TRAILER (GOOGLE FLOW, 15s)
+
+Create a breathtaking 15.0-second retro-futuristic science-fiction theatrical trailer based on the uploaded poster. 24fps delivery, 2.39:1 widescreen composition, 12 precisely designed cinematic shots, original analog synthesizer soundtrack, tactile practical-effects realism.
+The trailer must feel like a lost, extraordinarily expensive 1980s science-fiction epic discovered in a pristine 70mm film archive.
+
+══ VISUAL PHILOSOPHY & FILM DNA ══
+The future as imagined by the analog age. Control panels have real buttons, switches, dials, mechanical indicators, and CRT displays. Spacecraft resemble detailed practical miniatures photographed with real lenses. Avoid modern sleek holograms.
+Palette: burnt orange, dusty ochre, oxidized teal, faded cyan, deep navy, amber phosphor, tungsten gold. Fine 35mm grain, subtle gate weave, soft halation. Vintage Panavision anamorphic and 70mm aesthetic.
+
+══ SHOT BREAKDOWN — EXACTLY 15.0 SECONDS ══
+[0.0–0.6s] THE SIGNAL — Near-total darkness. Single amber or green analog indicator illuminates. Extreme macro of mechanical detail or eye. Low electronic pulse.
+[0.6–1.8s] THE OBSERVER — Medium close-up of protagonist illuminated by warm tungsten and soft CRT glow. Slow lateral dolly.
+[1.8–3.0s] THE MACHINE — Close tracking shot through intricate analog technological environment with physical switches and rotating mechanisms.
+[3.0–4.2s] THE DEPARTURE — Wide cinematic shot revealing environment at monumental scale. Spacecraft, vehicle, or structure begins decisive movement. Camera cranes upward.
+[4.2–5.4s] THE UNKNOWN — Vast unexplained cosmic phenomenon or geometric monolith appears. Camera slowly pushes forward.
+[5.4–6.6s] THE TRANSMISSION — Intimate close-up of protagonist receiving signal. One short whispered question (max 6 words, e.g. "Are we truly alone?").
+[6.6–8.0s] THE COSMIC REVEAL — Camera pulls backward or rises to reveal impossible cosmic scale dwarfing the human subject. Majestic orchestral synth swell.
+[8.0–9.2s] THE ANOMALY — Extreme close-up of physical dial rotating by itself or reflection revealing impossible geometry. Precision rack focus.
+[9.2–10.4s] THE THRESHOLD — Low-angle wide composition as protagonist approaches immense doorway or light source.
+[10.4–11.2s] THE SILENCE BETWEEN STARS — Near-total silence. Still portrait or isolated symbolic image.
+[11.2–12.2s] THE FINAL DISCOVERY — Unforgettable visual revelation connected to poster motif. Short revelation line (max 4 words, e.g. "It was always here."). Hard cut to black.
+[12.2–15.0s] THE ANALOG TITLE — At 12.5s, exact original poster title appears as optical title treatment with restrained amber/silver illumination and fine film grain. Slow push-in until 15.0s.
+
+05｜心理驚悚恐怖電影（PSYCHOLOGICAL HORROR — THE UNSEEN）
+
+PSYCHOLOGICAL HORROR — THE UNSEEN
+ELEVATED HORROR THEATRICAL TRAILER (GOOGLE FLOW, 15s)
+
+Create an unforgettable 15.0-second premium psychological horror theatrical trailer based on the uploaded poster. 24fps delivery, 2.39:1 cinematic composition, 11 carefully choreographed shots, original unsettling sound design, photorealistic atmospheric detail.
+No gore. No conventional monster attacks. No cheap jump scares. Mounting dread through anticipation, impossible spatial details, and precisely controlled silence.
+
+══ HORROR PHILOSOPHY & VISUAL DNA ══
+Fear emerges from the violation of ordinary expectations: the reflection is almost correct, the distance is almost possible.
+Palette: desaturated slate blue, cold gray, sickly ivory, deep charcoal, restrained crimson accents. Low-key lighting, large negative space, subtle practical light flicker. ARRI Alexa 65 aesthetic.
+
+══ SHOT BREAKDOWN — EXACTLY 15.0 SECONDS ══
+[0.0–0.8s] SOMETHING IS WRONG — Extreme close-up of familiar object or protagonist's eye. Tiny impossible event: reflection moves before source or shadow points against light. Static camera. One dry unnatural click.
+[0.8–2.0s] THE EMPTY SPACE — Wide symmetrical shot of environment. Protagonist stands small. Slow predatory dolly forward. Background feels occupied.
+[2.0–3.2s] THE WRONG REFLECTION — Medium close-up involving mirror, window, or water. Protagonist moves; reflection responds a fraction of a second too late.
+[3.2–4.4s] THE SOUND BEHIND YOU — Over-the-shoulder composition. Quiet sound from empty location. Protagonist turns slowly; camera refuses to reveal source. Distant metallic knock.
+[4.4–5.7s] THE IMPOSSIBLE DETAIL — Extreme macro of poster motif: clock hand moves backward or door handle turns without touch. Precision rack focus.
+[5.7–6.9s] THE WHISPER — Intimate portrait half-lit, half in darkness. Barely audible whisper (max 5 words, e.g. "Did you hear that?"). Music drops away.
+[6.9–8.2s] THE SPACE THAT LIES — Camera pulls backward revealing impossible spatial contradiction (hallway extends farther than exterior permits, or doorway leads into same room).
+[8.2–9.5s] THE UNSEEN PRESENCE — Static wide composition with strong negative space. Shadow or curtain shifts imperceptibly on empty side of frame.
+[9.5–10.7s] THE REALIZATION — Extreme close-up of protagonist's eyes or hands tightening. Camera slowly pushes inward. Deep sub-bass tone rises.
+[10.7–12.2s] THE IMPOSSIBLE TRUTH — Devastating visual revelation of an impossible duplicate or symbolic contradiction. Hard cut to absolute black at 12.2s.
+[12.2–15.0s] THE HAUNTED TITLE — At 12.5s, exact original poster title emerges slowly from darkness with faint cold light. At 14.7s, one final quiet knock from an impossible distance. Cut to silence at 15.0s.
+
+06｜魔幻寫實奇幻電影（MAGICAL REALISM — THE WORLD BETWEEN WORLDS）
+
+MAGICAL REALISM — THE WORLD BETWEEN WORLDS
+ENCHANTED CINEMATIC THEATRICAL TRAILER (GOOGLE FLOW, 15s)
+
+Create an extraordinarily beautiful 15.0-second magical realism theatrical trailer based entirely on the uploaded poster. 24fps delivery, 2.39:1 cinematic composition, 11 meticulously composed shots, original orchestral and acoustic sound design, physically believable magical phenomena.
+Magic must feel intimate, organic, mysterious, and emotionally meaningful. The impossible should emerge naturally from the familiar.
+
+══ VISUAL PHILOSOPHY & CINEMATOGRAPHY ══
+The ordinary world is secretly alive. Nature remembers. Light responds to emotion. Water carries memories.
+Palette enhanced with warm amber, moss green, moonlit blue, soft lavender, pearl white, delicate gold. Materials: dew, water, leaves, petals, bark, stone, mist.
+Large-format cinema aesthetic (35mm, 50mm, 85mm portrait, 100mm macro), slow tracking, gentle crane movements, layered parallax.
+
+══ SHOT BREAKDOWN — EXACTLY 15.0 SECONDS ══
+[0.0–0.8s] THE FIRST MIRACLE — Extreme macro on natural or symbolic detail: droplet contains moving constellation or leaf glows from within. Delicate macro push-in. Single crystalline acoustic note.
+[0.8–2.0s] THE LIVING WORLD — Wide cinematic shot of poster's environment. Subtle wave of magical activity passes through foliage or rain. Smooth lateral tracking.
+[2.0–3.2s] THE INVITATION — Medium shot of protagonist. Poster-derived magical motif (floating seed, reflected light) approaches gently. Camera glides forward.
+[3.2–4.5s] MEMORY IN THE ELEMENTS — Water reflects a meaningful place or petals briefly form a recognizable shape. Warm light subtly expands.
+[4.5–5.8s] THE HIDDEN PATH — Familiar road, doorway, or forest path reveals an impossible continuation. Camera tracks forward through foreground elements.
+[5.8–7.0s] THE WHISPER OF WONDER — Intimate close-up of protagonist. Soft magical reflection moves across eyes. One whispered line (max 6 words, e.g. "Was it always here?").
+[7.0–8.4s] THE WORLD AWAKENS — Camera cranes upward to reveal environment becoming subtly alive on an immense scale. Expansive orchestral swell.
+[8.4–9.6s] THE IMPOSSIBLE CONNECTION — Protagonist reaches toward magical element; light, water, or wind responds. Slow 90-degree orbital movement.
+[9.6–10.8s] THE TRANSCENDENT TABLEAU — Signature money shot: vast luminous natural pattern or living landscape fills composition. Music reaches emotional peak.
+[10.8–12.2s] THE QUIET PROMISE — Return to small intimate detail from opening. Gentle smile or tear. Short declaration (max 5 words, e.g. "I remember now.").
+[12.2–15.0s] THE ENCHANTED TITLE — Hard cut at 12.2s. At 12.5s, exact original poster title emerges from natural light, drifting petals, or mist. Gentle camera push-in until 15.0s.
+
+07｜超現實藝術電影（CINEMATIC DREAMCORE — THE ART OF IMPOSSIBLE REALITY）
+
+CINEMATIC DREAMCORE — THE ART OF IMPOSSIBLE REALITY (GOOGLE FLOW, 15s)
+
+Create a 15.0-second surreal cinematic trailer inspired by the uploaded poster. 24fps, 2.39:1 cinematic composition, 10 precisely timed shots. Premium arthouse science-fiction aesthetic. The impossible must feel physically real.
+
+══ VISUAL PHILOSOPHY & CINEMATOGRAPHY ══
+Dream logic replaces conventional action. Gravity becomes optional. Architecture folds silently. Water behaves like glass. Reflections reveal alternate realities. Shadows move independently.
+Palette: midnight indigo, muted teal, warm amber, moonlit silver, with poster-derived accents.
+ARRI Alexa 65 aesthetic, 35mm and 50mm spherical lenses, subtle film grain, delicate halation, volumetric atmosphere.
+
+══ 15-SECOND SHOT DESIGN ══
+[0.0–1.2s] THE ANOMALY — Extreme close-up. Tiny impossible event in protagonist's reflection: reflection blinks before real person. Slow macro push-in. Single glass resonance.
+[1.2–2.6s] THE WORLD BREATHES — Wide symmetrical composition. Environment subtly expands and contracts like a living organism. Slow lateral tracking.
+[2.6–4.0s] GRAVITY FORGOTTEN — Object or central poster motif begins floating upward. Camera tilts down while world appears to rotate around stationary protagonist.
+[4.0–5.4s] THE SECOND REALITY — Seamless match cut through mirror, window, or reflective surface into an alternate version of the same world.
+[5.4–6.8s] MEMORY FRACTURE — Intimate portrait. Translucent environmental reflections pass across face. Barely audible whispered existential question (max 6 words).
+[6.8–8.4s] IMPOSSIBLE ARCHITECTURE — Camera pulls backward to reveal immense impossible space where stairways, corridors, or horizons fold into themselves.
+[8.4–9.8s] TIME WITHOUT MOTION — Everything freezes except protagonist and one symbolic object. Slow 90-degree orbital camera movement. Suspended particles remain still.
+[9.8–11.0s] THE REVELATION — Door, horizon, or enormous symbolic structure opens without impact, revealing luminous alternate reality beyond.
+[11.0–12.2s] THE CHOICE — Close-up of protagonist reaching toward impossible threshold. Short emotional statement (max 5 words). Abrupt cut before contact.
+[12.2–15.0s] THE FINAL ECHO — Cut to near-black at 12.2s. At 12.5s, exact poster title slowly emerges from light, mist, or suspended particles. Hold centered until 15.0s. Glass harmonics and reversed piano soundscape.
+
+08｜韓劇純愛・命運重逢（K-DRAMA ROMANCE — WHEN LOVE FINDS US）
+
+K-DRAMA ROMANCE — WHEN LOVE FINDS US
+PREMIUM KOREAN ROMANTIC THEATRICAL TRAILER (GOOGLE FLOW, 15s)
+
+Create a breathtaking 15.0-second Korean romantic drama theatrical trailer based on the uploaded poster. 24fps delivery. 16:9 cinematic output with elegant 2.39:1 theatrical framing. 11 precisely choreographed cinematic shots. Premium live-action photorealism. Natural Korean dialogue. Original emotional K-drama OST.
+
+══ KOREAN ROMANCE PHILOSOPHY & VISUAL DNA ══
+Love is communicated through what remains unsaid: a glance lasting slightly longer, a hand hesitating before touching.
+Color grading: warm peach highlights, soft champagne sunlight, muted rose, delicate lavender shadows, natural skin tones, deep twilight blue. ARRI Alexa 65 aesthetic (85mm portrait, 50mm dialogue, 100mm macro).
+
+══ SHOT BREAKDOWN — EXACTLY 15.0 SECONDS ══
+[0.0–0.8s] THE FIRST GLANCE — Extreme close-up of protagonist's eyes. Subtle shift of focus suggests sudden recognition. Delicate piano note begins.
+[0.8–2.0s] THE DAY WE MET — Warm cinematic memory introducing poster's environment. Soft lateral tracking. Gentle breeze moves hair and clothing.
+[2.0–3.2s] THE UNSPOKEN FEELING — Intimate medium close-up. Character begins to speak but hesitates. Camera slowly pushes closer.
+[3.2–4.5s] THE MEMORY — Meaningful poster-derived object or gesture triggers visual memory. Graceful match cut between present and memory.
+[4.5–5.8s] THE DISTANCE — Wide composition emphasizing emotional separation (train platform, rainy street, or corridor). Slow camera pullback.
+[5.8–7.0s] THE CONFESSION THAT NEVER CAME — Intimate close-up. Quiet natural Korean line: "아직도 기억해?" (Do you still remember?). Music recedes beneath dialogue.
+[7.0–8.4s] THE WORLD MOVES ON — Environmental transition suggesting passing time (afternoon to evening, rain begins, wind carries petals). Crane or tracking movement. OST crescendo.
+[8.4–9.6s] THE RETURN — Sudden gentle moment of recognition across distance. Slow cinematic push-in. Expression changes from disbelief to hope.
+[9.6–10.8s] THE HEARTBREAKING MOMENT — Signature emotional money shot: leads approach, hesitate before touching hands, or share deeply emotional gaze. Restrained slow motion. Warm backlight.
+[10.8–12.2s] THE PROMISE — Intimate close-up. Relieved smile or single tear. Short Korean line: "다시 만나서 다행이야." (I'm glad we met again.) [or bittersweet: "잊지 않을게." / I won't forget.]
+[12.2–15.0s] THE ROMANTIC TITLE — Hard cut at 12.2s. At 12.5s, exact original poster title emerges through elegant light and rain bokeh. Gentle push-in until 15.0s.
+
+09｜韓劇復仇・財閥權鬥（K-DRAMA REVENGE — THE PRICE OF POWER）
+
+K-DRAMA REVENGE — THE PRICE OF POWER
+PRESTIGE KOREAN REVENGE THRILLER TRAILER (GOOGLE FLOW, 15s)
+
+Create an extraordinary 15.0-second premium Korean revenge thriller theatrical trailer from the uploaded poster. 24fps delivery. 16:9 cinematic output with 2.39:1 widescreen aesthetic. 12 precisely timed cinematic shots. Natural Korean dialogue. Original dark Korean drama OST.
+No generic action spectacle. The real weapons are information, influence, silence, and strategic control.
+
+══ VISUAL PHILOSOPHY & COLOR DNA ══
+Power is expressed through silence, architecture, distance, and control.
+Color grading: obsidian black, deep charcoal, cold steel blue, muted crimson, dark emerald, polished bronze, restrained champagne gold. Strong chiaroscuro lighting, glass reflections, polished marble. ARRI Alexa 65 aesthetic.
+
+══ SHOT BREAKDOWN — EXACTLY 15.0 SECONDS ══
+[0.0–0.7s] THE BETRAYAL — Extreme macro on meaningful object (document closes, ring touches stone, signature concealed). One sharp dry sound cuts silence.
+[0.7–1.8s] THE FALLEN HEIR — Intimate portrait of protagonist. Controlled yet emotionally wounded expression. Slow deliberate push-in.
+[1.8–3.0s] THE EMPIRE — Monumental wide shot of executive boardroom or luxury tower. Protagonist appears small against authority. Slow crane or lateral tracking.
+[3.0–4.2s] THE ENEMY'S SMILE — Close-up of antagonist's subtle smile or empty executive chair. Precision rack focus.
+[4.2–5.4s] THE EVIDENCE — Extreme close-up of document, photograph, or clue. Hand pauses above evidence in recognition.
+[5.4–6.6s] THE DECLARATION — Intimate close-up. Cold Korean line: "이제 내 차례야." (Now it's my turn.). Eyes communicate absolute determination.
+[6.6–7.9s] THE COUNTERATTACK — Protagonist places evidence on desk, enters decisive meeting, or opens secured door. Controlled tracking movement.
+[7.9–9.2s] THE CRACK IN POWER — Power structure destabilizes: opponent loses composure or room falls silent. Low-angle transitions to vulnerable framing.
+[9.2–10.4s] THE REVERSAL — Psychological power reversal: protagonist occupies dominant visual position with an almost imperceptible smile. Slow forward dolly.
+[10.4–11.2s] THE SILENCE OF VICTORY — Near-total silence. Extreme close-up of eyes revealing revenge carries a personal cost.
+[11.2–12.2s] THE FINAL VERDICT — Devastating tableau from position of authority. Quiet Korean line: "대가는 치러야지." (There's a price to pay.). Hard cut to black.
+[12.2–15.0s] THE POWER TITLE — At 12.5s, exact original poster title emerges with controlled silver/bronze reflection traveling across letters. Slow push-in until 15.0s.
+
+10｜韓劇奇幻・前世今生（K-DRAMA FANTASY — ETERNAL DESTINY）
+
+K-DRAMA FANTASY — ETERNAL DESTINY
+PREMIUM KOREAN FANTASY ROMANCE THEATRICAL TRAILER (GOOGLE FLOW, 15s)
+
+Create an extraordinary 15.0-second Korean fantasy romance theatrical trailer based on the uploaded poster. 24fps delivery. 16:9 cinematic output with 2.39:1 theatrical composition. 11 precisely timed cinematic shots. Natural Korean dialogue. Original epic Korean fantasy drama OST.
+No generic superhero fantasy. Magic must reveal emotional truth.
+
+══ PHILOSOPHY & COLOR DNA ══
+Destiny is not explained; it is recognized. A familiar face appears in an impossible memory; a symbol appears across different moments in time.
+Color palette: moonlit sapphire blue, deep midnight indigo, soft lavender, warm amber, muted rose gold, pearl white, celestial silver.
+
+══ SHOT BREAKDOWN — EXACTLY 15.0 SECONDS ══
+[0.0–0.8s] THE FORGOTTEN PROMISE — Extreme macro on central symbolic detail (ring, thread, flower, clock). Tiny luminous pattern appears. Delicate push-in. Distant bell resonates.
+[0.8–2.0s] THE PRESENT LIFE — Introduce protagonist in poster's environment. Subtle change in light creates déjà vu. Slow lateral tracking.
+[2.0–3.2s] THE FACE FROM ANOTHER TIME — Intimate close-up. Expression changes from uncertainty to quiet recognition. Precision rack focus.
+[3.2–4.5s] THE MEMORY FRACTURE — Seamless match cut connecting present and another era or transformed memory. Same meaningful symbol appears in both.
+[4.5–5.8s] THE DISTANCE BETWEEN LIVES — Wide composition emphasizing separation across bridge, corridor, or boundary. Camera slowly pulls backward.
+[5.8–7.0s] THE QUESTION OF DESTINY — Intimate close-up in moonlight. Quiet Korean line: "우리, 만난 적 있죠?" (We've met before, haven't we?).
+[7.0–8.4s] TIME BEGINS TO BEND — First major supernatural reveal: rain briefly rises, season changes, or reflection shows different sky. Crane movement. OST crescendo.
+[8.4–9.6s] THE THREAD OF FATE — Protagonist reaches toward symbol or second lead; restrained supernatural connection forms through light, wind, or reflection.
+[9.6–10.8s] THE ETERNAL REVELATION — Signature money shot: extraordinary tableau connecting characters or locations across time. Full orchestral bloom.
+[10.8–12.2s] THE PROMISE BEYOND TIME — Intimate close-up. Hand reaches forward, tear forms. Korean line: "이번엔 놓지 않을게." (This time, I won't let go.) [or tragic: "기억할게." / I'll remember.].
+[12.2–15.0s] THE ETERNAL TITLE — Hard cut at 12.2s. At 12.5s, exact original poster title emerges through moonlight, mist, or reflected water. Slow push-in until 15.0s.
+
+11｜好萊塢動作大片（HOLLYWOOD CINEMATIC TRAILER V16 & V17 完整雙版）
+
+══ VERSION A: HOLLYWOOD CINEMATIC TRAILER MASTER PROMPT V17 (UNIVERSAL GENRE SYSTEM) ══
+VIRAL STORYTELLING × ADAPTIVE SPECTACLE × 24-CAMERA ENGINE | EXACTLY 15.0 SECONDS
+
+00 — MASTER ROLE: Act as an Academy Award-caliber film director, cinematographer, narrative psychologist, and trailer editor. Transform the uploaded movie poster into an EXACTLY 15.0-second premium Hollywood theatrical trailer engineering a continuous psychological journey: STOP → STAY → FEEL → FINISH → SEND.
+01 — POSTER DNA LOCK: Extract primary/secondary genre, exact protagonist/antagonist identity, emotional core, 2 dominant + 1 accent colors, lighting signature, and ONE iconic visual motif. Every scene must be traceable to the poster.
+02 — ADAPTIVE GENRE INTELLIGENCE: Automatically adapt spectacle language (Action, Sci-Fi, Psychological Horror, Thriller/Noir, Romance, Fantasy, Comedy, Documentary, Abstract) to the poster's dominant cinematic DNA.
+03 — FIVE-STAGE VIRAL ENGINE:
+- STAGE 01 STOP (0.0–1.0s): Begin mid-event/contradiction. No black frame or studio logo. Create immediate predictive error.
+- STAGE 02 STAY (1.0–3.0s): Establish one clear central information gap without answering it immediately.
+- STAGE 03 FEEL (3.0–7.5s): Reveal why conflict matters through specific visual details (hands, eyes, distance).
+- STAGE 04 FINISH (7.5–12.0s): Use BUT / THEREFORE causal progression and CHEKHOV'S GUN callback to opening motif.
+- STAGE 05 SEND (12.0–15.0s): Concentrate journey into one unforgettable final image or title animation.
+04 — 12-HOOK SELECTION: Combine Visual (V01 First-Frame Cover, V02 Mid-Action Entry, V03 Motivated Occlusion), Audio (A01 J-Cut, A02 Beat-Sync, A03 Diegetic Sound First), and Psychological (P01 Self-Identification, P02 Open Loop) hooks.
+05 — 24-CAMERA ENGINE: Select 6–9 complementary techniques (Basic: Static, Pan, Tilt, Dolly In/Out, Truck, Orbit, Tracking, Handheld, Whip Pan; Advanced: Crane Up, Aerial Drone, Tiny Planet, 360-Orbit, Bullet Time, Camera Roll, Dolly Zoom, Rack Focus, Crash Zoom, FPV, Dive, Bolt Cam). Format: Camera: [speed] + [technique] + [direction] + [purpose].
+
+────────────────────────────────────────────────────────────────────────
+
+══ VERSION B: HOLLYWOOD CINEMATIC TRAILER MASTER PROMPT V16 (SPECTACLE-FIRST 14-SHOT HYPERCUT) ══
+Transform the uploaded movie poster into an EXACTLY 15.0-second Hollywood theatrical trailer that feels like the most explosive 15 seconds of a $200M blockbuster.
+RULES: Spectacle element in EVERY shot (volumetric light, embers/rain/sparks, colossal scale, speed, anamorphic flare). SCALE WHIPLASH (alternate extreme close-up and colossal wide). At least ONE IMPOSSIBLE SHOT and ONE HERO SHOT.
+
+TIMELINE — 14 SHOTS / 15.0 SECONDS:
+ACT I — EMOTIONAL SHOCK HOOK (0.0–4.0s, 4 shots)
+- Shot 1 (0.0–0.5s) INSTANT EXPLOSION: Extreme close-up of emotional breaking point (grief, rage, terror, revelation). Aggressive crash zoom / whip pan + sub-bass braam.
+- Shot 2 (0.5–2.0s) BREAKING POINT: Escalate to emotional extreme. Short cry/exclamation (max 5 words). Deep male cinematic voiceover begins.
+- Shot 3 (2.0–3.0s) SHOCKING REVERSAL: Radically flip meaning with contrasting camera move (dolly out / dolly zoom / crane up).
+- Shot 4 (3.0–4.0s) UNRESOLVED CLIFFHANGER: Reveal shocking info without resolving. Hard cut.
+
+ACT II — STORY CONFLICT (4.0–7.5s, 2 shots)
+- Shot 5 (4.0–5.8s): Meaningful discovery deepening conflict. Deliver HERO SHOT or massive-scale reveal.
+- Shot 6 (5.8–7.5s): Short meaningful character dialogue (max 7 words). End on trigger launching climax.
+
+ACT III — EXPONENTIAL HYPERCUT CLIMAX (7.5–12.0s, 7 strictly accelerating shots)
+- Shot 7 (1.5s): MONEY SHOT (largest-scale spectacle: city destruction, fleet, storm, cosmic event). Aerial / crane / bolt cam.
+- Shot 8 (1.0s): IMPOSSIBLE SHOT (Bullet time / dive / FPV through chaos).
+- Shot 9 (0.7s): Whip pan or crash zoom onto antagonist/threat.
+- Shot 10 (0.5s): Protagonist reaction extreme close-up.
+- Shot 11 (0.35s): Camera roll or FPV through fire/debris/water.
+- Shot 12 (0.25s): Flash of poster's iconic motif.
+- Shot 13 (0.2s): Final micro-cut strike/face.
+
+ACT IV — SILENCE DROP + EPIC TITLE (12.0–15.0s, 1 continuous shot)
+- At 12.0s: Hard cut into 0.3s sound vacuum → monumental sub-bass impact at 12.3s as original poster title materializes (forged from embers, shattered glass, or ice) inside central 80% safe area. Hold until 15.0s.
+
+12｜AAA 電影級高燃動態視覺預告片（AAA Motion Graphics Trailer）
+
+AAA Cinematic High-Impact Motion Graphics Trailer (15s, 16:9, 24fps, 13 Cuts)
+(可融合套用到 Pixar 3D、韓劇、好萊塢動作、奇幻、科幻及個人品牌形象預告片)
+
+Create an explosive, ultra-premium, motion-graphics-driven anime streetwear character reveal trailer, exactly 15 seconds long, 16:9 widescreen, 24fps, 360 total frames, with exactly 13 distinct cinematic cuts.
+
+CHARACTER IDENTITY LOCK — AO (or Uploaded Reference Image)
+AO is a cool, composed anime streetwear girl with: Chin-length vivid blue bob hairstyle with messy bangs, sharp ice-blue eyes, light-blue knitted beanie, oversized white zip-up hooded windbreaker with blue drawstrings and blue sleeve pocket, white crop top, light-blue drawstring shorts with barcode tag, chunky white-and-blue platform sneakers. Preserve exact identity throughout every frame.
+
+VISUAL DIRECTION
+80% bold animated graphic design, 20% character action. Elements: Giant kinetic typography, hard-edged geometric shapes, animated split screens, flat color fields, barcode strips, futuristic UI ticks, halftone patterns, speed lines, shutter flashes, glitch transitions. Palette: ice blue, cobalt blue, pure white, silver-grey, deep black. 160 BPM high-energy electronic soundtrack.
+
+EXACT 15-SECOND STORYBOARD — 13 CUTS:
+- CUT 01 (0.00–0.80s) BLACKOUT IGNITION: Black screen, razor-thin cobalt-blue line slices horizontally. White flash reveals oversized typography: "AO".
+- CUT 02 (0.80–1.70s) IDENTITY FRAGMENTS: Three-panel split screen of ice-blue eyes, vivid blue hair, and beanie snapping in sync with percussion.
+- CUT 03 (1.70–2.70s) SILHOUETTE REVEAL: Full-body silhouette against ice-blue background with rotating white geometric blocks, resolving into full color.
+- CUT 04 (2.70–3.80s) STREETWEAR DETAIL ATTACK: Rapid macro shots of zipper, sleeve pocket, barcode tag, and sneakers with animated technical labels.
+- CUT 05 (3.80–4.90s) EYE CONTACT: Close-up locking eyes with viewer; cobalt-blue circular UI expands behind face; typography flashes: "NO LIMITS".
+- CUT 06 (4.90–6.00s) GRAPHIC EXPLOSION: Giant kinetic letters collide with geometric shapes while AO stays composed at center.
+- CUT 07 (6.00–7.10s) FASHION WALK: Low-angle full-body shot taking two confident steps forward with speed lines and geometric floor patterns.
+- CUT 08 (7.10–8.20s) BLUE FREQUENCY: Extreme close-up of sneaker landing, generating concentric blue shockwaves fracturing into halftone panels.
+- CUT 09 (8.20–9.40s) MULTI-PANEL IDENTITY: Five animated panels rearranging with mechanical precision; large typography: "OWN YOUR STYLE".
+- CUT 10 (9.40–10.60s) MAXIMUM IMPACT: Rhythmic peak; geometric shapes burst; subtle head turn; huge stylized "AO" expands behind her.
+- CUT 11 (10.60–11.80s) SIGNATURE POSE: Medium-wide hero shot, one hand near jacket pocket, rapid controlled push-in.
+- CUT 12 (11.80–13.30s) ULTIMATE CHARACTER REVEAL: Full-body centered against minimalist geometry; typography: "AO" / "BEYOND THE ORDINARY".
+- CUT 13 (13.30–15.00s) FINAL BRAND IMPACT: Three-quarter full-body pose; giant clean typography: "AO" / "DEFINE YOUR OWN WORLD". Final bass impact and sharp cut to black at 15.00s.
+
+13｜賽博龐克動畫・霓虹反叛（CYBERPUNK ANIME ACTION — NEON REBELLION）
+
+CYBERPUNK ANIME ACTION — NEON REBELLION
+PREMIUM JAPANESE ANIME × HOLLYWOOD THEATRICAL TRAILER (GOOGLE FLOW, 15s)
+
+Create an unforgettable EXACTLY 15.0-second premium Japanese theatrical anime action trailer, 16:9 aspect ratio, 24fps, 360 frames, 13 distinct cinematic shots. Engineer STOP → STAY → FEEL → FINISH → SEND.
+
+══ CINEMATIC WORLD & CHARACTER CONTINUITY LOCK ══
+NEO-TOKYO — NIGHT — EXTREME RAINSTORM. Towering neon skyscrapers, holographic koi swimming through air, electric-blue and magenta reflections on rain-soaked concrete.
+DEFAULT PROTAGONIST: 20-year-old Japanese swordswoman, short asymmetric black bob with electric-blue hair tips, luminous cyan eyes, cropped white high-collar tech jacket, black combat pants, flowing red scarf, thin futuristic katana with glowing cyan blade edge.
+ANTAGONISTS: Swarm of sleek white humanoid combat robots with single crimson visor eyes, plus a colossal ten-story-tall rogue mechanical war machine with a brilliant red chest core.
+STYLE: Hand-drawn 2D character animation, precision cel shading, dynamic anime impact frames, diegetic sound only (NO music, NO dialogue, NO voiceover, NO on-screen text).
+
+══ EXACT 15-SECOND CINEMATIC TIMELINE (13 SHOTS) ══
+STAGE I — STOP (0.0–1.0s)
+- SHOT 01 (0.0–0.5s): Extreme macro close-up of cyan eye opening; multiple crimson robotic visors reflected in pupil. Micro dolly-in. Heartbeat & heavy rain.
+- SHOT 02 (0.5–1.0s): Smash cut to hand drawing cyan katana, slicing falling rain with hand-drawn impact frame. Rapid lateral tracking.
+
+STAGE II — STAY (1.0–3.0s)
+- SHOT 03 (1.0–2.0s): Ground-level tracking as swordswoman slides across wet rooftop, deflecting attacks from five humanoid robots.
+- SHOT 04 (2.0–3.0s): Severed robotic blade passes across lens (occlusion transition), whip-panning to reveal dozens of crimson visors emerging from darkness.
+
+STAGE III — FEEL (3.0–7.5s)
+- SHOT 05 (3.0–4.5s): Sweeping aerial tracking as she leaps between skyscrapers past holographic koi, slicing two diving aerial drones in mid-air.
+- SHOT 06 (4.5–6.0s): Overhead crane shot of her landing surrounded by converging robots, carving cyan sword trajectories through rain.
+- SHOT 07 (6.0–7.5s): Close-up of her calm face in rain; she lowers stance to gather momentum. Deliberate dolly-in; suppressed sound.
+
+STAGE IV — FINISH (7.5–12.0s)
+- SHOT 08 (7.5–9.0s): High-speed 360-degree orbit as she releases a circular cyan energy wave blasting robots backward.
+- SHOT 09 (9.0–10.0s): SUDDEN SILENCE. Slow vertical tilt behind buildings reveals a ten-story colossal mech rising with a glowing crimson chest core.
+- SHOT 10 (10.0–12.0s): Mech drives enormous fist down; she blocks with cyan katana, sliding backward across fracturing concrete. Low-angle tracking with impact shake.
+
+STAGE V — SEND (12.0–15.0s)
+- SHOT 11 (12.0–13.0s): High-speed FPV tracking as she sprints up the mech's arm and launches above its chest core.
+- SHOT 12 (13.0–14.0s): THE MONEY SHOT. Brief bullet-time suspension against neon skyline; she unleashes an enormous diagonal cyan slash through the crimson core, tearing open the storm clouds.
+- SHOT 13 (14.0–15.0s): FINAL HERO IMAGE. Restrained low-angle dolly-out as she lands with katana lowered while colossal mech collapses behind her. Ends in natural rainfall at 15.0s.
+
+14｜韓系時尚流行・粉色訊號（K-POP FASHION POP — PINK SIGNAL）
+
+K-POP FASHION POP — PINK SIGNAL
+LUXURY FASHION EDITORIAL × KOREAN POP × CINEMATIC MOTION GRAPHICS
+MINIMAX H3 | 15s | 16:9 | 24fps | 9 SEQUENTIAL SHOTS
+
+Create an unforgettable EXACTLY 15.0-second premium Korean-pop fashion editorial trailer. Visual balance: 70% sophisticated editorial motion graphics, 30% photorealistic live-action fashion performance. Transform the entire screen into a living, breathing fashion magazine activated by the protagonist's gestures.
+
+══ IDENTITY, UNIVERSE & FASHION LOCK ══
+Preserve exact facial structure, skin tone, and hairstyle of the single uploaded female portrait.
+LIVING MAGAZINE UNIVERSE: Completely flat, pattern-collage editorial environment (giant rose dots, narrow black-and-cream stripes, enlarged pink checkerboards, fine rose grids). Palette: blush pink, saturated rose pink, cream white, black details, metallic silver.
+LOOK 01 — SOFT POP (Shots 01–04): Cream fitted knit top, rose pleated skirt, cream ankle boots, small silver shoulder bag, silver earrings.
+LOOK 02 — PINK POWER (Shots 05–09, hard cut at 6.4s): Structured blush cropped jacket, cream tailored skirt, rose ankle boots, same silver bag and earrings.
+STRICT TEXT WHITELIST: PINK SIGNAL, POP, SOFT, MOVE, FOCUS, DETAIL, ISSUE 01. (No additional words).
+AUDIO: Original 120 BPM instrumental fashion-pop soundtrack (no vocals/dialogue) with camera shutters, paper slides, and synth chords.
+
+══ EXACT 15-SECOND CINEMATIC TIMELINE (9 SHOTS) ══
+- SHOT 01 (0.0–1.6s) THE PINK SIGNAL [LOOK 01]: Half-body composition on right third, cream field left, giant rose dots right. Chin lift activates enormous condensed PINK SIGNAL masthead across top; ISSUE 01 at bottom. Precision dolly-in.
+- SHOT 02 (1.6–3.2s) SOFT MOTION [LOOK 01]: Full-body crossing editorial page seam. Touching silver bag strap draws striped graphic band into foreground; serif SOFT occupies column. Smooth lateral tracking.
+- SHOT 03 (3.2–4.8s) POP PORTRAIT [LOOK 01]: Seated on cream stool inside offset rose frame. Hand raised beside cheek extends beyond graphic border; black serif POP at base. Gentle dolly-in.
+- SHOT 04 (4.8–6.4s) EDITORIAL MOTION [LOOK 01]: Medium portrait across spread seam. Shoulder turn shifts entire editorial layout leftward while cream serif MOVE passes behind her. Sideways truck movement.
+- SHOT 05 (6.4–8.0s) THE FASHION TRANSFORMATION [LOOK 02]: Hard cut to LOOK 02 in dramatic diagonal poster composition. Low medium angle; extending open hand triggers coordinated diagonal sweep of outlined PINK SIGNAL masthead and checkerboard strip. Energetic forward dolly.
+- SHOT 06 (8.0–9.6s) THE BEAUTY PAUSE [LOOK 02]: Abruptly reduce graphic density. Exquisite beauty close-up on left against cream negative space; small serif FOCUS on right. Lifting eyes clears fine grid line. Locked camera.
+- SHOT 07 (9.6–11.2s) PINK CONFIDENCE [LOOK 02]: Full-body cover composition on right; vertical PINK SIGNAL on left. Weight shift expands large rose circle behind hips. Lateral tracking.
+- SHOT 08 (11.2–12.8s) THE SIGNATURE DETAIL [LOOK 02]: Medium portrait left, rose dots right, flat card showing jacket fabric macro. Adjusting silver earring repositions detail layers; sans-serif DETAIL on side strip. Gentle pull-back.
+- SHOT 09 (12.8–15.0s) THE ICONIC FINAL COVER [LOOK 02]: Reassemble entire editorial identity into final living magazine cover (PINK SIGNAL masthead, SOFT, giant dots, fine grid, fabric card, ISSUE 01). Brief dolly-in settling by 14.5s; hold confident eye contact through 15.0s. No fade to black.
+
+GOOGLE FLOW & AI CINEMA PROMPT ARCHIVE
+First-3-Second Hooks · 5-Stage Viral Storytelling · 24-Camera Engine · 14 Master Templates
+止｜留｜情｜終｜傳
+AI 電影感影像製作指南 · 2026 年 12 月

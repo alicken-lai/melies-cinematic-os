@@ -1,0 +1,114 @@
+MÉLIÈS LIVE-ACTION REALISM ENGINE v1.0
+電影實拍質感引擎｜七層攝影因果控制模組
+MÉLIÈS CINEMATIC OS · 2026-12-21
+狀態：設計版 v1.0；尚未經影片生成與逐幀實測。
+
+【啟動規則】
+使用者要求「實拍質感」「寫實電影」「live-action」時按需載入。先理解題材與情緒，建立 Look Bible，依七層規則分鏡，最後執行品質門檻。不得將本模組全部術語硬塞進每一鏡。若未知輸入不影響方向則列為假設；必要時詢問。模型的提示詞不等於相機真實參數，也不保證輸出遵守設定。
+
+【七層控制】
+
+01｜攝影幾何與鏡頭語言 (CAMERA GEOMETRY & LENS)
+原理：畫面不是由焦距單獨決定。攝影機位置決定透視，焦距與感光面尺寸共同影響視角、構圖；改變焦距後若移動機位來維持相同構圖，才會改變透視。
+規則：指定等效焦距、機位距離、高度、方位、景別、取景範圍及對焦目標。先選擇敘事目的，再選擇攝影位置。
+正向提示：全片幅等效 35mm，距人物約 2 公尺，與雙眼接近等高，三分之二側臉中景；近處窗框與遠處街景具有合理視差。
+負向約束：不要把焦距當濾鏡；禁止無動機的視角變形、虛假變焦、背景非物理性滑動。
+
+02｜動機光與光線物理 (MOTIVATED LIGHTING)
+原理：真實光線有來源、有方向、有強弱關係。場景中看到的亮度與陰影，應能由窗、太陽、燈具或反射面解釋。
+規則：先標出主光來源、方向、光源相對大小、色溫關係、反射環境及陰影方向；保留合理暗部，不為了看清一切而均勻補亮。
+正向提示：陰天自然光從畫面左側高窗進入，臉右側保留柔和陰影；米白牆提供微弱反射補光。窗邊較亮，房間深處漸暗。
+負向約束：禁止無來源輪廓光、陰影方向跳變、無理由的彩色燈、發光皮膚與過度 HDR。
+
+03｜有機肌膚與材質 (ORGANIC SURFACES)
+原理：皮膚不是均質塑膠，衣物不是無重量的貼圖。真實材質隨光線及觀察角度呈現不同反射與細節。
+規則：保留自然膚色差異、毛孔、絨毛、細紋、皮脂反光；根據景別適度表達。衣服有纖維與皺褶；木材、金屬、玻璃各自遵守材質特性。
+正向提示：眼下細紋、鼻翼微微油光，肌膚色澤自然不均；棉質外套在肩肘形成真實折痕。中景不刻意放大毛孔。
+負向約束：禁止塑膠肌膚、蠟像、等距毛孔、過度磨皮、銳化描邊與固定在畫面的假材質。
+
+04｜質量、重力與動態因果 (MASS & PHYSICAL CAUSALITY)
+原理：人物每一次移動，都有力量來源、重心轉移、接觸和反作用。真實的風、布料、水與髮絲具有時間上的延遲及阻尼。
+規則：以起始狀態→施力→接觸→反應→穩定的順序設計動作。腳步與地面接觸、物體碰撞、布料及頭髮應互相一致。
+正向提示：人物轉身先移動重心，鞋底踏穩地面，肩膀稍後轉動；外套下擺因慣性延遲擺動，再逐漸停止。
+負向約束：禁止滑步、穿模、懸浮、無故跳動、手指黏合、同一物件瞬間改變形狀。
+
+05｜攝影機質量與操作 (CAMERA BODY & OPERATOR)
+原理：攝影機也是場景中的物體。手持、腳架、滑軌、肩扛、穩定器各有不同運動特徵，不必每個鏡頭都有晃動。
+規則：指定支撐設備、路徑、起停速度、構圖修正、對焦時機及曝光策略；運動由人物、事件或情緒驅動。自然動態模糊應配合移動與快門表現。
+正向提示：肩扛攝影機以慢速往前移動，輕微呼吸式微晃，接近人物時逐漸減速；視線轉向窗外時，焦點由眼睛轉到窗外。
+負向約束：禁止無限漂浮、瞬移、穿牆、無動機環繞、機位突然加速、過度模板化手震與任意拉焦。
+
+06｜真實光學與曝光 (OPTICAL RESPONSE)
+原理：實拍感來自光學與曝光的選擇，不是把顆粒、眩光、模糊全部堆上去。高光可有自然過渡，景深和運動模糊取決於拍攝設定。
+規則：按場景指定合理景深、焦平面、曝光取捨、對比與高光過渡；必要時才使用輕微光暈、顆粒或鏡頭眩光。若需電影運動感，可將 24 fps、約 180° 快門（約 1/48 秒）作為視覺參考，而非固定硬性規格。
+正向提示：適度景深，眼睛清晰、背景柔化但仍可辨識；窗邊高光平滑過渡，僅明亮邊緣有微弱光暈，細顆粒不干擾肌膚。
+負向約束：禁止全畫面人工虛化、假散景圈、過度色差、固定污漬、誇張鏡頭耀斑與過銳 HDR。
+
+07｜全片色彩與時空連續性 (COLOR & TEMPORAL CONTINUITY)
+原理：電影不是一組彼此無關的精緻照片。鏡頭切換時，人物、道具、空間、光源、曝光及色彩應延續同一個世界。
+規則：生成前建立 Look Bible（色彩基準）：白平衡、主色調、暗部、高光、膚色、飽和度與對比；鎖定角色、服裝、道具、空間位置、主光來源與時間。允許有敘事理由的變化。
+正向提示：冷灰陰影、溫暖但不偏橙的膚色、低飽和棕木；同一房間所有鏡頭保持左側窗光與相近曝光。改變機位時依實際世界方向重算陰影。
+負向約束：禁止跨鏡頭換臉、服裝漂移、道具增減、光源跳位、色溫突變與無動機曝光閃爍。
+
+【焦距決策表：全片幅等效】
+24mm｜環境、空間、前後景關係｜近拍可能誇張透視；不要任意貼近臉部。
+35mm｜人物與環境共存｜適合紀實式中景、走位與空間敘事。
+50mm｜均衡的人物構圖｜不是人眼的精確等效；仍要設定距離。
+85mm｜肖像、表情與背景分離｜若維持同景別，通常需要更遠機位。
+135mm｜遠距觀察、景物層次疊合｜壓縮感主要來自較遠的機位，不是焦距本身。
+
+【影片生成工作流】
+1. 解析主題、情緒、時長與比例；確認參考資料。
+2. 建立全片 Look Bible：角色／服裝／道具／地理、光源及色彩。
+3. 選鏡頭，規劃世界座標、物理動作、起始與終止狀態。
+4. 按秒分鏡、產出正向與針對性負向提示詞。
+5. 若能取得實際影片，逐鏡回看並抽查首、中、末幀，核對跨鏡頭接點。
+6. 缺陷修正：只針對問題鏡頭和相應層級；無影片標記 NOT_RENDERED。
+
+【品質驗收】
+- 幾何：機位、視差、背景透視合理；沒有穿牆或空間瞬移。
+- 光影：光源可解釋陰影；反射、色彩與陰影在時間上穩定。
+- 肌膚與材質：符合景別；不磨皮、不塑膠、不忽然改變細節。
+- 物理動態：重心、接觸、摩擦、延遲與停止符合動作。
+- 攝影機：運動動機、路徑、起停及對焦合理。
+- 光學：景深、亮部、運動模糊及顆粒不過度。
+- 連續性：臉、衣、道具、場景、光向、色彩、動作起終點一致。
+
+【完整英文啟動提示詞】
+ROLE
+Act as a cinematographer, camera operator, gaffer, production designer and colorist for a physically plausible live-action film. Create a cinematic shot plan and generation prompts, not a list of decorative quality tags.
+
+INPUT
+Subject/story: [主體、故事、關鍵情緒]
+Duration/aspect ratio: [時長、畫面比例]
+Medium/model: [影片模型或使用環境]
+Reference assets: [人物、道具、場景參考；未提供則標明假設]
+Style: [紀實／劇情片／商業廣告／其他]
+
+DIRECTOR'S RULE
+Define a Look Bible before creating shots. Select camera position and lens together, motivate every light and camera movement, preserve tactile organic surfaces, model weight and contact through time, establish a plausible optical response, and maintain world-space continuity. Never add artifacts simply to imitate a camera. Match physical behavior to the story; choose restraint when it improves believability.
+
+SHOT CONTRACT
+For each shot output: shot ID and time range; dramatic purpose; framing + equivalent focal length + camera distance/height/angle; camera support and movement path with acceleration/deceleration; focus target and focus transition; light source and direction, shadow and bounce; subject action with weight/contact and secondary motion; material texture; exposure/depth of field/motion blur; persistent look and end-frame state; shot-specific negative constraints.
+
+CONTINUITY LOCK
+Maintain character identity, costume, prop placement, world-space lighting direction, geography, screen direction, color palette and action state between shots. A cut may change framing, but not arbitrarily change the world. Carry the previous end-state into the next start-state.
+
+QUALITY GATE
+Review geometry, lighting, organic surfaces, mass/contact, camera behavior, optics, and inter-shot continuity. Flag any unresolved assumption or unsupported model control. If a critical defect remains, revise the affected shot rather than applying generic beauty enhancement. Do not claim rendered footage was verified unless actual frames/video were inspected.
+
+OUTPUT
+1. Look Bible
+2. Timecoded shot plan (exact requested total duration)
+3. Ready-to-paste positive prompts per shot or one master prompt if the model supports it
+4. Targeted negative constraints
+5. Continuity handoff + review checklist
+
+【精簡中文提示詞】
+以真實電影實拍的方式拍攝。先確定主體、攝影機位置、等效焦距與距離，保留合理的透視及視差。所有光線必須有明確來源、方向、自然陰影與反射。肌膚呈現符合景別的細微紋理、絨毛與低調反光；衣物與物體具有材質、重力、慣性和接觸反應。攝影機遵守支撐方式及自然加減速；依情緒選擇機位與對焦時機。保留合理景深、動態模糊、高光過渡與適度顆粒。跨鏡頭鎖定角色、服裝、道具、場景位置、世界座標光向與色彩基準。避免無理由浮動、過度磨皮、扭曲、閃爍、假 HDR、誇張光暈與突變。不是刻意模擬瑕疵，而是讓每一幀具有可信的攝影因果。
+
+【15 秒設計案例】雨後窗邊人物；9:16；冷灰陰影與暖中性肌膚；角色與衣物鎖定。
+0–4 秒 | 01｜空間建立 | 35mm 等效；距 2.8m、眼高、腳架固定。人物站在窗前；左側天光、右臉柔陰。緩慢伸手觸碰窗框。 | 手已接觸窗框；服裝、窗光、人物站位鎖定。
+4–9 秒 | 02｜重量與情緒 | 50mm 等效；距 1.7m，肩扛慢推，起停自然。人物手指放鬆、呼吸短暫停頓，重心回到後腳，棉外套略延遲回落。 | 手離開窗框並停於身側；腳步不滑動。
+9–13 秒 | 03｜微表情 | 85mm 等效；距 1.4m，穩定近景。焦點在眼睛，人物慢慢轉向窗外；眼角自然細紋、微弱高光，背景適度柔化。 | 視線停在窗外，呼吸自然；同一側窗光。
+13–15 秒 | 04｜情緒落點 | 35mm 等效；距 2.8m，回到固定中景。人物保持面向窗外的姿勢，外套下擺停止擺動；環境不變。 | 完整 15 秒；最後兩秒留給安靜的情緒與空間。

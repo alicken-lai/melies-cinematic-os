@@ -1,0 +1,321 @@
+MÉLIÈS / PHYSICAL RENDERING OS v1.0
+
+光影才是 AI 電影的靈魂：
+從真實材質到動態電影光影
+
+LIGHT-DRIVEN CINEMATIC INTELLIGENCE
+Physical Lighting · Material Realism · Dynamic Light Narrative
+
+從頂級 AAA 遊戲過場動畫的半寫實 CG 質感出發，將光源、反射、陰影、空間與時間轉化為可以描述、生成、檢查及迭代的電影語言。
+
+20 項物理渲染技術 × 16 種動態光影技法 × 5 階段敘事
+MÉLIÈS 知識庫研究與延伸整理 ｜ Eliyah Oren ｜ 2026 年 12 月
+
+本文目錄 / CONTENTS
+
+1. 為什麼真正的電影感來自光影
+2. 物理光影與材質：20 項核心技術
+3. 材質如何在光線中顯現
+4. 動態電影光影：16 種敘事技法
+5. 讓光影主導 15 秒電影敘事
+6. 從關鍵影格到影片：製作工作流
+7. 實戰 Prompt：海報、CG 與圖生影片
+8. 15 秒完整電影案例：曙光救援
+9. 品質驗收、A/B 測試與修正
+10. MÉLIÈS Master Prompt 與研究結語
+11. 技術參考與研究範圍
+
+01 / LIGHT IS THE STORY
+
+為什麼真正的電影感來自光影
+
+許多令人停下滑動的半寫實機甲短片，真正吸引人的未必是機甲或人物造型，而是金屬高光隨視角流動、逆光照亮髮絲、皮膚與織物各自呈現不同的反射，以及光束穿過場景時產生的立體感。這些特徵讓觀眾即使知道畫面是 CG，仍感受到物質與空間的可信度。
+
+但一張漂亮的關鍵影格不是電影。當光線被遮擋、移動或重新揭示主體，觀眾看到的資訊、注意力與情緒才會隨時間改變。本研究提出「光影優先」的創作架構：不是把光效加到畫面上，而是讓光影參與故事。
+
+靜態光影決定一張圖片的質感，
+動態光影決定一部電影的生命力。
+LIGHT FIRST · STORY ALWAYS
+
+光源 / SOURCE
+
+光從何處來？方向、表觀大小、距離及遮擋決定照明。
+
+材質 / MATERIAL
+
+光碰到什麼？不同材質具有不同反射、散射及透射特性。
+
+攝影機 / CAMERA
+
+從哪裡看？視角改變時，反射與空間關係也會改變。
+
+時間 / TIME
+
+什麼改變了？光影轉折必須具有物理或敘事上的原因。
+
+研究定位：本文是 MÉLIÈS 的方法論及提示詞設計研究，並非已完成的模型對照實驗。原始短影音教學中的「80% 質感」與模型優劣不作為經證實的量化結論。
+
+02 / PHYSICAL LIGHTING & MATERIAL REALISM
+
+物理光影與材質：20 項核心技術
+
+專業 3D 渲染將光傳輸、材質參數與顯示轉換分開處理。生成式 AI 則多以描述引導影像；因此應把術語轉成可觀察的畫面條件，而不是將它們視為模型必然執行的渲染開關。以下沿用 PHYSICAL RENDERING OS 的 PR 編號。
+
+編號 | 中英文術語 | 視覺控制與技術意義
+PR-01 | 物理基礎渲染 Physically Based Rendering (PBR) | 以材質的反射、粗糙度與金屬性等性質建立可信的光照反應；不同材質不可共用一種亮面。
+PR-02 | 全域光照 Global Illumination (GI) | 直接光與間接反彈光共同塑造明暗，保留環境色對物體的自然影響。
+PR-03 | 光線追蹤 Ray Tracing | 以光線與場景交互作用描述反射、陰影等效果；提示詞使用 ray-traced lighting aesthetic，不保證實際算法。
+PR-04 | 路徑追蹤 Path Tracing | 藉由取樣多條光路估計光傳輸；使用 path-traced rendering aesthetic 描述自然光照外觀，不與 ray tracing 當成兩個必須疊加的濾鏡。
+PR-05 | 間接反彈光 Indirect Bounce Lighting / Color Bleeding | 地板、牆面及鄰近物件反射的光影響暗面色彩，強度受材質與距離約束。
+PR-06 | 次表面散射 Subsurface Scattering (SSS) | 光進入皮膚、蠟或某些半透明材質後散射再逸出；使用克制的耳緣透光與柔和皮膚明暗，避免蠟像感。
+PR-07 | 各向異性反射 Anisotropic Reflection | 沿拉絲金屬、髮絲等方向形成高光，保持方向與表面結構一致。
+PR-08 | 微表面粗糙度 Micro-surface Roughness | 不同區域粗糙度不同，高光形狀、範圍與強度自然變化；不可將所有表面做成鏡面。
+PR-09 | 菲涅耳效應 Fresnel Reflection | 介電材質於掠射角通常反射較強；玻璃、水面等依觀察角度呈現合理變化。
+PR-10 | 接觸陰影 Contact Shadows / Ambient Occlusion | 腳底、接縫、物件相貼處有合理遮蔽；避免黑邊、髒污感與漂浮物體。
+PR-11 | 動機光源 Motivated Lighting | 光線須有場景內可辨識或合理推知的來源，如窗戶、太陽、燈具、天空；統一照明方向。
+PR-12 | 輪廓逆光 Rim Lighting | 受逆側光照射的髮絲、衣料、金屬邊緣形成受控高光，分離主體而不形成假描邊。
+PR-13 | 體積光與大氣散射 Volumetric Lighting / Atmospheric Scattering | 霧、煙或粉塵使光束可見；密度、方向與距離符合場景，清潔空氣不強制添加光束。
+PR-14 | 光照衰減與半影 Light Falloff / Shadow Penumbra | 光源距離、表觀大小及遮擋關係控制亮度與影緣；保持柔硬光邏輯。
+PR-15 | 材質微細節 Surface Microtexture / Microgeometry | 髮束、皮膚細節、織物纖維、加工紋、局部磨耗與倒角須符合尺度及物件用途；不將銳化當成真實細節。
+PR-16 | 材質分離 Material Separation | 皮膚、金屬、陶瓷、玻璃、布料、混凝土各有不同的粗糙度、透光及高光形態。
+PR-17 | 寬動態範圍與色調映射 Wide Dynamic Range / Cinematic Tone Mapping | 保留亮暗層次，避免人工 HDR 光暈；ACES-inspired tonal response 為外觀目標，不宣稱實際 ACES 管線。
+PR-18 | 柔和高光過渡 Soft Highlight Roll-off | 由亮面向白點自然壓縮，不讓臉部或金屬高光整片死白；保留必要的黑位與暗部細節。
+PR-19 | 光學景深與焦點 Optical Depth of Field | 焦點、景深及透視服務敘事；焦內保留細節，避免整畫面過銳或不合理背景糊化。
+PR-20 | 時間一致性 Temporal Lighting & Material Coherence | 影片同一連續鏡頭內保持材質身份、光源方向、曝光及色彩關係；反射與陰影可隨視角、物體或光源的合理變動而更新，不要求靜止高光貼在物體上。
+
+PBR 是材質與光照建模的原則；光線追蹤與路徑追蹤是相關的光傳輸計算方法，並非三個必須疊加的濾鏡。全域光照著重整體光傳輸，包括間接反彈。ACES 則屬色彩管理與輸出轉換範疇，不能用單一濾鏡等同完整流程。技術依據見文末 [1–4]。
+
+03 / MATERIAL RESPONSE
+
+材質如何在光線中顯現
+
+要消除廉價塑膠感，關鍵不是所有表面都變得更亮、更清晰，而是每一種材質的高光形態、粗糙度與微細節都不同。相同的主光照射到金屬、皮膚及布料，必須產生不同的反應。
+
+材質 | 希望看到的光學特徵 | 英文指令
+皮膚 | 柔和散射、細微紋理及適量油脂高光 | natural skin subsurface scattering, subtle skin microtexture
+髮絲 | 方向性高光、透光邊緣與自然髮束 | directional hair highlights, fine backlit strands
+拉絲金屬 | 沿加工方向延伸的高光與倒角 | anisotropic brushed metal, precise chamfer highlights
+霧面陶瓷 | 寬而柔和的高光、局部表面變化 | matte ceramic, subtle roughness variation
+玻璃與水 | 角度相關的反射與合理透射 | view-dependent Fresnel reflections, plausible transmission
+織物 | 纖維、自然褶皺與材質重量 | fine fabric microtexture, soft folds, natural drape
+混凝土與石材 | 低光澤、細微凹凸、接觸陰影 | matte mineral surface, subtle microgeometry
+
+微細節必須符合尺度：遠景不應銳化成滿屏毛孔，金屬磨損應集中在合理的摩擦位置，玻璃不應與霧面布料共用同一種反射。柔和高光過渡也不代表所有光都要柔和；硬光同樣可以保留可信的高光與暗部。
+
+04 / DYNAMIC CINEMATIC LIGHTING ENGINE
+
+動態電影光影：16 種敘事技法
+
+動態光影可由光源運動、遮擋物運動、人物與攝影機運動或環境變化引發。最值得利用的是這些變化所揭示的新資訊，而非亮度本身。以下 DCL 編號為本次研究新增的創作索引。
+
+代號／技法 | 電影化應用 | 英文指令片段
+DCL-01 Dynamic Chiaroscuro 動態明暗對照 | 人物穿過明暗交界，情緒由壓抑轉向決斷。 | crosses a motivated boundary between light and shadow
+DCL-02 Light Reveal 光線揭示 | 門逐步開啟，照亮原本不可見的面部。 | a widening beam reveals the face gradually
+DCL-03 Shadow Reveal 陰影揭示 | 遮擋物移開，陰影退去，揭示關鍵物件。 | an occluder moves aside, uncovering the hidden object
+DCL-04 Moving Light Sweep 移動光束 | 掃描燈移動，光帶穿過不同材質。 | one motivated light sweeps across the surfaces
+DCL-05 Volumetric Transformation 體積光演變 | 有霧或煙塵時，光束隨開口及遮擋改變。 | volumetric shafts evolve with the opening and occlusion
+DCL-06 Dynamic Rim Lighting 動態輪廓光 | 人物轉身，逆側光逐步勾勒新的輪廓。 | rim highlights evolve as the subject turns
+DCL-07 Moving Gobo Shadows 移動遮光投影 | 格柵、樹葉或機械部件的投影移動。 | moving slatted shadows follow the occluder
+DCL-08 Specular Highlight Travel 高光流動 | 環繞攝影機，金屬高光沿曲面移動。 | specular highlights travel coherently with the viewing angle
+DCL-09 Reflective Light Evolution 反射演變 | 車窗或玻璃映出環境的連續變化。 | environment reflections update with camera and object motion
+DCL-10 Caustic Animation 動態焦散 | 波動水面改變投射在牆上的焦散光紋。 | moving water creates coherent caustic patterns
+DCL-11 Transmitted Light 穿透光 | 薄紗被風吹起，透射光隨厚度與角度變化。 | light transmits through moving translucent fabric
+DCL-12 Motivated Practical Lighting 實景光源 | 角色開燈，光照向附近牆面及物件。 | a practical lamp switches on and illuminates nearby surfaces
+DCL-13 Silhouette-to-Reveal 剪影顯影 | 由剪影過渡到可見身份，不必依賴突兀曝光。 | a silhouette resolves as a motivated fill source enters
+DCL-14 Warm-to-Cool 冷暖轉折 | 離開暖色室內進入冷色雨夜。 | warm interior light gives way to cool outdoor ambience
+DCL-15 Dark-to-Light 明暗轉折 | 陰暗空間向日光開放，形成情緒釋放。 | the scene transitions into motivated daylight
+DCL-16 Atmospheric Lighting Evolution 大氣光演變 | 雲層移動，使陽光與遠景明暗改變。 | moving cloud cover changes the daylight and landscape shadows
+
+01 / 起始
+冷色環境：主體輪廓仍清楚。
+
+02 / 觸發
+門開啟：暖光逐步進入。
+
+03 / 回報
+光照在臉與金屬上形成材質差異。
+
+圖：光源變化與主體顯影的原理示意，非 AI 生成實測畫面。
+
+動態不等於閃爍：設計中的光源、陰影和反射可自然變化；不受敘事控制的曝光跳動、反射漂移、材質紋理爬動則是生成瑕疵。開場可偏暗，但應有可辨識的視覺錨點，避免無資訊的全黑畫面。
+
+05 / LIGHT-DRIVEN STORY ARC
+
+讓光影主導 15 秒電影敘事
+
+將原有 STOP → STAY → FEEL → FINISH → SEND 框架轉成一條光影情緒曲線。以原始知識庫預設時間區間為基礎，實際片段可依故事調整。
+
+STOP
+0–1s
+高反差鉤子
+
+STAY
+1–3s
+光線揭示
+
+FEEL
+3–7.5s
+情緒照明
+
+FINISH
+7.5–12s
+主光影轉折
+
+SEND
+12–15s
+穩定餘韻
+
+階段 | 光影設計 | 聲畫關係
+STOP | 第一幀已有主體或高光錨點，立即建立反差。 | 獨特原聲或短音樂動機
+STAY | 藉光源、視差或反射變化提供新資訊。 | 聲音先行或低頻期待
+FEEL | 明暗比例與色溫呼應人物抉擇。 | 保留呼吸、風聲或簡單旋律
+FINISH | 一個有因果的主要光影轉折回收伏筆。 | 適合時以音樂重拍、靜默或情緒釋放配合
+SEND | 讓光線穩定於有象徵意義的畫面。 | 配樂自然收束，必要時保留標題時間
+
+不要求每一秒都出現新光效。一段維持穩定的光影，能讓後續的單次變化更鮮明；切點也應先服從敘事，而非每個鼓點都硬切。
+
+06 / KEYFRAME-FIRST WORKFLOW
+
+從關鍵影格到影片：製作工作流
+
+01｜場景設計
+
+定義情緒、主光來源及方向、填光、材質清單、陰影與環境介質。先選一個主導照明邏輯。
+
+02｜關鍵影格
+
+先生成 9:16 影片關鍵影格或 2:3 海報，檢查角色、構圖、材質差異、亮暗層次及焦點。
+
+03｜光影事件
+
+寫出初始狀態 → 觸發原因 → 光影演變 → 結束狀態，指定變化作用於哪些材質。
+
+04｜攝影機及物理
+
+每鏡一項主要運鏡及主要動作；風向用場景方向描述，髮絲和布料依重量及慣性反應。
+
+05｜分段生成
+
+若複雜動作難以同時完成，依平台支援長度拆段；鎖定角色、服裝、場景、色盤及關鍵影格。
+
+06｜聲畫後製
+
+依實際生成的片段與聲音重點安排剪輯。若需要精準時間碼與卡點，在剪輯器或 DAW 中實際校準。
+
+模式 | 適用風格 | 控制策略
+AUTO | 預設 | 選擇相容技法
+FULL | 寫實攝影、半寫實 CG、精品產品 | 完整材質與光照邏輯；區分真人攝影與 CG 美學
+SELECTIVE | 布偶、黏土、剪紙、風格化 3D | 保留原媒介，只使用合適的接觸陰影、柔光、纖維等
+OFF | 純平塗、線稿、向量 | 停用破壞風格的寫實語彙，維持原定照明
+
+07 / REUSABLE ENGLISH PROMPTS
+
+實戰 Prompt：海報、CG 與圖生影片
+
+以下模組可直接選擇使用。不要將所有指令同時堆入一個場景；依創作意圖保留必要的光源、材質及時間約束。
+
+A｜跨題材物理光影基礎模組｜展開／選取複製
+
+Physically plausible lighting and material response, natural indirect bounce lighting, coherent light-source direction, accurate contact shadows and soft or hard shadow edges appropriate to the light source. Distinct material-specific specular response, subtle micro-surface roughness variation, restrained surface imperfections and believable depth separation. Use motivated cinematic key lighting, controlled rim light where appropriate, and volumetric scattering only when a participating medium is present. Preserve the intended visual medium, natural color relationships, smooth highlight roll-off, readable shadow detail and optically plausible focus. Avoid uniform glossy surfaces, plastic-like materials, arbitrary glow, inconsistent shadows, clipped highlights, artificial HDR and excessive sharpening.
+
+B｜半寫實 AAA CG 美學模組｜展開／選取複製
+
+Japanese game cinematic cutscene aesthetic, premium semi-realistic 3D character and environment design, stylized forms grounded in physical material response. Physically based material appearance, path-traced lighting aesthetic, realistic global illumination, material-specific reflections, natural skin subsurface scattering, finely resolved hair strands and subtle fabric microtexture where relevant. Preserve stylized character identity and designed silhouettes. Cinematic tonal response with smooth highlight roll-off and rich shadow detail. High-end CG rendering aesthetics, not a live-action photograph. Avoid waxy faces, plastic skin, uniform metallic gloss, excessive bloom, game-interface elements and oversharpened textures.
+
+C｜2:3 電影海報光影模組｜展開／選取複製
+
+Create a vertical 2:3 theatrical movie poster. Preserve the source story, one dominant visual subject and the central narrative symbol. Use a single motivated directional key light, controlled indirect fill, material-specific reflections, plausible contact shadows, restrained atmospheric scattering and smooth highlight roll-off. Give the title, tagline, billing block and release line clearly readable space; use a clean artwork plate and add exact typography in post if necessary. Preserve the chosen artistic medium. Avoid arbitrary glow, uniform plastic gloss, excessive bloom, competing focal points and unintended text.
+
+D｜圖生影片時間一致性鎖定｜展開／選取複製
+
+Preserve the source image's visual medium, subject identity, material identity, surface micro-details and original color relationships throughout the shot. Maintain temporally coherent light-source direction, exposure, skin shading, material roughness, contact shadows and atmospheric density. Reflections and specular highlights respond naturally to changes in camera angle and object movement; preserve stable surface texture without freezing reflections to the surface. Hair and fabric react to a consistent world-space wind direction, gravity, inertia and material weight, with visible follow-through and settling where appropriate. Avoid texture crawling, lighting flicker, reflection popping, exposure pumping, material morphing, unstable hair geometry, plastic skin and unintended style drift.
+
+E｜動態光影事件指令｜展開／選取複製
+
+Define the initial lighting state, a visible or inferable physical trigger, the lighting transition, and the final emotional state. Begin with a readable visual anchor. As the occluder moves, the motivated beam progressively reveals the subject. Shadows and indirect illumination evolve coherently. Specular highlights respond to view angle and material roughness. Preserve exposure continuity and the intended visual style. No unmotivated flicker, exposure pumping, reflection popping or material morphing.
+
+08 / 15-SECOND CASE STUDY / DAWN RESCUE
+
+15 秒完整電影案例：曙光救援
+
+原創半寫實科幻案例：救援駕駛站在停電的機庫內，外部救援通道即將開啟。故事不是展示機甲，而是從等待到重新出發。以開門引入曙光作為全片主導光影事件。
+
+時間 | 畫面與運鏡 | 光影／材質反應 | 聲音與剪輯
+0–1s STOP | 機甲靴部低角度近景，機械門鎖鬆開 | 冷色環境下倒角已有可辨識高光 | 門鎖瞬態、低沉環境聲
+1–3s STAY | 貼地推進，微微仰拍剪影 | 門縫暖光擴展，薄塵使光束可見 | 機械低鳴，切至面部
+3–7.5s FEEL | 人物中近景，抬頭望向門口 | 柔和冷填光保留臉部，髮絲受入口風影響 | 風聲、簡潔原創音樂動機
+7.5–12s FINISH | 緩慢拉遠，人物向前一步 | 門開啟至足以照亮主體，接觸陰影及反射合理更新 | 主要音樂情緒抬升，配合實際畫面揭示
+12–15s SEND | 穩定英雄構圖，保留標題空間 | 暖輪廓光與冷色陰影平衡，避免過曝 | 音樂自然衰減，英文旁白可選
+
+F｜Google Flow / Veo 完整英文影片 Prompt｜展開／選取複製
+
+Create a vertical 9:16 cinematic teaser, targeting a total edited duration of 15 seconds where supported. Premium semi-realistic AAA game cinematic CG, not a live-action photograph. An adult rescue pilot in a graphite and brushed titanium exosuit waits inside a dim industrial hangar at dawn. Preserve the same face, hair, armor silhouette and materials. One motivated lighting event drives the story: the hangar door opens to admit warm daylight, while cool skylight remains a soft ambient fill. Separate matte fabric, ceramic, titanium and skin through believable roughness, directional metal highlights, subtle skin scattering and coherent contact shadows. Use controlled airborne dust only near the opening. Smooth highlight roll-off; no artificial HDR.
+0–1s: A readable low-angle close-up of grounded armor boots and the door latch releasing. A fine metallic edge catches cool ambient light. Start with a distinct mechanical click, not a black frame.
+1–3s: A low tracking shot with a gentle upward tilt reveals the pilot's silhouette. A widening strip of dawn light enters as the door begins to move; shadows follow the door geometry. A restrained mechanical rumble creates anticipation.
+3–7.5s: Medium close-up, a deliberate upward glance. The pilot's loose hair and fabric respond to the crosswind from the doorway. Soft fill preserves facial detail; moving reflections are view-dependent. Introduce one sparse original musical motif beneath the wind and breath.
+7.5–12s: Slowly pull back as the door opens further. Warm sunlight reveals the pilot and the hangar; indirect bounce, shadows and highlights evolve consistently. The pilot takes one deliberate step forward. Let the musical payoff follow the reveal rather than an arbitrary beat.
+12–15s: Stable hero composition with the pilot facing daylight, controlled warm rim light, cool shadow detail and negative space for an end title added in post. Optional quiet English voice-over: "We go where hope is needed." Let the original score decay naturally.
+Maintain source identity, coherent world-space lighting, stable material roughness, natural hair motion, temporal consistency and restrained cinematic color. Avoid random lens flare, excessive bloom, plastic skin, flicker, exposure pumping, unstable reflections, texture crawling, warped armor, changing faces, unintended text or watermarks. If the selected model cannot support the full sequence, generate coherent shorter shots, assemble to 15 seconds and verify actual sound and cut alignment in post.
+
+09 / FAIL-CLOSED QUALITY GATE
+
+品質驗收、A/B 測試與修正
+
+成品不能因為提示詞寫了 PBR 或時間一致性就判定為通過。先檢查靜態關鍵影格，再檢查影片首、中、尾幀及光影轉折處，最後完整觀看、試聽。
+
+驗收項目 | PASS 條件 | 常見失敗
+光源邏輯 | 方向、遮擋、變化原因可追溯 | 陰影反向、無故亮暗跳動
+材質分離 | 不同材質反射與紋理可辨識 | 皮膚像塑膠、布料像金屬
+時間一致 | 人物與材質不漂移，反射自然更新 | 閃爍、紋理爬動、材質變形
+動態物理 | 風向、慣性與附著點合理 | 髮絲脫離、布料穿模
+色彩與曝光 | 亮暗層次足夠、主體可讀 | 死白高光、過度 HDR
+敘事與聲畫 | 光影轉折服務故事，實際剪輯與聲音吻合 | 卡點破壞敘事、對白不清
+
+建議進行小規模 A/B：固定模型、素材、比例、片長及可控制的種子等設定。A 使用原始提示詞；B 只新增光影模組。以相同標準盲評光源、材質、時間一致性、敘事及整體偏好，重複生成多次並保存失敗樣本。下一輪才加入運鏡或風場，避免多個變因同時改動。
+
+驗收狀態： PASS / FAIL / UNKNOWN。必要項有 FAIL 或 UNKNOWN 時標為 REVISION_REQUIRED。本篇未生成或實測上述影片，不宣稱品質、留存率、時間碼命中率或聲畫同步已驗證。
+
+10 / LIGHT-FIRST MASTER PROMPT
+
+MÉLIÈS Master Prompt 與研究結語
+
+此 Meta Prompt 用於讓 AI 根據文章、海報或劇本編譯真正的影片提示詞。預設繁體中文輸出、英文對白及旁白；若需要英文影片提示詞，只需調整輸出語言。
+
+G｜MÉLIÈS 光影優先萬用啟動指令｜展開／選取複製
+
+啟動 MÉLIÈS CINEMATIC OS，優先啟用 PHYSICAL RENDERING OS v1.0 與 DYNAMIC CINEMATIC LIGHTING ENGINE。
+知識庫：https://anns-eyelash.blogspot.com/2026/12/melies-cinematic-os-v20-unified-ai.html
+完整讀取可取得的知識庫與我提供的原始素材。若無法讀取，明確告知；不得假裝已完成。
+分析故事核心、情緒、角色身分、世界觀及視覺象徵。以故事為最高原則，光影為主要視覺敘事語言。自動選擇相容的畫風、材質、光學、攝影、剪輯及一種主導原創配樂架構。
+先建立光源方向、表觀大小、陰影、間接反彈、環境介質、材質差異及色彩關係。對每個主要光影事件寫明初始狀態、觸發原因、演變過程、物質反應與結束狀態。至少一個具敘事意義的光影變化；適合時在前三秒揭示，高潮形成因果相關的第二次轉折。維持可辨識的首幀，避免無資訊黑場。
+依畫風選擇 PBR 美學、全域光照、次表面散射、方向性反射、微表面粗糙度、菲涅耳反射、體積光及平滑高光過渡等，不強制將非寫實藝術改成寫實 CG。用運鏡、遮擋、風、光影與反射的合理變化建立視覺張力。
+整合 STOP → STAY → FEEL → FINISH → SEND、黃金前三秒視聽鉤子、角色與資產連續性鎖定、動態物理、電影級色彩與攝影、原創配樂、環境音、Foley、音效、自然英文對白／旁白及聲音留白。
+以統一時間碼 Cue Sheet 說明每鏡的敘事目的、畫面動作、景別與運鏡、光影變化原因、材質反應、音樂及音效、對白與轉場。每鏡以一項主要運鏡與主要動作為原則；必要時拆分生成，再剪成目標片長。
+平台：Google Flow / Veo；比例 9:16；目標 15 秒，依實際支援長度調整。電影風格、光影、材質、運鏡、剪輯、音訊全部 AUTO；對白及旁白使用自然英語發音；提示詞輸出繁體中文，必要技術詞保留英文。
+排除塑膠質感、無動機光源、過量霓虹、假 HDR、曝光抽動、陰影不一致、反射閃爍、紋理爬動、角色漂移與風格失真。
+直接輸出一份可複製的完整電影級影片提示詞。技術術語只表示創作目標，不保證模型執行物理演算法、精確時序或聲畫同步；生成後必須驗收。
+Do not merely illuminate the scene. Make light itself tell the story.
+
+不是讓畫面更亮，而是讓光線更有理由。
+LIGHT · MATTER · SPACE · TIME
+
+生成工具的操作門檻持續降低，能否辨識材質、設計光源、掌握時間變化並建立可迭代的工作流，是值得持續培養的創作能力。美學不是技術的裝飾，而是選擇技術的依據。
+
+11 / REFERENCES & SCOPE
+
+技術參考與研究範圍
+
+本文以先前 MÉLIÈS 光影質感研究、CINEMATIC OS v2.1 與原始短影音敘事框架為基礎，新增動態光影索引、示例及驗收方法。下列公開官方文件用於補充渲染概念，不代表文字生成模型使用相同引擎。
+
+1. Epic Games｜Physically Based Materials (https://dev.epicgames.com/documentation/en-us/unreal-engine/physically-based-materials-in-unreal-engine) — 材質參數、金屬性、粗糙度與反射。
+2. Epic Games｜Lumen Global Illumination and Reflections (https://dev.epicgames.com/documentation/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine) — 動態間接光與反射系統。
+3. Blender Manual｜Principled BSDF (https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html) — 表面著色、次表面散射、方向性反射與透射。
+4. ACES Documentation｜Output Transforms (https://docs.acescentral.com/system-components/output-transforms/) — 色調映射、色彩與顯示輸出轉換。
+5. MÉLIÈS CINEMATIC OS v2.0 (https://anns-eyelash.blogspot.com/2026/12/melies-cinematic-os-v20-unified-ai.html) — 系列知識庫入口；本文延伸前述已提供的整合內容。
+
+本文為獨立方法論與提示詞整理，並非渲染器技術實作報告或經同行評審的實驗論文。未進行實際模型比較、影片抽幀驗證或平台能力測試；示意圖只說明光影設計關係。
+
+MÉLIÈS · PHYSICAL RENDERING OS
+20 Physical Rendering Principles · 16 Dynamic Lighting Techniques · Unified Cue Sheet
+光｜影｜材｜質｜時｜間
+Eliyah Oren · 2026 年 12 月

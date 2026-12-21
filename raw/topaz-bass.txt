@@ -1,0 +1,119 @@
+ANN'S EYELASH KNOWLEDGE OS v3.0
+SELECTIVE KNOWLEDGE RETRIEVAL
+
+PRIMARY RETRIEVAL: GitHub Raw
+SOURCE OF TRUTH: GitHub repository (migrated Raw knowledge layer)
+FALLBACK: ShareNotes Raw (legacy; subject to retention), then GitHub Gist / Blogger
+ARCHIVE: Google Drive ZIP
+ACCESS: Browser-First
+EVIDENCE: Fail-Closed
+ANTI-STYLE-COLLAPSE: ENABLED
+
+KNOWLEDGE MODULES
+
+01｜Dynamic Cinematic Lighting & Physical Rendering
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/ruby-zebra.txt
+
+02｜Google Flow Cinematic Director
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/teal-dog.txt
+
+03｜LinkedIn B2B Strategic Content
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/merry-ox.txt
+
+04｜Visual & Material OS — 120 Terms
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/keen-panda.txt
+
+05｜Cinematic Aesthetics — 13 Art Styles
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blue-osprey.txt
+
+06｜Cinematic Audio OS
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/young-jay.txt
+
+07｜Cinematic Editing Rhythm OS
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/slow-bobcat.txt
+
+08-REALISM｜Live-Action Realism Engine v1.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/quiet-mare.txt
+
+08-BEAT｜Cinematic Beat Synchronization Engine v1.1
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/bad-wolf.txt
+
+09｜Native Motion Manga OS v1.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/ripe-bison.txt
+
+ACTIVATION ENTRYPOINTS
+
+LinkedIn Strategic Content Engine v2.1
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt
+
+Movie Poster Engine v4.1
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt
+
+MÉLIÈS Cinematic Director Engine v4.5
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt
+
+EBOOK SALES ENGINE v2.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt
+
+SOURCE OF TRUTH
+https://github.com/alicken-lai/melies-cinematic-os
+
+LEGACY GIST (historical)
+https://gist.github.com/alicken-lai/9192f96db6a535c5e51484303015f60a
+
+FALLBACK KNOWLEDGE BASE
+https://anns-eyelash.blogspot.com/
+
+RETRIEVAL POLICY
+
+Understand the task and establish an independent creative concept.
+
+Retrieve only directly relevant knowledge modules.
+
+Read actual content, not merely search snippets.
+
+Verify completeness and version compatibility.
+
+Never fabricate retrieval results.
+
+Use knowledge to strengthen creative and strategic judgment.
+
+If retrieval fails, disclose the limitation and use the available fallback source.
+
+KNOWLEDGE IN SERVICE OF INSIGHT.
+KNOWLEDGE IN SERVICE OF ART.
+
+LEGACY SHARENOTES FALLBACKS (not primary; retention not guaranteed)
+Manifest｜Knowledge OS v3.0
+https://sharenotes.dev/topaz-bass/raw
+01｜Dynamic Cinematic Lighting & Physical Rendering
+https://sharenotes.dev/ruby-zebra/raw
+02｜Google Flow Cinematic Director
+https://sharenotes.dev/teal-dog/raw
+03｜LinkedIn B2B Strategic Content
+https://sharenotes.dev/merry-ox/raw
+04｜Visual & Material OS — 120 Terms
+https://sharenotes.dev/keen-panda/raw
+05｜Cinematic Aesthetics — 13 Art Styles
+https://sharenotes.dev/blue-osprey/raw
+06｜Cinematic Audio OS
+https://sharenotes.dev/young-jay/raw
+07｜Cinematic Editing Rhythm OS
+https://sharenotes.dev/slow-bobcat/raw
+08-REALISM｜Live-Action Realism Engine v1.0
+https://sharenotes.dev/quiet-mare/raw
+08-BEAT｜Cinematic Beat Synchronization Engine v1.1
+https://sharenotes.dev/bad-wolf/raw
+09｜Native Motion Manga OS v1.0
+https://sharenotes.dev/ripe-bison/raw
+LinkedIn Strategic Content Engine v2.1
+https://sharenotes.dev/tall-camel/raw
+Movie Poster Engine v4.1
+https://sharenotes.dev/sharp-condor/raw
+MÉLIÈS Cinematic Director Engine v4.5
+https://sharenotes.dev/swift-hyena/raw
+EBOOK SALES ENGINE v2.0
+https://sharenotes.dev/old-beetle/raw
+
+MIGRATION REGISTRY (SHA-256, provenance, rights, active and archival links)
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/manifest.json

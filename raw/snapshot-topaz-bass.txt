@@ -1,0 +1,55 @@
+ANN'S EYELASH KNOWLEDGE OS v3.0
+SELECTIVE KNOWLEDGE RETRIEVAL
+
+PRIMARY RETRIEVAL: ShareNotes Raw
+SOURCE OF TRUTH: GitHub Gist
+FALLBACK: Blogger
+ARCHIVE: Google Drive ZIP
+ACCESS: Browser-First
+EVIDENCE: Fail-Closed
+ANTI-STYLE-COLLAPSE: ENABLED
+
+KNOWLEDGE MODULES
+
+01｜Dynamic Cinematic Lighting & Physical Rendering
+https://sharenotes.dev/ruby-zebra/raw
+
+02｜Google Flow Cinematic Director
+https://sharenotes.dev/teal-dog/raw
+
+03｜LinkedIn B2B Strategic Content
+https://sharenotes.dev/merry-ox/raw
+
+04｜Visual & Material OS — 120 Terms
+https://sharenotes.dev/keen-panda/raw
+
+05｜Cinematic Aesthetics — 13 Art Styles
+https://sharenotes.dev/blue-osprey/raw
+
+06｜Cinematic Audio OS
+https://sharenotes.dev/young-jay/raw
+
+SOURCE OF TRUTH
+https://gist.github.com/alicken-lai/9192f96db6a535c5e51484303015f60a
+
+FALLBACK KNOWLEDGE BASE
+https://anns-eyelash.blogspot.com/
+
+RETRIEVAL POLICY
+
+Understand the task and establish an independent creative concept.
+
+Retrieve only directly relevant knowledge modules.
+
+Read actual content, not merely search snippets.
+
+Verify completeness and version compatibility.
+
+Never fabricate retrieval results.
+
+Use knowledge to strengthen creative and strategic judgment.
+
+If retrieval fails, disclose the limitation and use the available fallback source.
+
+KNOWLEDGE IN SERVICE OF INSIGHT.
+KNOWLEDGE IN SERVICE OF ART.

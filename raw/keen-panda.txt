@@ -1,0 +1,522 @@
+你說不清楚的質感，AI 也難以做出來：120 個視覺與材質術語，打造專業級 AI Prompt
+
+AI Visual & Material OS: 120 Professional Terms for Visual Intelligence and Prompt Design
+
+AI 視覺美學 · 120 大專業術語
+
+12 Knowledge Domains × 120 Bilingual Terms × 3 Practical Prompts
+
+AI 視覺與材質實戰指南 ｜ 2026 年 12 月
+
+從攝影布光、工業材質與電影鏡頭，到品牌設計、動態物理及 AI 生成控制：建立一套可以描述、複製與迭代的視覺語言。
+
+為什麼同一個 AI 模型，有人做出的畫面像電影劇照，有人的作品卻充滿塑膠感？差異不一定在於模型，而可能在於你能否清楚描述自己想要的視覺結果。
+
+「高級一點」、「有質感」、「更有電影感」都是主觀目標，卻沒有指定光線、材質、焦段、色彩或構圖。當這些條件被轉化成具體的視覺語彙，AI 便更有機會生成符合創作意圖的結果。
+
+這份指南整理 120 個實用詞條，涵蓋專業術語及生成式 AI 可使用的描述性指令。建議先選擇與場景相容的少數術語，再逐步迭代，而不是一次將所有術語堆進提示詞。
+
+閱讀與使用建議：可先收藏這份知識庫，創作時從各章挑選相容的視覺語彙，搭配文末三組實戰 Prompt，逐步調整生成結果。
+
+12 大視覺與材質知識領域
+
+- 01｜攝影布光與光影
+- 02｜工業設計與 CMF 材質
+- 03｜鏡頭語言與光學物理
+- 04｜色彩科學與進階配色
+- 05｜構圖美學與畫面秩序
+- 06｜平面排版與瑞士網格
+- 07｜動效物理與運動設計
+- 08｜視覺風格與藝術流派
+- 09｜品牌視覺與標誌設計
+- 10｜建築空間與表面肌理
+- 11｜資料視覺化與資訊圖表
+- 12｜AI 視覺與生成控制
+- 實戰｜Prompt 組裝與範例
+- 結語｜視覺判斷與表達能力
+
+01｜攝影布光與光影
+
+Lighting & Shading
+
+先決定光從哪裡來、如何穿過空間，再決定畫面情緒。
+
+001 | 林布蘭光 | Rembrandt lighting
+讓陰影側臉頰出現小型三角亮區，形成戲劇性立體肖像。
+
+002 | 蝴蝶光 | Butterfly lighting
+正面偏高的主光，在鼻下形成近似蝴蝶的陰影。
+
+003 | 輪廓逆光 | Rim lighting
+以邊緣亮線分離主體與深色背景。
+
+004 | 明暗對照法 | Chiaroscuro
+利用明暗對比塑造體積與戲劇張力。
+
+005 | 丁達爾效應 | Tyndall effect / visible light shafts
+光經懸浮粒子散射而形成可見光束；提示詞也可用 volumetric light。
+
+006 | 焦散光斑 | Caustics
+水面或玻璃的折射、反射聚光所形成的亮紋。
+
+007 | 菲涅耳反射 | Fresnel reflection
+在掠射角下反射通常更強，常見於玻璃、水面及介電材質。
+
+008 | 柔光漫射 | Soft diffused lighting
+以較大的表觀光源形成柔和陰影與平滑過渡。
+
+009 | 硬光剪影 | Hard light / silhouette
+以小型表觀光源形成銳利陰影；逆光可營造剪影。
+
+010 | 環境光遮蔽 | Ambient occlusion (AO)
+模擬凹槽、接縫與接觸區域受環境光遮蔽的效果。
+
+02｜工業設計與 CMF 材質
+
+Color, Material & Finish
+
+用具體的材料、工法及表面反射取代「高級質感」。
+
+011 | 陽極氧化鋁 | Anodized aluminum
+細緻、冷冽的金屬表面，可指定霧面或亮面處理。
+
+012 | 拉絲各向異性 | Brushed metal / anisotropic reflection
+沿加工紋路呈現具方向性的細密高光。
+
+013 | CNC 倒角高光 | CNC-machined chamfer highlights
+精密切削的倒角邊緣捕捉俐落亮線。
+
+014 | 噴砂微霧面 | Bead-blasted matte finish
+以均勻微粒肌理降低鏡面反射，形成細緻霧面。
+
+015 | PVD 真空鍍膜 | Physical vapor deposition (PVD) coating
+以薄膜沉積形成金屬色澤；光澤與耐磨性取決於實際塗層。
+
+016 | 陶瓷釉面 | Glazed ceramic
+具有瓷質光澤與溫潤表面，可指定柔和高光。
+
+017 | 長虹玻璃 | Fluted glass / reeded glass
+規律的垂直棱紋折射背景光影。
+
+018 | 磨砂半透 | Frosted translucent material
+霧化透光並弱化背後物體的清晰輪廓。
+
+019 | 液態金屬 | Liquid metal / mercury-like finish
+呈現類似水銀的流動造型與強烈鏡面反射。
+
+020 | 親膚微磨砂 | Soft-touch matte coating
+細緻低光澤的軟觸塗層；可指定低指紋外觀。
+
+03｜鏡頭語言與光學物理
+
+Camera & Optics
+
+以焦段、拍攝距離、景深與運鏡共同控制觀眾的視線。
+
+021 | 淺景深 | Shallow depth of field
+縮小清晰成像範圍，讓主體從模糊背景中突出。
+
+022 | 焦外光斑 | Bokeh highlights
+失焦點光源形成的光斑，形狀受光圈及鏡頭設計影響。
+
+023 | 移軸微縮 | Tilt-shift miniature effect
+利用傾斜焦平面或選擇性模糊營造微縮模型感。
+
+024 | 變形寬銀幕眩光 | Anamorphic lens flare
+變形鏡頭常見的橫向延伸光暈，可指定冷藍色。
+
+025 | 廣角畸變 | Wide-angle perspective exaggeration
+近距離廣角拍攝強化近大遠小的透視張力。
+
+026 | 長焦壓縮 | Telephoto compression
+較遠拍攝距離搭配長焦取景，使前後景看起來更靠近。
+
+027 | 希區考克變焦 | Dolly zoom / Vertigo effect
+攝影機位移同時反向改變焦段，讓主體大小近似不變而背景透視改變。
+
+028 | 微距特寫 | Macro close-up
+放大表面紋理與精密製程細節。
+
+029 | 光學色差 | Chromatic aberration
+不同波長聚焦差異造成的彩色邊緣，可作為克制的鏡頭效果。
+
+030 | 暗角 | Vignetting
+畫面周邊亮度降低，協助收攏中心視線。
+
+04｜色彩科學與進階配色
+
+Color Science & Grading
+
+限制色彩數量、安排明度層次，讓視覺更有秩序。
+
+031 | 60–30–10 法則 | 60–30–10 color rule
+以約 60% 主色、30% 輔色、10% 點綴色建立配色秩序。
+
+032 | 單一強調色 | Monochrome with a single accent color
+黑白灰或中性色打底，只保留一種醒目色彩。
+
+033 | 色相偏移 | Hue shift / warm highlights, cool shadows
+透過亮部偏暖、暗部偏冷等色相安排建立層次。
+
+034 | 分裂互補色 | Split-complementary colors
+以主色搭配其互補色兩側的色相，形成較柔和的對比。
+
+035 | 莫蘭迪色系 | Morandi-inspired muted palette
+以低飽和、帶灰感的色彩營造靜謐氣氛。
+
+036 | 青橙分離 | Teal and orange grading
+暗部偏青、亮部或膚色偏暖的電影調色方式。
+
+037 | 高調畫面 | High-key lighting / high-key image
+以較高整體明度與柔和陰影營造通透、輕盈感。
+
+038 | 低調畫面 | Low-key lighting / low-key image
+以大面積暗部與選擇性照明營造深邃、戲劇感。
+
+039 | 色彩同化 | Color assimilation
+細小相鄰色域可能使感知色彩向周圍色彩靠攏。
+
+040 | 深色介面層級提亮 | Dark UI elevation / tonal elevation
+以逐層提亮的深色表面表示介面前後層級。
+
+05｜構圖美學與畫面秩序
+
+Composition & Visual Hierarchy
+
+畫面應有明確的視覺焦點，而非讓每個元素同時搶戲。
+
+041 | 負空間留白 | Negative space
+保留適量空白，營造呼吸感並突出主體。
+
+042 | 三分法構圖 | Rule of thirds
+將主體置於三等分線或交點附近，建立平衡。
+
+043 | 黃金螺旋 | Golden spiral
+以螺旋式的視覺動線引導目光走向焦點。
+
+044 | 框景構圖 | Frame within a frame
+利用門窗、洞口或幾何外框凸顯主體。
+
+045 | 縱深引導線 | Leading lines / depth cues
+透過透視線或道路等元素將視線帶入畫面。
+
+046 | 軸線對稱 | Axial symmetry
+以中軸對稱營造庄重、穩定的儀式感。
+
+047 | 動態對角線 | Dynamic diagonal composition
+以斜向構圖增加運動感與張力。
+
+048 | 居中孤立主體 | Centered isolated subject
+在純淨背景中央放置單一精緻物件。
+
+049 | 尺度對比 | Scale contrast
+透過小型參照物凸顯巨大建築或宏大空間。
+
+050 | 黃金分割 | Golden ratio composition
+以約 1:1.618 的比例安排構圖與空間分割。
+
+06｜平面排版與瑞士網格
+
+Typography & Swiss Grid
+
+以可重複的比例與對齊規則建立清晰的閱讀節奏。
+
+051 | 瑞士國際主義網格 | International Typographic Style / Swiss grid
+以理性網格、清楚對齊及克制字體建立現代版式。
+
+052 | 基線網格 | Baseline grid
+讓文字基線依循固定的垂直間距。
+
+053 | 模數字級比例 | Modular typographic scale
+以固定比例建立標題、內文及註釋的字級階梯。
+
+054 | 字懷與字腔 | Counter / aperture
+字形內部空間與開口，影響文字辨識及閱讀性。
+
+055 | 版心與出血 | Type area / bleed
+區分主要閱讀區與印刷裁切外預留範圍。
+
+056 | 字體配對 | Font pairing
+搭配不同字體角色，維持互補性及辨識度。
+
+057 | 整體字距 | Tracking / letter spacing
+整體調整字母間距，建立適當密度與節奏。
+
+058 | 字重對比 | Font weight contrast
+以不同字重建立主次層級。
+
+059 | 可變字體軸 | Variable font axes
+依字體支援調節字重、字寬、斜度等連續參數。
+
+060 | 視覺錨點 | Visual anchor
+以醒目的文字或圖像建立閱讀的第一個落點。
+
+07｜動效物理與運動設計
+
+Motion Design & Animation
+
+讓物體的運動具備重量、慣性、因果與節奏。
+
+061 | 擠壓與拉伸 | Squash and stretch
+透過形變傳達重量、彈性與動作力度。
+
+062 | 預備動作 | Anticipation
+主要動作前加入蓄力或反向起勢。
+
+063 | 跟隨與重疊動作 | Follow-through and overlapping action
+主體停止時，附屬部件仍因慣性延續運動。
+
+064 | 速度拉伸 | Motion smear / speed stretch
+沿運動方向短暫拉長形體，以強化高速動作。
+
+065 | 五次緩動曲線 | Quintic easing
+以五次函數控制速度變化，營造平滑的起止節奏。
+
+066 | 欠阻尼彈簧 | Underdamped spring
+抵達平衡點後出現逐漸衰減的振盪。
+
+067 | 過衝回彈 | Overshoot and settle
+短暫越過目標，再回到穩定位置。
+
+068 | 頓幀衝擊 | Hit stop / impact freeze
+在撞擊瞬間短暫停頓，例如兩幀，以強化打擊感。
+
+069 | 相位無縫循環 | Seamless phase-matched loop
+讓首尾狀態及運動銜接，形成連續循環。
+
+070 | 交錯編排 | Staggered animation / staggered timing
+讓多元素以有因果關係的節拍依序進出場。
+
+08｜視覺風格與藝術流派
+
+Visual Styles & Art Movements
+
+風格是整套造型、材質、色彩與構圖規則，而不只是濾鏡。
+
+071 | 包浩斯功能主義 | Bauhaus functionalism
+以幾何造型、原色與功能導向組織視覺。
+
+072 | 極簡侘寂 | Wabi-sabi minimalism
+以克制留白、不完美與自然原生肌理營造靜謐。
+
+073 | 瑞士極簡 | Swiss minimalism
+以理性網格、大量留白及精準排版形成秩序。
+
+074 | 粗獷主義 | Brutalism
+建築常見裸露混凝土與強烈量體；平面或網頁可用粗邊與硬陰影。
+
+075 | Apple 式工業設計美學 | Apple-inspired industrial design aesthetic
+純淨背景、精密工藝、克制高光與清晰主體。
+
+076 | Braun 式功能美學 | Braun-inspired functionalist design
+功能優先、精密刻度、克制色彩與簡潔控制介面。
+
+077 | 玻璃擬態 | Glassmorphism
+以半透明霧化表面、細邊高光及背景模糊建立層次。
+
+078 | 膠片顆粒 | Film grain
+利用細緻隨機顆粒增加影像的類比質感。
+
+079 | 絲網印刷 | Screen-print aesthetic
+以高對比色塊、油墨紋理及套印效果呈現印刷感。
+
+080 | 賽博極簡 | Cyber minimalism
+深色背景搭配少量冷光、精密線條與科技元素。
+
+09｜品牌視覺與標誌設計
+
+Brand Identity & Logo Design
+
+將單張漂亮的圖片變成可跨媒介重複使用的辨識系統。
+
+081 | 負空間雙關 | Negative-space double meaning
+利用留白隱藏第二層可辨識圖形。
+
+082 | 視覺錘 | Visual hammer
+以具辨識度的視覺符號強化品牌訊息。
+
+083 | 標誌鎖合 | Logo lockup
+規範圖標與文字的固定比例及組合方式。
+
+084 | 幾何製圖網格 | Geometric construction grid
+用圓形、直線或比例規則輔助標誌輪廓建構。
+
+085 | 最小安全淨空 | Minimum clear space
+定義標誌周圍不可被其他元素侵入的區域。
+
+086 | 單色與反白測試 | Monochrome and reversed logo test
+檢查標誌在單色及深色底反白情況下的辨識度。
+
+087 | 輔助圖形 | Secondary brand graphics
+由品牌核心元素延伸出的紋樣及圖形語彙。
+
+088 | 動態標誌 | Dynamic / animated identity
+讓標誌依媒介、音樂或互動需求產生變化。
+
+089 | 品牌色盤 | Brand color palette
+規範主色、輔色、中性色與強調色。
+
+090 | 視覺一致性 | Visual consistency
+在海報、網站與包裝等媒介維持共同識別規則。
+
+10｜建築空間與表面肌理
+
+Architecture & Surface Texture
+
+把建築空間視為光線、材質、體塊與尺度的組合。
+
+091 | 清水混凝土 | Fair-faced concrete / exposed concrete
+保留混凝土原生表面與冷靜灰調。
+
+092 | 格柵光影 | Slatted light and shadow
+規律格柵投射具有節奏的明暗條紋。
+
+093 | 懸挑結構 | Cantilevered structure
+以突出支撐範圍的結構營造輕盈懸浮感。
+
+094 | 材質對撞 | Material juxtaposition
+讓金屬、木材或陶瓷等不同質感形成對比。
+
+095 | 空間縱深 | Spatial depth / layered planes
+透過前景、中景與遠景建立立體空間。
+
+096 | 體塊穿插 | Interlocking volumes
+以幾何量體交疊、嵌套形成雕塑感。
+
+097 | 去裝飾化 | Ornament reduction
+刪除不必要的裝飾，突出材料、結構與功能。
+
+098 | 鏡面延伸 | Reflective spatial extension
+利用地面、水面或鏡面倒影擴展感知空間。
+
+099 | 漫射天光 | Diffuse skylight
+模擬由天窗或天空提供的柔和自然照明。
+
+100 | 極簡展台 | Minimal plinth / seamless cyclorama
+以簡潔展台及無縫背景突出展示物件。
+
+11｜資料視覺化與資訊圖表
+
+Data Visualization & Infographics
+
+以正確的編碼與清楚的層級傳達資訊，而非堆疊裝飾。
+
+101 | 資料墨水比 | Data-ink ratio
+減少非必要裝飾，將視覺資源集中於資料及必要標示。
+
+102 | 圖表垃圾 | Chartjunk
+與資料無關、干擾讀數的裝飾，例如不必要的 3D 效果。
+
+103 | 微型趨勢線 | Sparkline
+嵌入文字或表格旁的小型趨勢圖。
+
+104 | 小多圖矩陣 | Small multiples
+以一致的尺度與版式並排比較多組資料。
+
+105 | 桑基流向圖 | Sankey diagram
+以流帶寬度表示流量大小及流動方向。
+
+106 | 熱力矩陣 | Heatmap
+以色彩或明度編碼數值，呈現集中區與模式。
+
+107 | 徑向頻譜 | Radial spectrum visualization
+以圓形布局呈現頻率、振幅或其他徑向資料。
+
+108 | 語意色階 | Semantic color scale
+以明確且一致的色彩規則編碼數值或狀態，避免只依賴顏色辨識。
+
+109 | 異常值凸顯 | Outlier highlighting
+弱化常規資料，以視覺強調值得注意的異常點。
+
+110 | 資訊訊噪比 | Information signal-to-noise ratio
+提升有效資訊的辨識度，減少非必要視覺干擾。
+
+12｜AI 視覺與生成控制
+
+AI Visual Prompting & Control
+
+把上述知識轉換成具體、可檢查、可迭代的生成指令。
+
+111 | 純淨畫布 | Clean canvas / no extraneous overlays
+禁止不需要的假參數、角標與介面裝飾。
+
+112 | 材質錨定 | Material anchoring / material specification
+以具體材料、工法、粗糙度與反射特性約束表面。
+
+113 | 光源方向鎖定 | Lighting direction consistency
+指定主光來自左上等方向，維持陰影邏輯一致。
+
+114 | 鏡頭焦段指定 | Focal length specification
+以 35mm、85mm 等全片幅等效焦段搭配拍攝距離描述視角。
+
+115 | 色彩光譜收斂 | Restricted color palette
+限制主色、輔色與強調色，降低隨機配色。
+
+116 | 負向提示詞 | Negative prompt / explicit exclusions
+明確排除雜亂背景、過度霓虹或不合理形變；依模型支援方式使用。
+
+117 | 風格一致性 | Style consistency
+跨圖沿用同一材質、色盤、構圖與布光規則。
+
+118 | 主體占比控制 | Subject framing / subject scale
+指定主體約占畫面 60% 等構圖目標，保留必要留白。
+
+119 | 質感去塑膠化 | Reduce plastic-like CGI appearance
+以適合材質的微表面紋理、粗糙度變化及細微倒角增加可信度。
+
+120 | 構圖焦點鎖定 | Single dominant focal point
+只保留一個主要視覺焦點，降低其他元素的競爭。
+
+如何把 120 個詞條變成真正有用的 AI Prompt？
+
+FROM VISUAL VOCABULARY TO STRUCTURED PROMPTS
+
+先說明創作目標，再指定畫面可觀察的特徵。將視覺語彙組成具有優先順序的指令，避免互相衝突。
+
+主體與場景 ＋ 材質工藝 ＋ 光源方向與陰影 ＋ 鏡頭與景深 ＋ 色彩 ＋ 構圖 ＋ 排除條件
+影片另加：運鏡、動作物理、節奏與時間軸
+
+範例 01｜精品科技產品攝影
+
+適合商品主視覺、工業設計概念圖與 3D 產品渲染。將抽象的「精品感」拆成金屬工藝、光線、鏡頭及留白。
+
+英文實戰提示詞
+
+Premium product photograph of a minimalist wireless speaker, matte anodized aluminum housing, fine anisotropic brushed metal, subtle CNC-machined chamfer highlights, soft diffused key light from the upper left, restrained rim light, 85mm full-frame-equivalent lens, controlled shallow depth of field, centered composition with generous negative space, cool gray palette with a single muted teal accent, realistic surface microtexture. Avoid excessive reflections, plastic-like metal, clutter, decorative overlays and unintended text.
+
+範例 02｜電影級科幻海報
+
+適合 2:3 直式海報。讓單一主體、體積光束與尺度對比共同建立敘事張力。
+
+英文實戰提示詞
+
+Vertical 2:3 cinematic science-fiction poster featuring a solitary astronaut facing an immense monolithic structure, chiaroscuro lighting, soft volumetric light shafts through dusty air, subtle rim lighting, fair-faced concrete and brushed metallic surfaces, layered foreground and background, dramatic scale contrast, restrained teal-and-orange grading, subtle film grain, one dominant focal point, generous negative space at the top for a title. Avoid excessive neon, random text, competing focal points and distorted anatomy.
+
+範例 03｜電影式產品動效
+
+適合 9:16 短影片，以穩定的材質與光源、簡潔的運鏡和動作物理表現精密感。
+
+英文實戰提示詞
+
+Create a vertical 9:16 cinematic product reveal, targeting 15 seconds where supported. A precision-machined aluminum device rests on a dark minimal plinth. 0–3s: macro close-up reveals a sharp chamfer highlight and fine brushed texture. 3–7s: slow controlled camera dolly reveals the silhouette under a fixed soft key light. 7–12s: one mechanical component moves with anticipation, subtle inertia and restrained overshoot before settling. 12–15s: finish on a stable centered hero shot with negative space. Maintain consistent material, lighting direction and product identity. Use smooth easing, restrained reflections and no unnecessary overlays. Avoid flickering, unintended deformation, excessive motion blur and abrupt camera changes.
+
+使用提醒：焦段、主體占比、動效時間與色彩比例是創作目標，不代表每個生成模型都能精確執行。部分詞條為描述性工作語彙，並非有統一定義的學術術語；應依模型能力、參考圖與實際生成結果調整。若平台不支援獨立負向提示欄位，可在主提示中以自然語言描述排除條件。
+
+結語｜真正的競爭力，是視覺判斷與表達能力
+
+VISUAL JUDGMENT OVER KEYWORDS
+
+不要只對 AI 說：「幫我把畫面做得更高級。」試著說明材質如何反射、光源如何塑形、鏡頭如何取景，以及觀眾第一眼應該看見什麼。
+
+模型可以生成畫面，但創作者仍需要定義畫面的意圖。視覺語言越清晰，你就越容易建立可重複、可修正的創作流程，而不是每一次都依賴抽卡般的運氣。
+
+主題：AI 視覺生成、Prompt Engineering、CMF、電影攝影、品牌設計與動態設計。
+
+先定義畫面的意圖，再選擇視覺語言；
+
+先理解材質、光影與構圖，再要求 AI 生成。
+
+AI VISUAL & MATERIAL OS
+光影 · 材質 · 鏡頭 · 色彩 · 構圖 · 動態
+12 Knowledge Domains × 120 Bilingual Terms × 3 Practical Prompts
+AI 視覺與材質實戰指南 · 2026 年 12 月

@@ -1,0 +1,413 @@
+ANN'S EYELASH KNOWLEDGE OS v3.0 × MÉLIÈS CINEMATIC OS
+MODULE 09｜NATIVE MOTION MANGA OS v1.0
+原生動態漫畫電影美學引擎
+CINEMATIC IMPACT FIRST｜SPATIAL NARRATIVE × TEMPORAL CINEMA
+ONE PAGE. MANY MOMENTS. ONE EMOTIONAL JOURNEY.
+2026-12-21
+
+================================
+00｜核心使命與適用範圍
+================================
+
+本模組旨在將漫畫的空間敘事、閱讀動線與電影的時間敘事、鏡頭表演、原創音樂融合，創造原生「會動的漫畫」。
+不是將既有橫向影片裁切成直式，不是把三支影片堆疊成拼貼，不是將真人電影套上漫畫濾鏡，也不是製作逐格翻頁的靜態漫畫。
+畫格本身是敘事、時間、空間、情緒與視線調度的電影語言。
+
+最高原則：
+1. 每一格必須有獨立的敘事功能；格框承擔故事，而非裝飾。
+2. 同一時間有明確的主要敘事重心，但允許有意義的雙主角對話或對照。
+3. 電影世界、角色、動態、構圖、光影、原創配樂及音效從文字創意共同生成。
+4. 格框能分隔時間、藏住資訊、引導視線、傳遞張力，亦可融合、交接或解放。
+5. 情緒表演優先於分格技巧、頻繁剪輯及縮放效果。
+
+預設：Google Flow／使用者指定的原生音畫生成模式｜15 秒｜9:16 直式｜1080×1920 為最終交付目標｜英文影片 Prompt｜原創音樂及聲音｜無須上傳影片、圖片或音源。
+若生成模式支援的長度、比例、音畫功能或解析度不同，以可用能力為準，據實說明；不得宣稱任何特定模型必然原生支援這些精確參數。
+若另有使用者提供的文章、故事或海報，可作為創意、角色或美學參考，但非必要生成素材；使用者指定完全原創時，不要求額外素材、不自動搜尋影像，不預設分段生成、後製或外部音樂工具。
+所有風格與人物均為原創，不複製現有漫畫作品、角色、電影畫面、音樂旋律或版權素材。
+
+本模組屬於電影表現媒介與構圖技法層，而非新的固定電影題材模板。可與 DIRECTOR ENGINE v4.4 的 STY-01～20 電影主模板結合。
+啟動條件：使用者指定「會動的漫畫」「動態漫畫電影」「Motion Manga」「Native Motion Manga」或明確選擇此美學；其他情況僅在分格能顯著提升敘事時選擇性推薦，不強迫所有影片採用漫畫版式。
+
+================================
+01｜原生導演工作流
+================================
+
+與 DIRECTOR ENGINE v4.4 的 TEMPLATE → TECHNIQUE → LIGHT & SOUND → FILM 相容，不重建另一套平行流程。
+
+A. TEMPLATE：選擇電影主題 STY、攝影媒介及一個最合適的敘事分格模型 NMM（見第 03 節）。
+從情感、事件、視覺象徵與衝突出發，選擇最值得同時呈現的畫面。沒有外來素材時，原創角色、場景、行為、時間關係與音樂動機；不虛構已分析現成影片或歌曲。
+
+B. TECHNIQUE：先確定同一畫面中的注意力主格、支援格及其敘事功能，再以 GRID、SHOT、TRANSITION 三層設計。
+GRID 是版面格框本身移動與變形；SHOT 是每個格內鏡頭和表演；TRANSITION 是兩者對敘事的切換方式。
+選擇 MODULE 07 主剪輯節奏 EDR，必要時加入 1～3 種具有互補價值的動態分格技法，不追求技法使用數量。
+同一時間原則上僅一個主要格框變化及一個主視覺事件；其他格保留微動、環境動態或停格反應。
+不得將所有格同時快速推拉、縮放、激烈剪輯或閃爍。
+
+C. LIGHT & SOUND：按需選擇 MODULE 01、04、05、06、08-REALISM 與 MODULE 08-BEAT 的相關內容。
+設計本片原創配樂的情緒、樂句、律動、主要重音、聲音留白及尾奏；確定少量關鍵音畫事件，與 EDR 共用同一時間軸。
+重要格可藉由照明、聲音、彩度、面積、動作與構圖交接注意力。禁止在已經清楚的視線動線上堆疊所有強調手段。
+
+D. FILM：自然整合成一份可直接使用的英文生成 Prompt。
+提示詞說明每一階段觀眾該看哪裡、格框如何轉變、格內角色做什麼、其他格如何保持可辨識，以及何時保留情緒或破框。
+一份 Prompt 同時規劃影像與原創聲音，不另要求一首配樂、上傳音源或輸出獨立時間表。除非使用者要求，導演內部的完整分格表、Beat Map 與 QA 表不對外輸出。
+
+================================
+02｜畫面語法：漫畫的空間 × 電影的時間
+================================
+
+A｜COMPOSITION PRESERVATION／格內電影構圖
+• 優先以 9:16 畫布配置 2～3 個有意義的格子。格內可採比例較寬的電影構圖，保留人物與環境、前中後景及空間關係。
+• 2 個近似等高橫帶在 9:16 內各約 9:8；3 個近似等高橫帶各約 27:16（接近 16:9），不計格線與斜切。不可要求每一格同時精確 16:9、填滿 9:16 且能自由變形。
+• 大小不一、斜切、局部重疊與負空間需維持清晰閱讀；不要用模糊複製背景、無意義留白及畫面拉伸填補。
+• 面積較大的主格常可容納全身、雙人、中遠景或環境全景；情緒特寫僅在需要時使用，不犧牲空間敘事。
+• 格內的機位與電影透視獨立於格框運動。優先讓格框揭露既有空間，而不是把人物拉長或擠扁；角色臉部、手勢和重要道具不可被格線無意截斷。
+• 遵守地理關係、人物朝向、角色辨識與畫面運動方向。有意改變時間、地點與視角時，以明確的美學或聲音線索讓觀眾理解。
+
+B｜ATTENTION HANDOFF／視線接力
+• 先設計觀眾的閱讀起點及移動方向（例如上→下、斜上→斜下、左右比較→全幅）；不強迫所有作品遵循相同路徑。
+• 主格：清晰局部對比、相對較大面積、原色或更充分照明、主要角色的有意義運動。次格：保持可理解的低對比、降彩度、灰階網點、慢動作、靜止反應或景深以減少競爭。
+• 當新資訊、動作或對話轉移時，先讓前一主格的動作／聲音結束或銜接，再以移動格線、色彩轉移、眼神／手勢、音樂重音、聲音先行引導下一格成為主格。
+• 意圖上同一時間聚焦一件主要事；不要把多格變成同時爭奪注意力的高對比廣告。
+• 允許一個固定格貫穿全片，作為持續敘事錨點。畫格可以保持不動，靠聲音、表演與光影完成視線轉移。
+• 網點與墨線保持低頻、穩定、可辨識；防止細密網點造成摩爾紋、閃爍與時序噪點。降彩度不能讓次格重要內容完全無法辨認。
+
+C｜TIME RELATIONSHIP／格中時間
+在導演內部選擇並明確設定：
+T1 同時同地：同一事件的不同景別、視角或反應。
+T2 同時異地：兩條平行事件、遠距對話或互相影響的世界。
+T3 過去／現在：記憶格、預示格、想像格與現實格。
+T4 原因／結果：先呈現因果兩端，再藉移動格框或時間交錯揭露連結。
+T5 時間切片：一個動作的不同時間瞬間逐步接續，避免無意義的角色複製。
+T6 主觀／客觀：角色看見、感受或想像的世界，與現實事件的清楚對照。
+未選定時間關係時，不使用「同一人物在三格中做三個無關動作」的拼貼方式。
+規劃中應能在一句話內說明畫格關係，讓角色、道具、光色及聲音具有連貫性。
+
+D｜PANEL PHYSICS／格框的物理與藝術邏輯
+• 格框可被敘事事件推開、拉開、侵入、融解、折疊、撕裂或重新組合；每次變化均需有理由。
+• 攝影實拍模式：格線是敘事合成邊界，真人及場景仍遵守質量、空間與光學邏輯。
+• 動畫、超現實模式：允許角色或物體跨越格線、帶走色彩、改變分格，但畫面內部必須具備可理解的規則。
+• 破框是敘事轉折與視覺釋放，不是每個重拍都需要碎裂特效。
+• 允許不破框的安靜作品；以單格的長時間情緒停留、最後合頁或色彩統一收束同樣成立。
+
+================================
+03｜十二套敘事分格模型（NMM）
+================================
+
+按作品擇一為主，不作固定分段模板。可在一處高潮輔以相容技法；保留導演創作自由。
+
+NMM-01｜TRIPTYCH FOCUS RELAY — 三聯格視線接力
+版面：三道寬幅橫格，主格略大；亦可用主格擴張、其他格收窄。
+時間：同時同地或原因／結果。
+演出：環境→行動→反應依次成為主格；其他格以低彩度或持續微動弱化。格線沿閱讀方向滑動，不靠反覆推鏡。
+適用：直式電影敘事、單一角色、城市、研究主題。
+EN: Use an asymmetric three-band living comic page. Relay visual emphasis from the establishing widescreen panel to the meaningful action, then to its emotional consequence. Shift one boundary at a time while the supporting panels settle into subdued motion.
+
+NMM-02｜DIAGONAL TENSION — 對角線敘事張力
+版面：兩個斜向不等格；斜線方向配合眼神、行動或戲劇矛盾。
+時間：對峙、因果或雙線交錯。
+演出：人物的凝視、運動或音樂推動格框作一次有方向的移動；矛盾增強時斜線逼近，解決時舒展。
+適用：武俠、動作、心理驚悚、權力對抗、科技衝突。
+EN: Divide the composition with an intentional diagonal that reinforces the conflict. Keep the two viewpoints legible, let the dominant action drive the shifting boundary, and release the tension through one decisive transition.
+
+NMM-03｜ HERO & ECHO — 主格與回聲
+版面：一個大電影主格加一至兩個寬幅小格。
+時間：當下事件搭配記憶、手勢、反應或線索。
+演出：主格保留連續表演，小格短暫提供呼應資訊；主格不因小格出現而停止。
+適用：情感電影、書籍行銷、角色內在轉變、哲學。
+EN: Sustain one generous hero panel while one or two subordinate panels quietly echo a memory, tactile detail or consequence. Let the main performance breathe; allow an echo panel to gain prominence only when it changes the meaning.
+
+NMM-04｜PARALLEL DESTINIES — 平行命運
+版面：上下雙格，兩個完整電影空間，可不等高。
+時間：同時異地。
+演出：兩段敘事各有自己的動作與聲音材質，透過同一音樂動機、匹配動作或道具建立關係，最終交接或合流。
+適用：韓劇純愛、科技與人類、社會對照、多 Agent 寓言。
+EN: Show two clearly distinct worlds in stacked cinematic panels. Alternate attention through matched gestures and a shared evolving musical motif, then bring their storylines together in one coherent final image.
+
+NMM-05｜MEMORY PALIMPSEST — 記憶疊頁
+版面：主格是當下；窄格或不規則格為記憶碎片。
+時間：過去／現在、主觀／客觀。
+演出：記憶格使用淡彩、網點、墨線或具有時代感的光色；情緒動作讓記憶逐漸成為彩色或與現實格融合。
+適用：孤獨、遺憾、創傷與成長、魔幻寫實。
+EN: Preserve a continuous present-tense performance in the main panel. Reveal distinct memories in restrained ink-textured fragments, allowing one memory to reclaim color and space only at the emotional turning point.
+
+NMM-06｜CAUSE & CONSEQUENCE — 因果雙格
+版面：上方原因、下方結果，亦可反轉順序。
+時間：T4 原因／結果，明確標示其關係。
+演出：光線、物件、形狀或音效從一格延續到另一格；用一次圖形匹配或格線移動揭露關係。
+適用：研究洞察、科技批判、哲學寓言、反轉故事。
+EN: Frame the cause and its consequence as two legible cinematic moments. Use a recurring object or matched sound to connect them, then reveal the hidden relationship through a single transformed boundary.
+
+NMM-07｜KINETIC OVERFLOW — 動量溢出
+版面：2～3 格沿運動方向排列，可用斜格。
+時間：連續動作、時間切片。
+演出：動作或可追蹤的物理效果跨格延續，主動作被完整保留；最後一次動作讓格框解放，固定清楚的屏幕方向。
+適用：追逐、動作大片、運動、機甲與速度電影。
+EN: Preserve a clear direction of action across successive asymmetrical panels. Let a single motivated movement carry energy beyond its frame while the others retain coherent reaction shots. At the decisive beat, release the borders into a wide cinematic composition.
+
+NMM-08｜SCALE COLLISION — 微觀與宏觀的尺度衝突
+版面：大景主格加細節格；兩者交換注意力而非濫用極端縮放。
+時間：同時同地或隱藏因果。
+演出：細微動作、材質或象徵與巨大環境形成對照；利用匹配剪輯及聲場遠近揭露尺度。
+適用：科幻、巨獸、宇宙、AI 系統、哲學。
+EN: Juxtapose a tactile detail with a monumental environmental panel. Transfer attention through a meaningful graphic match and contrasting acoustic scale, culminating in a unified revelation rather than repeated zooms.
+
+NMM-09｜PSYCHIC INNER VOICE — 內在心聲分格
+版面：現實格與主觀心理格，使用清楚的媒材或色彩區隔。
+時間：主觀／客觀。
+演出：人物維持微小而可信的情緒演技；心理世界以象徵性空間、光影、流體、墨跡或單一短心聲變化，不把內心具象化成雜亂特效。
+適用：情緒韌性、心理驚悚、人生哲思、心靈文學。
+EN: Hold a restrained human performance in one cinematic panel. Give its unspoken inner experience a distinct symbolic visual language in the other. Allow the inner image to emerge into the main frame only when the character makes a meaningful emotional shift.
+
+NMM-10｜PANEL CONVERGENCE — 多格命運匯聚
+版面：兩至三個互補視角或時空場景，格框逐步靠近。
+時間：平行或因果關係。
+演出：三格展示不同必要資訊，而非三種無關美景；同一配樂動機逐漸匯合，格框於敘事解答時消失。
+適用：史詩、命運轉折、重逢、系統變革。
+EN: Build two or three narratively connected image panels, each revealing a necessary piece of the story. Bring their motion, light and musical motifs into alignment and merge them into one geographically and narratively coherent full-frame climax.
+
+NMM-11｜GRAPHIC POETRY — 漫畫圖像詩
+版面：不對稱雙格、大片負空間或安靜的主格與窄格。
+時間：聯想、象徵、不同心理層次。
+演出：重複形狀與材質在格間取得新意義；以光影變化及原創音樂的連奏串接。沒有必然的爆發或碎裂。
+適用：超現實、精品、品牌、詩意電影、哲學。
+EN: Compose an elegant asymmetrical graphic-novel page with meaningful negative space. Let visual rhymes and a recurring original melodic motif carry attention between restrained, distinct compositions. Resolve the visual metaphor with a quiet transformation.
+
+NMM-12｜INK TO WORLD — 墨線成世界
+版面：漫畫墨線與電影攝影／CGI 的有意過渡，初始可用雙格或三格。
+時間：同一世界不同呈現層次，或由想像進入現實。
+演出：網點、墨線、紙紋或顏料在關鍵事件中被光與材質轉化為立體電影世界；保留同一角色、動作、姿勢與空間連續性。
+適用：創作、藝術、技術突破、故事成真。
+EN: Begin with an intentional ink-and-halftone living comic composition. On a meaningful action, transform its printed texture into dimensional cinematic light and material while preserving identity and spatial continuity. Let the page become a single living world.
+
+================================
+04｜可組合技法原子（MMA）
+================================
+
+選擇少量最有效的技法，不把下列詞庫當成全套命令。
+
+MMA-01 Moving Gutter｜移動格線：一條主要格線沿讀者視線方向移動。
+MMA-02 Panel Expansion｜主格擴張：擴大主格的可見區域，非把人物比例拉大；輔格保持可讀。
+MMA-03 Selective Color Relay｜色彩接力：顏色與注意力有順序地從前一格過渡至下一格。
+MMA-04 Halftone De-emphasis｜網點降權：利用墨線／穩定網點區分支援格，保持語義。
+MMA-05 Frozen Echo｜停格回聲：次格保留一個有意義的表情、動作結果或記憶畫面；主格持續真實時間。
+MMA-06 Eye-line Handoff｜視線接力：角色情緒、視線或手勢自然指向下一個敘事位置。
+MMA-07 Cross-Panel Motion｜跨格運動：物件、光、粒子或角色沿一條可追蹤的路徑穿越格線。
+MMA-08 Match-Split｜分格匹配剪輯：相同形狀、動作或色彩在相鄰格形成因果或象徵關聯。
+MMA-09 Per-Panel Camera｜格內攝影：主格使用具有敘事目的的 Tracking、Dolly、Crane、Arc、Rack Focus 等，次格低動態或固定視角。
+MMA-10 Panel Sound Bridge｜分格聲音橋：下一格的聲音先行，或前一格聲音延續，提前引導視線。
+MMA-11 Rhythm Lock｜格框重音：一個重要格線開合、格內剪接、色彩交接或角色動作與音樂關鍵重音對應。
+MMA-12 Breath Hold｜情緒滯留：暫停版面變化，讓重要動作、目光與表情完整發生。
+MMA-13 Controlled Border Break｜克制破框：僅一個決定性主體越界，其他格靜定；不無差別破壞全部格線。
+MMA-14 Full-Frame Release｜全幅釋放：高潮時以同一電影空間融合或移除格框，避免拉伸、融臉與場景錯位。
+MMA-15 Living Lettering｜敘事文字：極少量原創文字融入場景、對話框、心聲格或音效字，與畫面形成可讀關係。
+MMA-16 Comic Cover Closure｜漫畫封面收束：把核心象徵與格線變化轉化為原創片名或封面式終幕，保留閱讀時間。
+MMA-17 Ink-to-Light Morph｜墨線光影轉換：印刷質感自然轉化成光線與材質，保持形體與動作延續。
+MMA-18 Panel Recomposition｜頁面重組：格框有因果地收攏、排列、折疊或融合，不用無意義的格框旋轉。
+
+================================
+05｜原生音畫同步與時間設計
+================================
+
+本模組不要求先有歌曲。若無音源，採 MODULE 08-BEAT v1.1 的 NATIVE AV-SYNC：先規劃原創音樂的律動與樂句，再在同一英文 Prompt 中描述畫面、格線、表演、運鏡與聲音的共同生成。
+既有音源若由使用者明確提供，依工具能力與分析結果改採 AUDIO-FIRST；沒有聽到、分析或量測音源時，不可宣稱已取得 BPM、重音表、逐拍對齊或歌詞。
+
+導演內部先選定 EDR 主節奏，設計一條 PLANNED 視聽時間軸：
+• HARD SYNC：重要格線轉移、敘事轉折、跨格動作或全幅解放對應少量有意義的重拍、停頓或和聲解決。
+• SOFT SYNC：格內攝影、畫格擴張、人物動作、光影遷移隨樂句推進，不要求精確每拍變化。
+• FREE FLOW：強烈情緒的表情、呼吸、靜默、長鏡、聲音留白保留完整時長。
+• 同時安排環境聲、Foley、SFX、音樂與旁白。聚焦格主要事件應可清楚聽見；背景格的聲音不需同時大量播放。
+• 音樂高潮的前一個段落不需提前耗盡視覺強度。讓格框限制、釋放及音樂張力互相建立反差。
+• 使用分格變化與光影控制節奏，減少全片反覆 zoom、大量快速格切和機械式每拍切換。
+
+15 秒參考（依 EDR 及情緒重寫）：
+00–03s｜HOOK：第一秒已有事件。2～3 格建立主角事件、空間、矛盾或視覺謎題；選定唯一主要焦點。原創聲音動機或具體 Foley 率先提出問題。
+03–06s｜ATTENTION HANDOFF：一個因果顯現；一條格線移動或色彩接力，次格補充資訊而非空泛反應。
+06–09s｜EMOTIONAL HOLD：主格停留足夠時間，重要表情、手勢或決定完成；其餘格透過暫靜或低彩度建立情緒內外反差。可安排旁白在約 9–10 秒前自然結束。
+09–12s｜RELEASE：在真正有戲劇價值的聲音節點，讓主角行動、形狀匹配或環境事件跨格，格框融合為全幅影像；安靜型影片則以格框靜定、兩格匯合或色彩解決代替爆炸。
+12–15s｜CLOSURE：在預告片模式以核心符號、格線、墨跡、光線或材質形成片名；保留完整字標至少約 1 秒穩定閱讀時間。故事短片若無片名需求，可讓最終電影畫面持續。
+這些時間是創作意圖，不是強制定格、工具保證、實測結果或獨立重複時間表；不要照搬至每一部影片。
+若時間、格框與聲音密度太高，先減少換格、鏡頭、音效及文字，再保住核心表演和高潮。
+
+================================
+06｜文字排版與手機可讀性
+================================
+
+文字不是必須出現。依故事選擇少量原創文字，避免同時要求多句逐字歌詞、多語字幕、複雜對話框及片名。
+若沒有外來歌曲，直接設計原創音樂及必要的原創旁白；不使用既有歌曲歌詞。歌詞段落只在確有敘事需要時選擇。
+TYPE-01 Dialogue Bubble：簡短對話；尾端明確指向說話者，避免掩住表情。
+TYPE-02 Thought Bubble：內在心聲；位置貼合未說出口的敘事，不與旁白重複。
+TYPE-03 Vertical Lettering：直排短詞或詩句；適合繁中／日文的閱讀習慣，英文字避免強迫逐字母直排。
+TYPE-04 Narration Box：獨白、短場景說明或時間線索；優先清晰、短而有意義。
+TYPE-05 Diegetic Type：場景內必要文字、單一音效字或核心符號；避免畫面大量亂碼。
+TYPE-06 Cover Title：片尾原創電影片名，與整體主視覺、素材與音樂動機相連。
+
+手機設計：
+• 文字與安全區位置、視覺動線相容，避開主要人物眼睛、嘴部、手勢、關鍵道具、格線斜切與平台操作介面。
+• 優先使用對比清楚、字重適中、短而好讀的字串。英文片名盡量 2～5 字，短台詞或心聲以可自然讀完為準，不規定字數凌駕內容。
+• 片內文字持續足夠閱讀時間，格框移動時文字仍完整可讀；不要求過多裝飾性字形、動態拼寫或逐字對拍。
+• 生成模型的中英文字形、排版、時間與位置不保證可靠。重要文字要在成片中核對；若無法讀清，優先簡化文字或改以清晰原創旁白／最後片名傳遞。
+• 未實際檢視成片時，不宣稱文字通過驗收；不得用虛構字幕代替實際可讀文字。
+
+================================
+07｜美學與剪輯模組選擇路由（候選）
+================================
+
+原生動態漫畫不等於永遠使用黑白漫畫、快速動作或霓虹。
+先由 STY 決定題材與整體美學，再由 NMM 決定畫格敘事功能，EDR 決定時間節奏；選擇相容攝影媒介、光影與聲音。
+以下是可試驗的候選，不是固定強制配對，也不代表各配對已實測。
+
+STY-01 日系情感｜NMM-03/05｜EDR-05/12
+STY-02 霓虹黑色｜NMM-02/06｜EDR-03/04/12
+STY-03 精品時尚｜NMM-11/12｜EDR-07/10/05
+STY-04 復古未來｜NMM-08/10｜EDR-09/10/12
+STY-05 心理驚悚｜NMM-02/09｜EDR-03/04
+STY-06 魔幻寫實｜NMM-05/12｜EDR-05/11
+STY-07 電影夢核｜NMM-09/11｜EDR-11/10
+STY-08 韓劇純愛｜NMM-03/04｜EDR-05/08
+STY-09 韓劇復仇｜NMM-02/06｜EDR-12/03
+STY-10 韓劇奇幻｜NMM-04/05/10｜EDR-08/11
+STY-11 好萊塢動作｜NMM-07/08/10｜EDR-01/04/09
+STY-12 AAA 動態預告｜NMM-01/08/12｜EDR-07/02/01
+STY-13 賽博龐克動畫動作｜NMM-02/07｜EDR-06/07
+STY-14 K-pop 時尚｜NMM-01/11｜EDR-07/02
+STY-15 東方武俠｜NMM-02/07｜EDR-06/03
+STY-16 港式功夫｜NMM-07/02｜EDR-07/06
+STY-17 日式劍戟｜NMM-02/03｜EDR-03/04
+STY-18 機甲科幻｜NMM-07/08｜EDR-09/01
+STY-19 巨獸災難｜NMM-08/10｜EDR-09/04
+STY-20 極速追逐｜NMM-07/04｜EDR-06/02
+
+備註：MODULE 07 決定電影剪輯節奏；MODULE 08-BEAT 決定音畫同步；08-REALISM 決定實拍攝影因果；MODULE 09 決定時空分格、視線接力與破框意圖。各自專注於本層，避免一個提示詞存在多套互相抵觸的時間安排。
+讀取相應知識庫正文才可聲稱完成模組檢索。僅根據本模組路由時，不把其他模組的完整規則宣稱為已載入。
+
+================================
+08｜英文 Prompt 整合規格
+================================
+
+保留 DIRECTOR ENGINE v4.4 的一份英文 Video Prompt 交付方式，必要時以約 220～350 個英文單字作參考，非硬限制。
+精煉包含：
+1. 電影主題、原創角色或事件、9:16 版面美學，以及無需素材的原生音畫創作意圖。
+2. 分格模型、各格的敘事關係、主要格的電影構圖與變化方向。
+3. 隨時間推進的必要動作、具名格內運鏡、格線變化、視線引導、重要情緒的自然停留。
+4. 原創配樂、聲音橋、關鍵音畫同步與高潮處理。
+5. 原創片名／結尾，若為預告片則文字清晰穩定；若無文字要求可保留無字終幕。
+6. 簡短而精確的負面約束。
+
+通用英文技法句型（按需取用並用故事具體化，不整段複製）：
+Design an original vertical living graphic novel, not a cropped landscape video or animated collage.
+Compose two or three asymmetrical cinematic panels with independent, coherent camera views and motivated motion.
+Keep one dominant storytelling panel at a time, using selective color, contrast and subtle boundary movement to guide attention while the other panels remain readable but restrained.
+Preserve widescreen-like environmental compositions within the panels, including spatial context and meaningful character gestures.
+Synchronize selected panel transitions with major accents and phrasing of an original score, allowing emotionally significant moments to breathe.
+Let one meaningful object, light effect or action cross the boundary; release the frames only when the story earns a full-screen climax.
+Keep identities, screen direction, facial anatomy and spatial continuity coherent throughout.
+Avoid decorative panel churn, stretched faces, redundant zooms, duplicated subjects, jittering halftone, competing focal points, blurry filler backgrounds, unnecessary lettering and incoherent transitions.
+
+若單次生成過於複雜，優先降階而不是放棄動態漫畫：
+L3｜進階：三個有獨立時空功能的格、1～2 次清楚交接、一次有因果破框。
+L2｜標準：兩個格、一次色彩及格線交接、一次高潮全幅融合。
+L1｜穩定：一個大主格加一個低動態小格，保留主格連續表演，末段乾淨完成敘事；無需所有格運鏡。
+L0｜保底：絕大部分全幅電影，僅在關鍵時刻加入一個有清楚用途的漫畫格；不宣稱完成複雜分格。
+預設依故事和能力選 L2 或 L3，不強迫固定難度。只有當實際生成出現失控、模糊、角色混淆、閱讀困難或敘事不明時，才有根據地改用較簡潔的變體。
+
+================================
+09｜三套完全原創的實作示例
+================================
+
+例 A｜THE MEMORY SPHERE（記憶之球）
+與使用者前次正向回饋的測試創意延續：雨夜未來城市、旅人及發光球體。使用者表示效果很棒；未取得成片，不宣稱通過逐幀驗證。以下版本新增具體分格、視線接力、音樂與片尾設計，仍需獨立實測。
+STY-02 / STY-06｜NMM-03 / MMA-03 + MMA-14｜EDR-02
+ENGLISH VIDEO PROMPT:
+Create an original 15-second vertical cinematic motion manga with native picture and sound. A lone traveler crosses a rain-soaked futuristic city, carrying a small golden sphere containing lost memories. Give the city believable depth, wet reflections and tactile clothing; use restrained monochrome halftone beside cinematic color.
+00–03s: Open on a living three-panel page. A broad top panel shows the rain-drenched city and the traveler in motion; a middle tracking shot follows a purposeful stride; a subdued lower detail shows the sphere pulsing in a gloved hand. Original sparse piano, wet footsteps and a subtle electronic tone establish the mystery. Keep the top panel dominant.
+03–06s: On a soft musical accent, a diagonal gutter shifts downward, revealing more of the middle panel without stretching the subject. The traveler stops as the sphere lights up; color moves to the hand and the city settles into muted ink.
+06–09s: Hold a quiet, medium-distance profile. A narrow supporting panel reveals a fleeting memory of sunlight through a window. Let the character's fingers loosen and the expression soften before the next movement. Whisper: “Some things never leave us.”
+09–12s: A rising original string phrase resolves as the sphere opens. Golden light travels across the single visible boundary; the panels dissolve into one coherent full-screen crane reveal over the luminous city, rain suspended in warm light.
+12–15s: Golden reflections gather into the original title “THE MEMORY SPHERE”; let the sound resolve and hold the complete title legibly. No filler blur, rapid zoom loops, moving text clutter or uncontrolled panel animation.
+
+例 B｜THE LAST SEED（最後的種子）
+STY-06｜NMM-04 / MMA-08 + MMA-10｜EDR-08
+ENGLISH VIDEO PROMPT:
+Generate an original vertical 15-second cinematic graphic novel, with original audio and imagery. In a drought-stricken landscape, an elderly gardener tends the last living seed while a young engineer works inside a distant water station. Use two asymmetric stacked panels, rich earthy cinematography, restrained ink-textured supporting images and clear spatial compositions.
+00–03s: Establish the gardener in a wide, windblown landscape above; below, the engineer examines a motionless water gauge. Dust and softly bowed strings introduce the recurring musical motif. The upper panel leads.
+03–06s: A dry grain of soil falls through the gardener's fingers. Match its downward motion to a single drop trembling on a mechanical valve below. Let the boundary slide upward as the lower panel gains color and prominence; the other panel settles into low-motion halftone.
+06–09s: Track beside the engineer turning the valve and hold the gardener's hesitant hand above the seed. Let the machinery's hum bridge into the wind. A quiet original voice says, “Someone must begin.”
+09–12s: At the resolution of a warm musical phrase, both panels reveal the same water channel from complementary viewpoints. The gutter recedes, unifying them into one wide landscape as water reaches the soil and sunlight breaks through the dust.
+12–15s: The delicate shoot unfolds; the original title “THE LAST SEED” emerges from the visual motif of branching roots. Keep it still and readable as the score gently resolves. No unnecessary captions, distorted geometry, duplicated people or frantic transitions.
+
+例 C｜THE UNWRITTEN DOOR（尚未寫下的門）
+STY-07｜NMM-09 / MMA-12 + MMA-17｜EDR-11
+ENGLISH VIDEO PROMPT:
+Create a wholly original 15-second vertical cinematic motion manga, with a restrained original score. A tired architect sits at a desk at night; the other panel depicts an impossible paper city made from unfinished drawings. Treat the two panels as reality and inner imagination, not two simultaneous copies of the character.
+00–03s: Open with the architect setting down a broken pencil in a wide, quietly lit workspace. A narrow lower panel contains a tiny paper doorway with warm light behind it. Let the tactile pencil sound begin before a sparse original piano motif.
+03–06s: The pencil's shadow connects visually to the doorway. As one diagonal gutter glides upward, the imagined panel gains warm color, while the real workspace remains a gentle monochrome anchor. Slowly track through the paper city's narrow street, keeping the geography intelligible.
+06–09s: Return attention to the architect. Hold a medium shot as the hand hesitates, then turns to a blank sheet; silence replaces the piano for a breath. Whisper: “There is still a way.”
+09–12s: A single line drawn on paper becomes the illuminated doorway, and its fine ink edges unfold into tangible wooden texture. The two panels quietly merge into one luminous full-frame world, with no explosive spectacle.
+12–15s: A folded sheet opens into the original title “THE UNWRITTEN DOOR”; keep the completed title stable as a final piano chord fades. Avoid busy framing, unnecessary text, repeated zooms, visual incoherence or hurried emotional performance.
+
+================================
+10｜品質驗收與修正策略
+================================
+
+生成前：PLANNED；只代表設計意圖。
+生成後：只有取得可觀看的實際影片及音訊才能評估，並以 OBSERVED 記錄；未量測解析度、時長、音樂節點不得用精確數字宣稱已驗證。
+如只有完成提示詞，標記 PROMPT READY / OUTPUT NOT VERIFIED。
+
+實際觀看時檢查 10 項（每項 0～2 分；0 未達、1 部分達成、2 達成；無法觀測記 N/A，不算作通過）：
+Q1 版面構圖：2～3 格或有意義的替代布局；保留環境、人物比例及場景層次，無模糊填補。
+Q2 注意力：每個主要節點都能快速辨認主格，背景格不搶戲。
+Q3 敘事關係：不同格包含互補資訊，時間／空間／因果關係可理解。
+Q4 格框動畫：有動機、有方向、穩定清楚，沒有隨機抖動、拉伸、亂切或穿臉。
+Q5 格內攝影：具有具體的攝影行為、新的敘事資訊與角色／空間連續性。
+Q6 時間與情緒：觀眾有足夠時間閱讀重要表情、動作與轉折，無濫用縮放或無目的快剪。
+Q7 音畫同步：原創聲音與主要格框交接、動作、場景情緒或高潮形成有節奏的關係；按需檢查實際音畫差，不宣稱逐拍精準，除非確實量測。
+Q8 高潮／收束：破框或替代性收束確實是敘事回報，前後畫面及情緒具有連續性。
+Q9 文字可讀：如有文字，核對拼字、語言、閱讀時長、對比與手機安全區；無文字且不需要文字時記 N/A。
+Q10 交付規格：檢查輸出實際寬高、比例、長度、完整音訊與有無黑邊；1080×1920 為目標，不得無檔測量即宣告達成。工具若僅能輸出其他規格，報告實際規格及可行替代。
+
+內部試驗建議：已觀測項目得到至少 80% 的可用總分且無關鍵失敗時，可作為接受候選；分數是本模組建議的內部決策標準，非客觀品質證明。角色混淆、無法理解主格、重大不可讀文字、嚴重構圖畸變、黑邊遮擋、關鍵音畫錯位等為需要優先修正的問題。
+不得以高總分掩蓋關鍵缺陷，未觀測項目需列明。
+
+優先診斷及改寫：
+• 畫格太亂 → 減少格數、格線移動種類及同時發生的動作；固定支援格，保留一次清楚的主格接力。
+• 主角被裁切 → 指定主格中遠景、環境及關鍵手勢位置；以揭露畫面而非擠壓主體方式改變格框。
+• 像三支不相干影片 → 清楚寫出時空關係及共享的物件、場景或聲音動機。
+• 角色在多格混淆 → 減少同一角色同時出現的格數；定義外觀、服裝、環境和視角關係。
+• 分格全部搶戲 → 只保留主格高對比與主要動作，其他格靜定、降彩或不新增剪輯。
+• 情緒不到位 → 增加具有表演價值的停留，描述具體動作與情緒轉折，少用縮放／格框轉動。
+• 破框失敗 → 保留一次可控制的格線收攏或乾淨 Match Cut 到同一事件的全幅影像，避免要求同時碎裂、粒子、角色飛出、攝影急掃及文字爆炸。
+• 音樂不同步 → 只保留一至三個具有敘事價值的聲畫重音，其餘改為樂句同步；音樂若無法同時生成，依實際模式調整並說明。
+• 字體錯誤或不可讀 → 減少文字，縮短字串，減少動態文字，將重要資訊移至旁白或片尾；使用者若要求精確字幕，允許經其同意採相容後製，非預設要求。
+• 原生生成規格不足 → 依可用模型支援能力修改目標或請示使用者，不默認進行外部素材處理。
+ 
+實測紀錄最少保存：作品題材、STY/NMM/EDR、關鍵技法、模型與實際參數（如已知）、生成結果、重要問題、使用者回饋與下一版只修正的重點。使用相同創意及相近生成設定比較 L2/L3 或不同 NMM 以減少變因；生成本身存在隨機性，單次成果不代表所有變體均已有效。
+
+================================
+11｜整合至 DIRECTOR ENGINE v4.4 的建議
+================================
+
+目前 DIRECTOR ENGINE v4.4 不必立即改版。本文件為獨立可執行模組。
+待取得本模組真實 RAW 發布 URL 後，可在 v4.4 第二階段「選技法」新增：
+
+NATIVE MOTION MANGA｜MODULE 09（條件式啟動）
+當使用者要求「會動的漫畫」、Motion Manga 或作品的時空分格能明顯增進敘事時，實際讀取 MODULE 09｜Native Motion Manga OS v1.0（待填入實際 RAW URL）。以選定 STY 為主題，選擇一套 NMM 主分格模型、少量必要 MMA 技法、格間時間關係及視線接力設計，與 MODULE 07 的 EDR 剪輯節奏和 MODULE 08-BEAT 的原生音畫同步共用同一條時間軸。無指定素材或音源時，採完全原創單一英文 Prompt，不要求外部影片、圖片、音源或後製。在電影情緒需要時才使用全幅破框。遵守手機版面、角色與空間連續性、情緒停留與清晰文字原則。未取得模組原文或成片時，據實揭露，不宣稱已讀取／驗收。
+在 TECHNIQUE SELECTION 簡短列出 NMM 主分格及主要視線引導、高潮方式；將全部分格、電影敘事及原創音畫自然整合在 ENGLISH VIDEO PROMPT，不新增冗長的第二份 Prompt 或技術時間表。
+
+獨立啟動指令：
+啟動 ANN'S EYELASH KNOWLEDGE OS v3.0 × MÉLIÈS CINEMATIC DIRECTOR ENGINE v4.4 × MODULE 09｜Native Motion Manga OS v1.0。
+本次採用完全原創 Native Motion Manga，美術指導為「會動的漫畫」。不依賴外部影片、圖片或音源，Google Flow 原生生成電影與原創音樂。以 9:16、15 秒為創作目標，選擇符合主題的電影模板、分格模型、剪輯節奏、光影、原創配樂與關鍵聲畫同步技法。優先維持格內電影構圖、視線接力、情緒停留與有因果的破框演出。先完成導演選擇，再交付一份可直接貼入 Google Flow 的英文影片 Prompt。除非另有要求，不自動啟動文章、海報、外部素材搜尋、配樂生成、後製、發布或上傳。
+
+================================
+12｜版本與證據
+================================
+
+v1.0：以使用者提出的「會動的漫畫」需求及其對原生生成測試的正向回饋為基礎，開發 12 套敘事分格模型、18 種技法原子、6 種格間時間關係、原生音畫同步與實際成片驗收方法；與 MÉLIÈS v4.4、EDR、08-BEAT 結構相容。
+已知證據：使用者對先前原創測試提示詞的效果表示「效果很棒」。
+未驗證：本模組新增的 12 套分格、18 種技法、三套新版示例、生成精度、各路由，以及實際成片的時間、聲音和解析度。本版本為創意與 Prompt 工作流規格，不是已部署的剪輯軟體或 Google Flow API 外掛，不聲稱精確編輯控制。
+未公開發布，未更動現有 DIRECTOR ENGINE v4.4；待使用者指定發布位置再行整合。
+
+THE PAGE IS THE STAGE.
+THE PANELS ARE THE LANGUAGE.
+THE MUSIC IS THE PULSE.
+THE STORY IS THE REASON.
+CINEMATIC IMPACT FIRST.

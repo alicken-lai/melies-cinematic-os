@@ -1,0 +1,265 @@
+ANN'S EYELASH KNOWLEDGE OS
+MODULE 07｜MÉLIÈS CINEMATIC EDITING RHYTHM OS v1.0
+電影剪輯節奏模組包｜15 秒電影預告片
+RHYTHM BEFORE CUTS. EMOTION BEFORE TECHNIQUE.
+
+定位：供 MÉLIÈS CINEMATIC DIRECTOR ENGINE v4.1 按需檢索與選擇，不是直接貼入影片模型的完整啟動指令。
+基準：Omni 1.2｜15 秒｜9:16｜英文 Video Prompt。
+核心：電影剪輯的節奏不是鏡頭數量，而是觀眾感知新資訊、情緒張力、動作及聲音的時間分布。
+創作流程：選電影模板 → 選剪輯節奏與攝影技法 → 選光影與配樂 → 整合精簡電影 Prompt。
+
+================================
+01｜RHYTHM SELECTION PROTOCOL
+================================
+
+每次依主題、人物情緒、電影模板、視覺媒介及素材選一套主導節奏模組。必要時借用另一套的局部技法（例如主節奏為抒情長拍，高潮採用一次劇烈跳切），不疊加兩套完整時間表。
+選定模組後才設計鏡頭事件、運鏡、光影轉折與聲音。以 STOP → STAY → FEEL → FINISH → SEND 檢查敘事功能；五階段不等於五個鏡頭。
+預設最後約 3 秒（12–15s）留給電影片名動態成形與餘韻。保留原片名，以海報材質、光影或核心象徵創造動態變化，預留至少約 1 秒清楚閱讀時間。可依故事調整，但總長目標仍為 15 秒。
+英文開場旁白應短而有力；其餘必要台詞盡量於第 9–10 秒前說完，讓聲音為高潮與片尾留下空間。
+語速、音樂、色彩、光影與鏡頭尺度必須服務所選節奏，而非全部片型使用同一聲畫公式。
+時間碼、鏡頭長度與剪輯點是導演設計意圖，不代表生成模型一定能精準執行。若極短鏡頭無法可靠呈現，優先保留加速、反差、因果、高潮及片尾；可改為鏡頭內動作與速度變化，不預設跨模型或分段生成。
+生成指令只提取本次模組的必要節奏策略、關鍵時間碼和聲畫設計，以自然英文融入內容，不整份貼入模組，不輸出全域稽核表。
+
+證據治理：
+EDR-01 源自使用者提供、回報實測成功的 HOLLYWOOD CINEMATIC TRAILER MASTER PROMPT V16。
+EDR-02 至 EDR-12 為依 V16 研究方向新設計的原創模組，尚未實際測試；不能宣稱已驗證生成效果。
+所列時間表均為以秒為單位的規劃，非實際影片的逐幀測量。
+
+================================
+02｜12 套核心電影剪輯節奏
+================================
+
+EDR-01｜EXPONENTIAL HYPERCUT — 指數式高燃加速
+能量曲線：瞬間情緒衝擊 → 反轉 → 衝突深化 → 加速奇觀 → 聲音真空 → 片名爆發。
+核心技法：情緒破題、尺度急反差、非等長快剪、速度遞進、突然寂靜、片尾音畫同步。
+適用：重大科技轉型、科幻史詩、動作大片、災難奇觀、強烈宣言。
+狀態：V16 節奏源自使用者成功實例；本模組已將其抽離，獨立化改編仍待實測。
+
+原始 V16 精確時間設計（14 道鏡頭區間）：
+ACT I｜00.00–04.00s — EMOTIONAL SHOCK HOOK
+S01 00.00–00.50s（0.50）第一幀即在事件或情緒爆點。
+S02 00.50–02.00s（1.50）突破臨界點，短促台詞或原聲。
+S03 02.00–03.00s（1.00）尺度或事件意義突然反轉。
+S04 03.00–04.00s（1.00）新的懸念，硬切。
+
+ACT II｜04.00–07.50s — STORY CONFLICT
+S05 04.00–05.80s（1.80）英雄／重大尺度揭露，深化衝突。
+S06 05.80–07.50s（1.70）關鍵行動或簡短台詞，導向高潮。
+
+ACT III｜07.50–12.00s — HYPERCUT CLIMAX
+S07 07.50–09.00s（1.50）最重要的大景／視覺奇觀。
+S08 09.00–10.00s（1.00）不可能視角或意外的空間揭露。
+S09 10.00–10.70s（0.70）威脅、矛盾或決定性物件。
+S10 10.70–11.20s（0.50）人物反應或不可逆轉的決定。
+S11 11.20–11.55s（0.35）穿越、動作或環境變化。
+S12 11.55–11.80s（0.25）回收核心視覺符號。
+S13 11.80–12.00s（0.20）最後一個衝擊畫面。
+
+ACT IV｜12.00–15.00s — SILENCE DROP + EPIC TITLE
+S14 12.00–15.00s（3.00）約 0.3 秒聲音真空，片名隨材質轉化與電影聲音高潮揭曉，清晰保留至最後一幀。
+
+結構特徵：高潮的 1.50 → 1.00 → 0.70 → 0.50 → 0.35 → 0.25 → 0.20 秒為嚴格遞減的加速級數，共 4.5 秒；名稱沿用 V16 的 Exponential Hypercut，並非公比固定的數學指數序列。
+適配：不強迫每個主題有戰鬥、爆炸、受驚表情或英雄鏡頭。無人物主題可用材質、空間及象徵物的劇烈變化代替。v4.1 預設提早完成旁白，不照搬 V16 原先將最終旁白延伸至 13 秒的安排。
+
+ENGLISH RHYTHM PROMPT:
+Open directly on an emotional or symbolic breaking point. Shock and reverse the meaning within four seconds, then deepen the conflict until 7.5s. Accelerate the climax through increasingly tight hard cuts, alternating intimate details with monumental revelations: 1.5s, 1.0s, 0.7s, 0.5s, 0.35s, 0.25s, 0.2s as a rhythmic target. Tighten percussion and visual accents, then cut into a brief sound vacuum at 12s. Transform the poster's iconic motif into its original animated title, land the final musical impact and hold legibly to 15s.
+
+--------------------------------
+EDR-02｜PULSE WAVE — 呼吸式脈衝節奏
+能量曲線：爆點 → 呼吸 → 再爆點 → 再呼吸 → 放大 → 收束。
+核心技法：短長交替、動靜對照、節拍重音、情緒波峰高於前一波。
+適用：科技敘事、超現實、時尚、人物轉變；適合需有刺激感但不宜全程快切的電影。
+建議時間：00–01s 首次意外；01–03s 空間與情緒展開；03–04s 第二次衝擊；04–06s 發展；06–07s 第三次轉折；07–09s 推進；09–10.2s 強烈重音；10.2–12s 延長高潮；12–15s 片名。
+聲畫：短鏡頭卡重音，長鏡頭讓環境、弦樂或呼吸延續；每一波規模或含義增加。
+ENGLISH RHYTHM PROMPT:
+Build a breathing wave of alternating short accents and longer cinematic reveals. Each new pulse changes the story or increases its emotional scale. Let quieter intervals carry meaningful motion, light and suspense. Release the strongest wave between 9 and 12s, then transform its visual motif into the animated title with a resonant musical tail.
+
+--------------------------------
+EDR-03｜SLOW BURN & SNAP — 蓄壓後瞬間爆發
+能量曲線：不安細節 → 逐漸累積 → 延遲揭曉 → 短促爆發 → 如釋重負。
+核心技法：不尋常首幀、持續凝視、微動、音樂留白、焦點變化、一次關鍵快切。
+適用：心理驚悚、日式劍戟、權力博弈、哲學寓言。
+建議時間：00–01s 異常出現；01–04.5s 顯露對峙關係；04.5–07.5s 細節累積；07.5–10.5s 延遲揭露；10.5–12s 決定性瞬間；12–15s 片名。
+聲畫：低頻、風聲、呼吸或稀疏音符逐漸建立壓力，到轉折突然停頓，讓一次聲畫事件擊中觀眾。
+ENGLISH RHYTHM PROMPT:
+Begin with an unsettling, visually irresistible anomaly. Sustain tension through held compositions, evolving shadows, subtle motion and meaningful focus shifts. Delay the answer until a single decisive snap of action or revelation around 10.5s. Let the stillness after it become the original animated title. Avoid replacing suspense with constant rapid cuts.
+
+--------------------------------
+EDR-04｜SHOCK / VACUUM / AFTERSHOCK — 衝擊、真空、餘震
+能量曲線：強烈起爆 → 驟然安靜 → 發現真相 → 第二次更深層衝擊 → 餘震。
+核心技法：Smash Cut、聲音真空、景別反差、L-Cut 或聲音殘響。
+適用：災難、心理恐懼、悲劇、巨大尺度寓言、反直覺揭露。
+建議時間：00–00.8s 突發事件；00.8–03s 異常寂靜的餘波；03–04s 新資訊；04–07s 真相展開；07–10s 衝突升級；10–10.5s 聲畫留白；10.5–12s 第二次情緒衝擊；12–15s 片名。
+聲畫：不靠持續重擊；第一次聲響留下顯著的空間回音，真空使第二次事件更具力量。
+ENGLISH RHYTHM PROMPT:
+Hit the viewer immediately with a striking emotional or physical event, then smash-cut into its strangely quiet aftermath. Let the silence expose new information. Rebuild tension toward a deeper second shock, separated by a brief sound vacuum, and carry its aftershock into a material-driven animated title.
+
+--------------------------------
+EDR-05｜LYRICAL LEGATO — 抒情連奏情緒浪潮
+能量曲線：詩意鉤子 → 情緒接近 → 細膩轉折 → 情感釋放 → 餘韻。
+核心技法：較長鏡頭、Match Cut、L-Cut、連續音樂動機、光影或人物動作連接。
+適用：日系情感動畫、韓劇純愛、魔幻寫實、孤獨、療癒、文學與人生哲思。
+建議時間：00–02s 立即呈現有情感張力的動作／象徵；02–05s 人物情緒或關係；05–08.5s 相互呼應的畫面；08.5–12s 情感回報；12–15s 詩意片名。
+聲畫：原創單一旋律或樂器動機跨鏡延續；光色、人物動作或自然微動形成連貫韻律，可在高潮以短暫停頓增強共鳴。
+ENGLISH RHYTHM PROMPT:
+Begin on a small but emotionally meaningful action. Flow through a few sustained, visually connected shots, using poetic match cuts and sound bridges. Let gestures, changes in light and an evolving original melodic motif deepen the emotion. Deliver a quiet but unmistakable emotional revelation, then let the story's material and motif become a poetic animated title.
+
+--------------------------------
+EDR-06｜KINETIC PURSUIT — 動量驅動追逐節奏
+能量曲線：運動中切入 → 速度建立 → 障礙與變速 → 追趕高潮 → 截停。
+核心技法：動作中切入、方向一致的 Tracking、Low Tracking、FPV、速度坡道、物理遮擋轉場。
+適用：追逐、時間競賽、動作、武俠、機械運動、科技突破。
+建議時間：00–01.2s 從運動中開始；01.2–03.3s 交代目標；03.3–06s 連續跟拍；06–07s 突發障礙；07–08.8s 新路線／變速；08.8–10.5s 衝刺；10.5–12s 決定性抵達或反轉；12–15s 片名。
+聲畫：以足音、機械、風切或節奏 ostinato 建立速度，隨運動而非均等切點加速，最終突然截停或延長回響。
+ENGLISH RHYTHM PROMPT:
+Start in the middle of a fast purposeful movement. Maintain coherent screen direction and use tracking, speed ramps and brief perspective changes to follow the subject through obstacles. Let cuts accelerate with actual momentum rather than a mechanical countdown. Resolve the pursuit with a decisive arrival or reversal, then propel its motion into the animated title.
+
+--------------------------------
+EDR-07｜STACCATO BEAT MONTAGE — 切分鼓點節奏
+能量曲線：節拍鉤子 → 律動建立 → 切分變奏 → 重拍高潮 → 尾奏。
+核心技法：短促動作群組、節拍剪輯、Syncopation（切分節奏）、動態字標、對比長拍。
+適用：AAA 動態預告、K-pop 時尚、精品、港式動作、品牌科技。
+建議時間：
+00–03s：1.0 + 0.5 + 1.5 秒。
+03–06s：1.5 + 1.5 秒。
+06–09s：0.5 + 0.5 + 2.0 秒。
+09–12s：1.0 + 2.0 秒。
+12–15s：片名成形。
+聲畫：建立可辨識的打擊樂動機；讓部分切點先於或晚於預期重拍；在短切後留下 1.5–2 秒的展示時間。可用實體擬音取代鼓聲。
+ENGLISH RHYTHM PROMPT:
+Edit in rhythmic groups of short, percussive cuts followed by a longer confident hold. Use syncopated visual accents, matched gestures and tactile sounds, letting selected moments land precisely with the original beat. Intensify the rhythmic variation toward a final two-second hero composition and resolve into an animated title carried by the last musical accent.
+
+--------------------------------
+EDR-08｜PARALLEL CONVERGENCE — 雙線交叉匯合
+能量曲線：兩種命運 → 因果連結 → 同步加速 → 交會 → 統一結局。
+核心技法：Cross-Cutting、J-Cut、視覺呼應、逐步縮短 A/B 故事線的交替間隔。
+適用：韓劇命運重逢、人物與環境對立、人類與 AI、各自前進的兩個世界。
+建議時間：00–02s A 線鉤子；02–04s B 線相對事件；04–06s A 線行動；06–08s B 線回應；08–09.5s A 線逼近；09.5–10.5s B 線決定；10.5–12s 同一事件匯合；12–15s 片名。
+聲畫：兩條故事線可有不同聲音材質，逐步共享節拍或音樂動機；在匯合瞬間形成和聲解決。
+ENGLISH RHYTHM PROMPT:
+Intercut two clearly distinguishable but causally connected storylines. Begin with one striking action, reveal its counterpart, and gradually shorten the alternating intervals as their trajectories converge. Use sound bridges and visual echoes to reveal the relationship. Unite both lines in one meaningful final event and let their shared motif form the title.
+
+--------------------------------
+EDR-09｜SCALE WHIPLASH — 微觀與宏觀尺度急反差
+能量曲線：極小異常 → 宏大揭露 → 更深微觀 → 更大世界 → 尺度震撼。
+核心技法：極特寫與極遠景交替、Crash Zoom Out、Crane、Macro Detail、空間視差、尺度匹配剪輯。
+適用：怪獸、機甲、哲學科幻、宇宙、超現實藝術與巨大尺度隱喻。
+建議時間：00–01.5s 微觀鉤子；01.5–04s 巨大環境揭露；04–05.5s 重新回到重要細節；05.5–08s 更大尺度與新資訊；08–09.5s 決定性微觀變化；09.5–12s 最終全貌；12–15s 片名。
+聲畫：微觀採近距離材質聲，宏觀採空間音場與低頻；尺度切換時光源與影子揭露不同的物理世界。
+ENGLISH RHYTHM PROMPT:
+Alternate tactile extreme close-ups with striking, monumental spatial revelations. Every change of scale must expose new story information, not simply repeat a zoom. Contrast intimate material Foley with vast acoustic space. End on the largest meaningful reveal, then reshape an iconic detail into the animated title.
+
+--------------------------------
+EDR-10｜CONTINUOUS REVEAL ONE-ER — 一鏡式空間揭露
+能量曲線：即刻入戲 → 空間探索 → 不斷揭露 → 連續高潮 → 靜定。
+核心技法：One-er、Push Past、Pass-through、Tracking、Crane、分層視差；全片主要由一個連續攝影事件驅動。
+適用：夢核藝術、哲學奇幻、精品、建築、宇宙空間、連續變形世界。
+建議時間：00–03s 攝影機立即抵近或穿越異常；03–06s 揭露人物及空間關係；06–09s 沿因果行動揭露改變；09–12s 最終空間或思想回報；12–15s 連續轉化或一次匹配切到片名。
+聲畫：攝影機穿越不同空間時，環境聲、音樂距離、光源遮擋與材質變化同步推動節奏。鏡頭不必持續等速。
+ENGLISH RHYTHM PROMPT:
+Enter the action immediately with one continuous, spatially coherent camera movement. Pass meaningful foreground layers as the world changes and new information is revealed. Vary movement speed, focus, framing and light to create internal editing without unnecessary cuts. Reach a climactic spatial revelation, then organically transform its dominant motif into the title.
+
+--------------------------------
+EDR-11｜ASSOCIATIVE MATCH MONTAGE — 聯想式符號匹配剪輯
+能量曲線：視覺謎題 → 符號呼應 → 意義變換 → 哲學揭露 → 餘韻。
+核心技法：Graphic Match、Match Cut、Shape / Color Match、物件與空間象徵的意義轉換。
+適用：抽象思想、研究觀點、認知、夢境、超現實、實驗電影。
+建議時間：00–02.5s 強而有力的象徵物；02.5–05s 相同形狀進入不同世界；05–07.5s 下一個具有因果或思想連結的變體；07.5–10s 反轉原有理解；10–12s 回收象徵；12–15s 以符號轉化的方式形成片名。
+聲畫：以同一種材質聲、音型或音色在不同畫面中變奏；讓形式相似但情緒與意義逐步改變。
+ENGLISH RHYTHM PROMPT:
+Link a small sequence of striking symbolic images through precise graphic or material match cuts. Keep the visual world coherent while each recurring shape acquires a new meaning. Transform a recurring sound motif alongside the images. Reveal the underlying idea in the final visual connection and let the symbol itself evolve into the animated title.
+
+--------------------------------
+EDR-12｜CALLBACK REVERSAL — 首尾回環與意義反轉
+能量曲線：熟悉情境 → 未解矛盾 → 原因揭露 → 認知反轉 → 回到開場。
+核心技法：Cold Open、資訊缺口、Motif Callback、前後對照、片尾回收。
+適用：評論、科技治理、企業策略、人生哲學、韓劇復仇、心理懸念。
+建議時間：00–02.5s 出示令人困惑的關鍵畫面；02.5–05.5s 交代前情或對立；05.5–08.5s 揭露隱藏機制；08.5–10.5s 因果反轉；10.5–12s 回到開場畫面的相似構圖，但其含義已完全改變；12–15s 回收主符號生成片名。
+聲畫：開場聲音動機在片尾回歸，透過變化的和聲、速度或材質聲賦予新含義。
+ENGLISH RHYTHM PROMPT:
+Open with a striking image whose meaning is not yet clear. Reveal the conflict and its hidden cause through a concise progression of meaningful cuts. Return to the opening composition near 12s, transformed by the viewer's new understanding. Reprise the opening audio motif in a changed emotional form and animate the original title from the recurring visual symbol.
+
+================================
+03｜快速節奏路由（候選，不是固定配對）
+================================
+
+STY-01 日系動畫情感：EDR-05／12／02
+STY-02 霓虹黑色電影：EDR-03／04／12
+STY-03 精品時尚：EDR-07／05／10
+STY-04 復古未來：EDR-09／10／12
+STY-05 心理驚悚：EDR-03／04／12
+STY-06 魔幻寫實：EDR-05／10／11
+STY-07 超現實夢核：EDR-11／10／09／02
+STY-08 韓劇純愛：EDR-05／08／12
+STY-09 韓劇復仇：EDR-12／03／08
+STY-10 韓劇奇幻：EDR-08／05／11
+STY-11 好萊塢大片：EDR-01／04／09
+STY-12 AAA 高燃動態：EDR-07／01／02
+STY-13 賽博龐克動畫動作：EDR-06／01／07
+STY-14 K-pop 時尚：EDR-07／02／05
+STY-15 東方武俠：EDR-06／03／02
+STY-16 港式功夫：EDR-07／06／01
+STY-17 日式劍戟：EDR-03／04／12
+STY-18 機甲科幻：EDR-09／01／06
+STY-19 巨獸災難：EDR-09／04／01
+STY-20 極速追逐：EDR-06／01／02
+
+選擇依據是作品需要的情緒體驗與敘事結構，而非類型標籤本身。可跨模板路由。主題若是安靜的哲學寓言，不必因選到 STY-11 就硬套密集快剪；反之，情感電影也可在情緒崩潰時借用短暫的高燃節奏。
+
+================================
+04｜可組合的剪輯節奏技法原子
+================================
+
+以下不是另外的固定流程，只是輔助局部節奏的選擇詞庫。
+RHY-01｜Cold Open：在戲劇事件已經發生時開始。
+RHY-02｜Hold & Release：延長關鍵畫面後釋放張力。
+RHY-03｜Accelerando：逐漸縮短剪輯間隔，加速感知。
+RHY-04｜Decelerando：逐步延長鏡頭，讓情緒落地。
+RHY-05｜Rhythmic Ellipsis：省略低價值過程，保留重要原因與結果。
+RHY-06｜Scale Contrast：以景別及尺度反差形成節奏重音。
+RHY-07｜Internal Rhythm：由鏡頭內動作、焦點、光影、速度變化創造節奏。
+RHY-08｜Sound Bridge：以 J-Cut／L-Cut 讓聲音引導或延續畫面。
+RHY-09｜Syncopated Cut：使用預期重拍前後的切點形成驚喜。
+RHY-10｜Silence Drop：高潮前後短暫降低聲音，放大重點。
+RHY-11｜Visual Rhyme：使色彩、形狀或姿態跨鏡呼應。
+RHY-12｜Motif Payoff：以片尾關鍵畫面、聲音及動態片名回收故事符號。
+
+按需選少量與主模組相容的原子。若節奏本身已經明確，無須另外堆疊技法。
+
+================================
+05｜如何整合至 DIRECTOR ENGINE v4.1
+================================
+
+保留目前已經使用者驗收通過的 v4.1，不改動其四步架構、英語旁白策略及電影片名動態設計。此模組只加入 STEP 02「選技法」中的剪輯節奏選擇。
+
+建議增補一句（待本模組公開分享後，補入實際 Raw URL）：
+「在選定電影主模板後，按需讀取 MODULE 07｜Cinematic Editing Rhythm OS，選定一套主剪輯節奏模組及必要輔助技法，依主題客製化 15 秒節奏，將節奏變化、聲畫關係與片名動態自然融入最終英文 Prompt，不複製完整模組。」
+
+簡潔交付方式：
+TEMPLATE：STY 編號與名稱。
+EDITING RHYTHM：EDR 編號、名稱、必要的局部輔助技法與一句節奏意圖。
+TECHNIQUES：運鏡、構圖、光影與配樂選擇。
+ENGLISH VIDEO PROMPT：維持 v4.1 既有精簡自然的電影提示詞。
+
+例：哲學科幻紙雕主題
+STY-07 CINEMATIC DREAMCORE × EDR-11 ASSOCIATIVE MATCH MONTAGE
+輔助 RHY-06 Scale Contrast + RHY-12 Motif Payoff。
+前段用紙雕核心符號在不同空間的匹配剪輯建立思想關聯，中段揭露因果，最後由紙材本身展開形成電影片名。
+此為示意組合，非已生成或測試案例，也不是往後所有夢核電影的預設。
+
+================================
+06｜實測與更新紀律
+================================
+
+優先比較相同主題、同一張海報、相同模型設定下的不同 EDR 選擇；保留原始 v4.1 結果為對照。觀察前三秒吸引力、分鏡與運鏡變化、節奏是否傳遞情緒、光影與音樂的完整度、英文台詞是否自然說完、片尾動態字標是否清晰。
+每次記錄主模板、主節奏、實際生成結果與使用者回饋。不要把規劃中的精準時間或預期情緒當作實際影片驗收。
+只有完成實測的模組才能標示為經驗驗證；依回饋調整個別 EDR，不重寫已穩定的整個導演引擎。
+
+來源：使用者提供的 HOLLYWOOD CINEMATIC TRAILER MASTER PROMPT V16（原始節奏與實測回饋）；EDR-02–12、技法組合與整合規格為新開發的設計內容。未聲稱查閱或驗證外部資料。
+
+核心哲學：
+剪輯不是把鏡頭切短，而是改變觀眾感受時間的方式。
+技法在生成前選擇，電影在生成時自由生長。
+
+CINEMATIC IMPACT FIRST.
+RHYTHM IN SERVICE OF EMOTION.
