@@ -1,0 +1,32 @@
+# MÉLIÈS Cinematic OS — Raw knowledge & activation layer
+
+2026-12-21 | GitHub Raw is the primary retrieval entrypoint; ShareNotes is a legacy fallback with retention limitations.
+
+This is a standalone migration of the 15 existing Raw documents, not a replacement for the repository's structured knowledge catalog, engine, source registry, or rights-approved exports. No source registry decisions outside these 15 documents are changed.
+
+- [Primary manifest](topaz-bass.txt)
+- [Migration registry, provenance, SHA-256 and legacy fallbacks](manifest.json)
+- Original text is byte-preserved. When retrieval links or configuration were changed, the original is stored as a separate `snapshot-*.txt` file. Otherwise, the active file is also the original snapshot.
+- Source version numbers are preserved; migration changes retrieval endpoints only (the manifest index is expanded to include all existing modules and entrypoints).
+- MODULE 08-REALISM and MODULE 08-BEAT are separate modules.
+- The repository account holder confirmed rights and approved public redistribution of these 15 documents. This does not grant new blanket licensing terms, assert ownership of third-party content, or establish independent rights verification. Existing notices and attributions remain intact. In particular, the mixed-origin audio module retains the CASH attribution and ReelCue MIT notice; MIT applies to ReelCue's own material only. Follow source-specific rights and the repository licensing policy before further reuse.
+
+## Active files
+
+| Type | Document | GitHub Raw | ShareNotes fallback |
+|---|---|---|---|
+| manifest | Manifest｜Knowledge OS v3.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt) | [Legacy](https://sharenotes.dev/topaz-bass/raw) |
+| module | 01｜Dynamic Cinematic Lighting & Physical Rendering | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/ruby-zebra.txt) | [Legacy](https://sharenotes.dev/ruby-zebra/raw) |
+| module | 02｜Google Flow Cinematic Director | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/teal-dog.txt) | [Legacy](https://sharenotes.dev/teal-dog/raw) |
+| module | 03｜LinkedIn B2B Strategic Content | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/merry-ox.txt) | [Legacy](https://sharenotes.dev/merry-ox/raw) |
+| module | 04｜Visual & Material OS — 120 Terms | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/keen-panda.txt) | [Legacy](https://sharenotes.dev/keen-panda/raw) |
+| module | 05｜Cinematic Aesthetics — 13 Art Styles | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blue-osprey.txt) | [Legacy](https://sharenotes.dev/blue-osprey/raw) |
+| module | 06｜Cinematic Audio OS | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/young-jay.txt) | [Legacy](https://sharenotes.dev/young-jay/raw) |
+| module | 07｜Cinematic Editing Rhythm OS | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/slow-bobcat.txt) | [Legacy](https://sharenotes.dev/slow-bobcat/raw) |
+| module | 08-REALISM｜Live-Action Realism Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/quiet-mare.txt) | [Legacy](https://sharenotes.dev/quiet-mare/raw) |
+| module | 08-BEAT｜Cinematic Beat Synchronization Engine v1.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/bad-wolf.txt) | [Legacy](https://sharenotes.dev/bad-wolf/raw) |
+| module | 09｜Native Motion Manga OS v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/ripe-bison.txt) | [Legacy](https://sharenotes.dev/ripe-bison/raw) |
+| entrypoint | LinkedIn Strategic Content Engine v2.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt) | [Legacy](https://sharenotes.dev/tall-camel/raw) |
+| entrypoint | Movie Poster Engine v4.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt) | [Legacy](https://sharenotes.dev/sharp-condor/raw) |
+| entrypoint | MÉLIÈS Cinematic Director Engine v4.5 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy](https://sharenotes.dev/swift-hyena/raw) |
+| entrypoint | EBOOK SALES ENGINE v2.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt) | [Legacy](https://sharenotes.dev/old-beetle/raw) |
