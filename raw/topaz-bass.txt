@@ -45,6 +45,10 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/emotion-engine.txt
 GitHub-only new module; no legacy ShareNotes fallback.
 
+11｜AI Multimedia Production OS v1.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/multimedia-engine.txt
+GitHub-only original module; 17 curated technique references, selective retrieval; no external execution by default.
+
 ACTIVATION ENTRYPOINTS
 
 LinkedIn Strategic Content Engine v2.1
@@ -53,7 +57,7 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 Movie Poster Engine v4.1
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt
 
-MÉLIÈS Cinematic Director Engine v4.6
+MÉLIÈS Cinematic Director Engine v5.0
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt
 
 EBOOK SALES ENGINE v2.0
@@ -88,7 +92,9 @@ Read actual content, not merely search snippets.
 
 Verify completeness and version compatibility.
 
-MODULE 10 is conditional: retrieve for narrative/emotion-led work or explicit request, and disclose if unavailable. Director v4.6 is the new primary entrypoint; the legacy v4.5 cannot be represented as v4.6.
+MODULE 10 is conditional: retrieve for narrative/emotion-led work or explicit request, and disclose if unavailable. Director v5.0 is the primary entrypoint; the legacy v4.5 cannot be represented as v5.0.
+
+MODULE 11 is conditional: retrieve when production technique improves the film or on explicit request. Default MP-PROMPT; local/hybrid execution requires separate authorization and verified capability, rights and setup. No fallback for this new module. Preserve MODULE 10 and existing templates.
 
 Blogger Engine v1.0 is independent and explicit-activation only. Read both Blogger references in full; no automatic publishing, trailer, poster or LinkedIn generation. No legacy fallback for the new files.
 
