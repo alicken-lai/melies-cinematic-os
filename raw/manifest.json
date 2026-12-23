@@ -4,7 +4,7 @@
   "repository": "https://github.com/alicken-lai/melies-cinematic-os",
   "branch": "feat/v0.1-knowledge-foundation",
   "primary_manifest": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved.",
+  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11.",
   "documents": [
     {
       "id": "topaz-bass",
@@ -22,17 +22,17 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
       "legacy_fallback": "https://sharenotes.dev/topaz-bass/raw",
       "active_file": "topaz-bass.txt",
-      "active_sha256": "849847296de1c86522b7fec45c2235c46289eb5b3bd29b41a74b7ff732c06744",
-      "active_bytes": 6727,
+      "active_sha256": "a7f26cd27e0cb5cdfa3d0d6adda8e17461c57d251d01cd53cc69515e0d817995",
+      "active_bytes": 7360,
       "original_snapshot_file": "snapshot-topaz-bass.txt",
       "original_sha256": "13828c0b81708f723bda246c93fc454b1aca405eecbb6b6bb1dc455487884ddb",
       "original_bytes": 1351,
       "content_modified_for_migration": true,
       "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/snapshot-topaz-bass.txt",
       "previous_active_revision": {
-        "commit": "4341e24850101970996687e01b196bcc63ffa2a4",
-        "sha256": "a2332687b0e6ff40e66ec8dec0a4daf7b419b547d9b59cbed5af8700f650a16f",
-        "bytes": 6144,
+        "commit": "c4a6816bcf9703b5cb5d4958ccdc554d081704d4",
+        "sha256": "849847296de1c86522b7fec45c2235c46289eb5b3bd29b41a74b7ff732c06744",
+        "bytes": 6727,
         "title": "Manifest｜Knowledge OS v3.0"
       },
       "content_updated_after_migration": true,
@@ -48,6 +48,12 @@
           "commit": "196507ed9ba0f54f327b6f98ca96bfb0bcd83b21",
           "sha256": "e9370869ac9df949a90bf172401d4f974f5c192381074059d5dc3a8244ae3a74",
           "bytes": 5281,
+          "title": "Manifest｜Knowledge OS v3.0"
+        },
+        {
+          "commit": "4341e24850101970996687e01b196bcc63ffa2a4",
+          "sha256": "a2332687b0e6ff40e66ec8dec0a4daf7b419b547d9b59cbed5af8700f650a16f",
+          "bytes": 6144,
           "title": "Manifest｜Knowledge OS v3.0"
         }
       ]
@@ -343,6 +349,31 @@
       "created": "2026-12-23"
     },
     {
+      "id": "director-decision-engine",
+      "title": "12｜Cinematic Director Decision Engine v1.0",
+      "kind": "module",
+      "owner": "MÉLIÈS Cinematic OS project (original human-directed AI-assisted contribution)",
+      "source_id": "MELIES-DIRECTOR-DECISION-001",
+      "provenance": "Original module; research concepts from public OmniAiLab AI Director README and Skill overview, https://github.com/tomatoparkdao/omniailab-ai-director; no copied text, code or third-party assets.",
+      "rights_status": "project_original",
+      "license": "CC-BY-4.0",
+      "license_note": "Applies only to original module text; external source rights remain separate, not audited.",
+      "publication_status": "approved_for_public_raw_release",
+      "review_status": "original_contribution; static integration and file hashes checked; model output and external compatibility unverified",
+      "rights_evidence": "Repository owner requested the v5.1 upgrade on 2026-12-23.",
+      "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/director-decision-engine.txt",
+      "legacy_fallback": null,
+      "active_file": "director-decision-engine.txt",
+      "active_sha256": "c02ab1e43e9686e35d164b5049d8ab6bd86bc2a0a10d437599d3a1545ae660d3",
+      "active_bytes": 14119,
+      "original_snapshot_file": "director-decision-engine.txt",
+      "original_sha256": "c02ab1e43e9686e35d164b5049d8ab6bd86bc2a0a10d437599d3a1545ae660d3",
+      "original_bytes": 14119,
+      "content_modified_for_migration": false,
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/director-decision-engine.txt",
+      "created": "2026-12-23"
+    },
+    {
       "id": "tall-camel",
       "title": "LinkedIn Strategic Content Engine v2.1",
       "kind": "entrypoint",
@@ -392,7 +423,7 @@
     },
     {
       "id": "swift-hyena",
-      "title": "MÉLIÈS Cinematic Director Engine v5.0",
+      "title": "MÉLIÈS Cinematic Director Engine v5.1",
       "kind": "entrypoint",
       "owner": "Original authors and contributors as credited in source; account holder confirmed redistribution (not blanket ownership)",
       "source_id": "SHARENOTES-swift-hyena",
@@ -406,18 +437,18 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
       "legacy_fallback": "https://sharenotes.dev/swift-hyena/raw",
       "active_file": "swift-hyena.txt",
-      "active_sha256": "3d353989f1060e5a79a915cb812338bc2eec7abec60ab8a1b87deac5b7683765",
-      "active_bytes": 39927,
+      "active_sha256": "ba5086b20630dfb801984094e753e5c1b750ee393358ca6df1b17cac2433aec5",
+      "active_bytes": 42147,
       "original_snapshot_file": "snapshot-swift-hyena.txt",
       "original_sha256": "133a53fcf09c1b030aa48460d68749fed87ee39ef75fb95b0825ff7377a8e04b",
       "original_bytes": 32178,
       "content_modified_for_migration": true,
       "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/snapshot-swift-hyena.txt",
       "previous_active_revision": {
-        "commit": "4341e24850101970996687e01b196bcc63ffa2a4",
-        "sha256": "db67ec51eb781482631a25e63af6af3171c9a88aa40bba98df098abca5e6d965",
-        "bytes": 37917,
-        "title": "MÉLIÈS Cinematic Director Engine v4.6"
+        "commit": "c4a6816bcf9703b5cb5d4958ccdc554d081704d4",
+        "sha256": "3d353989f1060e5a79a915cb812338bc2eec7abec60ab8a1b87deac5b7683765",
+        "bytes": 39927,
+        "title": "MÉLIÈS Cinematic Director Engine v5.0"
       },
       "content_updated_after_migration": true,
       "last_updated": "2026-12-23",
@@ -428,6 +459,12 @@
           "sha256": "f1c5e267fae1516159740079248e99b781a7cd3d82929cf2509e69173da41fe3",
           "bytes": 33900,
           "title": "MÉLIÈS Cinematic Director Engine v4.5"
+        },
+        {
+          "commit": "4341e24850101970996687e01b196bcc63ffa2a4",
+          "sha256": "db67ec51eb781482631a25e63af6af3171c9a88aa40bba98df098abca5e6d965",
+          "bytes": 37917,
+          "title": "MÉLIÈS Cinematic Director Engine v4.6"
         }
       ]
     },
@@ -532,9 +569,10 @@
     }
   ],
   "last_updated": "2026-12-23",
-  "release": "AI Multimedia Production OS v1.0 / Cinematic Director Engine v5.0",
+  "release": "Cinematic Director Decision Engine v1.0 / Cinematic Director Engine v5.1",
   "release_history": [
     "Cinematic Emotional Engine v1.0 / Director Engine v4.6",
-    "Blogger HTML Article Engine v1.0 / original reference pack"
+    "Blogger HTML Article Engine v1.0 / original reference pack",
+    "AI Multimedia Production OS v1.0 / Cinematic Director Engine v5.0"
   ]
 }
