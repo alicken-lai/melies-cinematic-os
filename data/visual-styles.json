@@ -1,0 +1,2138 @@
+{
+  "version": "1.0",
+  "source": "https://github.com/Renhuai123/304-video-styles",
+  "source_blob": "0f5c726024c81731ef1cdc78f32dc30c36789f4c",
+  "license": "MIT",
+  "license_text": "MIT License\n\nCopyright (c) 2026 OURANIC\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "validation": "304 unique IDs, 17 categories; links and generation untested",
+  "styles": [
+    {
+      "id": "VS-001",
+      "category": "手绘与绘画",
+      "zh": "水彩",
+      "en": "Watercolor",
+      "source_id": 1
+    },
+    {
+      "id": "VS-002",
+      "category": "手绘与绘画",
+      "zh": "一笔画",
+      "en": "One-line drawing",
+      "source_id": 2
+    },
+    {
+      "id": "VS-003",
+      "category": "手绘与绘画",
+      "zh": "水粉插画 / 绘本",
+      "en": "Gouache & storybook",
+      "source_id": 3
+    },
+    {
+      "id": "VS-004",
+      "category": "手绘与绘画",
+      "zh": "铅笔素描 / 炭笔",
+      "en": "Pencil & charcoal",
+      "source_id": 4
+    },
+    {
+      "id": "VS-005",
+      "category": "手绘与绘画",
+      "zh": "油画厚涂",
+      "en": "Impasto oil",
+      "source_id": 5
+    },
+    {
+      "id": "VS-006",
+      "category": "手绘与绘画",
+      "zh": "蜡笔 / 油画棒",
+      "en": "Crayon",
+      "source_id": 6
+    },
+    {
+      "id": "VS-007",
+      "category": "手绘与绘画",
+      "zh": "手绘过程（一笔笔画出来）",
+      "en": "Drawn live",
+      "source_id": 7
+    },
+    {
+      "id": "VS-008",
+      "category": "手绘与绘画",
+      "zh": "印象派笔触",
+      "en": "Impressionism",
+      "source_id": 8
+    },
+    {
+      "id": "VS-009",
+      "category": "手绘与绘画",
+      "zh": "彩色铅笔",
+      "en": "Colored pencil",
+      "source_id": 9
+    },
+    {
+      "id": "VS-010",
+      "category": "手绘与绘画",
+      "zh": "涂鸦小画",
+      "en": "Doodle",
+      "source_id": 10
+    },
+    {
+      "id": "VS-011",
+      "category": "手绘与绘画",
+      "zh": "钢笔淡彩速写",
+      "en": "Pen & wash urban sketch",
+      "source_id": 11
+    },
+    {
+      "id": "VS-012",
+      "category": "手绘与绘画",
+      "zh": "点彩",
+      "en": "Pointillism",
+      "source_id": 12
+    },
+    {
+      "id": "VS-013",
+      "category": "手绘与绘画",
+      "zh": "圆珠笔涂鸦",
+      "en": "Ballpoint doodle",
+      "source_id": 13
+    },
+    {
+      "id": "VS-014",
+      "category": "手绘与绘画",
+      "zh": "单色线稿",
+      "en": "Line art",
+      "source_id": 14
+    },
+    {
+      "id": "VS-015",
+      "category": "手绘与绘画",
+      "zh": "风景油画（十九世纪荒野全景）",
+      "en": "Hudson River panorama",
+      "source_id": 15
+    },
+    {
+      "id": "VS-016",
+      "category": "手绘与绘画",
+      "zh": "餐巾纸草图",
+      "en": "Napkin sketch",
+      "source_id": 16
+    },
+    {
+      "id": "VS-017",
+      "category": "手绘与绘画",
+      "zh": "街头涂鸦喷漆",
+      "en": "Graffiti",
+      "source_id": 17
+    },
+    {
+      "id": "VS-018",
+      "category": "板书与手写笔记",
+      "zh": "白板讲解",
+      "en": "Whiteboard",
+      "source_id": 18
+    },
+    {
+      "id": "VS-019",
+      "category": "板书与手写笔记",
+      "zh": "黑板粉笔",
+      "en": "Chalkboard",
+      "source_id": 19
+    },
+    {
+      "id": "VS-020",
+      "category": "板书与手写笔记",
+      "zh": "视觉笔记 / 手账",
+      "en": "Sketchnote & journal",
+      "source_id": 20
+    },
+    {
+      "id": "VS-021",
+      "category": "板书与手写笔记",
+      "zh": "火柴人讲解",
+      "en": "Stick figure",
+      "source_id": 21
+    },
+    {
+      "id": "VS-022",
+      "category": "板书与手写笔记",
+      "zh": "贴纸讲解",
+      "en": "Sticker explainer",
+      "source_id": 22
+    },
+    {
+      "id": "VS-023",
+      "category": "板书与手写笔记",
+      "zh": "手账剪贴本",
+      "en": "Scrapbook",
+      "source_id": 23
+    },
+    {
+      "id": "VS-024",
+      "category": "板书与手写笔记",
+      "zh": "马克笔白纸速写",
+      "en": "Marker on paper",
+      "source_id": 24
+    },
+    {
+      "id": "VS-025",
+      "category": "板书与手写笔记",
+      "zh": "平板速写讲解",
+      "en": "Tablet sketch",
+      "source_id": 25
+    },
+    {
+      "id": "VS-026",
+      "category": "板书与手写笔记",
+      "zh": "便利贴墙",
+      "en": "Sticky-note wall",
+      "source_id": 26
+    },
+    {
+      "id": "VS-027",
+      "category": "中国风与各国民间美术",
+      "zh": "中国水墨",
+      "en": "Chinese ink wash",
+      "source_id": 27
+    },
+    {
+      "id": "VS-028",
+      "category": "中国风与各国民间美术",
+      "zh": "皮影戏",
+      "en": "Shadow puppetry",
+      "source_id": 28
+    },
+    {
+      "id": "VS-029",
+      "category": "中国风与各国民间美术",
+      "zh": "浮世绘",
+      "en": "Ukiyo-e",
+      "source_id": 29
+    },
+    {
+      "id": "VS-030",
+      "category": "中国风与各国民间美术",
+      "zh": "敦煌壁画",
+      "en": "Dunhuang murals",
+      "source_id": 30
+    },
+    {
+      "id": "VS-031",
+      "category": "中国风与各国民间美术",
+      "zh": "古风长卷 / 东方留白",
+      "en": "Classical Chinese scroll",
+      "source_id": 31
+    },
+    {
+      "id": "VS-032",
+      "category": "中国风与各国民间美术",
+      "zh": "红色剪纸",
+      "en": "Red paper-cut",
+      "source_id": 32
+    },
+    {
+      "id": "VS-033",
+      "category": "中国风与各国民间美术",
+      "zh": "青花瓷",
+      "en": "Blue-and-white porcelain",
+      "source_id": 33
+    },
+    {
+      "id": "VS-034",
+      "category": "中国风与各国民间美术",
+      "zh": "年画",
+      "en": "New Year woodblock print",
+      "source_id": 34
+    },
+    {
+      "id": "VS-035",
+      "category": "中国风与各国民间美术",
+      "zh": "书法",
+      "en": "Calligraphy",
+      "source_id": 35
+    },
+    {
+      "id": "VS-036",
+      "category": "中国风与各国民间美术",
+      "zh": "漆屏金箔",
+      "en": "Lacquer screen",
+      "source_id": 36
+    },
+    {
+      "id": "VS-037",
+      "category": "中国风与各国民间美术",
+      "zh": "土耳其湿拓画",
+      "en": "Ebru marbling",
+      "source_id": 37
+    },
+    {
+      "id": "VS-038",
+      "category": "中国风与各国民间美术",
+      "zh": "工笔 / 青绿山水",
+      "en": "Gongbi & blue-green landscape",
+      "source_id": 38
+    },
+    {
+      "id": "VS-039",
+      "category": "中国风与各国民间美术",
+      "zh": "京剧脸谱",
+      "en": "Peking opera masks",
+      "source_id": 39
+    },
+    {
+      "id": "VS-040",
+      "category": "中国风与各国民间美术",
+      "zh": "国潮",
+      "en": "Guochao festive",
+      "source_id": 40
+    },
+    {
+      "id": "VS-041",
+      "category": "中国风与各国民间美术",
+      "zh": "汉字演变",
+      "en": "Evolution of Chinese characters",
+      "source_id": 41
+    },
+    {
+      "id": "VS-042",
+      "category": "中国风与各国民间美术",
+      "zh": "金缮（碎瓷修复）",
+      "en": "Kintsugi",
+      "source_id": 42
+    },
+    {
+      "id": "VS-043",
+      "category": "中国风与各国民间美术",
+      "zh": "掐丝珐琅",
+      "en": "Cloisonné",
+      "source_id": 43
+    },
+    {
+      "id": "VS-044",
+      "category": "中国风与各国民间美术",
+      "zh": "波斯细密画",
+      "en": "Persian miniature",
+      "source_id": 44
+    },
+    {
+      "id": "VS-045",
+      "category": "中国风与各国民间美术",
+      "zh": "印度 Madhubani 民画",
+      "en": "Madhubani",
+      "source_id": 45
+    },
+    {
+      "id": "VS-046",
+      "category": "中国风与各国民间美术",
+      "zh": "韩国民画",
+      "en": "Korean minhwa",
+      "source_id": 46
+    },
+    {
+      "id": "VS-047",
+      "category": "中国风与各国民间美术",
+      "zh": "葡萄牙瓷砖画",
+      "en": "Azulejo tiles",
+      "source_id": 47
+    },
+    {
+      "id": "VS-048",
+      "category": "中国风与各国民间美术",
+      "zh": "阿根廷 Fileteado 招牌画",
+      "en": "Fileteado",
+      "source_id": 48
+    },
+    {
+      "id": "VS-049",
+      "category": "中国风与各国民间美术",
+      "zh": "秘鲁 Chicha 荧光海报",
+      "en": "Chicha poster",
+      "source_id": 49
+    },
+    {
+      "id": "VS-050",
+      "category": "中国风与各国民间美术",
+      "zh": "印尼 Nusantara 蜡染纹样",
+      "en": "Nusantara batik",
+      "source_id": 50
+    },
+    {
+      "id": "VS-051",
+      "category": "中国风与各国民间美术",
+      "zh": "越南东湖 / 行鼓民间画",
+      "en": "Dong Ho & Hang Trong prints",
+      "source_id": 51
+    },
+    {
+      "id": "VS-052",
+      "category": "中国风与各国民间美术",
+      "zh": "越南水上木偶 / 面塑",
+      "en": "Water puppets & tò he",
+      "source_id": 52
+    },
+    {
+      "id": "VS-053",
+      "category": "中国风与各国民间美术",
+      "zh": "铜鼓纹",
+      "en": "Bronze drum",
+      "source_id": 53
+    },
+    {
+      "id": "VS-054",
+      "category": "中国风与各国民间美术",
+      "zh": "东欧民间故事画",
+      "en": "Folk tale",
+      "source_id": 54
+    },
+    {
+      "id": "VS-055",
+      "category": "中国风与各国民间美术",
+      "zh": "走马灯",
+      "en": "Zoetrope lantern",
+      "source_id": 55
+    },
+    {
+      "id": "VS-056",
+      "category": "中国风与各国民间美术",
+      "zh": "中式点心模具印字",
+      "en": "Mooncake mold",
+      "source_id": 56
+    },
+    {
+      "id": "VS-057",
+      "category": "印刷与版画",
+      "zh": "孔版印刷",
+      "en": "Risograph",
+      "source_id": 57
+    },
+    {
+      "id": "VS-058",
+      "category": "印刷与版画",
+      "zh": "丝网海报 / 复古旅行海报",
+      "en": "Silkscreen travel poster",
+      "source_id": 58
+    },
+    {
+      "id": "VS-059",
+      "category": "印刷与版画",
+      "zh": "木刻版画",
+      "en": "Woodcut",
+      "source_id": 59
+    },
+    {
+      "id": "VS-060",
+      "category": "印刷与版画",
+      "zh": "铜版画 / 博物图谱",
+      "en": "Engraving & botanical plate",
+      "source_id": 60
+    },
+    {
+      "id": "VS-061",
+      "category": "印刷与版画",
+      "zh": "波普 / 网点漫画",
+      "en": "Pop art & Ben-Day dots",
+      "source_id": 61
+    },
+    {
+      "id": "VS-062",
+      "category": "印刷与版画",
+      "zh": "半调网点",
+      "en": "Halftone",
+      "source_id": 62
+    },
+    {
+      "id": "VS-063",
+      "category": "印刷与版画",
+      "zh": "复印小杂志",
+      "en": "Photocopy zine",
+      "source_id": 63
+    },
+    {
+      "id": "VS-064",
+      "category": "印刷与版画",
+      "zh": "复古报纸",
+      "en": "Vintage newspaper",
+      "source_id": 64
+    },
+    {
+      "id": "VS-065",
+      "category": "印刷与版画",
+      "zh": "亚麻胶版画",
+      "en": "Linocut",
+      "source_id": 65
+    },
+    {
+      "id": "VS-066",
+      "category": "印刷与版画",
+      "zh": "刮版画",
+      "en": "Scratchboard",
+      "source_id": 66
+    },
+    {
+      "id": "VS-067",
+      "category": "印刷与版画",
+      "zh": "地下迷幻海报",
+      "en": "Psychedelic poster",
+      "source_id": 67
+    },
+    {
+      "id": "VS-068",
+      "category": "印刷与版画",
+      "zh": "蓝晒",
+      "en": "Cyanotype",
+      "source_id": 68
+    },
+    {
+      "id": "VS-069",
+      "category": "印刷与版画",
+      "zh": "邮票 / 印章",
+      "en": "Stamps",
+      "source_id": 69
+    },
+    {
+      "id": "VS-070",
+      "category": "印刷与版画",
+      "zh": "纸币防伪纹",
+      "en": "Guilloché",
+      "source_id": 70
+    },
+    {
+      "id": "VS-071",
+      "category": "印刷与版画",
+      "zh": "剪报拼字",
+      "en": "Ransom note",
+      "source_id": 71
+    },
+    {
+      "id": "VS-072",
+      "category": "印刷与版画",
+      "zh": "火柴盒 / 马戏团海报",
+      "en": "Circus poster",
+      "source_id": 72
+    },
+    {
+      "id": "VS-073",
+      "category": "印刷与版画",
+      "zh": "纹身贴图",
+      "en": "Tattoo flash",
+      "source_id": 73
+    },
+    {
+      "id": "VS-074",
+      "category": "印刷与版画",
+      "zh": "杂志封面 / 通俗小说封面",
+      "en": "Pulp cover",
+      "source_id": 74
+    },
+    {
+      "id": "VS-075",
+      "category": "印刷与版画",
+      "zh": "复古版画拼贴",
+      "en": "Vintage engraving collage",
+      "source_id": 75
+    },
+    {
+      "id": "VS-076",
+      "category": "平面设计与文字排版",
+      "zh": "动态文字",
+      "en": "Kinetic typography",
+      "source_id": 76
+    },
+    {
+      "id": "VS-077",
+      "category": "平面设计与文字排版",
+      "zh": "瑞士网格排版",
+      "en": "Swiss typography",
+      "source_id": 77
+    },
+    {
+      "id": "VS-078",
+      "category": "平面设计与文字排版",
+      "zh": "杂志编辑排版",
+      "en": "Editorial magazine",
+      "source_id": 78
+    },
+    {
+      "id": "VS-079",
+      "category": "平面设计与文字排版",
+      "zh": "包豪斯几何",
+      "en": "Bauhaus",
+      "source_id": 79
+    },
+    {
+      "id": "VS-080",
+      "category": "平面设计与文字排版",
+      "zh": "装饰艺术",
+      "en": "Art Deco",
+      "source_id": 80
+    },
+    {
+      "id": "VS-081",
+      "category": "平面设计与文字排版",
+      "zh": "大色块海报",
+      "en": "Colour-block poster",
+      "source_id": 81
+    },
+    {
+      "id": "VS-082",
+      "category": "平面设计与文字排版",
+      "zh": "孟菲斯",
+      "en": "Memphis",
+      "source_id": 82
+    },
+    {
+      "id": "VS-083",
+      "category": "平面设计与文字排版",
+      "zh": "构成主义",
+      "en": "Constructivism",
+      "source_id": 83
+    },
+    {
+      "id": "VS-084",
+      "category": "平面设计与文字排版",
+      "zh": "新野兽派",
+      "en": "Neo-brutalism",
+      "source_id": 84
+    },
+    {
+      "id": "VS-085",
+      "category": "平面设计与文字排版",
+      "zh": "综艺花字",
+      "en": "Variety-show captions",
+      "source_id": 85
+    },
+    {
+      "id": "VS-086",
+      "category": "平面设计与文字排版",
+      "zh": "60 年代片头（索尔·巴斯）",
+      "en": "Saul Bass titles",
+      "source_id": 86
+    },
+    {
+      "id": "VS-087",
+      "category": "平面设计与文字排版",
+      "zh": "象形图形",
+      "en": "Pictogram & ISOTYPE",
+      "source_id": 87
+    },
+    {
+      "id": "VS-088",
+      "category": "平面设计与文字排版",
+      "zh": "剪影",
+      "en": "Silhouette",
+      "source_id": 88
+    },
+    {
+      "id": "VS-089",
+      "category": "平面设计与文字排版",
+      "zh": "暗金线描 / 黑金",
+      "en": "Black & gold line",
+      "source_id": 89
+    },
+    {
+      "id": "VS-090",
+      "category": "平面设计与文字排版",
+      "zh": "新艺术",
+      "en": "Art Nouveau",
+      "source_id": 90
+    },
+    {
+      "id": "VS-091",
+      "category": "平面设计与文字排版",
+      "zh": "中世纪现代",
+      "en": "Mid-century modern",
+      "source_id": 91
+    },
+    {
+      "id": "VS-092",
+      "category": "平面设计与文字排版",
+      "zh": "错视艺术",
+      "en": "Op art",
+      "source_id": 92
+    },
+    {
+      "id": "VS-093",
+      "category": "平面设计与文字排版",
+      "zh": "旋转花纹几何拼贴",
+      "en": "Truchet & tiling",
+      "source_id": 93
+    },
+    {
+      "id": "VS-094",
+      "category": "平面设计与文字排版",
+      "zh": "品牌图形",
+      "en": "Brand motion graphics",
+      "source_id": 94
+    },
+    {
+      "id": "VS-095",
+      "category": "平面设计与文字排版",
+      "zh": "Logo 演绎",
+      "en": "Logo reveal",
+      "source_id": 95
+    },
+    {
+      "id": "VS-096",
+      "category": "平面设计与文字排版",
+      "zh": "歌词 MV",
+      "en": "Lyric video",
+      "source_id": 96
+    },
+    {
+      "id": "VS-097",
+      "category": "平面设计与文字排版",
+      "zh": "打字机 / 光标打字",
+      "en": "Typewriter",
+      "source_id": 97
+    },
+    {
+      "id": "VS-098",
+      "category": "平面设计与文字排版",
+      "zh": "字符雨 / 文字粒子",
+      "en": "Type rain",
+      "source_id": 98
+    },
+    {
+      "id": "VS-099",
+      "category": "平面设计与文字排版",
+      "zh": "丝线缠绕",
+      "en": "String art",
+      "source_id": 99
+    },
+    {
+      "id": "VS-100",
+      "category": "平面设计与文字排版",
+      "zh": "2.5D 广告牌",
+      "en": "2.5D billboard",
+      "source_id": 100
+    },
+    {
+      "id": "VS-101",
+      "category": "美术史与名画",
+      "zh": "彩绘玻璃",
+      "en": "Stained glass",
+      "source_id": 101
+    },
+    {
+      "id": "VS-102",
+      "category": "美术史与名画",
+      "zh": "中世纪手抄本金箔",
+      "en": "Illuminated manuscript",
+      "source_id": 102
+    },
+    {
+      "id": "VS-103",
+      "category": "美术史与名画",
+      "zh": "马赛克",
+      "en": "Mosaic",
+      "source_id": 103
+    },
+    {
+      "id": "VS-104",
+      "category": "美术史与名画",
+      "zh": "洞穴岩画",
+      "en": "Cave painting",
+      "source_id": 104
+    },
+    {
+      "id": "VS-105",
+      "category": "美术史与名画",
+      "zh": "埃及壁画",
+      "en": "Egyptian mural",
+      "source_id": 105
+    },
+    {
+      "id": "VS-106",
+      "category": "美术史与名画",
+      "zh": "马蒂斯剪纸",
+      "en": "Matisse cut-outs",
+      "source_id": 106
+    },
+    {
+      "id": "VS-107",
+      "category": "美术史与名画",
+      "zh": "达利超现实",
+      "en": "Surrealism",
+      "source_id": 107
+    },
+    {
+      "id": "VS-108",
+      "category": "美术史与名画",
+      "zh": "塔罗牌",
+      "en": "Tarot",
+      "source_id": 108
+    },
+    {
+      "id": "VS-109",
+      "category": "美术史与名画",
+      "zh": "希腊黑绘陶",
+      "en": "Greek vase",
+      "source_id": 109
+    },
+    {
+      "id": "VS-110",
+      "category": "美术史与名画",
+      "zh": "贝叶挂毯",
+      "en": "Bayeux tapestry",
+      "source_id": 110
+    },
+    {
+      "id": "VS-111",
+      "category": "美术史与名画",
+      "zh": "文艺复兴",
+      "en": "Renaissance",
+      "source_id": 111
+    },
+    {
+      "id": "VS-112",
+      "category": "美术史与名画",
+      "zh": "巴洛克 / 威尼斯风景",
+      "en": "Baroque",
+      "source_id": 112
+    },
+    {
+      "id": "VS-113",
+      "category": "美术史与名画",
+      "zh": "伦勃朗明暗",
+      "en": "Rembrandt",
+      "source_id": 113
+    },
+    {
+      "id": "VS-114",
+      "category": "美术史与名画",
+      "zh": "梵高",
+      "en": "Van Gogh",
+      "source_id": 114
+    },
+    {
+      "id": "VS-115",
+      "category": "美术史与名画",
+      "zh": "莫奈 / 雷诺阿等印象派大师",
+      "en": "Monet & peers",
+      "source_id": 115
+    },
+    {
+      "id": "VS-116",
+      "category": "美术史与名画",
+      "zh": "高更",
+      "en": "Gauguin",
+      "source_id": 116
+    },
+    {
+      "id": "VS-117",
+      "category": "美术史与名画",
+      "zh": "克里姆特",
+      "en": "Klimt",
+      "source_id": 117
+    },
+    {
+      "id": "VS-118",
+      "category": "美术史与名画",
+      "zh": "蒙克",
+      "en": "Munch",
+      "source_id": 118
+    },
+    {
+      "id": "VS-119",
+      "category": "美术史与名画",
+      "zh": "立体主义",
+      "en": "Cubism",
+      "source_id": 119
+    },
+    {
+      "id": "VS-120",
+      "category": "美术史与名画",
+      "zh": "毕加索蓝色时期",
+      "en": "Picasso blue",
+      "source_id": 120
+    },
+    {
+      "id": "VS-121",
+      "category": "美术史与名画",
+      "zh": "夏加尔",
+      "en": "Chagall",
+      "source_id": 121
+    },
+    {
+      "id": "VS-122",
+      "category": "美术史与名画",
+      "zh": "霍珀",
+      "en": "Hopper",
+      "source_id": 122
+    },
+    {
+      "id": "VS-123",
+      "category": "美术史与名画",
+      "zh": "草间弥生波点",
+      "en": "Kusama dots",
+      "source_id": 123
+    },
+    {
+      "id": "VS-124",
+      "category": "美术史与名画",
+      "zh": "凯斯·哈林",
+      "en": "Keith Haring",
+      "source_id": 124
+    },
+    {
+      "id": "VS-125",
+      "category": "美术史与名画",
+      "zh": "早期光追 CGI",
+      "en": "Early ray-tracing",
+      "source_id": 125
+    },
+    {
+      "id": "VS-126",
+      "category": "卡通与动漫",
+      "zh": "扁平矢量",
+      "en": "Flat vector",
+      "source_id": 126
+    },
+    {
+      "id": "VS-127",
+      "category": "卡通与动漫",
+      "zh": "黑白漫画分格",
+      "en": "Manga panels",
+      "source_id": 127
+    },
+    {
+      "id": "VS-128",
+      "category": "卡通与动漫",
+      "zh": "美式超级英雄漫画",
+      "en": "Superhero comic",
+      "source_id": 128
+    },
+    {
+      "id": "VS-129",
+      "category": "卡通与动漫",
+      "zh": "1930 橡皮管卡通",
+      "en": "Rubber hose",
+      "source_id": 129
+    },
+    {
+      "id": "VS-130",
+      "category": "卡通与动漫",
+      "zh": "80 / 90 年代日漫",
+      "en": "Retro anime",
+      "source_id": 130
+    },
+    {
+      "id": "VS-131",
+      "category": "卡通与动漫",
+      "zh": "抖动线条逐帧",
+      "en": "Line boil",
+      "source_id": 131
+    },
+    {
+      "id": "VS-132",
+      "category": "卡通与动漫",
+      "zh": "粗描边卡通",
+      "en": "Bold-outline cartoon",
+      "source_id": 132
+    },
+    {
+      "id": "VS-133",
+      "category": "卡通与动漫",
+      "zh": "日式动画",
+      "en": "Anime",
+      "source_id": 133
+    },
+    {
+      "id": "VS-134",
+      "category": "卡通与动漫",
+      "zh": "Q 版 / 卡哇伊",
+      "en": "Chibi & kawaii",
+      "source_id": 134
+    },
+    {
+      "id": "VS-135",
+      "category": "卡通与动漫",
+      "zh": "成人动画（Rick & Morty / 南方公园）",
+      "en": "Adult TV toon",
+      "source_id": 135
+    },
+    {
+      "id": "VS-136",
+      "category": "卡通与动漫",
+      "zh": "搞笑历史卡通",
+      "en": "Comic history",
+      "source_id": 136
+    },
+    {
+      "id": "VS-137",
+      "category": "卡通与动漫",
+      "zh": "颗粒扁平插画",
+      "en": "Grain shading",
+      "source_id": 137
+    },
+    {
+      "id": "VS-138",
+      "category": "卡通与动漫",
+      "zh": "怪诞小人手绘",
+      "en": "Quirky ink character",
+      "source_id": 138
+    },
+    {
+      "id": "VS-139",
+      "category": "卡通与动漫",
+      "zh": "美国黄金年代卡通",
+      "en": "Golden-age cartoon",
+      "source_id": 139
+    },
+    {
+      "id": "VS-140",
+      "category": "卡通与动漫",
+      "zh": "50 年代扁平卡通",
+      "en": "Mid-century cartoon",
+      "source_id": 140
+    },
+    {
+      "id": "VS-141",
+      "category": "卡通与动漫",
+      "zh": "吉卜力水彩背景",
+      "en": "Ghibli",
+      "source_id": 141
+    },
+    {
+      "id": "VS-142",
+      "category": "卡通与动漫",
+      "zh": "新海诚光影",
+      "en": "Shinkai",
+      "source_id": 142
+    },
+    {
+      "id": "VS-143",
+      "category": "卡通与动漫",
+      "zh": "清线漫画",
+      "en": "Ligne claire",
+      "source_id": 143
+    },
+    {
+      "id": "VS-144",
+      "category": "卡通与动漫",
+      "zh": "Vocaloid 手书 MV",
+      "en": "Vocaloid lyric MV",
+      "source_id": 144
+    },
+    {
+      "id": "VS-145",
+      "category": "图解与线稿",
+      "zh": "工程蓝图",
+      "en": "Blueprint",
+      "source_id": 145
+    },
+    {
+      "id": "VS-146",
+      "category": "图解与线稿",
+      "zh": "等距图解 / 2.5D",
+      "en": "Isometric",
+      "source_id": 146
+    },
+    {
+      "id": "VS-147",
+      "category": "图解与线稿",
+      "zh": "数学可视化（3Blue1Brown）",
+      "en": "Math viz",
+      "source_id": 147
+    },
+    {
+      "id": "VS-148",
+      "category": "图解与线稿",
+      "zh": "爆炸拆解",
+      "en": "Exploded teardown",
+      "source_id": 148
+    },
+    {
+      "id": "VS-149",
+      "category": "图解与线稿",
+      "zh": "线稿图解",
+      "en": "Line-art diagram",
+      "source_id": 149
+    },
+    {
+      "id": "VS-150",
+      "category": "图解与线稿",
+      "zh": "剖面透视",
+      "en": "Cutaway",
+      "source_id": 150
+    },
+    {
+      "id": "VS-151",
+      "category": "图解与线稿",
+      "zh": "说明书插画",
+      "en": "Instruction manual",
+      "source_id": 151
+    },
+    {
+      "id": "VS-152",
+      "category": "图解与线稿",
+      "zh": "关系图 / 星图连线",
+      "en": "Node graph",
+      "source_id": 152
+    },
+    {
+      "id": "VS-153",
+      "category": "图解与线稿",
+      "zh": "机械联动",
+      "en": "Mechanism",
+      "source_id": 153
+    },
+    {
+      "id": "VS-154",
+      "category": "图解与线稿",
+      "zh": "流水线 / 流程图",
+      "en": "Flow diagram",
+      "source_id": 154
+    },
+    {
+      "id": "VS-155",
+      "category": "图解与线稿",
+      "zh": "示波器曲线",
+      "en": "Oscilloscope",
+      "source_id": 155
+    },
+    {
+      "id": "VS-156",
+      "category": "图解与线稿",
+      "zh": "军事战术图解",
+      "en": "Military tactics diagram",
+      "source_id": 156
+    },
+    {
+      "id": "VS-157",
+      "category": "图解与线稿",
+      "zh": "笔式绘图仪",
+      "en": "Pen plotter",
+      "source_id": 157
+    },
+    {
+      "id": "VS-158",
+      "category": "图解与线稿",
+      "zh": "医学解剖图",
+      "en": "Medical anatomy",
+      "source_id": 158
+    },
+    {
+      "id": "VS-159",
+      "category": "图解与线稿",
+      "zh": "工程受力 / 土木图",
+      "en": "Engineering force diagram",
+      "source_id": 159
+    },
+    {
+      "id": "VS-160",
+      "category": "图解与线稿",
+      "zh": "工程简报板",
+      "en": "Engineering briefing board",
+      "source_id": 160
+    },
+    {
+      "id": "VS-161",
+      "category": "图解与线稿",
+      "zh": "黑底图形讲解",
+      "en": "Dark-ground motion explainer",
+      "source_id": 161
+    },
+    {
+      "id": "VS-162",
+      "category": "数据、地图与档案",
+      "zh": "数据图表动画",
+      "en": "Data viz",
+      "source_id": 162
+    },
+    {
+      "id": "VS-163",
+      "category": "数据、地图与档案",
+      "zh": "地图讲解",
+      "en": "Map explainer",
+      "source_id": 163
+    },
+    {
+      "id": "VS-164",
+      "category": "数据、地图与档案",
+      "zh": "地铁线路图",
+      "en": "Transit map",
+      "source_id": 164
+    },
+    {
+      "id": "VS-165",
+      "category": "数据、地图与档案",
+      "zh": "侦探线索板",
+      "en": "Evidence board",
+      "source_id": 165
+    },
+    {
+      "id": "VS-166",
+      "category": "数据、地图与档案",
+      "zh": "时间线",
+      "en": "Timeline",
+      "source_id": 166
+    },
+    {
+      "id": "VS-167",
+      "category": "数据、地图与档案",
+      "zh": "热成像",
+      "en": "Thermal camera",
+      "source_id": 167
+    },
+    {
+      "id": "VS-168",
+      "category": "数据、地图与档案",
+      "zh": "数据实物化",
+      "en": "Data physicalization",
+      "source_id": 168
+    },
+    {
+      "id": "VS-169",
+      "category": "数据、地图与档案",
+      "zh": "尺度对比",
+      "en": "Scale comparison",
+      "source_id": 169
+    },
+    {
+      "id": "VS-170",
+      "category": "数据、地图与档案",
+      "zh": "点云扫描",
+      "en": "LiDAR point cloud",
+      "source_id": 170
+    },
+    {
+      "id": "VS-171",
+      "category": "数据、地图与档案",
+      "zh": "卫星简报",
+      "en": "Satellite briefing",
+      "source_id": 171
+    },
+    {
+      "id": "VS-172",
+      "category": "数据、地图与档案",
+      "zh": "星图",
+      "en": "Star chart",
+      "source_id": 172
+    },
+    {
+      "id": "VS-173",
+      "category": "数据、地图与档案",
+      "zh": "显微镜",
+      "en": "Microscope",
+      "source_id": 173
+    },
+    {
+      "id": "VS-174",
+      "category": "数据、地图与档案",
+      "zh": "雷达扫描",
+      "en": "Radar sweep",
+      "source_id": 174
+    },
+    {
+      "id": "VS-175",
+      "category": "数据、地图与档案",
+      "zh": "等高线",
+      "en": "Contour lines",
+      "source_id": 175
+    },
+    {
+      "id": "VS-176",
+      "category": "数据、地图与档案",
+      "zh": "柱状图赛跑",
+      "en": "Bar chart race",
+      "source_id": 176
+    },
+    {
+      "id": "VS-177",
+      "category": "数据、地图与档案",
+      "zh": "小人模拟实验",
+      "en": "Blob simulation",
+      "source_id": 177
+    },
+    {
+      "id": "VS-178",
+      "category": "数据、地图与档案",
+      "zh": "档案看片台",
+      "en": "Archive light table",
+      "source_id": 178
+    },
+    {
+      "id": "VS-179",
+      "category": "数据、地图与档案",
+      "zh": "X 光 / 安检",
+      "en": "X-ray",
+      "source_id": 179
+    },
+    {
+      "id": "VS-180",
+      "category": "数据、地图与档案",
+      "zh": "立体地形",
+      "en": "3D terrain",
+      "source_id": 180
+    },
+    {
+      "id": "VS-181",
+      "category": "数据、地图与档案",
+      "zh": "山脊线图",
+      "en": "Ridgeline plot",
+      "source_id": 181
+    },
+    {
+      "id": "VS-182",
+      "category": "电子游戏",
+      "zh": "8 / 16 位像素",
+      "en": "Pixel art",
+      "source_id": 182
+    },
+    {
+      "id": "VS-183",
+      "category": "电子游戏",
+      "zh": "我的世界 / 体素",
+      "en": "Voxel",
+      "source_id": 183
+    },
+    {
+      "id": "VS-184",
+      "category": "电子游戏",
+      "zh": "PS1 低模",
+      "en": "PS1",
+      "source_id": 184
+    },
+    {
+      "id": "VS-185",
+      "category": "电子游戏",
+      "zh": "RPG 对话任务",
+      "en": "RPG quest",
+      "source_id": 185
+    },
+    {
+      "id": "VS-186",
+      "category": "电子游戏",
+      "zh": "罗布乐思方块人",
+      "en": "Roblox blocks",
+      "source_id": 186
+    },
+    {
+      "id": "VS-187",
+      "category": "电子游戏",
+      "zh": "街机",
+      "en": "Arcade",
+      "source_id": 187
+    },
+    {
+      "id": "VS-188",
+      "category": "电子游戏",
+      "zh": "PS2 / 早期 3D 游戏",
+      "en": "PS2 era",
+      "source_id": 188
+    },
+    {
+      "id": "VS-189",
+      "category": "电子游戏",
+      "zh": "节奏游戏",
+      "en": "Rhythm game",
+      "source_id": 189
+    },
+    {
+      "id": "VS-190",
+      "category": "电子游戏",
+      "zh": "卡牌对战",
+      "en": "Card battle",
+      "source_id": 190
+    },
+    {
+      "id": "VS-191",
+      "category": "电子游戏",
+      "zh": "休闲小游戏画面",
+      "en": "Hyper-casual game",
+      "source_id": 191
+    },
+    {
+      "id": "VS-192",
+      "category": "电子游戏",
+      "zh": "2.5D 像素",
+      "en": "HD-2D",
+      "source_id": 192
+    },
+    {
+      "id": "VS-193",
+      "category": "电子游戏",
+      "zh": "模拟人生式",
+      "en": "Life sim",
+      "source_id": 193
+    },
+    {
+      "id": "VS-194",
+      "category": "电子游戏",
+      "zh": "横版过关",
+      "en": "Platformer",
+      "source_id": 194
+    },
+    {
+      "id": "VS-195",
+      "category": "电子游戏",
+      "zh": "微游戏快闪",
+      "en": "Microgame",
+      "source_id": 195
+    },
+    {
+      "id": "VS-196",
+      "category": "3D、材质与微缩",
+      "zh": "低多边形",
+      "en": "Low poly",
+      "source_id": 196
+    },
+    {
+      "id": "VS-197",
+      "category": "3D、材质与微缩",
+      "zh": "黏土",
+      "en": "Clay",
+      "source_id": 197
+    },
+    {
+      "id": "VS-198",
+      "category": "3D、材质与微缩",
+      "zh": "写实 3D 产品渲染",
+      "en": "3D product render",
+      "source_id": 198
+    },
+    {
+      "id": "VS-199",
+      "category": "3D、材质与微缩",
+      "zh": "软胶 3D 卡通",
+      "en": "Soft 3D cartoon",
+      "source_id": 199
+    },
+    {
+      "id": "VS-200",
+      "category": "3D、材质与微缩",
+      "zh": "玻璃 / 毛玻璃",
+      "en": "Glassmorphism",
+      "source_id": 200
+    },
+    {
+      "id": "VS-201",
+      "category": "3D、材质与微缩",
+      "zh": "大理石 / 流体",
+      "en": "Marble & fluid",
+      "source_id": 201
+    },
+    {
+      "id": "VS-202",
+      "category": "3D、材质与微缩",
+      "zh": "积木",
+      "en": "Brick toy",
+      "source_id": 202
+    },
+    {
+      "id": "VS-203",
+      "category": "3D、材质与微缩",
+      "zh": "移轴微缩",
+      "en": "Tilt-shift",
+      "source_id": 203
+    },
+    {
+      "id": "VS-204",
+      "category": "3D、材质与微缩",
+      "zh": "充气气球",
+      "en": "Inflatable",
+      "source_id": 204
+    },
+    {
+      "id": "VS-205",
+      "category": "3D、材质与微缩",
+      "zh": "布料 / 毛毡",
+      "en": "Felt & fabric",
+      "source_id": 205
+    },
+    {
+      "id": "VS-206",
+      "category": "3D、材质与微缩",
+      "zh": "液态金属 / 镀铬",
+      "en": "Liquid chrome",
+      "source_id": 206
+    },
+    {
+      "id": "VS-207",
+      "category": "3D、材质与微缩",
+      "zh": "太空宇宙",
+      "en": "Space & cosmos",
+      "source_id": 207
+    },
+    {
+      "id": "VS-208",
+      "category": "3D、材质与微缩",
+      "zh": "全息闪卡 / 镭射",
+      "en": "Holographic foil",
+      "source_id": 208
+    },
+    {
+      "id": "VS-209",
+      "category": "3D、材质与微缩",
+      "zh": "沙画 / 动力沙",
+      "en": "Sand art",
+      "source_id": 209
+    },
+    {
+      "id": "VS-210",
+      "category": "3D、材质与微缩",
+      "zh": "2D 角色 + 3D 场景",
+      "en": "2D characters in a 3D world",
+      "source_id": 210
+    },
+    {
+      "id": "VS-211",
+      "category": "3D、材质与微缩",
+      "zh": "Zack D Films 解剖式 3D",
+      "en": "Zack D Films",
+      "source_id": 211
+    },
+    {
+      "id": "VS-212",
+      "category": "3D、材质与微缩",
+      "zh": "三渲二",
+      "en": "Cel-shaded 3D",
+      "source_id": 212
+    },
+    {
+      "id": "VS-213",
+      "category": "3D、材质与微缩",
+      "zh": "等距小人场景",
+      "en": "Isometric crowd",
+      "source_id": 213
+    },
+    {
+      "id": "VS-214",
+      "category": "3D、材质与微缩",
+      "zh": "巨物科幻",
+      "en": "Monolith sci-fi",
+      "source_id": 214
+    },
+    {
+      "id": "VS-215",
+      "category": "3D、材质与微缩",
+      "zh": "暗黑奇幻",
+      "en": "Dark fantasy",
+      "source_id": 215
+    },
+    {
+      "id": "VS-216",
+      "category": "3D、材质与微缩",
+      "zh": "3D 城市",
+      "en": "3D city",
+      "source_id": 216
+    },
+    {
+      "id": "VS-217",
+      "category": "3D、材质与微缩",
+      "zh": "太空扁平科普（Kurzgesagt）",
+      "en": "Kurzgesagt",
+      "source_id": 217
+    },
+    {
+      "id": "VS-218",
+      "category": "3D、材质与微缩",
+      "zh": "俯拍平铺桌面",
+      "en": "Knolling / top-down table",
+      "source_id": 218
+    },
+    {
+      "id": "VS-219",
+      "category": "3D、材质与微缩",
+      "zh": "蜡笔立体世界",
+      "en": "Crayon world 3D",
+      "source_id": 219
+    },
+    {
+      "id": "VS-220",
+      "category": "3D、材质与微缩",
+      "zh": "白模投影",
+      "en": "Projection mapping",
+      "source_id": 220
+    },
+    {
+      "id": "VS-221",
+      "category": "3D、材质与微缩",
+      "zh": "蒸汽朋克",
+      "en": "Steampunk",
+      "source_id": 221
+    },
+    {
+      "id": "VS-222",
+      "category": "3D、材质与微缩",
+      "zh": "3D 历史重建",
+      "en": "3D historical rebuild",
+      "source_id": 222
+    },
+    {
+      "id": "VS-223",
+      "category": "3D、材质与微缩",
+      "zh": "3D 角色短剧",
+      "en": "3D character story short",
+      "source_id": 223
+    },
+    {
+      "id": "VS-224",
+      "category": "3D、材质与微缩",
+      "zh": "发光深海",
+      "en": "Bioluminescent deep sea",
+      "source_id": 224
+    },
+    {
+      "id": "VS-225",
+      "category": "3D、材质与微缩",
+      "zh": "微距特写",
+      "en": "Macro",
+      "source_id": 225
+    },
+    {
+      "id": "VS-226",
+      "category": "3D、材质与微缩",
+      "zh": "裸眼 3D 大屏",
+      "en": "Anamorphic LED billboard",
+      "source_id": 226
+    },
+    {
+      "id": "VS-227",
+      "category": "纸艺、布艺与定格",
+      "zh": "纸拼贴（Vox）",
+      "en": "Vox paper collage",
+      "source_id": 227
+    },
+    {
+      "id": "VS-228",
+      "category": "纸艺、布艺与定格",
+      "zh": "剪纸层叠",
+      "en": "Cut-paper layers",
+      "source_id": 228
+    },
+    {
+      "id": "VS-229",
+      "category": "纸艺、布艺与定格",
+      "zh": "立体书",
+      "en": "Pop-up book",
+      "source_id": 229
+    },
+    {
+      "id": "VS-230",
+      "category": "纸艺、布艺与定格",
+      "zh": "折纸",
+      "en": "Origami",
+      "source_id": 230
+    },
+    {
+      "id": "VS-231",
+      "category": "纸艺、布艺与定格",
+      "zh": "刺绣 / 十字绣",
+      "en": "Embroidery",
+      "source_id": 231
+    },
+    {
+      "id": "VS-232",
+      "category": "纸艺、布艺与定格",
+      "zh": "织物 / 编织",
+      "en": "Weaving & knit",
+      "source_id": 232
+    },
+    {
+      "id": "VS-233",
+      "category": "纸艺、布艺与定格",
+      "zh": "纸雕灯影",
+      "en": "Paper lightbox",
+      "source_id": 233
+    },
+    {
+      "id": "VS-234",
+      "category": "纸艺、布艺与定格",
+      "zh": "木偶 / 木头定格",
+      "en": "Wood stop-motion",
+      "source_id": 234
+    },
+    {
+      "id": "VS-235",
+      "category": "纸艺、布艺与定格",
+      "zh": "纸板定格",
+      "en": "Cardboard stop-motion",
+      "source_id": 235
+    },
+    {
+      "id": "VS-236",
+      "category": "胶片、录像与电影年代",
+      "zh": "80 年代合成波",
+      "en": "Synthwave",
+      "source_id": 236
+    },
+    {
+      "id": "VS-237",
+      "category": "胶片、录像与电影年代",
+      "zh": "电影预告片",
+      "en": "Movie trailer",
+      "source_id": 237
+    },
+    {
+      "id": "VS-238",
+      "category": "胶片、录像与电影年代",
+      "zh": "好莱坞电影感",
+      "en": "Cinematic",
+      "source_id": 238
+    },
+    {
+      "id": "VS-239",
+      "category": "胶片、录像与电影年代",
+      "zh": "1920 默片",
+      "en": "Silent film",
+      "source_id": 239
+    },
+    {
+      "id": "VS-240",
+      "category": "胶片、录像与电影年代",
+      "zh": "1920–30 新闻片",
+      "en": "Newsreel",
+      "source_id": 240
+    },
+    {
+      "id": "VS-241",
+      "category": "胶片、录像与电影年代",
+      "zh": "黑色电影",
+      "en": "Film noir",
+      "source_id": 241
+    },
+    {
+      "id": "VS-242",
+      "category": "胶片、录像与电影年代",
+      "zh": "蒸汽波",
+      "en": "Vaporwave",
+      "source_id": 242
+    },
+    {
+      "id": "VS-243",
+      "category": "胶片、录像与电影年代",
+      "zh": "VHS 录像带",
+      "en": "VHS tape",
+      "source_id": 243
+    },
+    {
+      "id": "VS-244",
+      "category": "胶片、录像与电影年代",
+      "zh": "打光短片",
+      "en": "Single-light drama",
+      "source_id": 244
+    },
+    {
+      "id": "VS-245",
+      "category": "胶片、录像与电影年代",
+      "zh": "70 年代复古",
+      "en": "70s retro",
+      "source_id": 245
+    },
+    {
+      "id": "VS-246",
+      "category": "胶片、录像与电影年代",
+      "zh": "后室 / 怪核",
+      "en": "Liminal & backrooms",
+      "source_id": 246
+    },
+    {
+      "id": "VS-247",
+      "category": "胶片、录像与电影年代",
+      "zh": "对称暖色（韦斯·安德森式）",
+      "en": "Symmetric pastel",
+      "source_id": 247
+    },
+    {
+      "id": "VS-248",
+      "category": "胶片、录像与电影年代",
+      "zh": "长曝光光轨",
+      "en": "Long exposure light trails",
+      "source_id": 248
+    },
+    {
+      "id": "VS-249",
+      "category": "胶片、录像与电影年代",
+      "zh": "老胶片",
+      "en": "Old film",
+      "source_id": 249
+    },
+    {
+      "id": "VS-250",
+      "category": "胶片、录像与电影年代",
+      "zh": "胶片直刻",
+      "en": "Scratch film",
+      "source_id": 250
+    },
+    {
+      "id": "VS-251",
+      "category": "胶片、录像与电影年代",
+      "zh": "恐怖片",
+      "en": "Horror",
+      "source_id": 251
+    },
+    {
+      "id": "VS-252",
+      "category": "胶片、录像与电影年代",
+      "zh": "霓虹抽帧（王家卫式）",
+      "en": "Neon step-print",
+      "source_id": 252
+    },
+    {
+      "id": "VS-253",
+      "category": "胶片、录像与电影年代",
+      "zh": "双重曝光",
+      "en": "Double exposure",
+      "source_id": 253
+    },
+    {
+      "id": "VS-254",
+      "category": "胶片、录像与电影年代",
+      "zh": "舞台剧场",
+      "en": "Stage theatre",
+      "source_id": 254
+    },
+    {
+      "id": "VS-255",
+      "category": "胶片、录像与电影年代",
+      "zh": "复古未来主义",
+      "en": "Retro-futurism",
+      "source_id": 255
+    },
+    {
+      "id": "VS-256",
+      "category": "胶片、录像与电影年代",
+      "zh": "旧学院风",
+      "en": "Dark academia",
+      "source_id": 256
+    },
+    {
+      "id": "VS-257",
+      "category": "胶片、录像与电影年代",
+      "zh": "哥特",
+      "en": "Gothic mood",
+      "source_id": 257
+    },
+    {
+      "id": "VS-258",
+      "category": "剪辑、纪实与新闻",
+      "zh": "体育转播 / 战术板",
+      "en": "Sports telestrator",
+      "source_id": 258
+    },
+    {
+      "id": "VS-259",
+      "category": "剪辑、纪实与新闻",
+      "zh": "口播加图形",
+      "en": "Talking head + graphics",
+      "source_id": 259
+    },
+    {
+      "id": "VS-260",
+      "category": "剪辑、纪实与新闻",
+      "zh": "电视新闻包装",
+      "en": "Broadcast news",
+      "source_id": 260
+    },
+    {
+      "id": "VS-261",
+      "category": "剪辑、纪实与新闻",
+      "zh": "纪录片照片推拉",
+      "en": "Documentary pan & zoom",
+      "source_id": 261
+    },
+    {
+      "id": "VS-262",
+      "category": "剪辑、纪实与新闻",
+      "zh": "视觉调查",
+      "en": "Visual investigation",
+      "source_id": 262
+    },
+    {
+      "id": "VS-263",
+      "category": "剪辑、纪实与新闻",
+      "zh": "倒计时分屏",
+      "en": "Countdown split-screen",
+      "source_id": 263
+    },
+    {
+      "id": "VS-264",
+      "category": "剪辑、纪实与新闻",
+      "zh": "字幕新闻",
+      "en": "Caption news",
+      "source_id": 264
+    },
+    {
+      "id": "VS-265",
+      "category": "剪辑、纪实与新闻",
+      "zh": "卡点混剪",
+      "en": "Beat-cut montage",
+      "source_id": 265
+    },
+    {
+      "id": "VS-266",
+      "category": "剪辑、纪实与新闻",
+      "zh": "聊天记录",
+      "en": "Chat story",
+      "source_id": 266
+    },
+    {
+      "id": "VS-267",
+      "category": "剪辑、纪实与新闻",
+      "zh": "博物馆展览",
+      "en": "Museum exhibition",
+      "source_id": 267
+    },
+    {
+      "id": "VS-268",
+      "category": "剪辑、纪实与新闻",
+      "zh": "电视购物",
+      "en": "Infomercial",
+      "source_id": 268
+    },
+    {
+      "id": "VS-269",
+      "category": "剪辑、纪实与新闻",
+      "zh": "神秘节目伪纪录",
+      "en": "Mock TV show",
+      "source_id": 269
+    },
+    {
+      "id": "VS-270",
+      "category": "剪辑、纪实与新闻",
+      "zh": "城市延时",
+      "en": "City time-lapse",
+      "source_id": 270
+    },
+    {
+      "id": "VS-271",
+      "category": "屏幕、界面与科技",
+      "zh": "终端 / CRT",
+      "en": "Terminal & CRT",
+      "source_id": 271
+    },
+    {
+      "id": "VS-272",
+      "category": "屏幕、界面与科技",
+      "zh": "科幻 HUD",
+      "en": "Sci-fi HUD",
+      "source_id": 272
+    },
+    {
+      "id": "VS-273",
+      "category": "屏幕、界面与科技",
+      "zh": "苹果发布会暗场",
+      "en": "Dark keynote",
+      "source_id": 273
+    },
+    {
+      "id": "VS-274",
+      "category": "屏幕、界面与科技",
+      "zh": "界面演示",
+      "en": "UI demo",
+      "source_id": 274
+    },
+    {
+      "id": "VS-275",
+      "category": "屏幕、界面与科技",
+      "zh": "ASCII 字符画",
+      "en": "ASCII",
+      "source_id": 275
+    },
+    {
+      "id": "VS-276",
+      "category": "屏幕、界面与科技",
+      "zh": "故障风",
+      "en": "Glitch",
+      "source_id": 276
+    },
+    {
+      "id": "VS-277",
+      "category": "屏幕、界面与科技",
+      "zh": "翻牌显示板",
+      "en": "Split-flap",
+      "source_id": 277
+    },
+    {
+      "id": "VS-278",
+      "category": "屏幕、界面与科技",
+      "zh": "代码编辑器",
+      "en": "Code editor",
+      "source_id": 278
+    },
+    {
+      "id": "VS-279",
+      "category": "屏幕、界面与科技",
+      "zh": "赛博朋克霓虹雨夜",
+      "en": "Cyberpunk",
+      "source_id": 279
+    },
+    {
+      "id": "VS-280",
+      "category": "屏幕、界面与科技",
+      "zh": "Win95 / 早期电脑",
+      "en": "Win95 & MacPaint",
+      "source_id": 280
+    },
+    {
+      "id": "VS-281",
+      "category": "屏幕、界面与科技",
+      "zh": "电路板",
+      "en": "Circuit board",
+      "source_id": 281
+    },
+    {
+      "id": "VS-282",
+      "category": "屏幕、界面与科技",
+      "zh": "圆弧地平线宣传片",
+      "en": "Horizon-arc promo",
+      "source_id": 282
+    },
+    {
+      "id": "VS-283",
+      "category": "屏幕、界面与科技",
+      "zh": "1-bit 点阵",
+      "en": "1-bit dither",
+      "source_id": 283
+    },
+    {
+      "id": "VS-284",
+      "category": "屏幕、界面与科技",
+      "zh": "热敏小票",
+      "en": "Receipt",
+      "source_id": 284
+    },
+    {
+      "id": "VS-285",
+      "category": "屏幕、界面与科技",
+      "zh": "表格动画",
+      "en": "Spreadsheet film",
+      "source_id": 285
+    },
+    {
+      "id": "VS-286",
+      "category": "屏幕、界面与科技",
+      "zh": "千禧风 Y2K",
+      "en": "Y2K",
+      "source_id": 286
+    },
+    {
+      "id": "VS-287",
+      "category": "屏幕、界面与科技",
+      "zh": "像素小人录屏",
+      "en": "Mascot screencast",
+      "source_id": 287
+    },
+    {
+      "id": "VS-288",
+      "category": "光、粒子与抽象",
+      "zh": "霓虹灯管",
+      "en": "Neon sign",
+      "source_id": 288
+    },
+    {
+      "id": "VS-289",
+      "category": "光、粒子与抽象",
+      "zh": "粒子",
+      "en": "Particles",
+      "source_id": 289
+    },
+    {
+      "id": "VS-290",
+      "category": "光、粒子与抽象",
+      "zh": "极光渐变",
+      "en": "Aurora gradient",
+      "source_id": 290
+    },
+    {
+      "id": "VS-291",
+      "category": "光、粒子与抽象",
+      "zh": "形状变形",
+      "en": "Shape morph",
+      "source_id": 291
+    },
+    {
+      "id": "VS-292",
+      "category": "光、粒子与抽象",
+      "zh": "流场线条",
+      "en": "Flow field",
+      "source_id": 292
+    },
+    {
+      "id": "VS-293",
+      "category": "光、粒子与抽象",
+      "zh": "音频可视化",
+      "en": "Audio viz",
+      "source_id": 293
+    },
+    {
+      "id": "VS-294",
+      "category": "光、粒子与抽象",
+      "zh": "生成艺术抽象",
+      "en": "Generative abstract",
+      "source_id": 294
+    },
+    {
+      "id": "VS-295",
+      "category": "光、粒子与抽象",
+      "zh": "天气氛围空镜",
+      "en": "Ambient mood",
+      "source_id": 295
+    },
+    {
+      "id": "VS-296",
+      "category": "整条片子的拍法",
+      "zh": "从一点拉到宇宙",
+      "en": "Cosmic zoom",
+      "source_id": 296
+    },
+    {
+      "id": "VS-297",
+      "category": "整条片子的拍法",
+      "zh": "寓言短片",
+      "en": "Parable",
+      "source_id": 297
+    },
+    {
+      "id": "VS-298",
+      "category": "整条片子的拍法",
+      "zh": "一镜到底",
+      "en": "One take",
+      "source_id": 298
+    },
+    {
+      "id": "VS-299",
+      "category": "整条片子的拍法",
+      "zh": "文艺史穿越 / 多画风接力",
+      "en": "Style relay",
+      "source_id": 299
+    },
+    {
+      "id": "VS-300",
+      "category": "整条片子的拍法",
+      "zh": "连锁反应 / 多米诺",
+      "en": "Domino chain",
+      "source_id": 300
+    },
+    {
+      "id": "VS-301",
+      "category": "整条片子的拍法",
+      "zh": "沉浸漫游",
+      "en": "Walk-through",
+      "source_id": 301
+    },
+    {
+      "id": "VS-302",
+      "category": "整条片子的拍法",
+      "zh": "第一人称",
+      "en": "POV",
+      "source_id": 302
+    },
+    {
+      "id": "VS-303",
+      "category": "整条片子的拍法",
+      "zh": "破框（冲出画框）",
+      "en": "Breaking the frame",
+      "source_id": 303
+    },
+    {
+      "id": "VS-304",
+      "category": "整条片子的拍法",
+      "zh": "景深视差",
+      "en": "Depth parallax",
+      "source_id": 304
+    }
+  ]
+}
