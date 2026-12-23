@@ -4,7 +4,7 @@
   "repository": "https://github.com/alicken-lai/melies-cinematic-os",
   "branch": "feat/v0.1-knowledge-foundation",
   "primary_manifest": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions.",
+  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published.",
   "documents": [
     {
       "id": "topaz-bass",
@@ -22,21 +22,29 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
       "legacy_fallback": "https://sharenotes.dev/topaz-bass/raw",
       "active_file": "topaz-bass.txt",
-      "active_sha256": "e9370869ac9df949a90bf172401d4f974f5c192381074059d5dc3a8244ae3a74",
-      "active_bytes": 5281,
+      "active_sha256": "a2332687b0e6ff40e66ec8dec0a4daf7b419b547d9b59cbed5af8700f650a16f",
+      "active_bytes": 6144,
       "original_snapshot_file": "snapshot-topaz-bass.txt",
       "original_sha256": "13828c0b81708f723bda246c93fc454b1aca405eecbb6b6bb1dc455487884ddb",
       "original_bytes": 1351,
       "content_modified_for_migration": true,
       "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/snapshot-topaz-bass.txt",
       "previous_active_revision": {
-        "commit": "c74188def9a1883ee5028bfddd7b1d90f3309d41",
-        "sha256": "0ee43e03e3d38f7712ed7a0b781ced3c07de472664430158ca82307c5b7e90d1",
-        "bytes": 4798,
+        "commit": "196507ed9ba0f54f327b6f98ca96bfb0bcd83b21",
+        "sha256": "e9370869ac9df949a90bf172401d4f974f5c192381074059d5dc3a8244ae3a74",
+        "bytes": 5281,
         "title": "Manifest｜Knowledge OS v3.0"
       },
       "content_updated_after_migration": true,
-      "last_updated": "2026-12-23"
+      "last_updated": "2026-12-23",
+      "prior_active_revisions": [
+        {
+          "commit": "c74188def9a1883ee5028bfddd7b1d90f3309d41",
+          "sha256": "0ee43e03e3d38f7712ed7a0b781ced3c07de472664430158ca82307c5b7e90d1",
+          "bytes": 4798,
+          "title": "Manifest｜Knowledge OS v3.0"
+        }
+      ]
     },
     {
       "id": "ruby-zebra",
@@ -407,8 +415,86 @@
       "original_bytes": 9161,
       "content_modified_for_migration": false,
       "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt"
+    },
+    {
+      "id": "blogger-engine",
+      "title": "Blogger HTML Article Engine v1.0",
+      "kind": "entrypoint",
+      "owner": "MÉLIÈS Cinematic OS project (original human-directed AI-assisted contribution)",
+      "source_id": "MELIES-BLOGGER-001",
+      "provenance": "Original prompt specification, authored for the project on 2026-12-23.",
+      "rights_status": "project_original",
+      "license": "CC-BY-4.0",
+      "license_note": "Project knowledge license applies to original release content only. Existing third-party rights and marks remain separate; no license on external code or assets.",
+      "publication_status": "approved_for_public_raw_release",
+      "review_status": "original_contribution; static integration checked; runtime Blogger preview and dependency compatibility unverified",
+      "rights_evidence": "Repository owner requested public GitHub integration and explicitly selected a curated original layout and 16-tool index on 2026-12-23.",
+      "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt",
+      "legacy_fallback": null,
+      "active_file": "blogger-engine.txt",
+      "active_sha256": "ff3ea8fcf00d0bccbb908ca3bfd109ba0796b63cf6f35ec13fec379cae8c863f",
+      "active_bytes": 11404,
+      "original_snapshot_file": "blogger-engine.txt",
+      "original_sha256": "ff3ea8fcf00d0bccbb908ca3bfd109ba0796b63cf6f35ec13fec379cae8c863f",
+      "original_bytes": 11404,
+      "content_modified_for_migration": false,
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt",
+      "created": "2026-12-23"
+    },
+    {
+      "id": "blogger_example",
+      "title": "Blogger Editorial HTML Template v1.0",
+      "kind": "reference",
+      "owner": "MÉLIÈS Cinematic OS project (original human-directed AI-assisted contribution)",
+      "source_id": "MELIES-BLOGGER-002",
+      "provenance": "Original reusable HTML/CSS layout based on structural concepts in user-supplied blogger_example(2).txt; source article, CSS/script and image URL not reproduced.",
+      "rights_status": "project_original",
+      "license": "CC-BY-4.0",
+      "license_note": "Project knowledge license applies to original release content only. Existing third-party rights and marks remain separate; no license on external code or assets.",
+      "publication_status": "approved_for_public_raw_release",
+      "review_status": "original_contribution; static integration checked; runtime Blogger preview and dependency compatibility unverified",
+      "rights_evidence": "Repository owner requested public GitHub integration and explicitly selected a curated original layout and 16-tool index on 2026-12-23.",
+      "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger_example.txt",
+      "legacy_fallback": null,
+      "active_file": "blogger_example.txt",
+      "active_sha256": "cb6ce3940212608012fa12709548538894542be27953991494b90bc321dad7f1",
+      "active_bytes": 7825,
+      "original_snapshot_file": "blogger_example.txt",
+      "original_sha256": "cb6ce3940212608012fa12709548538894542be27953991494b90bc321dad7f1",
+      "original_bytes": 7825,
+      "content_modified_for_migration": false,
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger_example.txt",
+      "created": "2026-12-23"
+    },
+    {
+      "id": "blogger_visual_effects",
+      "title": "Blogger Visual Effects Index v1.0",
+      "kind": "reference",
+      "owner": "MÉLIÈS Cinematic OS project (original human-directed AI-assisted contribution)",
+      "source_id": "MELIES-BLOGGER-003",
+      "provenance": "Original technical descriptions and selection guidance derived from the 16 tool names in the user-supplied 網站UI視覺特效搜集.txt; original promotional prose and incomplete links not reproduced.",
+      "rights_status": "project_original",
+      "license": "CC-BY-4.0",
+      "license_note": "Project knowledge license applies to original release content only. Existing third-party rights and marks remain separate; no license on external code or assets.",
+      "publication_status": "approved_for_public_raw_release",
+      "review_status": "original_contribution; static integration checked; runtime Blogger preview and dependency compatibility unverified",
+      "rights_evidence": "Repository owner requested public GitHub integration and explicitly selected a curated original layout and 16-tool index on 2026-12-23.",
+      "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger_visual_effects.txt",
+      "legacy_fallback": null,
+      "active_file": "blogger_visual_effects.txt",
+      "active_sha256": "e344e03388500b8ac6aa3d5c82f9c37b797954138c5fb06d1a8b4f5ff14fac79",
+      "active_bytes": 7185,
+      "original_snapshot_file": "blogger_visual_effects.txt",
+      "original_sha256": "e344e03388500b8ac6aa3d5c82f9c37b797954138c5fb06d1a8b4f5ff14fac79",
+      "original_bytes": 7185,
+      "content_modified_for_migration": false,
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger_visual_effects.txt",
+      "created": "2026-12-23"
     }
   ],
   "last_updated": "2026-12-23",
-  "release": "Cinematic Emotional Engine v1.0 / Director Engine v4.6"
+  "release": "Blogger HTML Article Engine v1.0 / original reference pack",
+  "release_history": [
+    "Cinematic Emotional Engine v1.0 / Director Engine v4.6"
+  ]
 }

@@ -1,0 +1,83 @@
+MÉLIÈS BLOGGER VISUAL EFFECTS INDEX v1.0
+16-tool reference｜2026-12-23｜Independent descriptions for editorial design
+Purpose: user-approved, original technical index derived from the list of tool names in the supplied visual-effects note. The promotional copy and truncated repository links are not reproduced. These are selection/design recommendations, not runtime testing results or endorsements.
+Project-original explanatory text: CC BY 4.0. Each named third-party library, code, asset and trademark retains its own rights. No library source code is redistributed; no blanket license or dependency is granted.
+
+FIRST PRINCIPLE
+A visual effect earns its place by clarifying the article. Use native CSS/HTML first; select zero by default, one when justified, at most two unless explicitly requested and feasible. Never load all 16. All examples below are proposed use cases. Verify current official docs, compatible builds, exact dependencies, licensing, asset rights and pinned secure URLs before any actual integration. The original supplied note contains truncated links; this index deliberately does not reconstruct them. Names are sufficient discovery keys for authoritative lookup.
+
+01｜Barba.js — whole-page transition orchestration
+Use case: multi-page microsite with shared transitions across navigation.
+Blogger decision: avoid inside an individual post; it may require control of site routing and page lifecycle. A post can instead use CSS for local transitions.
+
+02｜Theatre.js — keyframed timeline and parameter animation
+Use case: synchronize stages of a visual mechanism; useful when several properties need an authored timeline.
+Blogger decision: advanced conditional option; prefer a simple labeled HTML sequence if an interactive timeline is unnecessary. Do not ship an editor/build pipeline in a post.
+
+03｜Paper.js — vector drawing and path manipulation
+Use case: geometric diagrams showing shape transformations or paths.
+Blogger decision: conditional; place drawings in a local, bounded canvas with a text or static equivalent.
+
+04｜Typed.js — sequential text typing
+Use case: brief, nonessential introductory accent.
+Blogger decision: rarely necessary. Ensure complete text is accessible independently of the effect; do not delay the title, lead or important information.
+
+05｜Lenis — scroll interpolation
+Use case: a dedicated, controlled experience where scrolling is part of the authored composition.
+Blogger decision: generally avoid page-level scroll takeover, which may conflict with native scrolling, anchor navigation, host theme and accessibility.
+
+06｜Matter.js — 2D physical simulation
+Use case: explain collision, forces or an illustrative system of interacting bodies.
+Blogger decision: conditional; clearly label simulation assumptions, do not imply validated empirical models, and provide static diagrams and paused controls.
+
+07｜p5.js — creative coding and procedural imagery
+Use case: visualizing an algorithm, pattern, mathematical construct or generated art.
+Blogger decision: conditional; bound canvas dimensions, rendering cost and lifecycle. Keep explanation and parameters legible without the canvas.
+
+08｜AOS — scroll-triggered entrance animation
+Use case: light emphasis on a sequence of independent sections.
+Blogger decision: optional only if content remains visible when JavaScript is blocked. Native static layout is often better; respect reduced-motion preference.
+
+09｜GSAP — timed motion and animated property sequences
+Use case: orchestrate one meaningful visual demonstration with precise progression.
+Blogger decision: optional; verify only the required current package/plugins, avoid uncontrolled global selectors and avoid hiding core content before initialization.
+
+10｜Lottie — vector animation playback from prepared animation data
+Use case: an authored animation asset showing a short mechanism or illustration.
+Blogger decision: conditional on a rights-cleared asset and verified player; use a static representation and avoid autoplay when disruptive.
+
+11｜React Three Fiber — React-based Three.js scene composition
+Use case: a dedicated React application with complex 3D component states.
+Blogger decision: not a default paste-ready dependency. Requires compatible React infrastructure; use static diagrams or a verified isolated Three.js alternative.
+
+12｜Motion — state and spring-style interface animations
+Use case: local transitions that communicate user-controlled state changes.
+Blogger decision: verify the specific vanilla or framework integration first; choose CSS for simple transitions and never introduce React solely for decoration.
+
+13｜Swiper — touch-enabled slide presentation
+Use case: a set of genuinely distinct case studies or image panels.
+Blogger decision: optional; use accessible controls and meaningful labels. Provide stacked content fallback, avoid forced autoplay, and keep the main argument visible without sliding.
+
+14｜PixiJS — performant 2D rendering and sprite composition
+Use case: dense animated visual explanation using many independent graphic objects.
+Blogger decision: advanced conditional option; prioritize HTML or canvas for simpler graphics. Account for GPU limits, context loss, static alternatives and legible labeling.
+
+15｜Anime.js — property and timeline animation
+Use case: a compact, sequenced diagram reveal or property morph.
+Blogger decision: optional; verify version-specific integration, scope targets to the article and honor motion preferences.
+
+16｜Three.js — 3D scene rendering in the browser
+Use case: a spatial relationship that cannot be conveyed adequately in 2D, or a clearly secondary atmospheric header.
+Blogger decision: advanced conditional option; keep camera interaction intuitive and bounded; include a static explanatory figure, support reduced motion, and disable heavy rendering when unsupported/offscreen. No dependency by default.
+
+ROUTING MATRIX
+Navigation or title: native anchors / CSS first. Avoid Barba.js and Lenis in posts.
+Comparison or evidence: semantic table / CSS chart / static figure first. Never animate data into an invented result.
+Time progression: ordered HTML steps; optional Theatre.js / GSAP / Anime.js only for justified temporal explanation.
+Geometry, physics, generative art: static figure first; optionally Paper.js / Matter.js / p5.js / PixiJS depending on task.
+3D spatial information: static explanatory image first; optionally Three.js when interaction improves comprehension; React Three Fiber usually belongs in a separate app.
+Motion asset: Lottie only if authorized. Multiple independent panels: Swiper only if needed.
+Decorative effect: omit unless it genuinely benefits the reading experience. Native CSS with reduced motion is usually sufficient.
+
+RELEASE CHECK
+Choose the minimal effect; check official docs and license; verify scope and dependency format; keep semantic content visible without JS; support reduced motion and accessibility; handle small screens and resource limits; test actual Blogger preview if available. State what remains untested. This reference does not establish that any named library works in every Blogger theme/editor.

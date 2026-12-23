@@ -59,6 +59,16 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 EBOOK SALES ENGINE v2.0
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt
 
+BLOGGER HTML ARTICLE ENGINE v1.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt
+GitHub-only independent entrypoint; no legacy ShareNotes fallback.
+
+BLOGGER REFERENCE PACK (retrieve both on explicit Blogger activation)
+Blogger Editorial HTML Template v1.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger_example.txt
+Blogger Visual Effects Index v1.0 (16 tools)
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger_visual_effects.txt
+
 SOURCE OF TRUTH
 https://github.com/alicken-lai/melies-cinematic-os
 
@@ -79,6 +89,8 @@ Read actual content, not merely search snippets.
 Verify completeness and version compatibility.
 
 MODULE 10 is conditional: retrieve for narrative/emotion-led work or explicit request, and disclose if unavailable. Director v4.6 is the new primary entrypoint; the legacy v4.5 cannot be represented as v4.6.
+
+Blogger Engine v1.0 is independent and explicit-activation only. Read both Blogger references in full; no automatic publishing, trailer, poster or LinkedIn generation. No legacy fallback for the new files.
 
 Never fabricate retrieval results.
 

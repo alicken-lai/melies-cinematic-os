@@ -17,6 +17,12 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 - The original 2026-12-21 migration snapshots, rights and attributions remain unchanged. The registry records new active-file hashes and previous active revision provenance. The new original module uses the project knowledge license (CC BY 4.0); no new license is asserted on migrated material.
 - These are creative prompt design heuristics, not an independently measured model capability or proven emotional response. No changes to the structured catalog or software engine.
 
+## 2026-12-23 — Blogger HTML Article Engine v1.0
+- Independent [Blogger activation entrypoint](blogger-engine.txt): evidence-first long-form editorial article generation as Blogger post HTML fragments, manual publishing only.
+- Required reference pack: [original reusable editorial layout](blogger_example.txt) and [original 16-tool visual effects index](blogger_visual_effects.txt). The account holder approved this curated approach. Original uploaded article text, scripts, image URLs and promotional copy are not published.
+- Native HTML/CSS by default; optional dependencies are selective and must be verified before use. No claims of tested Blogger theme/editor/library compatibility.
+- Manifest v3.0 adds this independent entrypoint and two reference files. No change to the film director, LinkedIn, poster, e-book or structured software engine. New project-original text/template material uses the project knowledge license (CC BY 4.0); third-party tools/assets retain their own rights. GitHub only; no ShareNotes counterparts.
+
 ## Active files
 
 | Type | Document | GitHub Raw | ShareNotes fallback |
@@ -37,3 +43,6 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 | entrypoint | Movie Poster Engine v4.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt) | [Legacy](https://sharenotes.dev/sharp-condor/raw) |
 | entrypoint | MÉLIÈS Cinematic Director Engine v4.6 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
 | entrypoint | EBOOK SALES ENGINE v2.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt) | [Legacy](https://sharenotes.dev/old-beetle/raw) |
+| entrypoint | Blogger HTML Article Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt) | GitHub only |
+| reference | Blogger Editorial HTML Template v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger_example.txt) | GitHub only |
+| reference | Blogger Visual Effects Index v1.0 (16 tools) | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger_visual_effects.txt) | GitHub only |
