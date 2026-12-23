@@ -4,7 +4,7 @@
   "repository": "https://github.com/alicken-lai/melies-cinematic-os",
   "branch": "feat/v0.1-knowledge-foundation",
   "primary_manifest": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11.",
+  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11. Module 13 adds attributed visual style index and explicit MP-CODE planning. Changed files use verified Git blob SHA; SHA-256 pending independent calculation.",
   "documents": [
     {
       "id": "topaz-bass",
@@ -22,8 +22,8 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
       "legacy_fallback": "https://sharenotes.dev/topaz-bass/raw",
       "active_file": "topaz-bass.txt",
-      "active_sha256": "a7f26cd27e0cb5cdfa3d0d6adda8e17461c57d251d01cd53cc69515e0d817995",
-      "active_bytes": 7360,
+      "active_sha256": null,
+      "active_bytes": 7788,
       "original_snapshot_file": "snapshot-topaz-bass.txt",
       "original_sha256": "13828c0b81708f723bda246c93fc454b1aca405eecbb6b6bb1dc455487884ddb",
       "original_bytes": 1351,
@@ -55,8 +55,14 @@
           "sha256": "a2332687b0e6ff40e66ec8dec0a4daf7b419b547d9b59cbed5af8700f650a16f",
           "bytes": 6144,
           "title": "Manifest｜Knowledge OS v3.0"
+        },
+        {
+          "title": "Manifest｜Knowledge OS v3.0",
+          "sha256": "a7f26cd27e0cb5cdfa3d0d6adda8e17461c57d251d01cd53cc69515e0d817995",
+          "bytes": 7360
         }
-      ]
+      ],
+      "active_git_blob_sha": "0bbeb1648cf2b127ebfe58d916c74eb975f46e33"
     },
     {
       "id": "ruby-zebra",
@@ -325,7 +331,7 @@
     },
     {
       "id": "multimedia-engine",
-      "title": "11｜AI Multimedia Production OS v1.0",
+      "title": "11｜AI Multimedia Production OS v1.1",
       "kind": "module",
       "owner": "MÉLIÈS Cinematic OS project (original human-directed AI-assisted contribution)",
       "source_id": "MELIES-MULTIMEDIA-001",
@@ -339,14 +345,24 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/multimedia-engine.txt",
       "legacy_fallback": null,
       "active_file": "multimedia-engine.txt",
-      "active_sha256": "19b2ec6f8c14b6bfb0047328c39bf1275efa1f68177d7f0005491b5b97b7cfcc",
-      "active_bytes": 11068,
+      "active_sha256": null,
+      "active_bytes": 11580,
       "original_snapshot_file": "multimedia-engine.txt",
       "original_sha256": "19b2ec6f8c14b6bfb0047328c39bf1275efa1f68177d7f0005491b5b97b7cfcc",
       "original_bytes": 11068,
       "content_modified_for_migration": false,
       "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/multimedia-engine.txt",
-      "created": "2026-12-23"
+      "created": "2026-12-23",
+      "prior_active_revisions": [
+        {
+          "title": "11｜AI Multimedia Production OS v1.0",
+          "sha256": "19b2ec6f8c14b6bfb0047328c39bf1275efa1f68177d7f0005491b5b97b7cfcc",
+          "bytes": 11068
+        }
+      ],
+      "active_git_blob_sha": "fbc15a9e5bfe14b3c40b84a955ca61760ed05dd8",
+      "last_updated": "2026-12-23",
+      "content_updated_after_migration": true
     },
     {
       "id": "director-decision-engine",
@@ -423,7 +439,7 @@
     },
     {
       "id": "swift-hyena",
-      "title": "MÉLIÈS Cinematic Director Engine v5.1",
+      "title": "MÉLIÈS Cinematic Director Engine v5.2",
       "kind": "entrypoint",
       "owner": "Original authors and contributors as credited in source; account holder confirmed redistribution (not blanket ownership)",
       "source_id": "SHARENOTES-swift-hyena",
@@ -437,8 +453,8 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
       "legacy_fallback": "https://sharenotes.dev/swift-hyena/raw",
       "active_file": "swift-hyena.txt",
-      "active_sha256": "ba5086b20630dfb801984094e753e5c1b750ee393358ca6df1b17cac2433aec5",
-      "active_bytes": 42147,
+      "active_sha256": null,
+      "active_bytes": 42997,
       "original_snapshot_file": "snapshot-swift-hyena.txt",
       "original_sha256": "133a53fcf09c1b030aa48460d68749fed87ee39ef75fb95b0825ff7377a8e04b",
       "original_bytes": 32178,
@@ -465,8 +481,14 @@
           "sha256": "db67ec51eb781482631a25e63af6af3171c9a88aa40bba98df098abca5e6d965",
           "bytes": 37917,
           "title": "MÉLIÈS Cinematic Director Engine v4.6"
+        },
+        {
+          "title": "MÉLIÈS Cinematic Director Engine v5.1",
+          "sha256": "ba5086b20630dfb801984094e753e5c1b750ee393358ca6df1b17cac2433aec5",
+          "bytes": 42147
         }
-      ]
+      ],
+      "active_git_blob_sha": "f2d84dedc113639a26a2285d2b5316fa9acb030c"
     },
     {
       "id": "old-beetle",
@@ -566,13 +588,35 @@
       "content_modified_for_migration": false,
       "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger_visual_effects.txt",
       "created": "2026-12-23"
+    },
+    {
+      "id": "visual-style-engine",
+      "title": "13｜Visual Style Intelligence OS v1.0",
+      "kind": "module",
+      "provenance": "Original director-facing text; attributed upstream style index",
+      "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/visual-style-engine.txt",
+      "legacy_fallback": null,
+      "active_file": "visual-style-engine.txt",
+      "active_git_blob_sha": "dbe9d89bf88caef0da24bd322011b4f4f07fe6f4",
+      "active_sha256": null,
+      "review_status": "Static integration; runtime unverified",
+      "created": "2026-12-23"
     }
   ],
   "last_updated": "2026-12-23",
-  "release": "Cinematic Director Decision Engine v1.0 / Cinematic Director Engine v5.1",
+  "release": "Director Engine v5.2 / Multimedia OS v1.1 / Visual Style Intelligence OS v1.0",
   "release_history": [
     "Cinematic Emotional Engine v1.0 / Director Engine v4.6",
     "Blogger HTML Article Engine v1.0 / original reference pack",
-    "AI Multimedia Production OS v1.0 / Cinematic Director Engine v5.0"
-  ]
+    "AI Multimedia Production OS v1.0 / Cinematic Director Engine v5.0",
+    "Cinematic Director Decision Engine v1.0 / Cinematic Director Engine v5.1"
+  ],
+  "visual_style_index": {
+    "url": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/visual-styles.json",
+    "count": 304,
+    "categories": 17,
+    "source": "https://github.com/Renhuai123/304-video-styles",
+    "license": "MIT",
+    "source_blob": "0f5c726024c81731ef1cdc78f32dc30c36789f4c"
+  }
 }
