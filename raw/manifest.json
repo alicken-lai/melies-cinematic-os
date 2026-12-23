@@ -4,7 +4,7 @@
   "repository": "https://github.com/alicken-lai/melies-cinematic-os",
   "branch": "feat/v0.1-knowledge-foundation",
   "primary_manifest": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published.",
+  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved.",
   "documents": [
     {
       "id": "topaz-bass",
@@ -22,17 +22,17 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
       "legacy_fallback": "https://sharenotes.dev/topaz-bass/raw",
       "active_file": "topaz-bass.txt",
-      "active_sha256": "a2332687b0e6ff40e66ec8dec0a4daf7b419b547d9b59cbed5af8700f650a16f",
-      "active_bytes": 6144,
+      "active_sha256": "849847296de1c86522b7fec45c2235c46289eb5b3bd29b41a74b7ff732c06744",
+      "active_bytes": 6727,
       "original_snapshot_file": "snapshot-topaz-bass.txt",
       "original_sha256": "13828c0b81708f723bda246c93fc454b1aca405eecbb6b6bb1dc455487884ddb",
       "original_bytes": 1351,
       "content_modified_for_migration": true,
       "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/snapshot-topaz-bass.txt",
       "previous_active_revision": {
-        "commit": "196507ed9ba0f54f327b6f98ca96bfb0bcd83b21",
-        "sha256": "e9370869ac9df949a90bf172401d4f974f5c192381074059d5dc3a8244ae3a74",
-        "bytes": 5281,
+        "commit": "4341e24850101970996687e01b196bcc63ffa2a4",
+        "sha256": "a2332687b0e6ff40e66ec8dec0a4daf7b419b547d9b59cbed5af8700f650a16f",
+        "bytes": 6144,
         "title": "Manifest｜Knowledge OS v3.0"
       },
       "content_updated_after_migration": true,
@@ -42,6 +42,12 @@
           "commit": "c74188def9a1883ee5028bfddd7b1d90f3309d41",
           "sha256": "0ee43e03e3d38f7712ed7a0b781ced3c07de472664430158ca82307c5b7e90d1",
           "bytes": 4798,
+          "title": "Manifest｜Knowledge OS v3.0"
+        },
+        {
+          "commit": "196507ed9ba0f54f327b6f98ca96bfb0bcd83b21",
+          "sha256": "e9370869ac9df949a90bf172401d4f974f5c192381074059d5dc3a8244ae3a74",
+          "bytes": 5281,
           "title": "Manifest｜Knowledge OS v3.0"
         }
       ]
@@ -312,6 +318,31 @@
       "created": "2026-12-23"
     },
     {
+      "id": "multimedia-engine",
+      "title": "11｜AI Multimedia Production OS v1.0",
+      "kind": "module",
+      "owner": "MÉLIÈS Cinematic OS project (original human-directed AI-assisted contribution)",
+      "source_id": "MELIES-MULTIMEDIA-001",
+      "provenance": "Original curated technique index authored for this project on 2026-12-23; links to 17 upstream projects, no copied source code or third-party prompt bodies.",
+      "rights_status": "project_original",
+      "license": "CC-BY-4.0",
+      "license_note": "License applies only to original module text. Third-party repositories, weights, marks, assets and generated material retain their respective rights; no independent license audit.",
+      "publication_status": "approved_for_public_raw_release",
+      "review_status": "original_contribution; static integration and file hashes checked; actual tool compatibility, runtime, rights and empirical video results unverified",
+      "rights_evidence": "Repository owner requested integration of the proposed multimedia engine on 2026-12-23.",
+      "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/multimedia-engine.txt",
+      "legacy_fallback": null,
+      "active_file": "multimedia-engine.txt",
+      "active_sha256": "19b2ec6f8c14b6bfb0047328c39bf1275efa1f68177d7f0005491b5b97b7cfcc",
+      "active_bytes": 11068,
+      "original_snapshot_file": "multimedia-engine.txt",
+      "original_sha256": "19b2ec6f8c14b6bfb0047328c39bf1275efa1f68177d7f0005491b5b97b7cfcc",
+      "original_bytes": 11068,
+      "content_modified_for_migration": false,
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/multimedia-engine.txt",
+      "created": "2026-12-23"
+    },
+    {
       "id": "tall-camel",
       "title": "LinkedIn Strategic Content Engine v2.1",
       "kind": "entrypoint",
@@ -361,7 +392,7 @@
     },
     {
       "id": "swift-hyena",
-      "title": "MÉLIÈS Cinematic Director Engine v4.6",
+      "title": "MÉLIÈS Cinematic Director Engine v5.0",
       "kind": "entrypoint",
       "owner": "Original authors and contributors as credited in source; account holder confirmed redistribution (not blanket ownership)",
       "source_id": "SHARENOTES-swift-hyena",
@@ -375,22 +406,30 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
       "legacy_fallback": "https://sharenotes.dev/swift-hyena/raw",
       "active_file": "swift-hyena.txt",
-      "active_sha256": "db67ec51eb781482631a25e63af6af3171c9a88aa40bba98df098abca5e6d965",
-      "active_bytes": 37917,
+      "active_sha256": "3d353989f1060e5a79a915cb812338bc2eec7abec60ab8a1b87deac5b7683765",
+      "active_bytes": 39927,
       "original_snapshot_file": "snapshot-swift-hyena.txt",
       "original_sha256": "133a53fcf09c1b030aa48460d68749fed87ee39ef75fb95b0825ff7377a8e04b",
       "original_bytes": 32178,
       "content_modified_for_migration": true,
       "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/snapshot-swift-hyena.txt",
       "previous_active_revision": {
-        "commit": "c74188def9a1883ee5028bfddd7b1d90f3309d41",
-        "sha256": "f1c5e267fae1516159740079248e99b781a7cd3d82929cf2509e69173da41fe3",
-        "bytes": 33900,
-        "title": "MÉLIÈS Cinematic Director Engine v4.5"
+        "commit": "4341e24850101970996687e01b196bcc63ffa2a4",
+        "sha256": "db67ec51eb781482631a25e63af6af3171c9a88aa40bba98df098abca5e6d965",
+        "bytes": 37917,
+        "title": "MÉLIÈS Cinematic Director Engine v4.6"
       },
       "content_updated_after_migration": true,
       "last_updated": "2026-12-23",
-      "legacy_fallback_version": "4.5"
+      "legacy_fallback_version": "4.5",
+      "prior_active_revisions": [
+        {
+          "commit": "c74188def9a1883ee5028bfddd7b1d90f3309d41",
+          "sha256": "f1c5e267fae1516159740079248e99b781a7cd3d82929cf2509e69173da41fe3",
+          "bytes": 33900,
+          "title": "MÉLIÈS Cinematic Director Engine v4.5"
+        }
+      ]
     },
     {
       "id": "old-beetle",
@@ -493,8 +532,9 @@
     }
   ],
   "last_updated": "2026-12-23",
-  "release": "Blogger HTML Article Engine v1.0 / original reference pack",
+  "release": "AI Multimedia Production OS v1.0 / Cinematic Director Engine v5.0",
   "release_history": [
-    "Cinematic Emotional Engine v1.0 / Director Engine v4.6"
+    "Cinematic Emotional Engine v1.0 / Director Engine v4.6",
+    "Blogger HTML Article Engine v1.0 / original reference pack"
   ]
 }
