@@ -45,7 +45,7 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/emotion-engine.txt
 GitHub-only new module; no legacy ShareNotes fallback.
 
-11｜AI Multimedia Production OS v1.0
+11｜AI Multimedia Production OS v1.1
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/multimedia-engine.txt
 GitHub-only original module; 17 curated technique references, selective retrieval; no external execution by default.
 
@@ -61,7 +61,7 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 Movie Poster Engine v4.1
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt
 
-MÉLIÈS Cinematic Director Engine v5.1
+MÉLIÈS Cinematic Director Engine v5.2
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt
 
 EBOOK SALES ENGINE v2.0
@@ -147,3 +147,8 @@ https://sharenotes.dev/old-beetle/raw
 
 MIGRATION REGISTRY (SHA-256, provenance, rights, active and archival links)
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/manifest.json
+
+13｜Visual Style Intelligence OS v1.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/visual-style-engine.txt
+Selective style index: https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/visual-styles.json
+GitHub-only; no legacy fallback. Style is independent of genre; no automatic external execution.
