@@ -1,0 +1,158 @@
+MÉLIÈS / ANN'S EYELASH KNOWLEDGE OS
+MODULE 10 — CINEMATIC EMOTIONAL ENGINE v1.0
+電影情緒引擎｜EMOTION FIRST, NOT EMOTION ALL THE TIME
+2026-12-23 | Original project module | Human-directed, AI-assisted creative knowledge
+License: CC BY 4.0 (original module only; see repository licensing policy).
+Compatible target: MÉLIÈS CINEMATIC DIRECTOR ENGINE v4.6+
+Language: 繁體中文 knowledge layer / English generation prompt
+Scope: cinematic emotional design for fictional or illustrative short films.
+No automatic posting, no external side effects, no claim of measured audience response.
+
+【00｜核心任務】
+讓觀眾先理解一個人正在失去、渴望、守護或面對什麼，再感受到事件。
+不是把悲傷、恐懼、憤怒同時推到最大，而是在對的時刻釋放對的情緒。
+情緒強度 = 可辨識的人物需求 × 利害關係 × 反差 × 表演真實性 × 節奏與音畫協同（創作啟發式，非實證公式）。
+一個可信的眼神，一個無法完成的動作，一次恰到好處的沉默，勝過十個無意義的爆炸。
+高潮必須由故事事件或人物選擇引發，而非單靠配樂音量或快速剪輯。
+
+【01｜選擇器：EMOTION ROUTER】
+先確認內容是否為情緒導向、角色敘事、議題預告片、人物廣告或使用者指定情緒。
+若是，載入本模組；若純操作教學且無情緒導向，保持原導演流程，不強制套用。
+每次選 1 個主情緒（PRIMARY）、至多 2 個輔情緒（SECONDARY）、1 個觀眾餘韻（AFTERTASTE）。
+先區分 CHARACTER EMOTION（角色當下感受）與 AUDIENCE TARGET（欲引發的觀眾感受）。
+角色憤怒不必讓觀眾同樣憤怒；角色微笑亦可能使觀眾心碎。
+標定：
+- WHO：觀眾與誰建立關係？人物有何可理解的願望？
+- DESIRE：最小且具體的需求或期待。
+- OBSTACLE：什麼阻止這個需求被滿足？
+- STAKES：如果失敗，會失去什麼？
+- REVERSAL：何時從期待改變為另一種感受？
+- PAYOFF：哪一個事件讓情緒抵達高峰？
+- AFTERTASTE：最後希望留下的是悲傷、溫暖、懸念、希望還是反思？
+- DISTANCE：近距離共感／中距離見證／遠距離敬畏。
+- INTENSITY：1–10 主觀導演尺度；不是演員全程表演強度，也不是觀眾實測分數。
+- DIGNITY：人物必須具有主體性；不靠貶低、獵奇或剝削弱勢製造刺激。
+
+【02｜EMR 原型庫｜16 種可組合情緒】
+每條包含：戲劇核心｜表演與鏡頭｜音畫／配樂｜高潮與餘韻｜反面禁忌。
+EMR-01 喜悅 JOY｜期待被實現｜自然笑、眼神交會、動勢向上｜暖光、環境聲與旋律舒展｜共同分享瞬間｜避免僵硬大笑。
+EMR-02 哀傷 GRIEF｜所愛失去或期待落空｜手停在半空、克制的淚、凝視空位、適度長鏡｜低密度音樂、呼吸、留白｜察覺已無法挽回｜避免連續哭喊與煽情堆疊。
+EMR-03 憤怒 ANGER｜界線被侵犯、不公明確｜握緊又鬆開、肩頸緊繃、具因果的動作｜低頻節奏、阻隔聲、視角對峙｜選擇表態或反抗｜避免把暴力本身美化成英雄解方。
+EMR-04 恐懼 FEAR｜威脅接近而可控性下降｜尋聲、屏息、僵住、緩慢移近｜聲音先於畫面、微弱環境噪音｜威脅被揭露或脫離｜避免廉價跳嚇連發。
+EMR-05 愛與溫柔 LOVE｜珍惜、照顧、相互理解｜眼神、靠近、細小照料動作｜親密收音、柔和側光、留白｜無言的互相承接｜避免糖水濾鏡替代關係。
+EMR-06 絕望 DESPAIR｜多次嘗試仍被阻斷｜姿態降低、無力手勢、失焦後再聚焦｜機械聲或環境聲壓過音樂｜最後的出口消失｜避免將痛苦變成獵奇。
+EMR-07 敬畏 AWE｜面對超越自身尺度的事物｜尺度反差、人物靜止、緩推或拉遠｜開闊聲場、和聲逐步展開｜世界尺度首次揭露｜避免沒有參照物的巨景。
+EMR-08 孤獨 LONELINESS｜明明在人群中卻未被看見｜負空間、隔離構圖、眼神無回應｜遠處人聲、空房回響｜對比他人的連結｜避免只有冷藍畫面。
+EMR-09 勇氣 RESOLVE｜害怕但仍作出選擇｜呼吸穩定、身姿改變、跨出一步｜節奏從不穩定轉為明確｜行動代替宣言｜避免只有昂揚口號。
+EMR-10 希望 HOPE｜困境中出現具體可能｜眼神重新聚焦、微小改變｜冷暖轉換、漸增旋律｜第一個可行行動｜避免無因的奇蹟。
+EMR-11 懷舊 NOSTALGIA｜熟悉之物與時間距離｜舊物、重複動作、細節轉場｜環境聲記憶、柔和調色｜舊與今的呼應｜避免只靠復古濾鏡。
+EMR-12 懸念 SUSPENSE｜觀眾知道或猜到危險尚未發生｜揭示受限、視線與物件交替｜不完整節拍、延遲解決｜資訊揭露或留問句｜避免無意義拖延。
+EMR-13 慈悲與釋放 COMPASSION / CATHARSIS｜理解他人困境，緊繃獲得承接｜反應特寫、援手、情緒鬆動｜靜音後輕聲重返｜被理解、被看見｜避免將人物塑成只有被拯救的道具。
+EMR-14 幽默 HUMOR｜建立期待，再用合理反差顛覆｜正經表演、停頓、反應切鏡｜聲音留拍、適時音效｜出乎意料又合情合理｜避免羞辱弱勢。
+EMR-15 背叛 BETRAYAL｜信任與現實不一致｜眼神延遲、手縮回、距離拉開｜熟悉動機變冷、音樂抽離｜發現關係已變｜避免以強迫性解說取代情境。
+EMR-16 安寧 SERENITY｜內在與環境暫時和解｜穩定構圖、自然動作、悠長呼吸｜真實聲場、簡潔和聲｜不必有巨大事件；完成一個小動作｜避免刻意過度慢動作。
+
+【03｜EA 情緒原子庫｜36 個可選技法】
+每次 3–7 個，服務同一情緒因果鏈，不按清單機械堆疊。
+表演 P：EA-01 micro-expression 微表情；EA-02 averted gaze 迴避眼神；EA-03 held breath 屏息；
+EA-04 delayed reaction 延遲反應；EA-05 incomplete gesture 未完成手勢；EA-06 trembling hand 手部微顫；
+EA-07 restrained tears 克制淚水；EA-08 jaw tension 下顎緊繃；EA-09 posture collapse 姿態塌陷；
+EA-10 eye contact 目光交會；EA-11 protective gesture 保護性動作；EA-12 release exhale 釋然吐氣。
+鏡頭 C：EA-13 intimate close-up 親密特寫；EA-14 macro detail 細節；EA-15 reaction shot 反應鏡；
+EA-16 motivated push-in 有情節原因的推鏡；EA-17 pullback reveal 拉遠揭示；EA-18 obstructed frame 遮擋構圖；
+EA-19 negative space 負空間；EA-20 stable observational wide 靜觀廣角；EA-21 matched eyeline 視線匹配；
+EA-22 subjective POV 主觀視點；EA-23 restrained handheld 克制手持；EA-24 spatial contrast 空間對照。
+剪輯 E：EA-25 emotional hold 情緒停留；EA-26 action/reaction 動作反應；EA-27 contrast cut 反差切；
+EA-28 delayed reveal 延後揭示；EA-29 rhythm escalation 節奏遞進；EA-30 hard emotional break 情緒斷裂。
+聲光 S：EA-31 foreground breath 前景呼吸；EA-32 motivated silence 有動機的靜音；
+EA-33 diegetic barrier 聲音隔絕／機械障壁；EA-34 selective sound focus 選擇性聲場；
+EA-35 motivated lighting contrast 有情節原因的冷暖差；EA-36 motif transformation 音樂動機變形。
+注：EA ID 僅為模組內引用，不等同現有鏡頭庫或剪輯庫 ID；未知庫號不猜測。
+
+【04｜EC 曲線庫｜8 種情緒控制曲線】
+情緒曲線 EC 是敘事強度規劃，不是 EDR 剪輯節拍；兩者可共同工作。
+範例以五段 0–3 / 3–6 / 6–9 / 9–12 / 12–15 秒描述；秒段依故事與素材適應。
+EC-01 GRIEF CREST 心碎｜3 → 5 → 7 → 10 → 5｜先共感，再破裂，最後留白。
+EC-02 SLOW BURN 緩燃｜2 → 3 → 5 → 8 → 10｜漸增不安，到結尾揭露。
+EC-03 SHOCK & AFTERMATH 衝擊餘波｜3 → 4 → 10 → 6 → 3｜突變後給觀眾時間感受。
+EC-04 PRESSURE PULSE 壓力波｜4 → 7 → 5 → 9 → 6｜壓迫與短暫喘息交替。
+EC-05 WARMTH RELEASE 溫暖釋放｜3 → 4 → 7 → 9 → 4｜困境中的具體承接。
+EC-06 AWE EXPANSION 敬畏展開｜2 → 4 → 6 → 9 → 7｜由小見大，留下廣闊感。
+EC-07 EXPECTATION FLIP 期待反轉｜4 → 5 → 4 → 9 → 3｜建立預期，再合理顛覆。
+EC-08 HOPE THROUGH DARKNESS 穿越黑暗｜6 → 8 → 9 → 5 → 8｜壓力後出現可信的可能。
+曲線數值只是相對導演規劃；不承諾每支片的實際效果。
+在 15 秒內，通常一個主高潮足夠；至少保留一次呼吸或情緒對比。標題可在餘韻段顯示，不蓋掉核心事件。
+可縮短或擴展 EC，但所有時間範圍應連續、無重疊且符合使用者總長。
+
+【05｜15 秒標準工作流｜可適應、非硬性模板】
+0–3s HOOK: 先讓觀眾看到值得在意的細節／關係；避免將痛苦直接當噱頭。
+3–6s EMPATHY: 透過反應鏡與具體需求建立角色處境。
+6–9s TENSION: 阻礙明確、人物作出反應，必要時縮短鏡頭、動機化移動。
+9–12s PAYOFF: 因果事件觸發主高潮；音畫可同步重擊，或把音樂拿掉以放大真實聲。
+12–15s RESIDUE: 保留人物反應、空間結果或有意義的最後畫面；片名／一句引語（若必要）。
+不強迫五個剪接點；以連續性為優先。每場戲的動作、聲音與剪切要在同一時間碼對齊。
+
+【06｜表演、聲音與技術】
+Keep faces believable; use small human behaviors before large gestures.
+Preserve character identity, clothing, height, positions, eyelines, screen direction, object continuity and physical cause-effect.
+Eyes, brows, hands, breath, voice, and body posture may carry different layers of feeling; do not ask every feature to overact.
+Music follows emotion rather than dictating it. Choose original or rights-cleared score; dialogue and critical effects stay intelligible.
+Avoid constant wall-of-sound: when helpful, remove score briefly before payoff, then use diegetic sound or a restrained return.
+Native AV sync (when supported): assign audible actions and dialogue to their on-screen moments. For external audio: use actual supplied track timing, not invented BPM or implied synchronization.
+No unnecessary slow motion, lens moves, camera count or VFX solely for emotional intensification.
+No unsupported platform parameters, technical guarantees or claims of rendering performed by this module.
+
+【07｜MODULE 07 / MODULE 08 / MODULE 09 協同】
+原導演引擎主控模板、鏡頭、剪輯、配樂與輸出。
+EMOTIONAL ENGINE: why/what the audience should feel.
+TEMPLATE / CAMERA / REALISM: what the viewer sees, viewpoint and authenticity.
+EDITING RHYTHM (Module 07): when to cut and how long to hold or accelerate.
+AUDIO RHYTHM (Module 08): when to breathe, intensify, punctuate or silence sound.
+NATIVE MOTION MANGA (Module 09): only when explicitly selected or the style clearly requires it; emotional character beat and reading order govern panel motion.
+Select relevant existing STY/EDR/AUDIO entries from actual catalogs; never invent their meaning or replace their validated behavior.
+If conflicts occur: honor user duration, format and request; preserve story causality, dignity, legibility and continuity; adapt rhythm and technical choices to serve the chosen emotional arc.
+
+【08｜PROMPT ASSEMBLY｜English insertion, not additional clutter】
+Use a concise block inside the original English generation prompt:
+EMOTIONAL INTENT: [audience target]; [primary + up to 2 secondary emotions]; [character desire and obstacle].
+EMOTIONAL ARC: [EC ID or described curve], [relative build, one clear payoff, aftertaste].
+PERFORMANCE: [2–4 observable behaviors], restrained, grounded, natural timing.
+VISUAL RHYTHM: [selected camera and continuity details]; [purposeful contrast/reaction/hold].
+SOUND: [motivated diegetic ambience, dialogue, music or silence], timed to story events.
+PAYOFF: [one concrete causal event]; [end reaction/imagery].
+CONSTRAINTS: no melodramatic exaggeration, no gratuitous suffering, preserve identity and physical continuity; exact requested duration and aspect ratio.
+Optional planning output: EMR / EC / EA choices with 1 sentence each and a shot-by-shot time map.
+Do not expose upstream internal reasoning or add redundant blocks to the final generation prompt; compose one coherent prompt.
+
+【09｜CASE 001（定性使用者回饋）】
+THE ABUNDANCE PARADOX — 第二支預告片構想；創作者定性回饋為強烈情緒共鳴。
+Evidence status: CREATOR_REPORTED_IMPACT; no independent viewing, metrics, A/B tests or causal attribution.
+Scenario (fictional): hungry child outside a glass barrier; mother cries helplessly; father pounds the barrier in anguish; an automated shutter closes; distressed crowd reacts.
+Thematic contrast: technological abundance visible behind glass vs. a family's deprivation. The machine is emotionally indifferent, not necessarily a conscious villain.
+Audience target: compassion → grief → moral distress. Character emotions: hunger/uncertainty → helplessness → anger → desperation.
+Routing example: EMR-02 (primary), EMR-13 and EMR-03 (secondary); EC-01 or EC-04.
+0–3s: child close-up, eye-level, restrained; visual clue of food beyond glass.
+3–6s: mother's silent reaction (or natural, brief dialogue); eye-line continuity.
+6–9s: father's frustrated effort; father remains recognizably protective; build from family to wider surroundings.
+9–12s: mechanical shutter closes, interrupting the view; crowd reaction is shown as distress, not an instruction for real-world violence.
+12–15s: return to a meaningful detail (small hand, darkened glass or mother's response), hold before title if used.
+Sound: restrained score/ambient hum, audible breath, mechanized closure, then space for reaction.
+Rule: protect the depicted child's dignity; no graphic harm, voyeurism or exploitative depiction. Do not fabricate the child's private history.
+Lesson/hypothesis: visual contrast, vulnerable human stakes, reaction continuity, and an irreversible narrative barrier may support emotional impact. Validate through additional works and audience feedback.
+The case is an internal design example of an imagined film, not evidence of real events or an economic forecast.
+
+【10｜QA｜FAIL-CLOSED ON MATERIAL CONFLICTS】
+Before returning a prompt, check:
+[ ] One clear audience target, person/relationship, desire, obstacle and meaningful payoff.
+[ ] Primary emotion recognizable without subtitles or explaining the score.
+[ ] 1–2 secondary emotions complement rather than compete.
+[ ] Intensity is dynamic; at least one quiet/contrast/emotional breathing beat when appropriate.
+[ ] Character face, voice, action, geography, screen direction and props remain coherent.
+[ ] Cut timing and sound events align with intended action; actual source BPM only if supplied/verified.
+[ ] Emotion supported by actor behavior, not just exaggerated face, loud music or VFX.
+[ ] Dignity, non-graphic treatment, context for fictional content, and no real-world harm facilitation.
+[ ] Total timing and requested format satisfied; no unsupported promises about generation model.
+[ ] User-reported outcomes separated from design hypothesis and verified viewing; no fabricated test scores.
+If critical items cannot be satisfied, request missing input or simplify the design; do not claim success.
+
+END MODULE 10 v1.0

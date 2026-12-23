@@ -41,6 +41,10 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 09｜Native Motion Manga OS v1.0
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/ripe-bison.txt
 
+10｜Cinematic Emotional Engine v1.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/emotion-engine.txt
+GitHub-only new module; no legacy ShareNotes fallback.
+
 ACTIVATION ENTRYPOINTS
 
 LinkedIn Strategic Content Engine v2.1
@@ -49,7 +53,7 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 Movie Poster Engine v4.1
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt
 
-MÉLIÈS Cinematic Director Engine v4.5
+MÉLIÈS Cinematic Director Engine v4.6
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt
 
 EBOOK SALES ENGINE v2.0
@@ -73,6 +77,8 @@ Retrieve only directly relevant knowledge modules.
 Read actual content, not merely search snippets.
 
 Verify completeness and version compatibility.
+
+MODULE 10 is conditional: retrieve for narrative/emotion-led work or explicit request, and disclose if unavailable. Director v4.6 is the new primary entrypoint; the legacy v4.5 cannot be represented as v4.6.
 
 Never fabricate retrieval results.
 
@@ -110,7 +116,7 @@ LinkedIn Strategic Content Engine v2.1
 https://sharenotes.dev/tall-camel/raw
 Movie Poster Engine v4.1
 https://sharenotes.dev/sharp-condor/raw
-MÉLIÈS Cinematic Director Engine v4.5
+MÉLIÈS Cinematic Director Engine v4.5 (historical fallback; does not include MODULE 10)
 https://sharenotes.dev/swift-hyena/raw
 EBOOK SALES ENGINE v2.0
 https://sharenotes.dev/old-beetle/raw

@@ -11,6 +11,12 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 - MODULE 08-REALISM and MODULE 08-BEAT are separate modules.
 - The repository account holder confirmed rights and approved public redistribution of these 15 documents. This does not grant new blanket licensing terms, assert ownership of third-party content, or establish independent rights verification. Existing notices and attributions remain intact. In particular, the mixed-origin audio module retains the CASH attribution and ReelCue MIT notice; MIT applies to ReelCue's own material only. Follow source-specific rights and the repository licensing policy before further reuse.
 
+## 2026-12-23 — Emotion Engine release
+- New original Module 10: [Cinematic Emotional Engine v1.0](emotion-engine.txt), 16 emotional archetypes, 36 emotion atoms, 8 adaptive curves and a qualitative fictional design case.
+- Director entrypoint v4.6 adds conditional emotion routing; existing STY, EDR, realism, beat-sync and manga workflows remain intact. The knowledge manifest v3.0 indexes Module 10. The old ShareNotes director fallback remains historical v4.5; Module 10 has no ShareNotes counterpart.
+- The original 2026-12-21 migration snapshots, rights and attributions remain unchanged. The registry records new active-file hashes and previous active revision provenance. The new original module uses the project knowledge license (CC BY 4.0); no new license is asserted on migrated material.
+- These are creative prompt design heuristics, not an independently measured model capability or proven emotional response. No changes to the structured catalog or software engine.
+
 ## Active files
 
 | Type | Document | GitHub Raw | ShareNotes fallback |
@@ -26,7 +32,8 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 | module | 08-REALISM｜Live-Action Realism Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/quiet-mare.txt) | [Legacy](https://sharenotes.dev/quiet-mare/raw) |
 | module | 08-BEAT｜Cinematic Beat Synchronization Engine v1.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/bad-wolf.txt) | [Legacy](https://sharenotes.dev/bad-wolf/raw) |
 | module | 09｜Native Motion Manga OS v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/ripe-bison.txt) | [Legacy](https://sharenotes.dev/ripe-bison/raw) |
+| module | 10｜Cinematic Emotional Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/emotion-engine.txt) | GitHub only |
 | entrypoint | LinkedIn Strategic Content Engine v2.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt) | [Legacy](https://sharenotes.dev/tall-camel/raw) |
 | entrypoint | Movie Poster Engine v4.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt) | [Legacy](https://sharenotes.dev/sharp-condor/raw) |
-| entrypoint | MÉLIÈS Cinematic Director Engine v4.5 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy](https://sharenotes.dev/swift-hyena/raw) |
+| entrypoint | MÉLIÈS Cinematic Director Engine v4.6 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
 | entrypoint | EBOOK SALES ENGINE v2.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt) | [Legacy](https://sharenotes.dev/old-beetle/raw) |
