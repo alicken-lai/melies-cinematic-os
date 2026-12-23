@@ -1,4 +1,4 @@
-11｜AI MULTIMEDIA PRODUCTION OS v1.0
+11｜AI MULTIMEDIA PRODUCTION OS v1.1
 MÉLIÈS CINEMATIC OS｜MULTIMODAL PRODUCTION KNOWLEDGE & OPTIONAL TOOL ROUTING
 2026-12-23｜Original project knowledge; CC BY 4.0 applies only to the original text. External repositories are references, not redistributed software, models, assets or third-party promotional copy.
 
@@ -69,3 +69,7 @@ Before generation: start/end pose compatibility, identity/wardrobe/prop continui
 - Unavailable reference, unverified capability, restricted vendor or unknown rights: do not run; disclose, simplify or ask for approval if external execution requires it.
 
 CINEMATIC IMPACT FIRST｜KNOWLEDGE IN SERVICE OF ART｜TECHNOLOGY IN SERVICE OF EMOTION
+
+08｜VISUAL STYLE ROUTING v1.1
+MODULE 13 selects visual grammar: https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/visual-style-engine.txt
+MP-CODE (explicit only): plan deterministic vector/canvas/3D animation; same rights, hardware, budget and authorization gates as MP-LOCAL. No automatic execution. MP-PROMPT remains default; translate visual grammar into observable material and motion behavior. Preserve all 17 MPT entries and shared timeline.
