@@ -23,6 +23,11 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 - Native HTML/CSS by default; optional dependencies are selective and must be verified before use. No claims of tested Blogger theme/editor/library compatibility.
 - Manifest v3.0 adds this independent entrypoint and two reference files. No change to the film director, LinkedIn, poster, e-book or structured software engine. New project-original text/template material uses the project knowledge license (CC BY 4.0); third-party tools/assets retain their own rights. GitHub only; no ShareNotes counterparts.
 
+## 2026-12-23 — AI Multimedia Production OS v1.0 / Director v5.0
+- New original [Module 11](multimedia-engine.txt): 17 curated upstream project references, technique IDs MPT-01–17, three production routes, shared cinematic timeline and verification gates. The existing Module 10 remains unchanged.
+- [Director v5.0](swift-hyena.txt) retrieves Module 11 selectively; it defaults to MP-PROMPT and a single English audiovisual prompt. Local/hybrid planning is opt-in and actual execution requires verified capabilities, rights and authorization.
+- [Primary manifest](topaz-bass.txt) and [machine registry](manifest.json) now include Module 11, verified file hashes and prior revision provenance. No third-party code, weights, assets or promotional copy imported. Original module text is CC BY 4.0; upstream rights separate. Runtime and model output remain unverified; no changes to structured software engine or migration snapshots.
+
 ## Active files
 
 | Type | Document | GitHub Raw | ShareNotes fallback |
@@ -39,9 +44,10 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 | module | 08-BEAT｜Cinematic Beat Synchronization Engine v1.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/bad-wolf.txt) | [Legacy](https://sharenotes.dev/bad-wolf/raw) |
 | module | 09｜Native Motion Manga OS v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/ripe-bison.txt) | [Legacy](https://sharenotes.dev/ripe-bison/raw) |
 | module | 10｜Cinematic Emotional Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/emotion-engine.txt) | GitHub only |
+| module | 11｜AI Multimedia Production OS v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/multimedia-engine.txt) | GitHub only |
 | entrypoint | LinkedIn Strategic Content Engine v2.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt) | [Legacy](https://sharenotes.dev/tall-camel/raw) |
 | entrypoint | Movie Poster Engine v4.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt) | [Legacy](https://sharenotes.dev/sharp-condor/raw) |
-| entrypoint | MÉLIÈS Cinematic Director Engine v4.6 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
+| entrypoint | MÉLIÈS Cinematic Director Engine v5.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
 | entrypoint | EBOOK SALES ENGINE v2.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt) | [Legacy](https://sharenotes.dev/old-beetle/raw) |
 | entrypoint | Blogger HTML Article Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt) | GitHub only |
 | reference | Blogger Editorial HTML Template v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger_example.txt) | GitHub only |
