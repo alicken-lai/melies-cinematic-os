@@ -1,0 +1,71 @@
+11｜AI MULTIMEDIA PRODUCTION OS v1.0
+MÉLIÈS CINEMATIC OS｜MULTIMODAL PRODUCTION KNOWLEDGE & OPTIONAL TOOL ROUTING
+2026-12-23｜Original project knowledge; CC BY 4.0 applies only to the original text. External repositories are references, not redistributed software, models, assets or third-party promotional copy.
+
+01｜MISSION & BOUNDARY
+Strengthen cinematic storytelling by choosing the smallest useful combination of production techniques. This module is a director-facing knowledge layer, not an installed runtime, connector, endorsement or compatibility certification. It does not replace MODULE 10 (emotion), MODULE 09 (manga), MODULE 08-REALISM, MODULE 08-BEAT, MODULE 07 (editing) or the existing 20 STY templates.
+創作優先、工具其次：將動畫、角色一致性、光影、聲音與後製技術轉譯為導演的具體選擇。預設只交付單一英文影片 Prompt，不安裝、不下載權重、不呼叫外部服務、不自動發布。目標時間、BPM、FPS、解析度及嘴型對齊皆為 PLANNED，成片未檢查之前為 NOT VERIFIED。
+
+02｜ROUTING
+MP-PROMPT (default): For Google Flow or another prompt-based generator, translate relevant techniques into observable scene actions, references, start/end states, continuity, motivated light, sound and rhythm. Never tell the generation model to execute GitHub repositories; native features must be verified for the selected model/mode. If reference frames or native audio are unsupported, simplify or disclose the gap; no forced extra tools or sources.
+MP-LOCAL (explicit request): Select only necessary tools; first verify operating system, GPU/VRAM, runtime compatibility, network and budget, repository provenance, software AND weights licenses, asset/voice permissions, exact version and isolated execution. No implied installs, no shared GPU resource use, no paid API, no changes to infrastructure or security, no remote uploads. Respect user restrictions on model/vendor origin; unclear provenance = research only until approved.
+MP-HYBRID (explicit request): Native visual generation plus optional user-authorized local correction, scoring or post-production. Preserve original clip and audio, project timebase and reference identity. Prefer the simpler route when native output is sufficient.
+If user explicitly disables this module, skip. Otherwise retrieve it for animated/video-continuity, reference-frame control, portrait performance, independent score/sound design or post-production needs; choose 1–4 techniques as needed (not a mandatory count). Ordinary prompt work can retain existing workflow. If retrieval fails, disclose and do not invent MPT IDs.
+
+03｜ORIGINAL TECHNIQUE INDEX (17 public project locators; static knowledge only)
+MPT-01｜ToonCrafter｜S｜https://github.com/Doubiiu/ToonCrafter
+Between-keyframe animation: design distinct start/end states, anticipation, action arc and settle. Not generic long-video generation; upstream examples have short clips and substantial GPU requirements. Use for original cartoon motion, not forced smoothing of deliberate held drawings.
+MPT-02｜FramePack｜S｜https://github.com/lllyasviel/FramePack
+Longer continuous image-to-video motion: plan gradual camera/subject motion and stable scene geography. Upstream NVIDIA Windows/Linux memory claims are not speed or Mac compatibility guarantees. Long generation can drift.
+MPT-03｜AnimateDiff｜A｜https://github.com/guoyww/AnimateDiff
+Image-model motion modules: animate hair, fabric, environment and subject gestures with restrained secondary motion; validate base-model and checkpoint compatibility.
+MPT-04｜Tahoma2D｜B｜https://github.com/tahoma2d/tahoma2d
+Traditional 2D animation/stop motion planning: exposure timing, layers, held poses and storyboard structure. A dedicated animation application, not a text-to-video model.
+MPT-05｜ControlNet｜S｜https://github.com/lllyasviel/ControlNet
+Spatial conditioning: describe readable silhouette, joint pose, depth relations, edge and framing anchors. Actual conditioning requires a supported base model and appropriate control data, not merely the tool name in a prompt.
+MPT-06｜Style2Paints｜B｜https://github.com/lllyasviel/style2paints
+Line-art color workflow: anchor palette, local colors, shadows and separation of ink from fill. Legacy project; verify dependency and support before use.
+MPT-07｜IC-Light｜S｜https://github.com/lllyasviel/IC-Light
+Image relighting: define key, fill, rim and environmental motivation; preserve identity, geometry and shadow direction across shots. Relighting an image is not a guarantee of temporal video lighting.
+MPT-08｜StoryDiffusion｜S｜https://github.com/HVision-NKU/StoryDiffusion
+Cross-image story consistency: keep identity, costume, props, spatial continuity and intentional changes in a compact look bible. No promise of identical characters across all shots.
+MPT-09｜LivePortrait｜A｜https://github.com/KlingAIResearch/LivePortrait
+Portrait motion transfer: focus on eye-line, subtle brow, blink, breath, lip and head movement; distinguish driving reference from audio-driven lip sync. Use only permissioned likenesses and sources.
+MPT-10｜LatentSync｜A｜https://github.com/bytedance/LatentSync
+Audio-conditioned lip synchronization: plan dialogue phrasing and mouth visibility; local correction only when needed, with authorized voice and picture. Check occlusion, face integrity and audio drift.
+MPT-11｜Talking Head Anime 3｜A｜https://github.com/pkhungurn/talking-head-anime-3-demo
+2D character rig-like performance: expression and pose controls from suitable character art; not automatically audio-driven dialogue. Check artwork/weights licenses separately.
+MPT-12｜Anime4K｜B｜https://github.com/bloc97/Anime4K
+Anime-focused upscaling: protect ink lines and texture; compare native output and restored output for halos, oversharpening and loss of detail.
+MPT-13｜RIFE｜A｜https://github.com/hzwer/ECCV2022-RIFE
+Motion interpolation: use selectively for smooth movement or intentional slow motion. Do not interpolate across cuts, panel boundaries or held animation poses; inspect ghosting and flicker. Not generative narrative motion.
+MPT-14｜Video2X｜A｜https://github.com/k4yt3x/video2x
+Post-production upscaling/interpolation workflow: select compatible backend, preserve duration/aspect and timebase, compare motion and audio with original. Avoid duplicate RIFE processing.
+MPT-15｜ACE-Step｜S｜https://github.com/ACE-Music/ACE-Step
+Original music design: choose tempo target, motifs, orchestration, dynamic arc and silence. Optional separate music generation only in explicit composer-first/hybrid workflow. Alternative version reference https://github.com/ACE-Music/ACE-Step-1.5 ; verify exact release/license/hardware, no claim of superiority or rights in generated output.
+MPT-16｜MMAudio｜S｜https://github.com/hkchengrex/MMAudio
+Video-conditioned sound design: map discrete scene events to foley/transients, ambience perspective, decay and silence. It is not guaranteed dialogue generation or replacement of score; check timing and mixing.
+MPT-17｜Style-Bert-VITS2｜A｜https://github.com/litagin/Style-Bert-VITS2
+Expressive TTS: specify language, emotional restraint, pacing, pronunciation and breathing. Japanese speech is a candidate, not universal language support. Use consented voice models and check model/voice terms.
+Priority S/A/B = qualitative usefulness for MÉLIÈS, not measured quality, speed, security or suitability. Repository references checked for topic fit; no runtime installation or license audit performed.
+
+04｜CINEMATIC PRODUCTION HANDOFFS
+A. Identity + look bible: MPT-05/06/07/08; specify continuity anchors, fixed visual identity and meaningful changes. MODULE 01 and 08-REALISM govern light/material causality.
+B. Motion + staging: MPT-01/02/03/04; one dominant action per shot, start → anticipation → action → consequence; preserve cinematic weight or internally consistent stylization. MODULE 09 determines panel grammar/attention. Animation cadence is artistic, not an obligation to use high FPS.
+C. Performance: MPT-09/10/11/17; MODULE 10 governs character needs, emotion, dignity and causal payoff; use voice, eye-line and gesture for expression, not gratuitous motion.
+D. Sound and score: MPT-15/16/17; MODULE 06 sets sound aesthetics, MODULE 08-BEAT owns the shared planned beat map, MODULE 07 sets editing. Place ambience, foley, music, dialogue and silence on the same timeline. Default native audio only if supported; otherwise disclose.
+E. Finishing: MPT-12/13/14; optional output repair, not a default creative requirement. Preserve edit cadence, title readability, dialogue sync and native source. Upscaling does not recreate lost factual detail.
+
+05｜DIRECTOR OUTPUT CONTRACT
+Use existing TEMPLATE + compact TECHNIQUE SELECTION + one ENGLISH VIDEO PROMPT (unless user asks for a different workflow). Mention the selected production strategy and IDs only if retrieved and useful, and describe visibly actionable outcomes in natural English. For explicit local/hybrid planning, add a separate minimal input→tool→output plan with dependencies and permission gates; never report a tool was run unless it was. Keep one shared timeline, not a second storyboard. Preserve the original 20 STY templates, Module 10 and other modules. User constraints override defaults.
+
+06｜QUALITY & VERIFICATION
+Before generation: start/end pose compatibility, identity/wardrobe/prop continuity, camera/action clarity, credible lighting, shared sound/event timings, no conflicting tool assumptions, title readable. For actual execution require independent checks of OS/GPU/VRAM, version/provenance, rights, budget and permitted files/voices; if absent use PLANNED_ONLY. After actual render: inspect identity drift, pose/hand/face artifacts, panel boundaries, transitions, temporal flicker, unintentional motion smoothing, audio/video duration, mouth/audio timing, mix balance and title readability. Only mark OBSERVED where evidence exists; no claim of exact BPM, fps, duration or lip sync without measurement.
+
+07｜ROUTING REGRESSION EXAMPLES (synthetic; not executed model benchmarks)
+- Original 15-second motion manga with no audio source: MP-PROMPT; MPT-01/08/16 as design concepts, MODULE 09 + 08-BEAT + 10 when relevant; no downloads, no external soundtrack, single English prompt, PLANNED/NOT VERIFIED.
+- Quiet realistic live-action trailer: MP-PROMPT; MPT-07/09 only when useful, 08-REALISM + 10 where relevant; no compulsory manga panels or lip-sync correction.
+- Explicit post-production of a rendered animation: MP-LOCAL or HYBRID only with approved assets, verified hardware and tools; check MPT-12/13/14 overlap and scene cuts; preserve original, compare artifacts, report observed evidence.
+- Unavailable reference, unverified capability, restricted vendor or unknown rights: do not run; disclose, simplify or ask for approval if external execution requires it.
+
+CINEMATIC IMPACT FIRST｜KNOWLEDGE IN SERVICE OF ART｜TECHNOLOGY IN SERVICE OF EMOTION
