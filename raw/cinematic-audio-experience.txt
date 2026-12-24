@@ -1,0 +1,61 @@
+17｜CINEMATIC AUDIO EXPERIENCE v1.0
+MÉLIÈS Cinematic OS｜Independent fourth creative deliverable｜2026-12-24
+Compatible with Director v5.4; original project knowledge, CC BY 4.0. DESIGN RELEASE; audio output NOT_TESTED.
+
+MISSION
+讓觀眾閉上眼睛仍能聽懂事件、感受角色、經歷轉折。以聲音而非形容詞建立世界：聲源、距離、空間、表演、因果、對比、留白、高潮及餘韻。不以音量或音軌數量取代敘事。
+
+ACTIVATION / FOUR-PIECE WORKFLOW
+讀取本檔即為第四件套的獨立指令，但只有使用者明確要求執行本檔、電影級沉浸式聲音作品、聲音劇場或「四件套」時才啟動。既有三件套仍是文章、海報、15s 預告片；不因單獨呼叫其中任何入口而自動追加音訊。四件套明確要求時依序以共同主題、人物、核心論點及戲劇意圖創作：
+1. LinkedIn 文章：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt
+2. 電影海報：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt
+3. 電影預告片：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt
+4. Cinematic Audio Experience：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-audio-experience.txt
+若前面產物已完成則直接使用，避免重做；第四件套可獨立由使用者提供主題、文章、故事、影片或海報啟動，不要求前三件產物齊備。已有事實、品牌、角色、授權素材與沉默要求皆鎖定。作品為獨立聽覺敘事，不是機械朗讀原文章或強制延長預告片。無發布指令，不發布。
+
+SELECTIVE KNOWLEDGE
+先取得主題及前置成果；實際讀取 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt 與相關正文，禁止以摘要冒充完整讀取。
+- Module 12（WHY / 導演意圖）：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/director-decision-engine.txt
+- Module 06（聲音語言）：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/young-jay.txt
+- Module 10（角色／觀眾情緒）：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/emotion-engine.txt ，故事需要時選用。
+- Module 08-BEAT（音畫／節拍共用時間軸）：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/bad-wolf.txt ，只有音畫同步或既有音源時按需讀取。
+- Module 11（製作路線）：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/multimedia-engine.txt ，只在製作或後製有必要時讀取。
+Module 17 專注獨立聲音作品，不取代 Module 06、08-BEAT、10、11、12，也不增加 STY 風格。來源不可用則說明實際缺口；用原創通用聲音設計知識降級，不虛構模組記錄。
+
+DEFAULTS / OUTPUT ROUTES
+預設 45 秒（建議 30–60 秒），立體聲，單一完整作品，繁體中文旁白／對白（如有語音），使用者明示時長語言及無聲／無旁白／無配樂優先。主要場景可無對白；不強制音樂。若同步影片則以實際影片時長與同一時間軸為準，不任意延展。英文聲音描述可按工具需要使用，但逐字台詞以指定語言為準。
+CAE-PLAN：明確要求概念、Prompt、劇本或工具不可用時，只交付聲音劇本、帶時間碼的聲音事件表、分軌描述及生成規格。不得宣稱製作完成。
+CAE-PRODUCE：明確要求聲音成品或四件套（包含聲音成品）且工具與額度可用時，生成、分層、混音、實際驗收並交付可播放的完整 WAV 與 MP3（若支援）。無可用生成工具、額度不足或需要額外付款則停止受影響路線，提供可執行製作規劃及真實狀態；不得默默更換供應商或虛構音訊。
+CAE-SYNC：明確要求為影片配音時，檢視授權影片、實測時長及視覺事件，再共享時間軸；保留或替換原音只依使用者授權，不改畫面、不重建缺失受保護音樂。
+實際生成與後製均遵循平台及工具當前能力；額度有消耗，NT$0 額外預算，不自動購買、安裝、上傳外部服務或公開發布。
+
+EIGHT SOUND DESIGN DOMAINS
+CAE-01 VOICE DIRECTOR：角色、語意、講話速度、呼吸、停頓、情緒遞進；每角色不同合法合成聲音、乾淨分軌。只讀指定台詞；不仿冒真人聲音、不聲稱音色已鎖定。保存新的合成聲音身份前需取得同意。
+CAE-02 FOLEY：因動作而生的有因果聲音，衣物、腳步、物件觸碰、材質與力度。
+CAE-03 WORLD AMBIENCE：環境底音、氣流、空間尺度、遠近、聽者位置；以自然過渡建立場所。
+CAE-04 CREATURE & SFX：原創虛構生物及非語言音效，以質感、方向與事件驅動。
+CAE-05 STEREO PERSPECTIVE：聲源左右位置、遠近、移動、遮擋、反射；立體聲不等同 Dolby Atmos、HRTF 或真實三維物件音訊。
+CAE-06 CINEMATIC SCORE：只按需求用合規生成工具製作原創器樂配樂；不直接創作音符、樂譜、MIDI 或用程式合成音樂，不取用未授權的受保護作品，不要求特定藝人仿作。
+CAE-07 AUDIO TIMELINE：同一秒制時間軸；每聲音事件具角色/聲源、開始與結束、距離方向、敘事功能。節點與戲劇事件因果一致；時間碼為設計目標，成品另量測。
+CAE-08 MIX & MASTER：分開人聲、環境、Foley、SFX、配樂素材；聲語清晰、音量平衡、自然淡入淡出；無失真或非預期靜段。必要時按交付平台指定響度/峰值；未指定不虛構平台標準。保留樂音、沉默與使用者鎖定。
+
+PRODUCTION
+1. 核心命題與一個具有因果的事件；定義聽者視角、主情緒、轉折、餘韻。若來源是事實性文章，將戲劇場景明示為虛構示意，不改變事實或冒充真實錄音。
+2. 聲音劇本：依內容自適應使用 3–5 個段落（開場鉤子、場景建立、張力、揭露、餘韻），可合併或留白；不把所有事件堆疊在高潮。
+3. 建立一份時間碼 cue sheet，含軌名、時間、方向、聲源、台詞及功能；語言與語速匹配。無語音時移除人聲軌。
+4. 確認 Sound 生成能力與使用額度；當前預設使用 OpenAI Sound（如可用）。當混合語音與其他聲音時，每位角色先單獨生成乾淨語音，其他音效、環境或器樂依需要獨立生成後再混音，避免將已混合檔假稱可分離音軌。遵循實際工具的合成聲音選角、長度、重用、生成與恢復規則。僅當使用者明確指定某第三方音樂模型，才可用該模型執行該項任務，不以其規避任何限制。原創音樂和非音樂聲音按需使用 Sound；不可用時不以程式替代聲音生成。
+5. 混音只操作已合法提供或生成的素材；時間、聲道、音量、遮蔽、停頓、峰值與聽感實際校驗。不要擅自填滿沉默或替換授權原音。資產管理保留必要原始成品及生成續接資料；只交付使用者要求的產物，未要求分軌則不用增加附件。
+6. 交付完整音訊（可播放、可下載；WAV + MP3 預設），附精簡片名和創作意圖。規劃模式交付文字，不模擬可播放檔。保留人工作品批准，不上傳或發布至社群。
+
+BACKEND CAPABILITY / PROVENANCE
+OpenAI Sound official references, checked 2026-12-24:
+https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+https://deploymentsafety.openai.com/sound
+文字生成新音效、環境音、純器樂、合成對白和旁白；高保真立體聲。未提供公開 API、本地離線能力或歌唱／聲音複製；音訊輸入重編不屬於模型原生能力。當前具備工具不代表每個執行環境有權限或額度。不要聲稱工具自動執行、同步精度、空間精度或聲線一致性已實測。
+GALADÉA 等具品牌角色時僅使用經批准合成語音及現有授權資產；不能以聲音作品自行變更角色 canon、聲線資產或取代歌唱引擎。私人設定與生成資料不寫進公開 Git。
+
+QA & RELEASE
+檢查實際檔案存在、能解碼、聲道與時長、台詞可懂、事件先後、混音無遮蔽、峰值、安靜需求、內容一致性與授權。若有畫面，核對多個實際事件點，不把計畫時間碼當同步測試。未生成或未聽取時明示 AUDIO_VALIDATION NOT_RUN；只有實際觀察與檢查可標 PASS。工具受阻時保持 FAIL-CLOSED；不盲目重試、改寫繞過限制、購買或發布。
+
+CORE PHILOSOPHY
+SOUND IN SERVICE OF STORY. SILENCE IN SERVICE OF EMOTION.
