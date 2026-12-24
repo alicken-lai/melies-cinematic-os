@@ -75,6 +75,12 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 - [Module 17 and standalone activation](cinematic-audio-experience.txt): explicit fourth creative deliverable, independent sound story, 45-second stereo target, eight sound design domains, plan/produce/sync routes. Four-piece order: article, poster, trailer, audio experience. The original three-piece workflow and Director v5.4 are unchanged.
 - OpenAI Sound is the default when available for requested audio only; no automatic paid calls, public publishing, singing, voice cloning, or API/local capability claim. Original design release; actual audio output NOT_TESTED.
 
+## 2026-12-24 — Module 17 v1.1 / two explicit audio production entrypoints
+
+- [17A LinkedIn Audio Article & Poster Video Engine](linkedin-audio-video.txt) is now the fourth creative deliverable: full spoken article plus unchanged original poster in one MP4, with MP3 audio separately. Duration is actual narration length, not 45s; no need to re-create the first three pieces.
+- [17B Ebook Audiobook Production Engine](audiobook-engine.txt) is independent: authorized complete book, voice sample/approval, chapter segmentation, resumable batch generation, MP3 chapters, optional full audiobook M4B, no automatic publication.
+- [Module 17 v1.1](cinematic-audio-experience.txt) is shared audio core and retains the original explicitly requested standalone sound story. Existing Director v5.4 and three-piece activation unchanged. Static design integration; no audio or video rendered/tested.
+
 ## Active files
 
 | Type | Document | GitHub Raw | ShareNotes fallback |
@@ -98,7 +104,9 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 | module | 15｜Programmatic Cinema Engine v1.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/programmatic-cinema-engine.txt) | GitHub only |
 | module | 15-SE｜Scientific & Engineering Cinema Layer v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/scientific-engineering-cinema-engine.txt) | GitHub only |
 | module | 16｜Logo Intro & Brand Identity Motion OS v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/logo-intro-engine.txt) | GitHub only |
-| module / entrypoint | 17｜Cinematic Audio Experience v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-audio-experience.txt) | GitHub only |
+| module / entrypoint | 17｜Cinematic Audio Experience v1.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-audio-experience.txt) | GitHub only |
+| entrypoint | 17A｜LinkedIn Audio Article & Poster Video Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/linkedin-audio-video.txt) | GitHub only |
+| entrypoint | 17B｜Ebook Audiobook Production Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/audiobook-engine.txt) | GitHub only |
 | entrypoint | LinkedIn Strategic Content Engine v2.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt) | [Legacy](https://sharenotes.dev/tall-camel/raw) |
 | entrypoint | Movie Poster Engine v4.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt) | [Legacy](https://sharenotes.dev/sharp-condor/raw) |
 | entrypoint | MÉLIÈS Cinematic Director Engine v5.4 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
