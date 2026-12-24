@@ -6,6 +6,7 @@ from __future__ import annotations
 from typing import Any, Literal, Never
 
 from engine.optics import render_optics
+from engine.rigging import render_viewpoint
 from engine.plan import check_plan, editorial_frames, multi_clip_proposal
 
 TargetName = Literal["google-flow", "model-agnostic"]
@@ -38,7 +39,7 @@ def render_plan(plan: dict[str, Any], capabilities: dict[str, Any], *, target: T
     lines: list[str] = [
         "MÉLIÈS CINEMATIC OS — SYNTHETIC OR STRUCTURED PROMPT RENDER",
         "NO VIDEO WAS GENERATED. NO MODEL API WAS CALLED.",
-        "MODULE 18 v1.1 CAMERA GATE: STRUCTURAL PASS (OPTICS + SUPPORT + STABILITY); DIRECTOR REVIEW AND RENDER VALIDATION NOT_RUN.",
+        "MODULE 18 v1.2 CAMERA GATE: STRUCTURAL PASS (OPTICS + SUPPORT + STABILITY); ICP TEXT TRANSLATION; DIRECTOR REVIEW AND RENDER VALIDATION NOT_RUN.",
         f"TARGET: {target}",
         f"CAPABILITY STATUS: {status}",
         f"REQUESTED EDITORIAL DURATION_MS: {duration_ms}",
@@ -71,7 +72,7 @@ def render_plan(plan: dict[str, Any], capabilities: dict[str, Any], *, target: T
                 f"SHOT {index} [{shot['start_ms']}-{shot['end_ms']} ms] purpose={shot['narrative_purpose']} camera_mode={compound}",
                 f"Action: {shot['action']}",
                 f"Framing: {shot.get('framing', '')}",
-                f"Camera: {shot['camera']}",
+                f"Viewpoint: {render_viewpoint(shot['camera'])}",
                 f"Optics: {render_optics(shot['optics'])}",
                 f"Light: {shot.get('light', '')}",
                 f"Audio: {shot['audio']}",
@@ -87,6 +88,7 @@ def render_plan(plan: dict[str, Any], capabilities: dict[str, Any], *, target: T
             "- Do not invent poster facts, names, logos, or identity.",
             "- User constraints and reference identity outrank stylistic defaults.",
             "- Shot logic outranks decorative technique density.",
+            "- Invisible Camera Protocol: the observing viewpoint is not a visible story object. Keep unintended filming apparatus, its operator, shadows and reflections outside the depicted world; preserve explicitly intended narrative objects.",
             "",
             "CAPABILITY DETAIL",
             f"- supported_duration: {capabilities.get('supported_duration')}",
