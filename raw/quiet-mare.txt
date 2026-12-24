@@ -33,9 +33,9 @@ MÉLIÈS CINEMATIC OS · 2026-12-21
 負向約束：禁止滑步、穿模、懸浮、無故跳動、手指黏合、同一物件瞬間改變形狀。
 
 05｜攝影機質量與操作 (CAMERA BODY & OPERATOR)
-原理：攝影機也是場景中的物體。手持、腳架、滑軌、肩扛、穩定器各有不同運動特徵，不必每個鏡頭都有晃動。
+原理：攝影機是拍攝系統中的物理物體，不是故事場景中的物件。手持、腳架、滑軌、肩扛、穩定器各有不同運動特徵，不必每個鏡頭都有晃動。依 Module 18 v1.2 Invisible Camera Protocol，器材名稱保留於導演計畫，生成 Prompt 只寫觀看視角及可見效果；非敘事設備、攝影師、影子及倒影不得入鏡。明示幕後或器材劇情道具除外。
 規則：指定支撐設備、路徑、起停速度、構圖修正、對焦時機及曝光策略；運動由人物、事件或情緒驅動。自然動態模糊應配合移動與快門表現。
-正向提示：肩扛攝影機以慢速往前移動，輕微呼吸式微晃，接近人物時逐漸減速；視線轉向窗外時，焦點由眼睛轉到窗外。
+正向提示：觀看視角慢速向前，輕微呼吸式微晃，接近人物時逐漸減速；人物視線轉向窗外時，焦點由眼睛轉到窗外。
 負向約束：禁止無限漂浮、瞬移、穿牆、無動機環繞、機位突然加速、過度模板化手震與任意拉焦。
 
 06｜真實光學與曝光 (OPTICAL RESPONSE)
@@ -89,6 +89,8 @@ DIRECTOR'S RULE
 Define a Look Bible before creating shots. Select camera position and lens together, motivate every light and camera movement, preserve tactile organic surfaces, model weight and contact through time, establish a plausible optical response, and maintain world-space continuity. Never add artifacts simply to imitate a camera. Match physical behavior to the story; choose restraint when it improves believability.
 
 SHOT CONTRACT
+INVISIBLE CAMERA PROTOCOL: In generation prompts, express capture support only as observable viewpoint motion, stability and parallax; keep unintended filming gear, crew, shadows and reflections outside the story world. Explicitly requested story equipment remains visible.
+
 For each shot output: shot ID and time range; dramatic purpose; framing + equivalent focal length + camera distance/height/angle; camera support and movement path with acceleration/deceleration; focus target and focus transition; light source and direction, shadow and bounce; subject action with weight/contact and secondary motion; material texture; exposure/depth of field/motion blur; persistent look and end-frame state; shot-specific negative constraints.
 
 CONTINUITY LOCK
