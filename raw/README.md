@@ -107,10 +107,10 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 | module / entrypoint | 17｜Cinematic Audio Experience v1.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-audio-experience.txt) | GitHub only |
 | entrypoint | 17A｜LinkedIn Audio Article & Poster Video Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/linkedin-audio-video.txt) | GitHub only |
 | entrypoint | 17B｜Ebook Audiobook Production Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/audiobook-engine.txt) | GitHub only |
-| module | 18｜Camera & Lens Knowledge Base v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/camera-lens-engine.txt) | GitHub only; mandatory for generated video shots |
+| module | 18｜Camera & Lens Knowledge Base v1.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/camera-lens-engine.txt) | GitHub only; mandatory for generated video shots |
 | entrypoint | LinkedIn Strategic Content Engine v2.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt) | [Legacy](https://sharenotes.dev/tall-camel/raw) |
 | entrypoint | Movie Poster Engine v4.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt) | [Legacy](https://sharenotes.dev/sharp-condor/raw) |
-| entrypoint | MÉLIÈS Cinematic Director Engine v5.5 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
+| entrypoint | MÉLIÈS Cinematic Director Engine v5.6 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
 | entrypoint | Programmatic Explainer Cinema Entrypoint v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/programmatic-cinema-entrypoint.txt) | GitHub only |
 | entrypoint | EBOOK SALES ENGINE v2.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt) | [Legacy](https://sharenotes.dev/old-beetle/raw) |
 | entrypoint | Blogger HTML Article Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt) | GitHub only |
@@ -122,3 +122,9 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 - [Camera & Lens Knowledge Base v1.0](camera-lens-engine.txt): mandatory per-shot Camera Gate, eight selection dimensions, optical/graphic routes, intentional depth and focus continuity.
 - [Director v5.5](swift-hyena.txt) and [programmatic entrypoint](programmatic-cinema-entrypoint.txt) require the gate for video shots; preserve ordinary DD-FAST and existing deliverables. No automatic audio, execution or publishing.
 - Structured schema, plan checker and renderer require optics decisions. Existing structured plans must add the optics object. Model output validation NOT_RUN. No new STY or changes to source assets.
+
+## 2026-12-24 — Director v5.6 / Module 18 v1.1
+
+- [Module 18 v1.1](camera-lens-engine.txt) adds Module 18-RIG: 24 camera support choices and six independent qualitative stability levels, mandatory per actual generated video shot. The 10-dimensional Camera Gate requires a visible response cue and purpose, not mere codes.
+- Preserve optical/graphic, purposeful depth, single English prompt, 15s/9:16 and existing standalone scopes. GRAPHIC selects a virtual camera; locked-off frames require S0; S0 is compatible with smooth deliberate movement.
+- Existing structured v1.0 plans must migrate support_rig, stability_level and stability_cue in every optics object. Schema, validator, renderer and fixtures updated. Actual rendered validation NOT_RUN.

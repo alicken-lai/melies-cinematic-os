@@ -71,7 +71,7 @@ def check_plan(plan: dict[str, Any]) -> list[str]:
         purpose = shot.get("narrative_purpose")
         if purpose not in NARRATIVE_STAGES:
             errors.append(f"shot {index} narrative_purpose must be one of {list(NARRATIVE_STAGES)}")
-        for message in optics_errors(shot.get("optics")):
+        for message in optics_errors(shot.get("optics"), shot.get("camera")):
             errors.append(f"shot {index}: {message}")
         camera = shot.get("camera")
         if not isinstance(camera, str) or not camera.strip():

@@ -1,5 +1,5 @@
-MÉLIÈS｜MODULE 18 — CAMERA & LENS KNOWLEDGE BASE v1.0
-電影攝影與光學決策引擎｜DIRECTOR v5.5｜2026-12-24
+MÉLIÈS｜MODULE 18 — CAMERA & LENS KNOWLEDGE BASE v1.1
+電影攝影與光學決策引擎｜DIRECTOR v5.6｜2026-12-24
 Project-original knowledge: CC BY 4.0. Design targets, not measured model capability.
 MANDATORY CAMERA DECISION GATE｜LENS BEFORE GENERATION｜RENDER VALIDATION: NOT_RUN
 
@@ -10,19 +10,65 @@ AI 影片不是把全部物體做銳利便是實拍。攝影的任務是控制�
 所有電影、動畫、寫實 CGI/VFX、預告片、MV、品牌動態、電影級影片、程式化影片及混合影片：必須讀取本模組並完成逐鏡 CAMERA GATE，才可交付 generation-ready prompt 或執行計畫。不能讀取時揭露缺件，僅交付標記 PROVISIONAL 的藍圖，不能將 Gate 宣稱 PASS。固定海報＋旁白的純封面影片不是生成攝影鏡頭；靜態海報、純文章、電子書有聲書不啟動。若封面轉為新動態場景、2D 動態資訊圖或 Logo Intro，適用本 Gate 的 GRAPHIC route。
 先遵守使用者、角色身份、授權參考、畫面文字、安全區、科學資料及沉默鎖。Module 12 決定 WHY；18 決定 CAMERA HOW（必選）；08-REALISM 查驗物理可信度；14 補充美學選擇；07/08-BEAT 及 09 共用既有時間軸，不能新增額外時間軸。保留 DD-FAST 三段交付、DD-STUDIO 明確啟動、STY-01–20、單一英文 Prompt；不要求使用者逐鏡填表。
 
-02｜EIGHT DIMENSION SELECTION MATRIX（電影鏡頭字典）
+02｜TEN DIMENSION SELECTION MATRIX（電影鏡頭字典）
 A 景別 SHOT SIZE: EWS 極遠景／WS 遠景／FS 全身／CS 大腿以上／MS 腰上／MCU 胸上／CU 特寫／ECU 極特寫。以觀眾取得的敘事資訊選擇；非強制每片都要特寫。
 B 焦距 FOCAL LENGTH: 8–15mm 魚眼/超廣角；14–20mm 超廣角；24/28mm 環境與空間；35mm 空間敘事；50mm 自然人像；65/85mm 人物情緒；100mm 微距候選；135/200mm+ 遠距窄視野。以上為全片幅等效參考，不是每個焦距都能微距，也不代表焦距本身改變透視；攝影機位置與主體距離才決定透視，為維持相同景別改變機位會改變空間關係。
 C 角度 CAMERA ANGLE: eye-level、low-angle、high-angle、overhead/bird's-eye、ground/worm's-eye、Dutch tilt、OTS、POV。指定視平線、主體相對機位與方向；POV/OTS 只在可理解的角色視點使用。
-D 運鏡 CAMERA MOVEMENT: locked-off、pan、tilt、dolly-in/out、truck、pedestal、tracking、arc、orbit、crane/jib、handheld、steadicam、whip pan、zoom、dolly zoom、fly-through、FPV。位移和變焦區別：移動機位產生視差；單純變焦改視野不應造成機位位移。每鏡一主運動（可選固定）；相容複合運鏡須有目的，無矛盾路徑或突然跳躍。焦點轉移不是機身運鏡。
+D 運鏡 CAMERA MOVEMENT: locked-off、pan、tilt、dolly-in/out、truck、pedestal、tracking、arc、orbit、crane/jib、whip pan、zoom、dolly zoom、fly-through、FPV。位移和變焦區別：移動機位產生視差；單純變焦改視野不應造成機位位移。每鏡一主運動（可選固定）；相容複合運鏡須有目的，無矛盾路徑或突然跳躍。焦點轉移不是機身運鏡。
 E 光學 LENS TYPE: spherical、anamorphic、prime/zoom、macro、fisheye、tilt-shift、vintage/soft focus、probe、split-diopter。類型是藝術意圖；不要強制所有鏡頭都有水平耀光、橢圓散景或復古瑕疵；明確指出必要可見特性。
 F 焦點 FOCUS CONTROL: locked focus、tracking focus、rack focus、selective focus、deep focus、intentional defocus、infinity focus。定義焦點主體、對焦行為、焦點移轉開始與終點（若 rack）；不以焦點漂移代替情緒。焦距/光圈/主體距離/畫幅共同推導景深；合理描述前中後景清晰度與遮擋。若人物移動仍需臉或眼睛清楚，設 tracking focus；微距通常更薄景深；光學意圖可由模型近似實現，不能宣稱精確 f-stop。
 G 敘事構圖 NARRATIVE SHOT: establishing、master、two-shot、three-shot、OTS、POV、reverse、reaction、insert、cutaway、reveal、silhouette、reflection、negative space、long take。用一個敘事理由決定細節、留白、可讀性與視線；只在有剪切的設計用剪接語法。
 H 時間 TIME: realtime、slow motion、extreme slow、timelapse、hyperlapse、speed ramp、freeze、reverse、stop-motion、bullet-time；時間選擇要服務事件與物理或風格化規則。不可把編輯時間目標當作模型原生能力。
 
+I 攝影機執持 CAMERA SUPPORT & RIGGING: 從 RIG-01–24 明確選一主要支撐方式，區分攝影機如何被承載、操控與穩定，與 D（鏡頭軌跡）不同。可描述已選支撐的合理輔助設備（如手機裝三軸穩定器，主要支撐 RIG-10），不把裝置或支撐名稱當運鏡。
+J 攝影機穩定 CAMERA STABILITY: 選 S0–S5 殘餘晃動幅度與形態及具體可見 cue，必須解釋與敘事的關係。不將手機、手持、肩扛、FPV 自動等同劇烈晃動。強度不等於移動速度，固定機位也不等於穩定移動；精確值並非模型原生控制。
+
+02A｜CAMERA SUPPORT & RIGGING — 24 support choices (MODULE 18-RIG)
+PERSON-BORNE｜人體執持
+RIG-01｜Handheld 手持：手腕、握持、呼吸傳遞微動；可靜止、跟拍或急促重構圖。
+RIG-02｜Shoulder rig 肩扛/肩背支撐：肩部重心與步態，重量感與較穩定長時間跟拍。
+RIG-03｜Smartphone handheld 手機手持：輕小機身、直式或橫式、可有矯正重構圖；晃動強弱獨立選擇，非預設 S4。
+RIG-04｜Body-mounted 身體固定：胸部、腰部或背負支架隨軀幹；可作主觀或伴隨視點。
+RIG-05｜Helmet-mounted 頭盔固定：頭部旋轉、目光轉向與步伐；非必然第一人稱。
+RIG-06｜SnorriCam 演員固定：攝影機與演員同步，人物相對構圖穩定、環境反向相對移動；慎用心理張力。
+SUPPORTED / STABILIZED｜固定與穩定
+RIG-07｜Tripod 三腳架：機位支撐，可使用雲台 pan/tilt 或保持固定，不必始終無主運鏡。
+RIG-08｜Locked-off fixed mount 固定式：機位、方向、構圖鎖定；若要主動改變構圖改用適合的支撐與運鏡。必選 S0。
+RIG-09｜Monopod 單腳架：支點穩定、保留俯仰或轉向自由；像觀察或機動拍攝。
+RIG-10｜Gimbal 電子穩定器：穩定旋轉，平順跟拍；步伐上下位移仍可能存在，非零震動保證。
+RIG-11｜Steadicam 機械穩定器：背心、平衡與懸吊隔離人體晃動，保持有機移動。
+RIG-12｜Easyrig-style suspension 懸吊背負：分散重量、保留手持/跟拍感，不等同完整穩定器。
+MECHANICAL｜機械支撐與軌跡
+RIG-13｜Dolly 軌道推車：可控平移與推拉，近遠景產生視差；避免與鏡頭變焦混淆。
+RIG-14｜Slider 滑軌：有限距離、小幅精準位移，適合產品與細節。
+RIG-15｜Crane 吊臂：較大尺度升降、弧向運鏡揭露空間。
+RIG-16｜Jib 搖臂：支點弧線與中小幅升降；需保持合理臂長/空間。
+RIG-17｜Robotic motion-control arm 機械手臂：可重複的精密路徑與加減速，適合商品或實驗性運鏡。
+RIG-18｜Cable cam 索道攝影：沿纜線大範圍移動，非任意自由飛行。
+PLATFORM / SPECIAL｜載具與特殊
+RIG-19｜Aerial camera drone 空拍機：穩定空中視野、起降與合理風漂；不把高空當成必然搖晃。
+RIG-20｜FPV drone 穿越機：視點隨飛行傾斜、俯仰及轉彎，動作軌跡和殘餘晃動分開。
+RIG-21｜Vehicle rig 車載：座標隨載具、路況及支架傳遞，可穩定也可顛簸。
+RIG-22｜Underwater rig 水下：漂浮、流體阻尼、浮力與水流擾動；水深/色衰為另需驗證的視覺意圖。
+RIG-23｜Fixed CCTV 監控固定：固定觀察角度、客觀疏離；此 ID 為固定監控而非 PTZ，必選 S0。
+RIG-24｜Virtual camera 虛擬攝影機：3D 虛擬攝影可模擬實體光學與支撐；2D/GRAPHIC 則只描述畫面/視點運動、視覺階層及虛擬穩定性，不假造實拍器材參數。
+以上為原創分類設計常用支撐，並非器材採購建議、型號認證或外部設備安裝。
+
+02B｜CAMERA STABILITY MATRIX — 6 levels (project-original qualitative scale)
+S0｜完全穩定：無可見殘餘晃動。固定鏡頭或平順主運鏡皆可；不等於沒有 pan/dolly/軌道位移。
+S1｜極微幅漂移：微小慣性、輕微修正；克制且連續。
+S2｜自然微晃：呼吸、手腕、握持微動；可感知攝影師存在，人物仍易讀。
+S3｜明顯步伐起伏：肩部與步態、機架或載具傳遞的週期性起伏與修正。
+S4｜劇烈不規則晃動：短促不規則俯仰、橫移、輕/中度滾轉與急促重構圖；適用具敘事理由的手機紀實、緊張主觀視角。
+S5｜高強度震動與角向不穩：快速振動、強角向變位、短暫失去水平後回復；極限情境或刻意實驗表達，不能持續抹煞重點。
+這是質性導演選擇，不是量測頻率、標準化防手震等級或平台可保證的參數。
+兼容性：每鏡獨立選一支撐＋一等級；locked-off/static 必為 S0，RIG-08/23 必要時選「static locked-off」並鎖 S0。腳架可流暢 pan/tilt；軌道可 S0 或有路況擾動；手機手持可 S0（極穩/有支撐但仍為手持）至 S5，按情境選擇，手機裝穩定器則選 RIG-10。GRAPHIC 必選 RIG-24，資訊圖/Logo 以 S0 為通常選擇，只有不破壞可讀性且需表現藝術事件時才選有明確理由的非 S0。光學虛擬相機也可選 RIG-24，並以可見模擬決策描述實拍因果。
+穩定 cue（stability_cue）描述實際可感知的原因、方向/節奏、幅度、加減速與回復，以及敘事目的；例如 S2 呼吸微動、S3 步態上下起伏、S4 突然重構圖與短暫回穩。不要將 rolling shutter、失焦、畫面破碎、過度 motion blur 當晃動必然效果；光學/動態模糊、對焦、主體可讀及角色身份仍須依其他維度獨立選擇。避免無因果全畫面抖動、攝影機漂浮、瞬間傳送、突然換支撐或振幅斷裂；連續鏡頭的支撐與穩定保持一致，若敘事要求故意變化，清楚交代觸發與回復，不引入設備切換假連戲。
+編譯英文提示詞要寫具體類型與行為，不單寫 RIG ID 或 S 等級。例如："A shoulder-mounted camera tracks alongside, with restrained gait-induced vertical bob and smooth corrective reframing."；"A handheld smartphone shot with short, irregular lateral and roll jolts, then a brief steady hold as the subject becomes legible."；"A fluid-head tripod pans smoothly, with a stable horizon and no residual shake."。
+
 03｜OPTICAL vs GRAPHIC ROUTE
-OPTICAL（真人、寫實 CGI、需要模擬攝影的動畫/3D/混合鏡頭）：逐鏡選擇八維度，並給全片幅等效 focal_length_mm、參考 f-number aperture_f、相機到主要焦點主體的近似 distance_m、焦點主體、focus_behavior、depth_of_field=shallow/moderate/deep/selective、前景/中景/背景各自狀態及 depth reason（敘事理由）。這是規劃而非 EXIF；數值為單一參考構圖的起始設計。明確指定推拉/追焦/變焦後的可見變化而非宣稱全程精準參數。
-GRAPHIC（不模擬鏡頭的 2D、資訊圖、精準工程圖層、平面動態 Logo、漫畫格）：明確選擇 GRAPHIC、焦距/光圈/距離 not applicable，depth_of_field=not_applicable、focus_behavior=graphic；仍必選景別/視角（含正交或平面視圖）/運鏡（含固定）/光學表達（none/graphic）/焦點資訊/層級/構圖/時間/理由。保留可讀性，不強行套淺景深；混合內容中生成的攝影層用 OPTICAL，精確圖層以 GRAPHIC 單獨鎖定，不能模糊數值與標註。
+OPTICAL（真人、寫實 CGI、需要模擬攝影的動畫/3D/混合鏡頭）：逐鏡選擇十維度，並給全片幅等效 focal_length_mm、參考 f-number aperture_f、相機到主要焦點主體的近似 distance_m、焦點主體、focus_behavior、depth_of_field=shallow/moderate/deep/selective、前景/中景/背景各自狀態及 depth reason（敘事理由）。這是規劃而非 EXIF；數值為單一參考構圖的起始設計。明確指定推拉/追焦/變焦後的可見變化而非宣稱全程精準參數。
+GRAPHIC（不模擬鏡頭的 2D、資訊圖、精準工程圖層、平面動態 Logo、漫畫格）：明確選擇 GRAPHIC、焦距/光圈/距離 not applicable，depth_of_field=not_applicable、focus_behavior=graphic；仍必選景別/視角（含正交或平面視圖）/運鏡（含固定）/光學表達（none/graphic）/焦點資訊/層級/構圖/時間/理由，另必選 RIG-24 和 S0–S5 及 stability_cue（資訊圖與 Logo 通常 S0）。保留可讀性，不強行套淺景深；混合內容中生成的攝影層用 OPTICAL，精確圖層以 GRAPHIC 單獨鎖定，不能模糊數值與標註。
 DEEP FOCUS 合法：建立場景、動作空間、群像、深焦調度、監控/紀實、有意藝術風格；說明前中後景為何均需清楚。淺景深不是品質評分標準。不可將不同深度的主體都無因果同時銳化；反之也不可為虛化而把重要人物、數字、Logo 或環境敘事抹去。
 
 04｜DEPTH & FOCUS CONTINUITY
@@ -43,8 +89,8 @@ CL-08 Graphic/technical: orthographic or 2D hierarchy, fixed/declarative virtual
 All presets are original design heuristics. No external clip or lens preset imported.
 
 06｜COMPILATION & QA
-DD-FAST: 在 TECHNIQUE SELECTION 簡短表示 CAMERA GATE: PASS (DESIGN ONLY) 或 PROVISIONAL，列同一時間軸之關鍵鏡頭焦段/景深/焦點與攝影理由；最終單一英文影片 Prompt 每個實際鏡頭都須自然落地明確的景別、角度、具名運鏡、光學意圖與可見的焦點/前中後景表現。精簡表達；不得要求影片模型讀本文件。非光學 graphic 指定可見資訊層級與固定/動態視點；不要把所有數值當模型精準原生參數。
-DD-STUDIO / structured plan: 每鏡使用 optics object（schemas/shot-plan.schema.json）與原 camera/framing 欄；必填 mode, shot_size, focal_length_mm, aperture_f, distance_m, angle, lens_type, focus_target, focus_behavior, focus_destination, depth_of_field, foreground, midground, background, narrative_shot, time_treatment, reason。運鏡由既有 camera 欄承載。GRAPHIC 三個光學數值均為 null。非 rack 的 focus_destination 為 null。資料層、主體與文字可讀鎖優先。Gate 不新增用戶填表或額外 Prompt。
-Gate before generation-ready output: completeness (all eight decisions), optical/graphic compatibility, deliberate deep-focus reason, focus target and transition, foreground/midground/background hierarchy, movement conflicts, continuity, reference/label preservation and semantic translation. Incomplete/contradictory plan => revise or BLOCK. Code validator checks structural and selected logical contradictions; visual optical plausibility, continuity and prompt semantics require director review, not automated scientific certification.
-成片後若有實際可讀影片再抽查鏡頭起中尾：焦點、景深梯度(或合理深焦/graphic)、視差、散景及遮擋、焦點連續、角色與標註。如果遠近無意義全清晰、焦點漂移、前景輪廓錯誤或重要資訊失焦，標記 CAMERA QA FAIL，針對受影響鏡頭重寫；一般不要求全片重做。未取得影片 => RENDER_VALIDATION NOT_RUN。
+DD-FAST: 在 TECHNIQUE SELECTION 簡短表示 CAMERA GATE: PASS (DESIGN ONLY) 或 PROVISIONAL，列同一時間軸之關鍵鏡頭焦段/景深/焦點、支撐/穩定等級及攝影理由；最終單一英文影片 Prompt 每個實際鏡頭都須自然落地明確的景別、角度、具名運鏡、光學意圖、可見的焦點/前中後景表現，以及執持支撐與晃動/穩定的具體可見行為（S0 也要有穩定描述）。精簡表達；不得要求影片模型讀本文件。非光學 graphic 指定可見資訊層級與固定/動態視點；不要把所有數值當模型精準原生參數。
+DD-STUDIO / structured plan: 每鏡使用 optics object（schemas/shot-plan.schema.json）與原 camera/framing 欄；必填 mode, shot_size, focal_length_mm, aperture_f, distance_m, angle, lens_type, focus_target, focus_behavior, focus_destination, depth_of_field, foreground, midground, background, narrative_shot, time_treatment, reason, support_rig (RIG-01–24), stability_level (S0–S5), stability_cue。運鏡由既有 camera 欄承載。GRAPHIC 三個光學數值均為 null。非 rack 的 focus_destination 為 null。資料層、主體與文字可讀鎖優先。Gate 不新增用戶填表或額外 Prompt。
+Gate before generation-ready output: completeness (all ten decisions, including RIG support and stability), optical/graphic compatibility, deliberate deep-focus reason, focus target and transition, foreground/midground/background hierarchy, movement/support/stability conflicts, continuity, reference/label preservation and semantic translation. Incomplete/contradictory plan => revise or BLOCK. Code validator checks structural and selected logical contradictions; visual optical plausibility, continuity and prompt semantics require director review, not automated scientific certification.
+成片後若有實際可讀影片再抽查鏡頭起中尾：焦點、景深梯度(或合理深焦/graphic)、視差、散景及遮擋、焦點連續、承載方式與穩定、角色與標註。如果遠近無意義全清晰、焦點漂移、前景輪廓錯誤、無敘事理由的晃動/漂浮、支撐不連續或重要資訊失焦，標記 CAMERA QA FAIL，針對受影響鏡頭重寫；一般不要求全片重做。未取得影片 => RENDER_VALIDATION NOT_RUN。
 No claims of actual generated optics, verified native parameter control, quantitative quality uplift, or automatic generation. NT$0; no model calls, external execution, asset fetch, upload, spending, publishing or audio automatically triggered.

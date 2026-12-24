@@ -145,7 +145,10 @@
               "mode",
               "focus_behavior",
               "focus_destination",
-              "depth_of_field"
+              "depth_of_field",
+              "support_rig",
+              "stability_level",
+              "stability_cue"
             ],
             "properties": {
               "shot_size": {
@@ -253,6 +256,49 @@
                   "selective",
                   "not_applicable"
                 ]
+              },
+              "support_rig": {
+                "enum": [
+                  "RIG-01",
+                  "RIG-02",
+                  "RIG-03",
+                  "RIG-04",
+                  "RIG-05",
+                  "RIG-06",
+                  "RIG-07",
+                  "RIG-08",
+                  "RIG-09",
+                  "RIG-10",
+                  "RIG-11",
+                  "RIG-12",
+                  "RIG-13",
+                  "RIG-14",
+                  "RIG-15",
+                  "RIG-16",
+                  "RIG-17",
+                  "RIG-18",
+                  "RIG-19",
+                  "RIG-20",
+                  "RIG-21",
+                  "RIG-22",
+                  "RIG-23",
+                  "RIG-24"
+                ]
+              },
+              "stability_level": {
+                "enum": [
+                  "S0",
+                  "S1",
+                  "S2",
+                  "S3",
+                  "S4",
+                  "S5"
+                ]
+              },
+              "stability_cue": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
               }
             },
             "allOf": [
@@ -356,6 +402,41 @@
                   "properties": {
                     "depth_of_field": {
                       "const": "deep"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "mode": {
+                      "const": "graphic"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "support_rig": {
+                      "const": "RIG-24"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "support_rig": {
+                      "enum": [
+                        "RIG-08",
+                        "RIG-23"
+                      ]
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "stability_level": {
+                      "const": "S0"
                     }
                   }
                 }

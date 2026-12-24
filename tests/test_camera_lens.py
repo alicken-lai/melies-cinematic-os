@@ -71,7 +71,8 @@ class CameraGate(unittest.TestCase):
                  lens_type="flat graphic", angle="orthographic", depth_of_field="not_applicable",
                  focus_behavior="graphic", focus_target="title", foreground="no overlay",
                  midground="legible title", background="black field",
-                 reason="keep all exact typography readable")
+                 reason="keep all exact typography readable", support_rig="RIG-24",
+                 stability_level="S0", stability_cue="stable virtual view preserves title legibility")
         self.assertEqual(check_plan(self.plan), [])
         self.schema.validate(self.plan)
         self.assertIn("optical parameters not applicable", render_plan(self.plan, {}, target="model-agnostic"))
@@ -82,7 +83,7 @@ class CameraGate(unittest.TestCase):
         for p in ("raw/swift-hyena.txt", "raw/topaz-bass.txt", "raw/programmatic-cinema-entrypoint.txt"):
             self.assertIn("camera-lens-engine.txt", read(p))
         raw = read("raw/swift-hyena.txt")
-        self.assertIn("DIRECTOR ENGINE: 5.5", raw)
+        self.assertIn("DIRECTOR ENGINE: 5.6", raw)
         self.assertIn("MANDATORY CAMERA GATE", raw)
         self.assertIn("SINGLE ENGLISH VIDEO PROMPT", raw)
         self.assertIn("DURATION: 15 SECONDS", raw)

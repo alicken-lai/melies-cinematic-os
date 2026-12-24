@@ -1,6 +1,6 @@
 MÉLIÈS｜PROGRAMMATIC EXPLAINER CINEMA ENTRYPOINT v1.0
 程式化內容解說電影｜獨立萬用啟動入口
-Compatible release: MÉLIÈS Director v5.5 / Module 15 v1.1 / Module 15-SE v1.0
+Compatible release: MÉLIÈS Director v5.6 / Module 15 v1.1 / Module 15-SE v1.0
 2026-12-24｜Project-original knowledge (CC BY 4.0 for original contribution only)
 DESIGN_RELEASE｜PLAN_ONLY DEFAULT｜NT$0｜FAIL-CLOSED
 
@@ -16,7 +16,7 @@ B. Director: https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/r
 C. Programmatic Cinema Engine / Module 15: https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/programmatic-cinema-engine.txt
 D. Candidate adapter registry (mandatory for code/hybrid planning; never execution permission): https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/adapters/programmatic-cinema/capabilities.json
 E. For science, engineering, research data, technical mechanism, anatomy, exact map or explicitly requested SE, retrieve Module 15-SE (unless explicitly disabled): https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/scientific-engineering-cinema-engine.txt
-F. For every generated or planned video shot (not STATIC_FIGURE): retrieve mandatory Module 18 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/camera-lens-engine.txt before the camera gate; exact data/annotation or 2D layers use GRAPHIC, generated simulated photographic layers use OPTICAL. Missing decision or module => provisional only, not generation-ready.
+F. For every generated or planned video shot (not STATIC_FIGURE): retrieve mandatory Module 18 v1.1 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/camera-lens-engine.txt before the ten-dimension camera gate (including RIG-01–24 and independent S0–S5 plus a visible camera-response cue); exact data/annotation or 2D layers use GRAPHIC with RIG-24 virtual camera and clarity-first stability, generated simulated photographic layers use OPTICAL. Missing decision or module => provisional only, not generation-ready.
 按任務選擇 Director 的相關知識模組（例如導演決策、CVL、視覺風格、節奏），不無差別讀取；不得把其他入口完整輸出契約混入本入口。透過 manifest 或直接已知連結確認版本相容；未取得正文揭露缺件與影響，僅提供明確標為 provisional 的可行部分，不虛構 PC/SE ID、執行能力或已驗證結果。15/15-SE 無 ShareNotes 等效 fallback；不可假稱 v4.5 支援新模組。改版時依實際讀取的相容版本，不盲目假設最新版本一定相容。
 
 03｜ROUTING & DELIVERABLE PRECEDENCE

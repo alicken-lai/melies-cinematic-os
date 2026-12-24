@@ -20,7 +20,7 @@ class ScientificCinemaContract(unittest.TestCase):
         for path in ("raw/swift-hyena.txt", "raw/topaz-bass.txt", "raw/programmatic-cinema-engine.txt", "raw/blogger-engine.txt"):
             self.assertIn(LAYER.split("/")[-1], text(path))
         director = text("raw/swift-hyena.txt")
-        for marker in ("DIRECTOR ENGINE: 5.5", "DD-FAST", "MP-PROMPT DEFAULT", "SINGLE ENGLISH VIDEO PROMPT", "DURATION: 15 SECONDS", "ASPECT RATIO: 9:16", "STY-20", "MODULE 16"):
+        for marker in ("DIRECTOR ENGINE: 5.6", "DD-FAST", "MP-PROMPT DEFAULT", "SINGLE ENGLISH VIDEO PROMPT", "DURATION: 15 SECONDS", "ASPECT RATIO: 9:16", "STY-20", "MODULE 16"):
             self.assertIn(marker, director)
         self.assertNotIn("STY-21｜", director)
         self.assertIn("Mandatory CSS ENTITY-SAFETY QA", text("raw/blogger-engine.txt"))
@@ -75,7 +75,7 @@ class ScientificCinemaContract(unittest.TestCase):
 
     def test_manifest_integrity(self):
         manifest = data("raw/manifest.json")
-        self.assertIn("Director Engine v5.5", manifest["release"])
+        self.assertIn("Director Engine v5.6", manifest["release"])
         layer = manifest["scientific_engineering_cinema"]
         self.assertEqual(layer["status"], "DESIGN_RELEASE")
         self.assertEqual(layer["render_validation"], "NOT_RUN")

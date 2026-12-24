@@ -5,6 +5,8 @@ from __future__ import annotations
 import math
 from typing import Any
 
+from engine.rigging import RIG_FIELDS, render_rigging, rigging_errors
+
 TEXT_FIELDS = (
     "shot_size", "angle", "lens_type", "focus_target",
     "foreground", "midground", "background", "narrative_shot",
@@ -25,11 +27,11 @@ def _positive(value: object) -> bool:
     except OverflowError:
         return False
 
-def optics_errors(optics: object) -> list[str]:
+def optics_errors(optics: object, camera: object = None) -> list[str]:
     if not isinstance(optics, dict):
         return ["Module 18 CAMERA GATE: required optics object missing"]
     errors = []
-    allowed = set(TEXT_FIELDS) | set(NUMERIC_FIELDS) | {"focus_destination", "mode", "focus_behavior", "depth_of_field"}
+    allowed = set(TEXT_FIELDS) | set(NUMERIC_FIELDS) | RIG_FIELDS | {"focus_destination", "mode", "focus_behavior", "depth_of_field"}
     if set(optics) - allowed:
         errors.append("Module 18 CAMERA GATE: unexpected optics fields")
     for key in TEXT_FIELDS:
@@ -67,6 +69,7 @@ def optics_errors(optics: object) -> list[str]:
         errors.append("Module 18 CAMERA GATE: select mode optical or graphic")
     if behavior != "rack" and optics.get("focus_destination") is not None:
         errors.append("Module 18 CAMERA GATE: non-rack focus_destination must be null")
+    errors.extend(rigging_errors(optics, camera))
     return errors
 
 def render_optics(optics: dict[str, Any]) -> str:
@@ -85,5 +88,6 @@ def render_optics(optics: dict[str, Any]) -> str:
         f"focus: {optics['focus_behavior']} on {optics['focus_target']}{shift}; "
         f"foreground: {optics['foreground']}; midground: {optics['midground']}; "
         f"background: {optics['background']}; {optics['narrative_shot']}; "
-        f"time: {optics['time_treatment']}; intent: {optics['reason']}"
+        f"time: {optics['time_treatment']}; intent: {optics['reason']}; "
+        f"{render_rigging(optics)}"
     )

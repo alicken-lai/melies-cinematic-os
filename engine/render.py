@@ -38,7 +38,7 @@ def render_plan(plan: dict[str, Any], capabilities: dict[str, Any], *, target: T
     lines: list[str] = [
         "MÉLIÈS CINEMATIC OS — SYNTHETIC OR STRUCTURED PROMPT RENDER",
         "NO VIDEO WAS GENERATED. NO MODEL API WAS CALLED.",
-        "MODULE 18 CAMERA GATE: STRUCTURAL PASS; DIRECTOR REVIEW AND RENDER VALIDATION NOT_RUN.",
+        "MODULE 18 v1.1 CAMERA GATE: STRUCTURAL PASS (OPTICS + SUPPORT + STABILITY); DIRECTOR REVIEW AND RENDER VALIDATION NOT_RUN.",
         f"TARGET: {target}",
         f"CAPABILITY STATUS: {status}",
         f"REQUESTED EDITORIAL DURATION_MS: {duration_ms}",

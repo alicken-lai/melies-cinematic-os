@@ -48,7 +48,10 @@
         "background": "black table fades softly",
         "narrative_shot": "insert",
         "time_treatment": "realtime",
-        "reason": "isolate the boat as the opening clue"
+        "reason": "isolate the boat as the opening clue",
+        "support_rig": "RIG-13",
+        "stability_level": "S0",
+        "stability_cue": "A supported slow linear push with no visible residual shake isolates the paper boat."
       }
     },
     {
@@ -82,7 +85,10 @@
         "background": "black table recedes",
         "narrative_shot": "reaction",
         "time_treatment": "realtime",
-        "reason": "hold clear boat and approaching shadow"
+        "reason": "hold clear boat and approaching shadow",
+        "support_rig": "RIG-08",
+        "stability_level": "S0",
+        "stability_cue": "Keep camera position, orientation and frame completely fixed so the crossing shadow supplies motion."
       }
     },
     {
@@ -116,7 +122,10 @@
         "background": "black field gently soft",
         "narrative_shot": "two-subject composition",
         "time_treatment": "realtime",
-        "reason": "reveal the contact in one coherent plane"
+        "reason": "reveal the contact in one coherent plane",
+        "support_rig": "RIG-07",
+        "stability_level": "S0",
+        "stability_cue": "A controlled fluid-head pan keeps the wing contact legible without secondary jitter."
       }
     },
     {
@@ -150,7 +159,10 @@
         "background": "surrounding black field",
         "narrative_shot": "establishing",
         "time_treatment": "realtime",
-        "reason": "deep focus shows isolation and spatial scale"
+        "reason": "deep focus shows isolation and spatial scale",
+        "support_rig": "RIG-15",
+        "stability_level": "S0",
+        "stability_cue": "A smooth supported rise reveals the scale of the table; steady horizon and no vibration."
       }
     },
     {
@@ -184,7 +196,10 @@
         "background": "black background",
         "narrative_shot": "title reveal",
         "time_treatment": "realtime",
-        "reason": "ensure title readable as the story resolves"
+        "reason": "ensure title readable as the story resolves",
+        "support_rig": "RIG-13",
+        "stability_level": "S0",
+        "stability_cue": "A controlled dolly retreat keeps the title readable and free of residual shake."
       }
     }
   ],

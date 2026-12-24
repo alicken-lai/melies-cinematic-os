@@ -1,5 +1,11 @@
 # Changelog
 
+## Director v5.6 — 2026-12-24
+
+- Upgrade Module 18 v1.1 to ten mandatory dimensions; add Module 18-RIG with 24 support choices and six independent qualitative stability levels.
+- Require support_rig, stability_level and stability_cue in each structured optics object. Reject fixed-support, graphic-route and stability contradictions.
+- Preserve DD-FAST and existing video defaults; no actual generated footage validation.
+
 ## Director v5.5 — 2026-12-24
 
 - Add mandatory Module 18 camera/lens gate and eight-dimensional knowledge base.
