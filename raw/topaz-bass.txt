@@ -65,9 +65,13 @@ GitHub-only optional extension of Module 15; eight SE evidence/visual/annotation
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/logo-intro-engine.txt
 GitHub-only optional module; 10 LI logo styles, identity lock and static final hero frame. Standalone default 5s / 16:9 / 24fps target; ordinary trailer unchanged.
 
-17｜Cinematic Audio Experience v1.0
+17｜Cinematic Audio Experience v1.1
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-audio-experience.txt
-GitHub-only independent fourth deliverable; explicit activation or four-piece request only. Ordinary three-piece and Director v5.4 remain unchanged.
+GitHub-only shared audio core; optional independent sound story. Ordinary three-piece and Director v5.4 remain unchanged.
+17A｜LinkedIn Audio Article & Poster Video Engine v1.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/linkedin-audio-video.txt
+17B｜Ebook Audiobook Production Engine v1.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/audiobook-engine.txt
 
 ACTIVATION ENTRYPOINTS
 
@@ -84,9 +88,17 @@ PROGRAMMATIC EXPLAINER CINEMA ENTRYPOINT v1.0
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/programmatic-cinema-entrypoint.txt
 GitHub-only independent activation; retrieves Director + Module 15, adapter registry for code/hybrid and conditional 15-SE. MP-CODE planning default for this entry only; explicit prompt/static/hybrid routes and user locks prevail; no automatic execution, audio, publication or other artifacts.
 
-CINEMATIC AUDIO EXPERIENCE v1.0 (fourth deliverable)
+LINKEDIN AUDIO ARTICLE & POSTER VIDEO ENGINE v1.0 (fourth deliverable)
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/linkedin-audio-video.txt
+Full spoken article + original poster MP4; independent explicit activation or four-piece request, no fixed short length.
+
+EBOOK AUDIOBOOK PRODUCTION ENGINE v1.0 (independent)
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/audiobook-engine.txt
+Authorized complete source; chapter-based long-form narration, sample/approval, resumable batches, MP3 / optional M4B; no auto-publish.
+
+CINEMATIC AUDIO EXPERIENCE v1.1 (optional standalone sound story / shared core)
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-audio-experience.txt
-Standalone or explicit four-piece workflow; 45s stereo target; plan or authorized Sound production, no automatic publishing or paid/API/local execution.
+45s stereo target for standalone sound story only; 17A/17B override core defaults.
 
 EBOOK SALES ENGINE v2.0
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt
@@ -187,4 +199,4 @@ MODULE 15-SE: select for explicit relevant scientific or engineering explainers;
 
 MODULE 16: explicit logo-intro or brand-ident request only; no automatic trigger for regular movie titles. Approved artwork is authoritative; exact final source mark and hero hold targeted. No source art or protected sound fetched, no execution, no legacy fallback.
 
-MODULE 17: only explicitly requested audio experience or four-piece workflow; independent original sound narration, ambience, Foley, SFX and optional instrumental score. Prior Module 06 and 08-BEAT roles unchanged. Preserve silence, rights and NT$0 extra budget; no automatic audio for ordinary trailer; audio output NOT_TESTED.
+MODULE 17: shared sound technique core, no automatic additional audio; 17A is the fourth deliverable (full article + poster MP4), 17B is independent audiobook creation. Standalone immersive sound story remains explicit-only. NT$0 extra budget, rights, silence, no publishing; audio/render validation NOT_RUN.
