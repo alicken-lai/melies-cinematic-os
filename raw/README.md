@@ -53,6 +53,11 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 - Existing Director v5.3 is extended by explicit logo-intro routing; regular title reveals and ordinary trailer defaults unchanged. MP-CODE and MP-HYBRID remain explicit, planning-only by default. No direct publication of source prompt bodies, uploaded artwork, music or private assets.
 - [Static regressions](../tests/test_logo_intro.py) check defaults, route and index contract. No rendered validation.
 
+## 2026-12-24 — Blogger v1.0 compatibility and QA patch
+- User-reported Blogger post preview showed literal numeric entity strings in place of CSS-generated arrows and checkbox glyphs. The source was valid UTF-8; avoid assuming all encoding symptoms share this cause.
+- [Blogger Engine](blogger-engine.txt) now imposes the mandatory CSS entity-safety gate. [Editorial template](blogger_example.txt) uses native ordered list markers; [visual effect index](blogger_visual_effects.txt) reinforces the same rule.
+- [Static regression](../tests/test_blogger_css_qa.py) checks the template and representative safe/unsafe CSS. Keep legitimate entities in the article body; preview/round-trip actual Blogger when available. No automatic publishing or blanket runtime compatibility claim.
+
 ## Active files
 
 | Type | Document | GitHub Raw | ShareNotes fallback |

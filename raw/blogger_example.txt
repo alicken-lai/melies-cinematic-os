@@ -9,6 +9,9 @@ USAGE: replace all {{...}} placeholders with original topic-specific content,
 rename mbl-v1 throughout to a unique per-post ID, remove unused sections,
 verify citations, and keep text readable without scripts. Never publish the
 placeholder demonstration itself. Adapt palette to subject when appropriate.
+Compatibility patch 2026-12-24: native ordered-list markers replace generated
+arrow characters. Use normal list-style values for checklists (square/disc),
+not CSS content strings, entity escapes, or pseudo-element glyphs.
 -->
 <style>
 #mbl-v1 {
@@ -53,9 +56,8 @@ placeholder demonstration itself. Adapt palette to subject when appropriate.
 #mbl-v1 .mbl-callout {margin:1.5rem 0;padding:1rem 1.25rem;border-left:4px solid var(--mbl-accent);background:var(--mbl-card)}
 #mbl-v1 .mbl-callout p:last-child,#mbl-v1 .mbl-card p:last-child {margin-bottom:0}
 #mbl-v1 blockquote {margin:1.4rem 0;padding:1rem 1.25rem;background:#edf0e7;border-left:3px solid #54735e;color:var(--mbl-ink)}
-#mbl-v1 .mbl-flow {display:grid;gap:.65rem;margin:1rem 0;padding:0;list-style:none;counter-reset:mbl-stage}
-#mbl-v1 .mbl-flow li {margin:0;padding:1rem;border:1px solid var(--mbl-line);border-radius:4px;background:var(--mbl-card)}
-#mbl-v1 .mbl-flow li:not(:last-child)::after {content:"↓";display:block;text-align:center;color:var(--mbl-jade);margin-top:.5rem}
+#mbl-v1 .mbl-flow {display:block;margin:1rem 0;padding-inline-start:1.8rem;list-style-type:decimal;list-style-position:outside}
+#mbl-v1 .mbl-flow li {display:list-item;margin:0 0 .65rem;padding:1rem;border:1px solid var(--mbl-line);border-radius:4px;background:var(--mbl-card)}
 #mbl-v1 .mbl-scroll {overflow-x:auto;max-width:100%;margin:1.4rem 0}
 #mbl-v1 .mbl-scroll:focus-visible {outline:2px solid #1d6245;outline-offset:2px}
 #mbl-v1 table {width:100%;min-width:460px;border-collapse:collapse;color:var(--mbl-ink);font-size:.94em}
