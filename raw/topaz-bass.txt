@@ -57,6 +57,10 @@ GitHub-only original module; director decisions before techniques, DD-FAST defau
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/programmatic-cinema-engine.txt
 GitHub-only original module: explicit MP-CODE/MP-HYBRID planning, no external execution; candidate Cinetic v3.0.0 NOT_VERIFIED. Standard MP-PROMPT/DD-FAST unchanged.
 
+16｜Logo Intro & Brand Identity Motion OS v1.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/logo-intro-engine.txt
+GitHub-only optional module; 10 LI logo styles, identity lock and static final hero frame. Standalone default 5s / 16:9 / 24fps target; ordinary trailer unchanged.
+
 ACTIVATION ENTRYPOINTS
 
 LinkedIn Strategic Content Engine v2.1
@@ -162,3 +166,5 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 Six independent original catalogs (36 design records): select CLR/LGT/CMP/CAM/MOT/TMP only when useful, preserve explicit constraints and authorized reference identity, DD-FAST output and shared timeline. No imported T8 content, no external execution, no legacy fallback. No rendered validation.
 
 MODULE 15: selective retrieval when explicitly relevant to code-driven work; no automatic install, render, upload, soundtrack fetch or publishing. Preserve the common timeline and existing user locks. No legacy fallback.
+
+MODULE 16: explicit logo-intro or brand-ident request only; no automatic trigger for regular movie titles. Approved artwork is authoritative; exact final source mark and hero hold targeted. No source art or protected sound fetched, no execution, no legacy fallback.

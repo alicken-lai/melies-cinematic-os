@@ -47,6 +47,12 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 - [Backend registry](../adapters/programmatic-cinema/capabilities.json): Cinetic v3.0.0 research candidate, not installed or render-verified. MIT software license, other rights separate; reference links only and no third-party imports.
 - [Synthetic design cases and sample timeline](../tests/programmatic-cinema-regression.json). Static contracts only; rendered output and hardware performance NOT_VERIFIED. Original module text CC BY 4.0; existing structured v0.1 release and its historical audit are unchanged.
 
+## 2026-12-24 — Optional Module 16 / Logo Intro & Brand Identity Motion OS v1.0
+
+- [Module 16](logo-intro-engine.txt) and [10-style index](../data/logo-intro-styles.json): LI-01–10, source artwork identity lock, static final hero, standalone 5s/16:9/24fps design targets. Exact output identity and timing depend on actual rendering and review.
+- Existing Director v5.3 is extended by explicit logo-intro routing; regular title reveals and ordinary trailer defaults unchanged. MP-CODE and MP-HYBRID remain explicit, planning-only by default. No direct publication of source prompt bodies, uploaded artwork, music or private assets.
+- [Static regressions](../tests/test_logo_intro.py) check defaults, route and index contract. No rendered validation.
+
 ## Active files
 
 | Type | Document | GitHub Raw | ShareNotes fallback |
@@ -68,6 +74,7 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 | module | 13｜Visual Style Intelligence OS v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/visual-style-engine.txt) | GitHub only |
 | module | 14｜Cinematic Visual Language OS v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-visual-language-engine.txt) | GitHub only |
 | module | 15｜Programmatic Cinema Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/programmatic-cinema-engine.txt) | GitHub only |
+| module | 16｜Logo Intro & Brand Identity Motion OS v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/logo-intro-engine.txt) | GitHub only |
 | entrypoint | LinkedIn Strategic Content Engine v2.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt) | [Legacy](https://sharenotes.dev/tall-camel/raw) |
 | entrypoint | Movie Poster Engine v4.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt) | [Legacy](https://sharenotes.dev/sharp-condor/raw) |
 | entrypoint | MÉLIÈS Cinematic Director Engine v5.3 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |

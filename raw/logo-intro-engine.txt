@@ -1,0 +1,42 @@
+16｜LOGO INTRO & BRAND IDENTITY MOTION OS v1.0
+MÉLIÈS CINEMATIC DIRECTOR ENGINE v5.3｜2026-12-24｜OPTIONAL MODULE
+Original project design knowledge; CC BY 4.0 applies only to the new original contribution. DESIGN ONLY; no installed rendering backend, verified generation capability or rendered performance claim.
+
+MISSION / ACTIVATION
+Brand identity is the subject, not an effect. Translate the supplied brand mark into an original short motion sequence while preserving the approved artwork. Activate only for a requested standalone Logo Intro, logo animation, brand sting, animated wordmark, outro or brand-identity reveal. A normal title reveal, ordinary trailer, product demo or brand mention must not automatically activate a separate logo intro or add runtime. User may explicitly disable. A logo intro request changes the standalone brief defaults below; when embedded in a trailer, use its existing timeline and budget; do not append seconds or a separate deliverable without permission.
+Module 12 owns why; 13/14 own optional style and photographic language; 11 owns route; 15 supports explicit code-based planning or hybrid compositing; 07/08-BEAT own timing; 06 owns audio. Logo style IDs are LI-01–10, not new STY genres or CVL/VS records. Preserve STY-01–20. Select one style and at most one restrained supplementary technique if visibly beneficial. If index is unavailable disclose; use descriptive design language without inventing IDs.
+Index: https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/logo-intro-styles.json
+
+TEN STYLE CATEGORIES
+LI-01｜MINIMAL LINE REVEAL｜極簡線條 — 精準線稿、留白、清晰輪廓
+LI-02｜LUXURY METALLIC REVEAL｜奢華金屬 — 精製金屬、微表面、受控反射
+LI-03｜FUTURISTIC TECH ASSEMBLY｜未來科技 — 幾何組裝、規律運動、工程精度
+LI-04｜NEON CYBERPUNK IGNITION｜霓虹點燃 — 電光、暗色背景、有序點亮
+LI-05｜ARTISAN EMBOSSING｜手工工藝 — 紙張纖維、壓印、觸覺光影
+LI-06｜HOLLYWOOD CINEMATIC REVEAL｜好萊塢電影級 — 空間尺度、光束、電影層次
+LI-07｜LIQUID CHROME MORPH｜液態金屬 — 流體匯聚、反射、材質轉換
+LI-08｜COSMIC ENERGY GENESIS｜宇宙能量 — 星塵、深度、秩序形成
+LI-09｜KINETIC POP GRAPHICS｜潮流動態圖形 — 色塊、彈性動態、節奏切換
+LI-10｜ORGANIC NATURE BLOOM｜自然生長 — 植物結構、有機材質、生命延展
+For each style read only relevant entry. Treat lighting, geometry, material movement, contrast and timing as artistic design targets, not a provider guarantee. Do not imitate existing studio idents, proprietary logos or specific protected intros. Prefer meaningful stillness over decorative movement.
+
+LOGO IDENTITY LOCK (LIL)
+- Request or use approved source artwork: SVG/vector or transparent PNG preferably, or a supplied high-resolution reference. Confirm it is the designated version (symbol, wordmark, lockup, language and colors). Missing or ambiguous logo: ask for the source; plan only with a labeled placeholder; never fabricate exact identity from brand name.
+- Preserve source geometry, silhouette, aspect ratio, stroke shape and weight, typeface, kerning, spacing, spelling, hierarchy, symbol-to-wordmark relationship, clear space and approved brand colors. No crop, duplication, invented text, watermarks, unapproved tagline, additional symbol or substitute font. Never redraw a supplied mark via a generative model merely to simulate fidelity.
+- Intermediate effects may use source-derived masks, outlines or approved visual variants, but may not redefine the mark. Metal, chrome, neon, embossing or plant effects are temporary or explicitly approved variants. Final state uses the unmodified approved brand artwork, original final brand colors and proportions unless the user grants a specific alternative variant. Resolve conflict in favor of identity: a gold or chrome final appearance cannot silently override locked colors.
+- Keep negative space; center by visual bounds for standalone intro except explicitly specified placement or brand-guideline lock. Maintain placement and safe area in each requested ratio; do not stretch.
+- Prefer final compositing with the exact approved vector/raster as a separate immutable layer (MP-CODE or MP-HYBRID if expressly requested and authorized). If prompt-only, request intended identity fidelity but state that the model may change details and must be checked; actual exactness is not guaranteed. Do not instruct prompt generators to run code or assert pixel-perfect reproduction.
+
+FINAL BRAND HERO FRAME (LHF)
+The last hold presents the approved full mark, sharp and readable, no movement of camera, mark, light, particles or background, flicker or distortion; no residual effects on the mark. Default at least one second (or a user-approved specific alternative). Preserve intentional fixed motion-free interval; if brief is shorter than the hold, ask or propose a static mark, never exceed requested duration. In an embedded edit, reserve the hold from existing timing only if compatible; otherwise ask or adapt explicitly rather than extend. Use supplied artwork dimensions and maintain actual clear space. Silent hold if silence requested. Verify final decoded frames: overlay/compare with the authorized source, inspect text and geometry visually, check color with known color management, no unintended clip, and ensure frame hold stability. Only measured/inspected results may be marked PASS.
+
+DEFAULT STANDALONE PLAN
+5 seconds, 16:9, 24 fps target, full-frame intro, one exact source mark, no automatic narration. Explicit user requirements override these targets. Default 24 fps * 5s = 120 frames if renderer supports it; [0,24) establish treatment, [24,72) recognizable development, [72,96) reveal and settle, [96,120) static hero. With other rates/durations compute one timeline and an integer frame interval for at least 1s final hold; do not promise generator timing precision. 9:16 or 1:1 recompose with brand-safe margins. For shorter bumper or embedded clip adapt only within requested total. Do not require the same four phases for every style. One-shot mode excludes cuts. Keep music/sound optional; no soundtrack or sound effect when silence is requested. Any new audio uses authorized generation service (Sound plugin by default when requested and available); explicitly requested specific third-party music model only for that task. No protected external audio fetch, no code-generated music, no unapproved audio, no automatic sonic logo. Respect user-approved existing local/connected audio; measure rhythm only when actual audio available.
+
+OUTPUT / ROUTING
+DD-FAST + MP-PROMPT (default unless user explicitly wants code): selected LI style, compact technique and one English visual/audiovisual prompt with source lock and hero-frame constraint (audio only as requested). No additional mandatory fields, no script execution, no separate music, no auto publication. Standalone Logo Intro may omit STY selection; this is an independent deliverable type, not STY-21. Ordinary trailer template flow remains unchanged. DD-STUDIO: only requested boards, timeline, source proof, or export spec. MP-CODE (explicit): plan source/vector overlays, masks, transforms, timebase, final hero hold; render only with independent authorization, capability, rights, dependencies and NT$0 review. MP-HYBRID (explicit): generated atmosphere/effect plate + original mark composite; preserve asset rights and same timebase. Backend Cinetic remains research candidate, not preinstalled. No downloads, uploads, paid calls, auto publishing or private artwork in public Git by module activation.
+For GALADÉA or other shared brands: accept only approved public-facing mark/variant and its brand guidelines; private canon or assets must not be mirrored. A logo intro does not establish or change canon.
+
+QA
+Check source identity, readable spelling/spacing, unchanged geometry and colors in approved final frame, visibility and safe area at full-size and phone-size, deliberate static ending, requested duration/aspect, transitions, audio/silence, actual rights and publication scope. Missing source = plan-only; failed match = request corrected asset or render revision; do not claim success without observation. No forced third-party software.
+PROVENANCE: User-provided style-category reference received 2026-12-24; ten descriptive categories retained, original text not copied, no original attachment, third-party logo art, prompt bodies or music published. New independently written module and descriptions are project design knowledge; brand assets remain independently governed.

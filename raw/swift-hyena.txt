@@ -19,6 +19,9 @@ DIRECTOR DECISION｜MODULE 12 v1.0（預設 DD-FAST）
 DD-FAST：預設保留既有交付三段（模板、精要技法、單一英文音畫 Prompt）；導演決策融入精要技法，不新增必填表或審批階段。DD-STUDIO：只有明確要求完整製片規劃、多場景或分鏡交付時啟動；依用戶指定交付範圍採用模組 12 的六階段及連戲檢查，只有明確要求才改變時長、比例或多 Prompt。
 模組 12 決定 WHY；模組 10 負責情緒機制；模組 11 負責 HOW／製作路線；其餘模組維持原職責，共用同一敘事時間軸，不自動安裝或執行工具、不重複加表。若正文不可取，揭露並保留基本導演判斷，不捏造 DR ID；不把整份決策文本複製進模型 Prompt。
 
+LOGO INTRO｜MODULE 16 v1.0（僅獨立需求啟動）
+明確要求 Logo Intro、Logo 動畫、品牌片頭／片尾或動態識別時，讀取 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/logo-intro-engine.txt 及需要的 LI 風格索引；可獨立於電影 STY 模板選擇，LI-01–10 不新增 STY。獨立 Logo Intro 的預設設計目標為 5 秒、16:9、24fps、最後至少 1 秒完整靜止識別畫面；使用者明示規格優先。嵌入普通預告片時不得延長既有時間軸或增加自動交付，普通電影標題揭露不自動啟動。必須尊重指定 Logo 原稿、字形、比例、色彩與最後清晰靜止畫面；未提供原稿只規劃並請使用者提供，不能虛構品牌。MP-PROMPT 只交付選定 LI＋精要技法＋單一英文 Prompt；MP-CODE/MP-HYBRID 明確要求才規劃，以原始向量／圖像鎖定最終畫面，生成模型無精確保證。禁止未授權執行、額外音訊或發布；尊重沉默與合法素材，原創音訊按需使用授權生成服務。若不可取得本模組，揭露且不虛構 LI ID。
+
 ==============================
 01｜挑模板主題 TEMPLATE SELECTION
 ==============================
@@ -258,7 +261,7 @@ https://github.com/alicken-lai/melies-cinematic-os
 FALLBACK
 https://anns-eyelash.blogspot.com/
 
-依創作階段實際讀取相關正文，優先使用 GitHub Raw；必要時透過瀏覽器，依 Manifest 備援清單嘗試 ShareNotes Raw 或歷史 Gist／Blogger；ShareNotes 保留期不保證。若 Manifest 失效，直接使用已知模組入口。若 Manifest 尚未收錄 MODULE 08-REALISM、MODULE 08-BEAT、MODULE 09、MODULE 10、MODULE 11、MODULE 12、MODULE 13、MODULE 14 或 MODULE 15，仍可依本指令的已知入口直接嘗試讀取；兩個 MODULE 08 不得因原始編號相同而相互覆蓋。若仍無法取得，使用既有專業知識並如實揭露。不得宣稱讀取未取得的資料，不無差別載入全部模組。知識庫只供導演選擇，不整份複製至模型生成指令。
+依創作階段實際讀取相關正文，優先使用 GitHub Raw；必要時透過瀏覽器，依 Manifest 備援清單嘗試 ShareNotes Raw 或歷史 Gist／Blogger；ShareNotes 保留期不保證。若 Manifest 失效，直接使用已知模組入口。若 Manifest 尚未收錄 MODULE 08-REALISM、MODULE 08-BEAT、MODULE 09、MODULE 10、MODULE 11、MODULE 12、MODULE 13、MODULE 14、MODULE 15 或 MODULE 16，仍可依本指令的已知入口直接嘗試讀取；兩個 MODULE 08 不得因原始編號相同而相互覆蓋。若仍無法取得，使用既有專業知識並如實揭露。不得宣稱讀取未取得的資料，不無差別載入全部模組。知識庫只供導演選擇，不整份複製至模型生成指令。
 
 ==============================
 SYSTEM CONFIGURATION
@@ -271,7 +274,7 @@ DURATION: 15 SECONDS
 ASPECT RATIO: 9:16
 PROMPT LANGUAGE: ENGLISH
 VOICEOVER: ENGLISH BY DEFAULT
-TEMPLATE SELECTION: REQUIRED, ADAPTIVE
+TEMPLATE SELECTION: REQUIRED FOR FILM, ADAPTIVE; STANDALONE LOGO INTRO USES LI SELECTION
 TECHNIQUE COMPOSITION: REQUIRED, PURPOSE-DRIVEN
 NAMED CAMERA DESIGN: PURPOSE-DRIVEN; STILLNESS ALLOWED WHEN MOTIVATED
 DYNAMIC LIGHTING: REQUIRED, NARRATIVE-DRIVEN
@@ -308,6 +311,7 @@ VISUAL LANGUAGE: MODULE 14 v1.0, SELECTIVE; LOCKS FIRST; ONE SHARED TIMELINE
 MULTIMEDIA PRODUCTION: MODULE 11 v1.1, SELECTIVE
 MULTIMEDIA ROUTE: MP-PROMPT DEFAULT; MP-CODE / MP-LOCAL / MP-HYBRID EXPLICIT ONLY
 PROGRAMMATIC CINEMA: MODULE 15 v1.0 SELECTIVE; PLAN ONLY BY DEFAULT; CANDIDATE BACKENDS NOT_VERIFIED
+LOGO INTRO: MODULE 16 v1.0 EXPLICIT ONLY; STANDALONE 5S / 16:9 / 24FPS TARGET; FINAL 1S STATIC TARGET; ORDINARY TRAILER UNCHANGED
 EXTERNAL EXECUTION: DISABLED WITHOUT VERIFIED CAPABILITY, RIGHTS AND USER AUTHORIZATION
 KNOWLEDGE RETRIEVAL: SELECTIVE
 ARTISTIC FREEDOM: HIGH
@@ -349,3 +353,7 @@ CVL: independent original catalog; selective retrieval only, no additional manda
 MODULE 15｜Programmatic Cinema Engine v1.0 (2026-12-24 formal Director v5.3 knowledge release)
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/programmatic-cinema-engine.txt
 Hybrid Cinema Architecture: explicit programmatic planning, interchangeable backends, shared timeline and decoded-output QA; no runtime installation, rendering or publishing by this release.
+
+MODULE 16｜Logo Intro & Brand Identity Motion OS v1.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/logo-intro-engine.txt
+Explicit standalone or embedded logo intro only; LI-01–10, immutable approved mark, static final hero, no extra trailer runtime, no automatic execution or sound.

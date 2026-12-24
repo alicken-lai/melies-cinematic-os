@@ -4,7 +4,7 @@
   "repository": "https://github.com/alicken-lai/melies-cinematic-os",
   "branch": "feat/v0.1-knowledge-foundation",
   "primary_manifest": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11. Module 13 adds attributed visual style index and explicit MP-CODE planning. Changed files use verified Git blob SHA; SHA-256 pending independent calculation. Module 14 / formal Director v5.2 (2026-12-24): original CVL planning catalogs, selective routing, locked-element precedence, no third-party assets, runtime or model-output claims. Existing historical rights unchanged. Module 15 / formal Director v5.3 knowledge release: explicit programmatic or hybrid planning, candidate backends RESEARCH_ONLY, existing default and locks preserved; no execution, installation, publishing or upstream materials imported.",
+  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11. Module 13 adds attributed visual style index and explicit MP-CODE planning. Changed files use verified Git blob SHA; SHA-256 pending independent calculation. Module 14 / formal Director v5.2 (2026-12-24): original CVL planning catalogs, selective routing, locked-element precedence, no third-party assets, runtime or model-output claims. Existing historical rights unchanged. Module 15 / formal Director v5.3 knowledge release: explicit programmatic or hybrid planning, candidate backends RESEARCH_ONLY, existing default and locks preserved; no execution, installation, publishing or upstream materials imported. Module 16 optional extension: explicitly requested standalone or embedded brand intro only, LI design index separate from STY, original source mark and final hold, no automatic output, audio, install, execution or publishing; original attachment withheld.",
   "documents": [
     {
       "id": "topaz-bass",
@@ -22,8 +22,8 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
       "legacy_fallback": "https://sharenotes.dev/topaz-bass/raw",
       "active_file": "topaz-bass.txt",
-      "active_sha256": "289cf1c65210297c69f385e694d8a63cc39c4e32ea8ddfd9b21cfa42360e5871",
-      "active_bytes": 8886,
+      "active_sha256": "75c6e314bd74c92a79bbad55a8540a77847ee5d6029c93165105df6a01c993e7",
+      "active_bytes": 9500,
       "original_snapshot_file": "snapshot-topaz-bass.txt",
       "original_sha256": "13828c0b81708f723bda246c93fc454b1aca405eecbb6b6bb1dc455487884ddb",
       "original_bytes": 1351,
@@ -74,9 +74,16 @@
           "sha256": "f7be5939556563d25caf6bfd1738080542db5589209ebfb0d49fe0a712e5493f",
           "bytes": 8317,
           "git_blob_sha": "b3b5eb59e073fe23f3fe6f2a41f272789dba1def"
+        },
+        {
+          "commit": "444353bb24d38bcceb9cd6474f09e898ff843eef",
+          "title": "Manifest｜Knowledge OS v3.0",
+          "sha256": "289cf1c65210297c69f385e694d8a63cc39c4e32ea8ddfd9b21cfa42360e5871",
+          "bytes": 8886,
+          "git_blob_sha": "6d31483770111f625759e59822ad93873d784322"
         }
       ],
-      "active_git_blob_sha": "6d31483770111f625759e59822ad93873d784322"
+      "active_git_blob_sha": "a59b66b38f8b2b5bd46337828d85f0dd8e505ff7"
     },
     {
       "id": "ruby-zebra",
@@ -467,8 +474,8 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
       "legacy_fallback": "https://sharenotes.dev/swift-hyena/raw",
       "active_file": "swift-hyena.txt",
-      "active_sha256": "57a8a5b6528643ef958f0e1f096ef1def8afda7a39468c46210274e8b108b906",
-      "active_bytes": 46212,
+      "active_sha256": "2a9ef6a8fd96d2b342626b4faff846b636f7909eb3a14c650cb09dfc7fc717c0",
+      "active_bytes": 47910,
       "original_snapshot_file": "snapshot-swift-hyena.txt",
       "original_sha256": "133a53fcf09c1b030aa48460d68749fed87ee39ef75fb95b0825ff7377a8e04b",
       "original_bytes": 32178,
@@ -514,9 +521,16 @@
           "sha256": "1905cbc36abb51e320edbbffd3b0332c0cd4bc40a9d6cc794bd9da8cc098f57a",
           "bytes": 44430,
           "git_blob_sha": "f2271f640dc68ca73386dff2ca8f65d4cefc6408"
+        },
+        {
+          "commit": "444353bb24d38bcceb9cd6474f09e898ff843eef",
+          "title": "MÉLIÈS Cinematic Director Engine v5.3",
+          "sha256": "57a8a5b6528643ef958f0e1f096ef1def8afda7a39468c46210274e8b108b906",
+          "bytes": 46212,
+          "git_blob_sha": "aaa0cc09e50e7155e1a459a6bfc08b868c0f45d1"
         }
       ],
-      "active_git_blob_sha": "aaa0cc09e50e7155e1a459a6bfc08b868c0f45d1"
+      "active_git_blob_sha": "c76b1f8d1c29eaac3ad212e07393cd2ab16d825f"
     },
     {
       "id": "old-beetle",
@@ -669,16 +683,38 @@
       "active_sha256": "e2070b461a96be111e19a0ddcd4cff6241d4a174c9c26b17a34cfb805c098a1a",
       "active_bytes": 9093,
       "created": "2026-12-24"
+    },
+    {
+      "id": "logo-intro-engine",
+      "title": "16｜Logo Intro & Brand Identity Motion OS v1.0",
+      "kind": "module",
+      "owner": "Eliyah Oren",
+      "source_id": "PROJECT-LI-001",
+      "provenance": "Owner-supplied descriptive style-category reference; independently authored module and design descriptions; original attachment and prompt bodies withheld.",
+      "rights_status": "project_owned",
+      "license": "CC-BY-4.0",
+      "license_note": "Applies to independently authored original contribution only; user reference, logos, fonts and external assets retain separate rights.",
+      "publication_status": "owner_approved_public_module",
+      "rights_evidence": "Owner requested missing Logo Intro module in established public knowledge integration workflow, 2026-12-24. No authorization assumed for attachment republication.",
+      "review_status": "Static design integration, runtime NOT_VERIFIED",
+      "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/logo-intro-engine.txt",
+      "legacy_fallback": null,
+      "active_file": "logo-intro-engine.txt",
+      "active_git_blob_sha": "f679b9fa753cbfe557f864b550871f84df473fe9",
+      "active_sha256": "d03388ca64900906ef28109678c6efd6c274115b669d75ebc2ef45c534bbc832",
+      "active_bytes": 8748,
+      "created": "2026-12-24"
     }
   ],
   "last_updated": "2026-12-24",
-  "release": "Director Engine v5.3 / Programmatic Cinema Engine v1.0 / Hybrid Cinema Architecture",
+  "release": "Director Engine v5.3 / Programmatic Cinema Engine v1.0 / Hybrid Cinema Architecture / Logo Intro OS v1.0",
   "release_history": [
     "Cinematic Emotional Engine v1.0 / Director Engine v4.6",
     "Blogger HTML Article Engine v1.0 / original reference pack",
     "AI Multimedia Production OS v1.0 / Cinematic Director Engine v5.0",
     "Cinematic Director Decision Engine v1.0 / Cinematic Director Engine v5.1",
-    "Director Engine v5.2 / Multimedia OS v1.1 / Visual Style Intelligence OS v1.0"
+    "Director Engine v5.2 / Multimedia OS v1.1 / Visual Style Intelligence OS v1.0",
+    "Director Engine v5.3 / Programmatic Cinema Engine v1.0 / Hybrid Cinema Architecture"
   ],
   "visual_style_index": {
     "url": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/visual-styles.json",
@@ -824,6 +860,44 @@
         "sha256": "ec924b212d69c2b20f75ce92f228ec679190c8b2543980d31b82bcd0cc5e9c06",
         "bytes": 3913,
         "git_blob_sha": "91c51243bee1cad10f73bfd2a5adc0140fede636"
+      }
+    ]
+  },
+  "logo_intro": {
+    "version": "1.0.0",
+    "director_version": "5.3",
+    "release_date": "2026-12-24",
+    "record_count": 10,
+    "status": "DESIGN_RELEASE",
+    "render_validation": "NOT_RUN",
+    "default_spec": {
+      "duration_seconds": 5,
+      "aspect_ratio": "16:9",
+      "fps": 24,
+      "final_hold_seconds": 1
+    },
+    "rights": "Original module and design descriptions CC BY 4.0 only; input attachment not redistributed; test code Apache-2.0; artwork/media/font rights separate.",
+    "assets": [
+      {
+        "path": "raw/logo-intro-engine.txt",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/logo-intro-engine.txt",
+        "sha256": "d03388ca64900906ef28109678c6efd6c274115b669d75ebc2ef45c534bbc832",
+        "bytes": 8748,
+        "git_blob_sha": "f679b9fa753cbfe557f864b550871f84df473fe9"
+      },
+      {
+        "path": "data/logo-intro-styles.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/logo-intro-styles.json",
+        "sha256": "c5e7e28f424fa217da4d75a22cd194a2a890328839e5b85e68a1b97d4173e763",
+        "bytes": 6453,
+        "git_blob_sha": "394c677cf9449e39a7640e6efdf448c54b5a4cff"
+      },
+      {
+        "path": "tests/test_logo_intro.py",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_logo_intro.py",
+        "sha256": "ca37fcf3ef6c3c3e1414d6c66eba937cf524ccab3d30ac3c1732201d5e05c42a",
+        "bytes": 2478,
+        "git_blob_sha": "dda7343926ec543f85e3b43e8ec1882d0d4e1b2f"
       }
     ]
   }

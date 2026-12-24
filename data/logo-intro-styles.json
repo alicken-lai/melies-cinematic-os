@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "module": "16",
+  "module_version": "1.0.0",
+  "director_compatibility": "5.3",
+  "record_count": 10,
+  "source": "Owner-supplied style categories, independently authored design descriptions; source attachment not reproduced or published.",
+  "license": "CC-BY-4.0 applies to original authored descriptions only",
+  "status": "DESIGN_ONLY",
+  "default_spec": {
+    "duration_seconds": 5,
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "final_hold_seconds": 1,
+    "frames": 120,
+    "final_hold_frames": 24
+  },
+  "records": [
+    {
+      "id": "LI-01",
+      "english": "MINIMAL LINE REVEAL",
+      "zh_tw": "極簡線條",
+      "visual_language": "精準線稿、留白、清晰輪廓",
+      "motion_design": "Draw selected contour paths, broaden them into a clean mask, reveal the unchanged mark and wordmark.",
+      "camera": "Front-facing locked frame; restrained directionality.",
+      "suggested_context": "科技服務、專業品牌、設計工作室",
+      "guard": "Avoid fake missing strokes, busy decoration and unapproved font substitution.",
+      "status": "PLANNED_NOT_VERIFIED"
+    },
+    {
+      "id": "LI-02",
+      "english": "LUXURY METALLIC REVEAL",
+      "zh_tw": "奢華金屬",
+      "visual_language": "精製金屬、微表面、受控反射",
+      "motion_design": "Expose beveled detail with a traveling highlight, then reveal the complete mark before restoring approved colors.",
+      "camera": "Macro perspective to an aligned frontal view.",
+      "suggested_context": "精品、虛擬藝人、文化品牌",
+      "guard": "No guessed metallic redesign or permanent color change without approval.",
+      "status": "PLANNED_NOT_VERIFIED"
+    },
+    {
+      "id": "LI-03",
+      "english": "FUTURISTIC TECH ASSEMBLY",
+      "zh_tw": "未來科技",
+      "visual_language": "幾何組裝、規律運動、工程精度",
+      "motion_design": "Use an abstract construction grid and components derived from the authorized geometry; resolve cleanly and remove guides.",
+      "camera": "Subtle orbit or planar assembly; finish locked.",
+      "suggested_context": "AI、科研、軟體、產品發布",
+      "guard": "No false telemetry, random interface lettering or uncontrolled glitches.",
+      "status": "PLANNED_NOT_VERIFIED"
+    },
+    {
+      "id": "LI-04",
+      "english": "NEON CYBERPUNK IGNITION",
+      "zh_tw": "霓虹點燃",
+      "visual_language": "電光、暗色背景、有序點亮",
+      "motion_design": "Sweep a low-intensity glow across mark-aligned paths, settle the light, then reveal the approved emblem.",
+      "camera": "Controlled push or fixed frame; final no motion.",
+      "suggested_context": "遊戲、未來娛樂、電子科技",
+      "guard": "Avoid strobing, excessive bloom or illegible glowing text; final color must obey brand lock.",
+      "status": "PLANNED_NOT_VERIFIED"
+    },
+    {
+      "id": "LI-05",
+      "english": "ARTISAN EMBOSSING",
+      "zh_tw": "手工工藝",
+      "visual_language": "紙張纖維、壓印、觸覺光影",
+      "motion_design": "Reveal a shallow impression on a tactile surface; use directional light to expose contour and resolve to the source mark.",
+      "camera": "Overhead macro pullback or fixed top view.",
+      "suggested_context": "出版、工藝、文化、生活品牌",
+      "guard": "Do not approximate text from texture or add ink patterns unrelated to mark.",
+      "status": "PLANNED_NOT_VERIFIED"
+    },
+    {
+      "id": "LI-06",
+      "english": "HOLLYWOOD CINEMATIC REVEAL",
+      "zh_tw": "好萊塢電影級",
+      "visual_language": "空間尺度、光束、電影層次",
+      "motion_design": "Build a sense of scale from surface detail, reveal with motivated light, then frame the intact original mark.",
+      "camera": "Low viewpoint or dolly-out into front view.",
+      "suggested_context": "電影製作、正式發表、工作室片頭",
+      "guard": "Genre-level staging only; never recreate existing studio marks, intros or identifiable signature assets.",
+      "status": "PLANNED_NOT_VERIFIED"
+    },
+    {
+      "id": "LI-07",
+      "english": "LIQUID CHROME MORPH",
+      "zh_tw": "液態金屬",
+      "visual_language": "流體匯聚、反射、材質轉換",
+      "motion_design": "Let reflective abstract droplets converge within a source-derived mask; settle the surface and restore authorized final mark.",
+      "camera": "Macro tracking to locked front view.",
+      "suggested_context": "科技、時尚、工業設計",
+      "guard": "Avoid residual distortion; a chrome hero frame requires explicit approved color/material variant.",
+      "status": "PLANNED_NOT_VERIFIED"
+    },
+    {
+      "id": "LI-08",
+      "english": "COSMIC ENERGY GENESIS",
+      "zh_tw": "宇宙能量",
+      "visual_language": "星塵、深度、秩序形成",
+      "motion_design": "Use sparse spatial particles approaching outline coordinates; clear the field as the exact mark settles.",
+      "camera": "Forward movement or slow depth reveal; final still.",
+      "suggested_context": "太空、科研、科幻、哲學創作",
+      "guard": "No distracting objects, chaotic flashes or pseudo-scientific claims.",
+      "status": "PLANNED_NOT_VERIFIED"
+    },
+    {
+      "id": "LI-09",
+      "english": "KINETIC POP GRAPHICS",
+      "zh_tw": "潮流動態圖形",
+      "visual_language": "色塊、彈性動態、節奏切換",
+      "motion_design": "Move geometric masks around the focal region, use alternating scale or contrasting shapes, reveal exact brand artwork.",
+      "camera": "Planar motion; no snap cuts in one-shot mode.",
+      "suggested_context": "潮流、音樂品牌、社群短片",
+      "guard": "Avoid competing text, repeated mark instances, uncontrolled bounce and required music.",
+      "status": "PLANNED_NOT_VERIFIED"
+    },
+    {
+      "id": "LI-10",
+      "english": "ORGANIC NATURE BLOOM",
+      "zh_tw": "自然生長",
+      "visual_language": "植物結構、有機材質、生命延展",
+      "motion_design": "Let subtle organic structures follow selected authorized paths, then recede to show the intact mark.",
+      "camera": "Gentle macro pullback into stable composition.",
+      "suggested_context": "永續、生活、自然、療癒品牌",
+      "guard": "No unrelated ecological claims, obscuring foliage or new graphic elements in the final mark.",
+      "status": "PLANNED_NOT_VERIFIED"
+    }
+  ]
+}
