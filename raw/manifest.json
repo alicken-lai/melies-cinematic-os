@@ -4,7 +4,7 @@
   "repository": "https://github.com/alicken-lai/melies-cinematic-os",
   "branch": "feat/v0.1-knowledge-foundation",
   "primary_manifest": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11. Module 13 adds attributed visual style index and explicit MP-CODE planning. Changed files use verified Git blob SHA; SHA-256 pending independent calculation. Module 14 / formal Director v5.2 (2026-12-24): original CVL planning catalogs, selective routing, locked-element precedence, no third-party assets, runtime or model-output claims. Existing historical rights unchanged. Module 15 / formal Director v5.3 knowledge release: explicit programmatic or hybrid planning, candidate backends RESEARCH_ONLY, existing default and locks preserved; no execution, installation, publishing or upstream materials imported. Module 16 optional extension: explicitly requested standalone or embedded brand intro only, LI design index separate from STY, original source mark and final hold, no automatic output, audio, install, execution or publishing; original attachment withheld. Blogger v1.0 CSS entity-safety QA compatibility patch (2026-12-24): no CSS-generated visible markers; native lists; inspect scoped style blocks, retain legitimate DOM entities; actual Blogger retest NOT_RUN. Director v5.4 extends Module 15 v1.1 with original optional 15-SE v1.0 evidence/precision graphics/illustration/cutaway/annotation/mechanism/data/accuracy design contracts and optional Blogger asset handoff. DemoLab and Nano Banana 3 reference-only; no model, upstream code or assets, installation, execution, publishing, rendered results or engineering-validation claims. Existing Logo Intro and Blogger entity-safety remain in force. Independent Programmatic Explainer Cinema entrypoint v1.0: one-link explicit planning, actual module retrieval, conditional 15-SE, no changed default of swift-hyena or automatic runtime, uploads, audio or publishing.",
+  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11. Module 13 adds attributed visual style index and explicit MP-CODE planning. Changed files use verified Git blob SHA; SHA-256 pending independent calculation. Module 14 / formal Director v5.2 (2026-12-24): original CVL planning catalogs, selective routing, locked-element precedence, no third-party assets, runtime or model-output claims. Existing historical rights unchanged. Module 15 / formal Director v5.3 knowledge release: explicit programmatic or hybrid planning, candidate backends RESEARCH_ONLY, existing default and locks preserved; no execution, installation, publishing or upstream materials imported. Module 16 optional extension: explicitly requested standalone or embedded brand intro only, LI design index separate from STY, original source mark and final hold, no automatic output, audio, install, execution or publishing; original attachment withheld. Blogger v1.0 CSS entity-safety QA compatibility patch (2026-12-24): no CSS-generated visible markers; native lists; inspect scoped style blocks, retain legitimate DOM entities; actual Blogger retest NOT_RUN. Director v5.4 extends Module 15 v1.1 with original optional 15-SE v1.0 evidence/precision graphics/illustration/cutaway/annotation/mechanism/data/accuracy design contracts and optional Blogger asset handoff. DemoLab and Nano Banana 3 reference-only; no model, upstream code or assets, installation, execution, publishing, rendered results or engineering-validation claims. Existing Logo Intro and Blogger entity-safety remain in force. Independent Programmatic Explainer Cinema entrypoint v1.0: one-link explicit planning, actual module retrieval, conditional 15-SE, no changed default of swift-hyena or automatic runtime, uploads, audio or publishing. Module 17 / Cinematic Audio Experience v1.0 independent fourth creative deliverable: explicit audio/four-piece activation, original knowledge only, Director v5.4 and ordinary three-piece workflow unchanged. Sound capability and authorization gates; no automatic audio, API, offline capability, purchases or publication claims.",
   "documents": [
     {
       "id": "topaz-bass",
@@ -22,8 +22,8 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
       "legacy_fallback": "https://sharenotes.dev/topaz-bass/raw",
       "active_file": "topaz-bass.txt",
-      "active_sha256": "667ed2560e835441f28fbd42d9a42b19e4d3f26eb880c248c5f16ef436a9045d",
-      "active_bytes": 10693,
+      "active_sha256": "45815c4de02c1c12ae1430ffd5303a674d101eb2a9575adec91aa88044494b3c",
+      "active_bytes": 11703,
       "original_snapshot_file": "snapshot-topaz-bass.txt",
       "original_sha256": "13828c0b81708f723bda246c93fc454b1aca405eecbb6b6bb1dc455487884ddb",
       "original_bytes": 1351,
@@ -95,9 +95,16 @@
           "sha256": "9a68f97defcd2378d9fedbb399940f1c1a08898afc34c76099887c43162a7739",
           "bytes": 10205,
           "git_blob_sha": "42b12adfcc92ee77c088f3e989f65452467c9dd5"
+        },
+        {
+          "commit": "5cd7e4b79aea521dac70f7596dc6dbb4c66f4fd8",
+          "title": "Manifest｜Knowledge OS v3.0",
+          "sha256": "667ed2560e835441f28fbd42d9a42b19e4d3f26eb880c248c5f16ef436a9045d",
+          "bytes": 10693,
+          "git_blob_sha": "b6aa9838bb2597d6895bd2e9e4c619475a287a68"
         }
       ],
-      "active_git_blob_sha": "b6aa9838bb2597d6895bd2e9e4c619475a287a68"
+      "active_git_blob_sha": "b1fe78a7afdca221eb0cc0fcdfbda7e18e973cb0"
     },
     {
       "id": "ruby-zebra",
@@ -819,6 +826,27 @@
       "active_sha256": "e4da0c606d0d0b926f031394aad3c8bb5c6782ba4c7d96b9486353d57edd58e5",
       "active_bytes": 7651,
       "created": "2026-12-24"
+    },
+    {
+      "id": "cinematic-audio-experience",
+      "title": "17｜Cinematic Audio Experience v1.0",
+      "kind": "module_and_entrypoint",
+      "owner": "Eliyah Oren",
+      "source_id": "PROJECT-CAE-001",
+      "provenance": "Original independently authored project sound production workflow; OpenAI Sound official capability references only, no imported third-party audio or text.",
+      "rights_status": "project_owned",
+      "license": "CC-BY-4.0",
+      "license_note": "Original project documentation only; generated audio, voices, assets and third-party services retain separate rights and approvals.",
+      "publication_status": "owner_approved_public",
+      "rights_evidence": "Owner requested the fourth creative deliverable on 2026-12-24 in existing public knowledge workflow.",
+      "review_status": "Static design release; actual audio quality and runtime NOT_TESTED",
+      "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-audio-experience.txt",
+      "legacy_fallback": null,
+      "active_file": "cinematic-audio-experience.txt",
+      "active_git_blob_sha": "066038c9dfced542b62e21882fe300a2fe54b195",
+      "active_sha256": "52ed5834b0bbb917db2d903457402b0e4bb729c827d2761e295c522b52f689c0",
+      "active_bytes": 9137,
+      "created": "2026-12-24"
     }
   ],
   "last_updated": "2026-12-24",
@@ -1130,14 +1158,15 @@
       {
         "path": "raw/topaz-bass.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-        "sha256": "667ed2560e835441f28fbd42d9a42b19e4d3f26eb880c248c5f16ef436a9045d",
-        "bytes": 10693,
-        "git_blob_sha": "b6aa9838bb2597d6895bd2e9e4c619475a287a68",
+        "sha256": "45815c4de02c1c12ae1430ffd5303a674d101eb2a9575adec91aa88044494b3c",
+        "bytes": 11703,
+        "git_blob_sha": "b1fe78a7afdca221eb0cc0fcdfbda7e18e973cb0",
         "prior_release_revision": {
-          "commit": "7eef55990de89784076b2f950566a2d0f0610094",
-          "sha256": "9a68f97defcd2378d9fedbb399940f1c1a08898afc34c76099887c43162a7739",
-          "bytes": 10205,
-          "git_blob_sha": "42b12adfcc92ee77c088f3e989f65452467c9dd5"
+          "commit": "5cd7e4b79aea521dac70f7596dc6dbb4c66f4fd8",
+          "title": "Manifest｜Knowledge OS v3.0",
+          "sha256": "667ed2560e835441f28fbd42d9a42b19e4d3f26eb880c248c5f16ef436a9045d",
+          "bytes": 10693,
+          "git_blob_sha": "b6aa9838bb2597d6895bd2e9e4c619475a287a68"
         }
       },
       {
@@ -1197,9 +1226,16 @@
       {
         "path": "raw/topaz-bass.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-        "sha256": "667ed2560e835441f28fbd42d9a42b19e4d3f26eb880c248c5f16ef436a9045d",
-        "bytes": 10693,
-        "git_blob_sha": "b6aa9838bb2597d6895bd2e9e4c619475a287a68"
+        "sha256": "45815c4de02c1c12ae1430ffd5303a674d101eb2a9575adec91aa88044494b3c",
+        "bytes": 11703,
+        "git_blob_sha": "b1fe78a7afdca221eb0cc0fcdfbda7e18e973cb0",
+        "prior_release_revision": {
+          "commit": "5cd7e4b79aea521dac70f7596dc6dbb4c66f4fd8",
+          "title": "Manifest｜Knowledge OS v3.0",
+          "sha256": "667ed2560e835441f28fbd42d9a42b19e4d3f26eb880c248c5f16ef436a9045d",
+          "bytes": 10693,
+          "git_blob_sha": "b6aa9838bb2597d6895bd2e9e4c619475a287a68"
+        }
       },
       {
         "path": "tests/test_programmatic_cinema_entrypoint.py",
@@ -1207,6 +1243,59 @@
         "sha256": "6b248c8f3f6300b294a5aaaf9337474be62e77e6065ddc1665b1954074bc8565",
         "bytes": 3331,
         "git_blob_sha": "ff1154c04b3024e36d943dadbe3e0a1c07231407"
+      }
+    ]
+  },
+  "cinematic_audio_experience": {
+    "version": "1.0.0",
+    "compatible_director_version": "5.4",
+    "status": "DESIGN_RELEASE",
+    "module_id": 17,
+    "explicit_activation_only": true,
+    "ordinary_three_piece_unchanged": true,
+    "default_duration_seconds": 45,
+    "default_channels": 2,
+    "default_voice_language": "zh-Hant",
+    "preferred_backend": "OpenAI Sound when available and authorized",
+    "audio_validation": "NOT_RUN",
+    "additional_budget_ntd": 0,
+    "auto_publish": false,
+    "workflow": [
+      "tall-camel",
+      "sharp-condor",
+      "swift-hyena",
+      "cinematic-audio-experience"
+    ],
+    "routes": [
+      "CAE-PLAN",
+      "CAE-PRODUCE",
+      "CAE-SYNC"
+    ],
+    "references": [
+      "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "https://deploymentsafety.openai.com/sound"
+    ],
+    "assets": [
+      {
+        "path": "raw/cinematic-audio-experience.txt",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-audio-experience.txt",
+        "sha256": "52ed5834b0bbb917db2d903457402b0e4bb729c827d2761e295c522b52f689c0",
+        "bytes": 9137,
+        "git_blob_sha": "066038c9dfced542b62e21882fe300a2fe54b195"
+      },
+      {
+        "path": "raw/topaz-bass.txt",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
+        "sha256": "45815c4de02c1c12ae1430ffd5303a674d101eb2a9575adec91aa88044494b3c",
+        "bytes": 11703,
+        "git_blob_sha": "b1fe78a7afdca221eb0cc0fcdfbda7e18e973cb0"
+      },
+      {
+        "path": "raw/README.md",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/README.md",
+        "sha256": "5b21d653e1a506ee4bbf6f9e0fb0f5b310376a825a4aabbcf5ea5e67ea51d386",
+        "bytes": 17718,
+        "git_blob_sha": "4b55d441cafeb8c9d66be4c9da289bd973da2b67"
       }
     ]
   }
