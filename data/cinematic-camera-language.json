@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "owner": "Eliyah Oren",
+  "provenance": "original project planning knowledge; no imported creator records",
+  "review_status": "DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "dimension": "CAM",
+  "records": [
+    {
+      "id": "CVL-CAM-001",
+      "title_zh": "親密近距",
+      "title_en": "Close Witness",
+      "intent": "intimacy",
+      "realization": "Choose a near but natural viewpoint and suitable framing; avoid distorting facial identity.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-CAM-002",
+      "title_zh": "遠距觀察",
+      "title_en": "Distant Observer",
+      "intent": "detachment",
+      "realization": "Use a distant camera position and suitable narrower field of view to frame relationships.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-CAM-003",
+      "title_zh": "低位尺度",
+      "title_en": "Grounded Scale",
+      "intent": "scale or stature",
+      "realization": "Select a low camera position with a visible spatial reason and coherent horizon.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-CAM-004",
+      "title_zh": "眼高對話",
+      "title_en": "Equal Gaze",
+      "intent": "trust",
+      "realization": "Camera at conversational eye height with clear eyeline and appropriate subject distance.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-CAM-005",
+      "title_zh": "高位脈絡",
+      "title_en": "Overlooking Context",
+      "intent": "spatial understanding",
+      "realization": "Elevated viewpoint shows meaningful existing geography, not arbitrary aerial movement.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-CAM-006",
+      "title_zh": "主觀視點",
+      "title_en": "Embodied View",
+      "intent": "subjective discovery",
+      "realization": "Camera only reveals what the focal viewpoint could reasonably perceive.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    }
+  ]
+}

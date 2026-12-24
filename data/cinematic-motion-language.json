@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "owner": "Eliyah Oren",
+  "provenance": "original project planning knowledge; no imported creator records",
+  "review_status": "DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "dimension": "MOT",
+  "records": [
+    {
+      "id": "CVL-MOT-001",
+      "title_zh": "定鏡承重",
+      "title_en": "Still Witness",
+      "intent": "attention or restraint",
+      "realization": "Hold a motivated fixed viewpoint while observable performance changes.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-MOT-002",
+      "title_zh": "推進揭露",
+      "title_en": "Advance to Reveal",
+      "intent": "discovery",
+      "realization": "Dolly along a plausible unobstructed path to reveal a new relation; specify start and stop.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-MOT-003",
+      "title_zh": "側移視差",
+      "title_en": "Lateral Parallax",
+      "intent": "spatial relationship",
+      "realization": "Translate laterally with foreground and background shifting at distinct relative rates.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-MOT-004",
+      "title_zh": "弧線轉位",
+      "title_en": "Measured Arc",
+      "intent": "changing allegiance",
+      "realization": "Move along a limited feasible arc and account for screen axis; settle into new viewpoint.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-MOT-005",
+      "title_zh": "跟隨步伐",
+      "title_en": "Responsive Tracking",
+      "intent": "embodied motion",
+      "realization": "Track the subject's established path with consistent phase and readable contact.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-MOT-006",
+      "title_zh": "焦點交棒",
+      "title_en": "Focus Handoff",
+      "intent": "attention transfer",
+      "realization": "Change focal plane between existing visible subjects without implying camera translation.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    }
+  ]
+}

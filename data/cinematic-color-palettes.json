@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "owner": "Eliyah Oren",
+  "provenance": "original project planning knowledge; no imported creator records",
+  "review_status": "DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "dimension": "CLR",
+  "records": [
+    {
+      "id": "CVL-CLR-001",
+      "title_zh": "孤寂與疏離",
+      "title_en": "Silent Distance",
+      "intent": "isolation, emotional distance",
+      "realization": "Cool blue-gray walls and shadow, restrained amber accent on an existing object; neutral skin and costume.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints",
+      "swatches": [
+        "#101820",
+        "#334652",
+        "#6D8491",
+        "#A4B4BC",
+        "#DCE5E8",
+        "#C58B55"
+      ],
+      "roles": [
+        "base_shadow",
+        "secondary_shadow",
+        "midtones",
+        "ambient_support",
+        "highlight",
+        "optional_accent"
+      ],
+      "palette_policy": "Illustrative roles, not measured ratios or LUT; apply only to eligible existing surfaces and adapt to lock/lighting constraints."
+    },
+    {
+      "id": "CVL-CLR-002",
+      "title_zh": "神聖與莊嚴",
+      "title_en": "Quiet Majesty",
+      "intent": "awe, dignity",
+      "realization": "Dark violet-neutral background, warm muted gold on eligible illuminated surfaces, ivory highlights.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints",
+      "swatches": [
+        "#121015",
+        "#302938",
+        "#80623C",
+        "#C6A66B",
+        "#E6D7AD",
+        "#F7F3E8"
+      ],
+      "roles": [
+        "base_shadow",
+        "secondary_shadow",
+        "midtones",
+        "ambient_support",
+        "highlight",
+        "optional_accent"
+      ],
+      "palette_policy": "Illustrative roles, not measured ratios or LUT; apply only to eligible existing surfaces and adapt to lock/lighting constraints."
+    },
+    {
+      "id": "CVL-CLR-003",
+      "title_zh": "記憶與懷舊",
+      "title_en": "Fading Memory",
+      "intent": "tender recollection",
+      "realization": "Brown and ochre environment with soft cream highlights, subdued green accent on an existing surface.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints",
+      "swatches": [
+        "#352923",
+        "#795847",
+        "#A77B5D",
+        "#C9AB86",
+        "#E5D5B9",
+        "#68786A"
+      ],
+      "roles": [
+        "base_shadow",
+        "secondary_shadow",
+        "midtones",
+        "ambient_support",
+        "highlight",
+        "optional_accent"
+      ],
+      "palette_policy": "Illustrative roles, not measured ratios or LUT; apply only to eligible existing surfaces and adapt to lock/lighting constraints."
+    },
+    {
+      "id": "CVL-CLR-004",
+      "title_zh": "科技與異化",
+      "title_en": "Synthetic Distance",
+      "intent": "alienation, technological pressure",
+      "realization": "Deep blue background, cyan highlights and sparse magenta accents only on existing eligible elements.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints",
+      "swatches": [
+        "#090E17",
+        "#182B49",
+        "#285F80",
+        "#45C4D7",
+        "#ADC8DF",
+        "#DC4873"
+      ],
+      "roles": [
+        "base_shadow",
+        "secondary_shadow",
+        "midtones",
+        "ambient_support",
+        "highlight",
+        "optional_accent"
+      ],
+      "palette_policy": "Illustrative roles, not measured ratios or LUT; apply only to eligible existing surfaces and adapt to lock/lighting constraints."
+    },
+    {
+      "id": "CVL-CLR-005",
+      "title_zh": "苦難後的希望",
+      "title_en": "First Warmth",
+      "intent": "recovery, cautious hope",
+      "realization": "Slate environment yields to pale warm highlights as an existing motivated light reaches the subject.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints",
+      "swatches": [
+        "#20272D",
+        "#45545D",
+        "#778988",
+        "#C7C7AE",
+        "#E6CD9F",
+        "#FAE8CA"
+      ],
+      "roles": [
+        "base_shadow",
+        "secondary_shadow",
+        "midtones",
+        "ambient_support",
+        "highlight",
+        "optional_accent"
+      ],
+      "palette_policy": "Illustrative roles, not measured ratios or LUT; apply only to eligible existing surfaces and adapt to lock/lighting constraints."
+    },
+    {
+      "id": "CVL-CLR-006",
+      "title_zh": "自然與復甦",
+      "title_en": "Living Ground",
+      "intent": "renewal, grounded calm",
+      "realization": "Muted soil and leaf colors in surroundings with light stone neutrals, sparing fresh green accents.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints",
+      "swatches": [
+        "#272A20",
+        "#4B5638",
+        "#78845A",
+        "#A5A77C",
+        "#D3C8AA",
+        "#EEE7D8"
+      ],
+      "roles": [
+        "base_shadow",
+        "secondary_shadow",
+        "midtones",
+        "ambient_support",
+        "highlight",
+        "optional_accent"
+      ],
+      "palette_policy": "Illustrative roles, not measured ratios or LUT; apply only to eligible existing surfaces and adapt to lock/lighting constraints."
+    }
+  ]
+}

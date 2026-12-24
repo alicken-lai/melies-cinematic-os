@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "owner": "Eliyah Oren",
+  "provenance": "original project planning knowledge; no imported creator records",
+  "review_status": "DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "dimension": "TMP",
+  "records": [
+    {
+      "id": "CVL-TMP-001",
+      "title_zh": "停頓與餘韻",
+      "title_en": "Held Aftertaste",
+      "intent": "reflection",
+      "realization": "Maintain the meaningful post-action state before transition; avoid arbitrary added duration.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-TMP-002",
+      "title_zh": "逐步揭露",
+      "title_en": "Sequential Discovery",
+      "intent": "curiosity",
+      "realization": "Withhold nonessential information and reveal it through action or framing in causal order.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-TMP-003",
+      "title_zh": "動作承接",
+      "title_en": "Action Continuity",
+      "intent": "momentum",
+      "realization": "If cuts are allowed, carry a visible action and screen direction across a cut; otherwise maintain continuous motion.",
+      "requires_cuts": true,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-TMP-004",
+      "title_zh": "反應回報",
+      "title_en": "Reaction Payoff",
+      "intent": "emotional consequence",
+      "realization": "If cuts are allowed, show a motivated reaction at a distinct beat; otherwise reveal within one frame.",
+      "requires_cuts": true,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-TMP-005",
+      "title_zh": "節奏收束",
+      "title_en": "Energy Resolve",
+      "intent": "resolution",
+      "realization": "Let visual motion slow or settle at a consequential story beat without inventing additional audio.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-TMP-006",
+      "title_zh": "一鏡時間",
+      "title_en": "Continuous Time",
+      "intent": "presence",
+      "realization": "Retain a single uninterrupted temporal line with clear internal changes.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "owner": "Eliyah Oren",
+  "provenance": "original project planning knowledge; no imported creator records",
+  "review_status": "DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "dimension": "LGT",
+  "records": [
+    {
+      "id": "CVL-LGT-001",
+      "title_zh": "窗邊微光",
+      "title_en": "Window Stillness",
+      "intent": "reflection",
+      "realization": "An established side window motivates gradual shadow falloff and soft natural highlights.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-LGT-002",
+      "title_zh": "逆光輪廓",
+      "title_en": "Edge of Revelation",
+      "intent": "reveal or distance",
+      "realization": "An existing backlight outlines the silhouette; foreground remains readable only where fill is plausible.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-LGT-003",
+      "title_zh": "低調分離",
+      "title_en": "Dark Separation",
+      "intent": "uncertainty",
+      "realization": "Retain shadow detail while one motivated directional source shapes the face and nearby surfaces.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-LGT-004",
+      "title_zh": "柔光接納",
+      "title_en": "Open Softness",
+      "intent": "intimacy",
+      "realization": "Large diffuse source with low contrast and natural transitions across skin and cloth.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-LGT-005",
+      "title_zh": "環境光過渡",
+      "title_en": "Ambient Shift",
+      "intent": "change of state",
+      "realization": "Show a plausible change in light from established source as subject crosses its boundary.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-LGT-006",
+      "title_zh": "實景光源",
+      "title_en": "Practical Anchor",
+      "intent": "grounded realism",
+      "realization": "Make the established practical source legible through coherent falloff, reflection, and shadow direction.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    }
+  ]
+}

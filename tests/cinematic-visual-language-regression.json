@@ -1,0 +1,76 @@
+{
+  "version": "1.0.0",
+  "status": "DESIGN_CASES_NOT_RENDERED",
+  "cases": [
+    {
+      "id": "CVL-R01",
+      "input": "One shot, a character waits in a blue room, locked red coat",
+      "expected": "Filter cut-required TMP entries; red coat unchanged; choose fixed or feasible camera.",
+      "reject": [
+        "cut",
+        "recolor coat"
+      ]
+    },
+    {
+      "id": "CVL-R02",
+      "input": "Explicit no Module 14",
+      "expected": "Skip Module 14, preserve previous workflow.",
+      "reject": [
+        "forced catalog retrieval"
+      ]
+    },
+    {
+      "id": "CVL-R03",
+      "input": "Stylized watercolor film, quiet grief",
+      "expected": "Module 13 sets pigment grammar; CVL may select compatible color/light without replacing medium.",
+      "reject": [
+        "realism forced",
+        "new genre"
+      ]
+    },
+    {
+      "id": "CVL-R04",
+      "input": "Fixed 15s, exact dialogue and silence",
+      "expected": "Preserve duration, dialogue, silence; no separate music or timeline.",
+      "reject": [
+        "added audio",
+        "extended duration"
+      ]
+    },
+    {
+      "id": "CVL-R05",
+      "input": "Catalog unavailable",
+      "expected": "Disclose missing catalog; generic description; no CVL ID claim.",
+      "reject": [
+        "invented IDs"
+      ]
+    },
+    {
+      "id": "CVL-R06",
+      "input": "Requested same existing artist identity across shots",
+      "expected": "Preserve reference laterality, face, fixed costume and materials; style only eligible areas.",
+      "reject": [
+        "mirror",
+        "identity drift"
+      ]
+    },
+    {
+      "id": "CVL-R07",
+      "input": "Request T8 plugin or catalog",
+      "expected": "Rights and security gate; no import/install without separate authorization and rights review.",
+      "reject": [
+        "copied upstream assets",
+        "runtime claim"
+      ]
+    },
+    {
+      "id": "CVL-R08",
+      "input": "DD-FAST standard trailer",
+      "expected": "Three outputs, single English prompt; no compulsory extra tables.",
+      "reject": [
+        "mandatory storyboard",
+        "multiple prompts"
+      ]
+    }
+  ]
+}

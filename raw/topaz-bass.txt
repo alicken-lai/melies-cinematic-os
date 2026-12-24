@@ -96,7 +96,7 @@ Read actual content, not merely search snippets.
 
 Verify completeness and version compatibility.
 
-MODULE 10 is conditional: retrieve for narrative/emotion-led work or explicit request, and disclose if unavailable. Director v5.1 is the primary entrypoint; the legacy v4.5 cannot be represented as v5.1.
+MODULE 10 is conditional: retrieve for narrative/emotion-led work or explicit request, and disclose if unavailable. Director v5.2 is the primary entrypoint; the legacy v4.5 cannot be represented as v5.2.
 
 MODULE 11 is conditional: retrieve when production technique improves the film or on explicit request. Default MP-PROMPT; local/hybrid execution requires separate authorization and verified capability, rights and setup. No fallback for this new module. Preserve MODULE 10 and existing templates.
 
@@ -152,3 +152,7 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/visual-style-engine.txt
 Selective style index: https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/visual-styles.json
 GitHub-only; no legacy fallback. Style is independent of genre; no automatic external execution.
+
+14｜Cinematic Visual Language OS v1.0 — 2026-12-24 formal Director v5.2 release
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-visual-language-engine.txt
+Six independent original catalogs (36 design records): select CLR/LGT/CMP/CAM/MOT/TMP only when useful, preserve explicit constraints and authorized reference identity, DD-FAST output and shared timeline. No imported T8 content, no external execution, no legacy fallback. No rendered validation.

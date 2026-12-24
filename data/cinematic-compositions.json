@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "owner": "Eliyah Oren",
+  "provenance": "original project planning knowledge; no imported creator records",
+  "review_status": "DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "dimension": "CMP",
+  "records": [
+    {
+      "id": "CVL-CMP-001",
+      "title_zh": "空間留白",
+      "title_en": "Held Space",
+      "intent": "absence",
+      "realization": "Give the subject purposeful negative space in the direction of attention; maintain orientation.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-CMP-002",
+      "title_zh": "秩序對稱",
+      "title_en": "Balanced Order",
+      "intent": "ceremony or control",
+      "realization": "Balance architecture around the central subject without mandatory exact symmetry.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-CMP-003",
+      "title_zh": "門框見證",
+      "title_en": "Framed Witness",
+      "intent": "observation",
+      "realization": "Use an existing architectural edge as a frame; don't add a doorway if absent.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-CMP-004",
+      "title_zh": "前後景因果",
+      "title_en": "Layered Evidence",
+      "intent": "reveal relationships",
+      "realization": "Align foreground occlusion, subject, and background evidence so information unfolds in depth.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-CMP-005",
+      "title_zh": "重心偏置",
+      "title_en": "Weighted Asymmetry",
+      "intent": "imbalance",
+      "realization": "Position the subject off-center; counterbalance with meaningful existing spatial information.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    },
+    {
+      "id": "CVL-CMP-006",
+      "title_zh": "雙人視線",
+      "title_en": "Relational Geometry",
+      "intent": "connection or tension",
+      "realization": "Arrange relative headroom, eyelines and space consistently across the established axis.",
+      "requires_cuts": false,
+      "locked_elements_policy": "preserve explicit and reference identity, colors, materials, props, dialogue, timing and constraints"
+    }
+  ]
+}

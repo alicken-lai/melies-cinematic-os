@@ -4,7 +4,7 @@
   "repository": "https://github.com/alicken-lai/melies-cinematic-os",
   "branch": "feat/v0.1-knowledge-foundation",
   "primary_manifest": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11. Module 13 adds attributed visual style index and explicit MP-CODE planning. Changed files use verified Git blob SHA; SHA-256 pending independent calculation.",
+  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11. Module 13 adds attributed visual style index and explicit MP-CODE planning. Changed files use verified Git blob SHA; SHA-256 pending independent calculation. Module 14 / formal Director v5.2 (2026-12-24): original CVL planning catalogs, selective routing, locked-element precedence, no third-party assets, runtime or model-output claims. Existing historical rights unchanged.",
   "documents": [
     {
       "id": "topaz-bass",
@@ -22,8 +22,8 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
       "legacy_fallback": "https://sharenotes.dev/topaz-bass/raw",
       "active_file": "topaz-bass.txt",
-      "active_sha256": null,
-      "active_bytes": 7788,
+      "active_sha256": "f7be5939556563d25caf6bfd1738080542db5589209ebfb0d49fe0a712e5493f",
+      "active_bytes": 8317,
       "original_snapshot_file": "snapshot-topaz-bass.txt",
       "original_sha256": "13828c0b81708f723bda246c93fc454b1aca405eecbb6b6bb1dc455487884ddb",
       "original_bytes": 1351,
@@ -36,7 +36,7 @@
         "title": "Manifest｜Knowledge OS v3.0"
       },
       "content_updated_after_migration": true,
-      "last_updated": "2026-12-23",
+      "last_updated": "2026-12-24",
       "prior_active_revisions": [
         {
           "commit": "c74188def9a1883ee5028bfddd7b1d90f3309d41",
@@ -60,9 +60,16 @@
           "title": "Manifest｜Knowledge OS v3.0",
           "sha256": "a7f26cd27e0cb5cdfa3d0d6adda8e17461c57d251d01cd53cc69515e0d817995",
           "bytes": 7360
+        },
+        {
+          "commit": "ea5904cf2dda02e62266da1b1f92cbbbb0631aa1",
+          "git_blob_sha": "0bbeb1648cf2b127ebfe58d916c74eb975f46e33",
+          "sha256": null,
+          "bytes": 7788,
+          "title": "Manifest｜Knowledge OS v3.0"
         }
       ],
-      "active_git_blob_sha": "0bbeb1648cf2b127ebfe58d916c74eb975f46e33"
+      "active_git_blob_sha": "b3b5eb59e073fe23f3fe6f2a41f272789dba1def"
     },
     {
       "id": "ruby-zebra",
@@ -453,8 +460,8 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
       "legacy_fallback": "https://sharenotes.dev/swift-hyena/raw",
       "active_file": "swift-hyena.txt",
-      "active_sha256": null,
-      "active_bytes": 42997,
+      "active_sha256": "1905cbc36abb51e320edbbffd3b0332c0cd4bc40a9d6cc794bd9da8cc098f57a",
+      "active_bytes": 44430,
       "original_snapshot_file": "snapshot-swift-hyena.txt",
       "original_sha256": "133a53fcf09c1b030aa48460d68749fed87ee39ef75fb95b0825ff7377a8e04b",
       "original_bytes": 32178,
@@ -467,7 +474,7 @@
         "title": "MÉLIÈS Cinematic Director Engine v5.0"
       },
       "content_updated_after_migration": true,
-      "last_updated": "2026-12-23",
+      "last_updated": "2026-12-24",
       "legacy_fallback_version": "4.5",
       "prior_active_revisions": [
         {
@@ -486,9 +493,16 @@
           "title": "MÉLIÈS Cinematic Director Engine v5.1",
           "sha256": "ba5086b20630dfb801984094e753e5c1b750ee393358ca6df1b17cac2433aec5",
           "bytes": 42147
+        },
+        {
+          "commit": "ea5904cf2dda02e62266da1b1f92cbbbb0631aa1",
+          "git_blob_sha": "f2d84dedc113639a26a2285d2b5316fa9acb030c",
+          "sha256": null,
+          "bytes": 42997,
+          "title": "MÉLIÈS Cinematic Director Engine v5.2"
         }
       ],
-      "active_git_blob_sha": "f2d84dedc113639a26a2285d2b5316fa9acb030c"
+      "active_git_blob_sha": "f2271f640dc68ca73386dff2ca8f65d4cefc6408"
     },
     {
       "id": "old-beetle",
@@ -601,6 +615,26 @@
       "active_sha256": null,
       "review_status": "Static integration; runtime unverified",
       "created": "2026-12-23"
+    },
+    {
+      "id": "cinematic-visual-language-engine",
+      "title": "14｜Cinematic Visual Language OS v1.0",
+      "kind": "module",
+      "owner": "Eliyah Oren",
+      "source_id": "PROJECT-CVL-001",
+      "provenance": "independently authored project knowledge; reference links only to T8mars",
+      "rights_status": "project_owned",
+      "license": "CC-BY-4.0",
+      "publication_status": "owner_approved_public",
+      "rights_evidence": "2026-12-24 approved v5.2 formal upgrade; original project knowledge only",
+      "review_status": "static contracts passed; model runtime not verified",
+      "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-visual-language-engine.txt",
+      "legacy_fallback": null,
+      "active_file": "cinematic-visual-language-engine.txt",
+      "active_git_blob_sha": "c685df63facb47e2d865ce840dd86884db3a57bc",
+      "active_sha256": "36457fa42ec3055c013e863b1790435e792aaaeb3d537b7c9c525cbfe573e0e6",
+      "active_bytes": 6850,
+      "created": "2026-12-24"
     }
   ],
   "last_updated": "2026-12-23",
@@ -618,5 +652,91 @@
     "source": "https://github.com/Renhuai123/304-video-styles",
     "license": "MIT",
     "source_blob": "0f5c726024c81731ef1cdc78f32dc30c36789f4c"
+  },
+  "cinematic_visual_language": {
+    "version": "1.0.0",
+    "director_version": "5.2",
+    "release_date": "2026-12-24",
+    "record_count": 36,
+    "dimensions": [
+      "CLR",
+      "LGT",
+      "CMP",
+      "CAM",
+      "MOT",
+      "TMP"
+    ],
+    "render_validation": "NOT_RUN",
+    "rights": "Project-original text/catalogs CC-BY-4.0; schema and test code follow Apache-2.0; upstream links only, no copied materials.",
+    "research_reference": {
+      "repository": "https://github.com/T8mars/comfyui-minimax-h3-prompt-enhancer-T8",
+      "license": "https://github.com/T8mars/comfyui-minimax-h3-prompt-enhancer-T8/blob/main/LICENSE.txt",
+      "status": "restricted; no import"
+    },
+    "assets": [
+      {
+        "path": "data/cinematic-color-palettes.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/cinematic-color-palettes.json",
+        "sha256": "90d650471018ac6838c29a4bd3171d3fffa1cd432470977f07c714a70dada4fa",
+        "bytes": 5773,
+        "git_blob_sha": "e33f212c30c6eecd041fe51fb5e08d59ed9ca59c"
+      },
+      {
+        "path": "data/cinematic-lighting.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/cinematic-lighting.json",
+        "sha256": "2b72cd2043c0fc118b22881226ae382049af8a4d3d025444bdaa5655392c5fb3",
+        "bytes": 2852,
+        "git_blob_sha": "f33ad02206a8fe7080e52f5a5149175a0d96f57a"
+      },
+      {
+        "path": "data/cinematic-compositions.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/cinematic-compositions.json",
+        "sha256": "3bf02162fdaae8b9694f6f5db678d275adf15117971ad55656b7c5be1ce91630",
+        "bytes": 2820,
+        "git_blob_sha": "9c11efb033e7e7070a5ad65b3136821cf6fea84e"
+      },
+      {
+        "path": "data/cinematic-camera-language.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/cinematic-camera-language.json",
+        "sha256": "721eab7b6b28614fa00446ea136af4ca6436a0e1f6b0359b6b7cb29a7e5b80eb",
+        "bytes": 2783,
+        "git_blob_sha": "c4689a90c9c293c81316ca7fb8b359f915b54a28"
+      },
+      {
+        "path": "data/cinematic-motion-language.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/cinematic-motion-language.json",
+        "sha256": "25962acb29308aaf3622474a0c725e2ff69ebd7e686d4c556ffaaff80f229125",
+        "bytes": 2812,
+        "git_blob_sha": "d4984a38f79ad065a1b57168ab77fdf0a681d813"
+      },
+      {
+        "path": "data/cinematic-temporal-language.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/cinematic-temporal-language.json",
+        "sha256": "9176a5f400bdfaa53bc5efb1e04aa3a96d39cb4455e9eb11b1737f242eac5f1c",
+        "bytes": 2845,
+        "git_blob_sha": "f08d73ec0c031d857bd7bf351f401e5be19bb58d"
+      },
+      {
+        "path": "schemas/cinematic-visual-language.schema.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/schemas/cinematic-visual-language.schema.json",
+        "sha256": "b93cba5684e16a82eabbedaae1d23d439c0b8db01d80cd4b034c6377cedbf9be",
+        "bytes": 3415,
+        "git_blob_sha": "c8b241e6848d6ff4eb236e7122138488970f6278"
+      },
+      {
+        "path": "tests/cinematic-visual-language-regression.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/cinematic-visual-language-regression.json",
+        "sha256": "b37639b8a70c65983f0e293a5cae7eaa089ab17bbed02a07b3e10479ae689225",
+        "bytes": 2141,
+        "git_blob_sha": "bbd56ff06bca0e73ae46b075412648b828b4a7a5"
+      },
+      {
+        "path": "tests/test_cinematic_visual_language.py",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_cinematic_visual_language.py",
+        "sha256": "9774c0b17f279be05e74af67b4724f53d6e66b40f2653c30629d2c49cd9db48e",
+        "bytes": 1988,
+        "git_blob_sha": "f7c736c41260931a630b8be50ac621fe85a7e864"
+      }
+    ]
   }
 }

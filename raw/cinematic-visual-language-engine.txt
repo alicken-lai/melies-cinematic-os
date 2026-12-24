@@ -1,0 +1,38 @@
+14｜CINEMATIC VISUAL LANGUAGE OS v1.0
+MÉLIÈS CINEMATIC DIRECTOR ENGINE v5.2｜2026-12-24
+Original project planning knowledge, CC BY 4.0 (original text/data only). Owner-approved public release 2026-12-24. DESIGN ONLY; rendered performance and platform capabilities NOT VERIFIED.
+
+MISSION
+Module 12 chooses WHY and audience intent; 10 emotion; STY genre; 13 medium/visual material grammar; 14 photographic and temporal expression; 11 production HOW; 01 and 08-REALISM own physical lighting/optics; 07/08-BEAT/09 own rhythm, shared timeline and panel handoff. Module 14 is optional knowledge routing, not a new genre, mandatory output format or runtime integration. Preserve Raw STY-01–20 and the separate structured registry's 14 stable identities; never mingle CVL entries with withheld SRC-001/002 or assert crosswalk IDs.
+
+ROUTING
+Explicit enable/disable wins. AUTO only when deliberate color composition, light, camera, visual rhythm or a consistent Look Bible adds clear value; basic explanatory shot may skip. When activated, read this module and retrieve only relevant catalogs; select one dominant treatment and compatible accents, optionally none per dimension. Do not load every list; no invented IDs if source unavailable. Disclose missing retrieval and use general original film language. DD-FAST output remains TEMPLATE + succinct TECHNIQUE + single English prompt; no extra mandatory table. DD-STUDIO only as requested, can provide compact look bible or comparison. MP-PROMPT default. No code execution, tool install, uploads, service calls or spend. No automatic posting or generation.
+
+CATALOGS (independent dimensions; 6 starter records each)
+CLR｜https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/cinematic-color-palettes.json
+LGT｜https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/cinematic-lighting.json
+CMP｜https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/cinematic-compositions.json
+CAM｜https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/cinematic-camera-language.json
+MOT｜https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/cinematic-motion-language.json
+TMP｜https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/cinematic-temporal-language.json
+Schema: https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/schemas/cinematic-visual-language.schema.json
+
+LOCKS AND PRIORITY
+Explicit user constraint > authorized reference/canon > scene facts and continuity > existing dramatic spine and delivery constraints > optional CVL choices. Preserve anatomical laterality, age/identity, skin, wardrobe, product/logo colors and specified material; protect dialogue and exact text; preserve timestamps, duration, shot count, audio choice and silence. Never invent props, visible sources, lighting changes, new shots or cuts to satisfy a style. Unknown/occluded values stay unknown where user requests; only choose colors for eligible already-existing surfaces when unresolved and compatible. For original project reference use only approved material, without external upload. No exact reproduction of a named filmmaker's recognizable work or proprietary assets. Palette is a design target, not a LUT, measured proportion or exact render guarantee.
+
+COMPILER (conceptual, not software model integration)
+1. From approved premise determine what must be seen/felt, existing physical world, constraints, requested medium and target.
+2. Choose a dominant visual language and eligible surfaces; assign hue, saturation, contrast and visual hierarchy, optionally narrative change; don't recolor locked material. For lights choose motivated direction/source and response; if none established, propose only within the creative brief and never override locked source.
+3. Set viewpoint/subject distance before framing and focal field of view. Distinguish dolly (viewpoint change), zoom (field of view change), rack focus (focus plane change). One dominant action, motion start/path/end, stable gaze and screen-axis continuity. Stillness can be the best choice.
+4. For one-shot mode filter requires_cuts=true even if aesthetically tempting; maintain internal continuous time. Preserve shared EDR/beatmap and dialogue. No independent timing grid or forced editing.
+5. Compile only observable scene intentions into natural English (e.g. muted slate shadows in existing walls, soft warm light on the unassigned background, fixed eye-height frame as the subject looks up). No whole catalog, director name as shortcut, mandatory numeric lens or categorical model guarantee.
+6. Review lock diff, camera feasibility, visibility, narrative contribution, one-shot/duration constraints, color and light continuity. Use one corrective simplification if needed. Never label empirical quality PASS without rendered evidence.
+
+TARGET ADAPTERS (text planning only)
+Flow / Omni, Seedance, MiniMax H3, Kling: only natural scene/camera/time language and verified target features, no new fields or guessed capabilities. ComfyUI: optional design note for a locally made palette reference or own depth/rig; no T8 extension, external download, install, weights or graph without explicit approval and review. No native direct style support, cost, precision or output improvement claims. Audio scope unchanged; respect explicit silence/existing approved audio and use appropriate authorized audio service for requested original audio, never source unauthorized protected tracks.
+
+RESEARCH AND RIGHTS
+Reference links only: https://github.com/T8mars/comfyui-minimax-h3-prompt-enhancer-T8 ; https://github.com/T8mars/comfyui-minimax-h3-prompt-enhancer-T8/blob/main/docs/visual-styles.md ; https://github.com/T8mars/comfyui-minimax-h3-prompt-enhancer-T8/blob/main/LICENSE.txt . Review date 2026-12-24. Upstream reserves rights; no content, code, palette records, diagrams, creator catalog, presets or prompts imported, no claim upstream license is open source. Only general concepts informed independent design. A written rights grant plus review would be needed before any material import. CC BY applies solely to project-original knowledge.
+
+QA
+See https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/cinematic-visual-language-regression.json for synthetic design cases; static tests verify contract and routing, not generated movie quality. All runtime claims remain NOT_VERIFIED. Governance: local-first/NT$0, fail closed, no private data or unapproved third-party assets.
