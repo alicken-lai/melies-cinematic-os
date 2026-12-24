@@ -107,11 +107,18 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 | module / entrypoint | 17｜Cinematic Audio Experience v1.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-audio-experience.txt) | GitHub only |
 | entrypoint | 17A｜LinkedIn Audio Article & Poster Video Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/linkedin-audio-video.txt) | GitHub only |
 | entrypoint | 17B｜Ebook Audiobook Production Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/audiobook-engine.txt) | GitHub only |
+| module | 18｜Camera & Lens Knowledge Base v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/camera-lens-engine.txt) | GitHub only; mandatory for generated video shots |
 | entrypoint | LinkedIn Strategic Content Engine v2.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt) | [Legacy](https://sharenotes.dev/tall-camel/raw) |
 | entrypoint | Movie Poster Engine v4.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt) | [Legacy](https://sharenotes.dev/sharp-condor/raw) |
-| entrypoint | MÉLIÈS Cinematic Director Engine v5.4 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
+| entrypoint | MÉLIÈS Cinematic Director Engine v5.5 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
 | entrypoint | Programmatic Explainer Cinema Entrypoint v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/programmatic-cinema-entrypoint.txt) | GitHub only |
 | entrypoint | EBOOK SALES ENGINE v2.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt) | [Legacy](https://sharenotes.dev/old-beetle/raw) |
 | entrypoint | Blogger HTML Article Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt) | GitHub only |
 | reference | Blogger Editorial HTML Template v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger_example.txt) | GitHub only |
 | reference | Blogger Visual Effects Index v1.0 (16 tools) | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger_visual_effects.txt) | GitHub only |
+
+## 2026-12-24 — Director v5.5 / Module 18
+
+- [Camera & Lens Knowledge Base v1.0](camera-lens-engine.txt): mandatory per-shot Camera Gate, eight selection dimensions, optical/graphic routes, intentional depth and focus continuity.
+- [Director v5.5](swift-hyena.txt) and [programmatic entrypoint](programmatic-cinema-entrypoint.txt) require the gate for video shots; preserve ordinary DD-FAST and existing deliverables. No automatic audio, execution or publishing.
+- Structured schema, plan checker and renderer require optics decisions. Existing structured plans must add the optics object. Model output validation NOT_RUN. No new STY or changes to source assets.

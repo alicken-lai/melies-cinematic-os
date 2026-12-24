@@ -27,6 +27,10 @@ Place the two owner files in `sources/private/`, or leave the original copies at
 
 Those directories are gitignored. Review-only extracts go to `build/private/`, which is also gitignored.
 
+## Director v5.5: mandatory camera and lens decisions
+
+The [Raw director](raw/swift-hyena.txt) requires [Module 18](raw/camera-lens-engine.txt) for every generated video shot. Structured plans must include an explicit `optics` object for every shot, selecting optical or graphic treatment, focus, depth layers and narrative intent. Existing plan files without optics must be migrated before rendering. The checker validates structural design, not actual model output.
+
 ## Commands
 
 ```bash

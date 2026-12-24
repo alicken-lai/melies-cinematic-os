@@ -16,7 +16,7 @@ Keep V16 and V17 separate. Do not treat V17 as preferred.
 
 ## Compose
 
-Compose from a structured shot plan. User constraints and a supplied reference outrank style defaults. Each shot needs one dominant action. Compound camera moves must set `compatible_compound`; mutually exclusive moves are invalid either way.
+Compose from a structured shot plan. User constraints and a supplied reference outrank style defaults. Each shot needs one dominant action and an explicit Module 18 optics decision (optical or graphic). Read raw/camera-lens-engine.txt before producing any video-ready shot plan; do not use all-in-focus or shallow-focus as unexplained defaults. Compound camera moves must set `compatible_compound`; mutually exclusive moves are invalid either way.
 
 Do not attach all 12 retention hooks to one plan. The five narrative stages are a heuristic, not a performance claim.
 

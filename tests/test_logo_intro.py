@@ -33,7 +33,7 @@ class LogoIntroContract(unittest.TestCase):
         for text in (raw, top):
             self.assertIn("logo-intro-engine.txt", text)
             self.assertIn("programmatic-cinema-engine.txt", text)
-        self.assertIn("DIRECTOR ENGINE: 5.4", raw)
+        self.assertIn("DIRECTOR ENGINE: 5.5", raw)
         self.assertIn("DURATION: 15 SECONDS", raw)
         self.assertIn("ASPECT RATIO: 9:16", raw)
         self.assertNotIn("STY-21｜", raw)

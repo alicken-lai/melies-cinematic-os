@@ -48,7 +48,7 @@
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 1722,
+      "byte_length": 1927,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "AGENTS.md",
@@ -57,12 +57,12 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "ea817dc63789f571d12520657b7a3c323b17bcd59a7f19a732ed170fff854a4f",
+      "sha256": "e5bb27df3023160a0b43f3a9a1df20f12c9e41d61a68610c070ec0dd7a95063d",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 521,
+      "byte_length": 946,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "CHANGELOG.md",
@@ -71,7 +71,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "9b8282dc133655573da7a82479352730803851605c656a329de782b58764d7ba",
+      "sha256": "d716306e126289db55fd38d517d929b64c2de41237f1d8288046ed05d159e28f",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
@@ -146,7 +146,7 @@
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 2909,
+      "byte_length": 3378,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "README.md",
@@ -155,7 +155,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "7898ad83889aa5572ac73a803a63d463627e18cda4f915e5e9e864e96b2b5d32",
+      "sha256": "9b54a295c114d7462bb56ede47ac9432241cd5e53f47053e1cc664022ab83cab",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
@@ -468,7 +468,7 @@
       "spdx": "CC-BY-4.0"
     },
     {
-      "byte_length": 1086,
+      "byte_length": 1394,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "docs/architecture.md",
@@ -477,7 +477,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "4b1151468a85e5e9f0f7ece18b6946fa53ffb62cd0239ad4a9be2f94990953a9",
+      "sha256": "1562454b7ae3aacb2de3c12449c85f898c1baa13cf00b3ee352c1872bdfe5ef3",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
@@ -678,7 +678,21 @@
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 4528,
+      "byte_length": 4580,
+      "license": "Apache-2.0",
+      "owner": "Eliyah Oren",
+      "path": "engine/optics.py",
+      "provenance": "authored_for_this_repository",
+      "publication_status": "licensed_publication",
+      "review_status": "verified_project_owned",
+      "rights_evidence": "D03",
+      "rights_status": "project_owned",
+      "sha256": "f24e8b27bd11079bbd62d9f63b8af0e125041b71487c164a41340dcc44ac5abc",
+      "source_id": "PROJECT",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "byte_length": 4680,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "engine/plan.py",
@@ -687,7 +701,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "287e2ca5b88335d6fdf6cead95b83d269d42b3cb7ee1eace8c8288030378f539",
+      "sha256": "424cf505a97cab9250fc26f580b10cef41b471927c35ba18e2f62ccdadc49cfb",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
@@ -706,7 +720,7 @@
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 5630,
+      "byte_length": 5953,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "engine/render.py",
@@ -715,12 +729,12 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "57b4f82138971c3e75576314155a7b9f5347c08fd89998dcdc1a41e593891d49",
+      "sha256": "8add30937cae8381723cf2ebb3fba64e99c62850c02d56a88b93f1f6ccb8fb8b",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 7850,
+      "byte_length": 7953,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "engine/rights.py",
@@ -729,7 +743,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "2d6e0196f1398f31019a03447bd1f1dbcec5ecc164a3bbb3da28e7342a681fb3",
+      "sha256": "e76499368e2906d9db61540632c18b239ad12d322885d4abeaac2ebfa38bc089",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
@@ -1098,6 +1112,20 @@
       "spdx": "Apache-2.0"
     },
     {
+      "byte_length": 10276,
+      "license": "CC-BY-4.0",
+      "owner": "Eliyah Oren",
+      "path": "raw/camera-lens-engine.txt",
+      "provenance": "project_original_camera_lens",
+      "publication_status": "licensed_publication",
+      "review_status": "verified_project_owned",
+      "rights_evidence": "D04",
+      "rights_status": "project_owned",
+      "sha256": "17ca1f152339edf273d30d370dad1179967ba0c258b73af2cad3e80c65c9e1b7",
+      "source_id": "PROJECT",
+      "spdx": "CC-BY-4.0"
+    },
+    {
       "byte_length": 278,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
@@ -1266,7 +1294,7 @@
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 1920,
+      "byte_length": 9387,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "schemas/shot-plan.schema.json",
@@ -1275,7 +1303,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "75d310568ff589106285b663661a640ed418d3bede571d14c8192b16f28bf6f5",
+      "sha256": "defe5af5ddbaf6415a1ce866862de9885e35fe952b411f98193a1ba17fc4b40a",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
@@ -1602,7 +1630,7 @@
       "spdx": null
     },
     {
-      "byte_length": 2590,
+      "byte_length": 6088,
       "license": "CC-BY-4.0",
       "owner": "Eliyah Oren",
       "path": "tests/fixtures/shot-plan.json",
@@ -1611,7 +1639,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D04",
       "rights_status": "project_owned",
-      "sha256": "ace91280a74d47b58b7378eb0596a95673721b51dd9f0c6095b116b7d98b30e5",
+      "sha256": "4fa7d08d719859306f0bbbaeb8a5fe7ce78525ef0e6cdec0541bfe1ab8b0fd38",
       "source_id": "PROJECT",
       "spdx": "CC-BY-4.0"
     },
@@ -1644,6 +1672,34 @@
       "spdx": "CC-BY-4.0"
     },
     {
+      "byte_length": 4210,
+      "license": "Apache-2.0",
+      "owner": "Eliyah Oren",
+      "path": "tests/test_camera_lens.py",
+      "provenance": "authored_for_this_repository",
+      "publication_status": "licensed_publication",
+      "review_status": "verified_project_owned",
+      "rights_evidence": "D03",
+      "rights_status": "project_owned",
+      "sha256": "df3555bfda6d4c7b6fce0f10d1efb8013b208c4f3684416aac0ccb17e1c04ae1",
+      "source_id": "PROJECT",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "byte_length": 2039,
+      "license": "Apache-2.0",
+      "owner": "Eliyah Oren",
+      "path": "tests/test_cinematic_visual_language.py",
+      "provenance": "authored_for_this_repository",
+      "publication_status": "licensed_publication",
+      "review_status": "verified_project_owned",
+      "rights_evidence": "D03",
+      "rights_status": "project_owned",
+      "sha256": "c4cfb5707d44d191b08ddf7e4a644df56b5097d88ccc8718b701d2d1e3e079d8",
+      "source_id": "PROJECT",
+      "spdx": "Apache-2.0"
+    },
+    {
       "byte_length": 1830,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
@@ -1654,6 +1710,20 @@
       "rights_evidence": "D03",
       "rights_status": "project_owned",
       "sha256": "f4c2b1dda479b42bf35154587c20ec190cb87415276655df4b30dc9e816c5e53",
+      "source_id": "PROJECT",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "byte_length": 2478,
+      "license": "Apache-2.0",
+      "owner": "Eliyah Oren",
+      "path": "tests/test_logo_intro.py",
+      "provenance": "authored_for_this_repository",
+      "publication_status": "licensed_publication",
+      "review_status": "verified_project_owned",
+      "rights_evidence": "D03",
+      "rights_status": "project_owned",
+      "sha256": "0ebc5303e1ad174259cba33fb6bc0bd230c543fd512f81b6434a87acad1d4294",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
@@ -1700,6 +1770,34 @@
       "spdx": "Apache-2.0"
     },
     {
+      "byte_length": 3913,
+      "license": "Apache-2.0",
+      "owner": "Eliyah Oren",
+      "path": "tests/test_programmatic_cinema.py",
+      "provenance": "authored_for_this_repository",
+      "publication_status": "licensed_publication",
+      "review_status": "verified_project_owned",
+      "rights_evidence": "D03",
+      "rights_status": "project_owned",
+      "sha256": "3c214225ad70af1eb44a5c4350a197866ec4035a2b7f668d8e5a0d04f1819c07",
+      "source_id": "PROJECT",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "byte_length": 3331,
+      "license": "Apache-2.0",
+      "owner": "Eliyah Oren",
+      "path": "tests/test_programmatic_cinema_entrypoint.py",
+      "provenance": "authored_for_this_repository",
+      "publication_status": "licensed_publication",
+      "review_status": "verified_project_owned",
+      "rights_evidence": "D03",
+      "rights_status": "project_owned",
+      "sha256": "a5fc13ec29d663d9449e09f4b8b29df8c3ba60837e88e195b3dc2ab54b2a3b62",
+      "source_id": "PROJECT",
+      "spdx": "Apache-2.0"
+    },
+    {
       "byte_length": 2377,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
@@ -1738,6 +1836,20 @@
       "rights_evidence": "D03",
       "rights_status": "project_owned",
       "sha256": "0fb1aed62f2fce4476007a16885c92423d829fcd6ef71d92374bcdf9cfad6cfa",
+      "source_id": "PROJECT",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "byte_length": 5064,
+      "license": "Apache-2.0",
+      "owner": "Eliyah Oren",
+      "path": "tests/test_scientific_engineering_cinema.py",
+      "provenance": "authored_for_this_repository",
+      "publication_status": "licensed_publication",
+      "review_status": "verified_project_owned",
+      "rights_evidence": "D03",
+      "rights_status": "project_owned",
+      "sha256": "6636316a59dd1b77ed6a2dafa60581540a32aa9d433afeb92c815159358ddfd0",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     }

@@ -147,6 +147,8 @@ def classify_path(rel: str) -> dict[str, Any]:
         return _unlicensed(source, "source_structure_or_counts_only")
     if path.startswith("reports/ingestion-audit"):
         return _software("project_audit_record_without_source_wording")
+    if path == "raw/camera-lens-engine.txt":
+        return _knowledge("project_original_camera_lens")
     if path.startswith("frameworks/") or path.startswith("prompts/modules/") or path.startswith("evals/"):
         return _knowledge()
     if path.startswith("tests/fixtures/"):

@@ -1,5 +1,11 @@
 # Changelog
 
+## Director v5.5 — 2026-12-24
+
+- Add mandatory Module 18 camera/lens gate and eight-dimensional knowledge base.
+- Require optical/graphic, focal/aperture/distance references (optical), focus target, depth, spatial layers and narrative reason per structured shot. Renderer rejects invalid plans.
+- Keep raw STY, DD-FAST, MP-PROMPT defaults and independent audio/Blogger routes. Actual generated footage validation NOT_RUN.
+
 ## 0.1.0
 
 Auditable knowledge and prompt foundation.

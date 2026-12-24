@@ -73,6 +73,10 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 17B｜Ebook Audiobook Production Engine v1.0
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/audiobook-engine.txt
 
+18｜Camera & Lens Knowledge Base v1.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/camera-lens-engine.txt
+REQUIRED for every generated video shot, optical or graphic decision per actual shot; purposeful depth, focus, spatial layers; no generation-ready prompt without CAMERA GATE. No legacy fallback, no external execution. Static poster, audio-only and non-generated fixed poster-video exempt.
+
 ACTIVATION ENTRYPOINTS
 
 LinkedIn Strategic Content Engine v2.1
@@ -81,7 +85,7 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 Movie Poster Engine v4.1
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt
 
-MÉLIÈS Cinematic Director Engine v5.4
+MÉLIÈS Cinematic Director Engine v5.5
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt
 
 PROGRAMMATIC EXPLAINER CINEMA ENTRYPOINT v1.0

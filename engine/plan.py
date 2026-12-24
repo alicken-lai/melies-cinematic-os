@@ -6,6 +6,7 @@ from __future__ import annotations
 from typing import Any
 
 from engine.camera import camera_errors
+from engine.optics import optics_errors
 from engine.constants import HOOK_POLICY_MAX_EXCLUSIVE, NARRATIVE_STAGES
 
 
@@ -70,6 +71,8 @@ def check_plan(plan: dict[str, Any]) -> list[str]:
         purpose = shot.get("narrative_purpose")
         if purpose not in NARRATIVE_STAGES:
             errors.append(f"shot {index} narrative_purpose must be one of {list(NARRATIVE_STAGES)}")
+        for message in optics_errors(shot.get("optics")):
+            errors.append(f"shot {index}: {message}")
         camera = shot.get("camera")
         if not isinstance(camera, str) or not camera.strip():
             errors.append(f"shot {index} needs a camera instruction")

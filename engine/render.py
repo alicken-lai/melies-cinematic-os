@@ -5,7 +5,8 @@ from __future__ import annotations
 
 from typing import Any, Literal, Never
 
-from engine.plan import editorial_frames, multi_clip_proposal
+from engine.optics import render_optics
+from engine.plan import check_plan, editorial_frames, multi_clip_proposal
 
 TargetName = Literal["google-flow", "model-agnostic"]
 
@@ -24,6 +25,9 @@ def capability_status(capabilities: dict[str, Any]) -> str:
 
 
 def render_plan(plan: dict[str, Any], capabilities: dict[str, Any], *, target: TargetName) -> str:
+    errors = check_plan(plan)
+    if errors:
+        raise ValueError("Invalid shot plan: " + "; ".join(errors))
     duration_ms = int(plan["duration_ms"])
     fps = plan.get("fps_requested")
     frames = editorial_frames(duration_ms, fps) if isinstance(fps, int) else None
@@ -34,6 +38,7 @@ def render_plan(plan: dict[str, Any], capabilities: dict[str, Any], *, target: T
     lines: list[str] = [
         "MÉLIÈS CINEMATIC OS — SYNTHETIC OR STRUCTURED PROMPT RENDER",
         "NO VIDEO WAS GENERATED. NO MODEL API WAS CALLED.",
+        "MODULE 18 CAMERA GATE: STRUCTURAL PASS; DIRECTOR REVIEW AND RENDER VALIDATION NOT_RUN.",
         f"TARGET: {target}",
         f"CAPABILITY STATUS: {status}",
         f"REQUESTED EDITORIAL DURATION_MS: {duration_ms}",
@@ -67,6 +72,7 @@ def render_plan(plan: dict[str, Any], capabilities: dict[str, Any], *, target: T
                 f"Action: {shot['action']}",
                 f"Framing: {shot.get('framing', '')}",
                 f"Camera: {shot['camera']}",
+                f"Optics: {render_optics(shot['optics'])}",
                 f"Light: {shot.get('light', '')}",
                 f"Audio: {shot['audio']}",
                 f"Transition: {shot.get('transition', '')}",

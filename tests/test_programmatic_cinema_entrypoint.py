@@ -37,7 +37,7 @@ class ProgrammaticExplainerEntrypoint(unittest.TestCase):
 
     def test_existing_director_unchanged_contract(self):
         director = read("raw/swift-hyena.txt")
-        for marker in ("DIRECTOR ENGINE: 5.4", "MP-PROMPT DEFAULT", "SINGLE ENGLISH VIDEO PROMPT", "DURATION: 15 SECONDS", "ASPECT RATIO: 9:16", "STY-20", "MODULE 16"):
+        for marker in ("DIRECTOR ENGINE: 5.5", "MP-PROMPT DEFAULT", "SINGLE ENGLISH VIDEO PROMPT", "DURATION: 15 SECONDS", "ASPECT RATIO: 9:16", "STY-20", "MODULE 16"):
             self.assertIn(marker, director)
         self.assertNotIn("STY-21｜", director)
 

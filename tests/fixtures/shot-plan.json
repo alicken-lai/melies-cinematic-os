@@ -2,9 +2,20 @@
   "aspect_ratio": "16:9",
   "duration_ms": 15000,
   "fps_requested": 24,
-  "hooks": ["synthetic-opening-motion", "synthetic-unfinished-question"],
-  "narrative_beats": ["STOP", "STAY", "FEEL", "FINISH", "SEND"],
-  "reference_lock": {"supplied": false},
+  "hooks": [
+    "synthetic-opening-motion",
+    "synthetic-unfinished-question"
+  ],
+  "narrative_beats": [
+    "STOP",
+    "STAY",
+    "FEEL",
+    "FINISH",
+    "SEND"
+  ],
+  "reference_lock": {
+    "supplied": false
+  },
   "shots": [
     {
       "action": "A paper boat slides into a shaft of light on a black table.",
@@ -16,8 +27,29 @@
       "light": "single hard shaft, no claimed real-world location",
       "narrative_purpose": "STOP",
       "start_ms": 0,
-      "technique_ids": ["SYNTH-PUSH"],
-      "transition": "hard cut"
+      "technique_ids": [
+        "SYNTH-PUSH"
+      ],
+      "transition": "hard cut",
+      "optics": {
+        "mode": "optical",
+        "shot_size": "CU",
+        "focal_length_mm": 85,
+        "aperture_f": 4,
+        "distance_m": 0.8,
+        "angle": "table level",
+        "lens_type": "spherical prime",
+        "focus_target": "paper boat",
+        "focus_behavior": "locked",
+        "focus_destination": null,
+        "depth_of_field": "shallow",
+        "foreground": "near table edge softly out of focus",
+        "midground": "boat paper folds sharp",
+        "background": "black table fades softly",
+        "narrative_shot": "insert",
+        "time_treatment": "realtime",
+        "reason": "isolate the boat as the opening clue"
+      }
     },
     {
       "action": "The boat stays still while a glass moth shadow crosses it.",
@@ -29,8 +61,29 @@
       "light": "shaft unchanged",
       "narrative_purpose": "STAY",
       "start_ms": 1000,
-      "technique_ids": ["SYNTH-LOCK"],
-      "transition": "hard cut"
+      "technique_ids": [
+        "SYNTH-LOCK"
+      ],
+      "transition": "hard cut",
+      "optics": {
+        "mode": "optical",
+        "shot_size": "MCU",
+        "focal_length_mm": 50,
+        "aperture_f": 4,
+        "distance_m": 1.2,
+        "angle": "table level",
+        "lens_type": "spherical prime",
+        "focus_target": "paper boat and shadow",
+        "focus_behavior": "locked",
+        "focus_destination": null,
+        "depth_of_field": "moderate",
+        "foreground": "empty table edge slightly soft",
+        "midground": "boat and shadow readable",
+        "background": "black table recedes",
+        "narrative_shot": "reaction",
+        "time_treatment": "realtime",
+        "reason": "hold clear boat and approaching shadow"
+      }
     },
     {
       "action": "The moth's glass wing taps the boat once.",
@@ -42,8 +95,29 @@
       "light": "shaft narrows",
       "narrative_purpose": "FEEL",
       "start_ms": 3000,
-      "technique_ids": ["SYNTH-PAN"],
-      "transition": "hard cut"
+      "technique_ids": [
+        "SYNTH-PAN"
+      ],
+      "transition": "hard cut",
+      "optics": {
+        "mode": "optical",
+        "shot_size": "MS",
+        "focal_length_mm": 50,
+        "aperture_f": 5.6,
+        "distance_m": 1.5,
+        "angle": "table level",
+        "lens_type": "spherical prime",
+        "focus_target": "moth wing and boat",
+        "focus_behavior": "locked",
+        "focus_destination": null,
+        "depth_of_field": "moderate",
+        "foreground": "empty near table",
+        "midground": "wing and boat both readable",
+        "background": "black field gently soft",
+        "narrative_shot": "two-subject composition",
+        "time_treatment": "realtime",
+        "reason": "reveal the contact in one coherent plane"
+      }
     },
     {
       "action": "The boat lifts one inch and holds.",
@@ -55,8 +129,29 @@
       "light": "overhead pool",
       "narrative_purpose": "FINISH",
       "start_ms": 8000,
-      "technique_ids": ["SYNTH-CRANE"],
-      "transition": "hard cut"
+      "technique_ids": [
+        "SYNTH-CRANE"
+      ],
+      "transition": "hard cut",
+      "optics": {
+        "mode": "optical",
+        "shot_size": "WS",
+        "focal_length_mm": 28,
+        "aperture_f": 8,
+        "distance_m": 2.5,
+        "angle": "high-angle",
+        "lens_type": "spherical prime",
+        "focus_target": "boat and table",
+        "focus_behavior": "locked",
+        "focus_destination": null,
+        "depth_of_field": "deep",
+        "foreground": "table edge readable",
+        "midground": "small boat clear",
+        "background": "surrounding black field",
+        "narrative_shot": "establishing",
+        "time_treatment": "realtime",
+        "reason": "deep focus shows isolation and spatial scale"
+      }
     },
     {
       "action": "The boat settles and the made-up title card 'GLASS WAKE' fades up.",
@@ -68,8 +163,29 @@
       "light": "title brighter than the boat",
       "narrative_purpose": "SEND",
       "start_ms": 12000,
-      "technique_ids": ["SYNTH-DOLLY"],
-      "transition": "cut to title"
+      "technique_ids": [
+        "SYNTH-DOLLY"
+      ],
+      "transition": "cut to title",
+      "optics": {
+        "mode": "optical",
+        "shot_size": "MS",
+        "focal_length_mm": 50,
+        "aperture_f": 5.6,
+        "distance_m": 1.5,
+        "angle": "eye-level",
+        "lens_type": "spherical prime",
+        "focus_target": "title and boat",
+        "focus_behavior": "locked",
+        "focus_destination": null,
+        "depth_of_field": "moderate",
+        "foreground": "unoccupied foreground",
+        "midground": "title sharp and boat legible",
+        "background": "black background",
+        "narrative_shot": "title reveal",
+        "time_treatment": "realtime",
+        "reason": "ensure title readable as the story resolves"
+      }
     }
   ],
   "style_id": "STY-11",
