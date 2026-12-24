@@ -4,7 +4,7 @@
   "repository": "https://github.com/alicken-lai/melies-cinematic-os",
   "branch": "feat/v0.1-knowledge-foundation",
   "primary_manifest": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11. Module 13 adds attributed visual style index and explicit MP-CODE planning. Changed files use verified Git blob SHA; SHA-256 pending independent calculation. Module 14 / formal Director v5.2 (2026-12-24): original CVL planning catalogs, selective routing, locked-element precedence, no third-party assets, runtime or model-output claims. Existing historical rights unchanged. Module 15 / formal Director v5.3 knowledge release: explicit programmatic or hybrid planning, candidate backends RESEARCH_ONLY, existing default and locks preserved; no execution, installation, publishing or upstream materials imported. Module 16 optional extension: explicitly requested standalone or embedded brand intro only, LI design index separate from STY, original source mark and final hold, no automatic output, audio, install, execution or publishing; original attachment withheld. Blogger v1.0 CSS entity-safety QA compatibility patch (2026-12-24): no CSS-generated visible markers; native lists; inspect scoped style blocks, retain legitimate DOM entities; actual Blogger retest NOT_RUN. Director v5.4 extends Module 15 v1.1 with original optional 15-SE v1.0 evidence/precision graphics/illustration/cutaway/annotation/mechanism/data/accuracy design contracts and optional Blogger asset handoff. DemoLab and Nano Banana 3 reference-only; no model, upstream code or assets, installation, execution, publishing, rendered results or engineering-validation claims. Existing Logo Intro and Blogger entity-safety remain in force. Independent Programmatic Explainer Cinema entrypoint v1.0: one-link explicit planning, actual module retrieval, conditional 15-SE, no changed default of swift-hyena or automatic runtime, uploads, audio or publishing. Module 17 / Cinematic Audio Experience v1.0 independent fourth creative deliverable: explicit audio/four-piece activation, original knowledge only, Director v5.4 and ordinary three-piece workflow unchanged. Sound capability and authorization gates; no automatic audio, API, offline capability, purchases or publication claims.",
+  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11. Module 13 adds attributed visual style index and explicit MP-CODE planning. Changed files use verified Git blob SHA; SHA-256 pending independent calculation. Module 14 / formal Director v5.2 (2026-12-24): original CVL planning catalogs, selective routing, locked-element precedence, no third-party assets, runtime or model-output claims. Existing historical rights unchanged. Module 15 / formal Director v5.3 knowledge release: explicit programmatic or hybrid planning, candidate backends RESEARCH_ONLY, existing default and locks preserved; no execution, installation, publishing or upstream materials imported. Module 16 optional extension: explicitly requested standalone or embedded brand intro only, LI design index separate from STY, original source mark and final hold, no automatic output, audio, install, execution or publishing; original attachment withheld. Blogger v1.0 CSS entity-safety QA compatibility patch (2026-12-24): no CSS-generated visible markers; native lists; inspect scoped style blocks, retain legitimate DOM entities; actual Blogger retest NOT_RUN. Director v5.4 extends Module 15 v1.1 with original optional 15-SE v1.0 evidence/precision graphics/illustration/cutaway/annotation/mechanism/data/accuracy design contracts and optional Blogger asset handoff. DemoLab and Nano Banana 3 reference-only; no model, upstream code or assets, installation, execution, publishing, rendered results or engineering-validation claims. Existing Logo Intro and Blogger entity-safety remain in force. Independent Programmatic Explainer Cinema entrypoint v1.0: one-link explicit planning, actual module retrieval, conditional 15-SE, no changed default of swift-hyena or automatic runtime, uploads, audio or publishing. Module 17 / Cinematic Audio Experience v1.0 independent fourth creative deliverable: explicit audio/four-piece activation, original knowledge only, Director v5.4 and ordinary three-piece workflow unchanged. Sound capability and authorization gates; no automatic audio, API, offline capability, purchases or publication claims. Module 17 v1.1 routing update: 17A replaces generic short sound story as the explicit fourth deliverable (full LinkedIn narration + original poster MP4). 17B independent authorized long-form audiobook with chapter-based batches and checkpoints. Module 17 standalone sound story remains explicit-only. No change to ordinary three-piece or Director v5.4; no source assets, audio, video or runtime execution claimed.",
   "documents": [
     {
       "id": "topaz-bass",
@@ -22,8 +22,8 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
       "legacy_fallback": "https://sharenotes.dev/topaz-bass/raw",
       "active_file": "topaz-bass.txt",
-      "active_sha256": "45815c4de02c1c12ae1430ffd5303a674d101eb2a9575adec91aa88044494b3c",
-      "active_bytes": 11703,
+      "active_sha256": "fe097496807f113dc67556587c9c7e02f908dcc88f911eadc2403b094c10223f",
+      "active_bytes": 12637,
       "original_snapshot_file": "snapshot-topaz-bass.txt",
       "original_sha256": "13828c0b81708f723bda246c93fc454b1aca405eecbb6b6bb1dc455487884ddb",
       "original_bytes": 1351,
@@ -102,9 +102,16 @@
           "sha256": "667ed2560e835441f28fbd42d9a42b19e4d3f26eb880c248c5f16ef436a9045d",
           "bytes": 10693,
           "git_blob_sha": "b6aa9838bb2597d6895bd2e9e4c619475a287a68"
+        },
+        {
+          "commit": "58b5459d3768cf8aefe1acfd87f7f4a3905532e7",
+          "title": "Manifest｜Knowledge OS v3.0",
+          "sha256": "45815c4de02c1c12ae1430ffd5303a674d101eb2a9575adec91aa88044494b3c",
+          "bytes": 11703,
+          "git_blob_sha": "b1fe78a7afdca221eb0cc0fcdfbda7e18e973cb0"
         }
       ],
-      "active_git_blob_sha": "b1fe78a7afdca221eb0cc0fcdfbda7e18e973cb0"
+      "active_git_blob_sha": "85ddc94dae147788461270642583cad39a31867c"
     },
     {
       "id": "ruby-zebra",
@@ -829,7 +836,7 @@
     },
     {
       "id": "cinematic-audio-experience",
-      "title": "17｜Cinematic Audio Experience v1.0",
+      "title": "17｜Cinematic Audio Experience v1.1",
       "kind": "module_and_entrypoint",
       "owner": "Eliyah Oren",
       "source_id": "PROJECT-CAE-001",
@@ -839,13 +846,65 @@
       "license_note": "Original project documentation only; generated audio, voices, assets and third-party services retain separate rights and approvals.",
       "publication_status": "owner_approved_public",
       "rights_evidence": "Owner requested the fourth creative deliverable on 2026-12-24 in existing public knowledge workflow.",
-      "review_status": "Static design release; actual audio quality and runtime NOT_TESTED",
+      "review_status": "Static shared audio core and standalone experience; actual audio validation NOT_RUN",
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-audio-experience.txt",
       "legacy_fallback": null,
       "active_file": "cinematic-audio-experience.txt",
-      "active_git_blob_sha": "066038c9dfced542b62e21882fe300a2fe54b195",
-      "active_sha256": "52ed5834b0bbb917db2d903457402b0e4bb729c827d2761e295c522b52f689c0",
-      "active_bytes": 9137,
+      "active_git_blob_sha": "8899373b471a017fc73db30680ad5f1df2e99807",
+      "active_sha256": "b2a6b6cb8c316cbeca9e233e4e84f356863e1004d237da2d2af78dd5673d7a4f",
+      "active_bytes": 8902,
+      "created": "2026-12-24",
+      "prior_active_revisions": [
+        {
+          "commit": "58b5459d3768cf8aefe1acfd87f7f4a3905532e7",
+          "title": "17｜Cinematic Audio Experience v1.0",
+          "sha256": "52ed5834b0bbb917db2d903457402b0e4bb729c827d2761e295c522b52f689c0",
+          "bytes": 9137,
+          "git_blob_sha": "066038c9dfced542b62e21882fe300a2fe54b195"
+        }
+      ],
+      "last_updated": "2026-12-24"
+    },
+    {
+      "id": "linkedin-audio-video",
+      "title": "17A｜LinkedIn Audio Article & Poster Video Engine v1.0",
+      "kind": "entrypoint",
+      "owner": "Eliyah Oren",
+      "source_id": "PROJECT-CAE-17A",
+      "provenance": "Independently authored original project audio production design; reference to Module 17 shared core. No private original article, poster, book or audio assets imported.",
+      "rights_status": "project_owned",
+      "license": "CC-BY-4.0",
+      "license_note": "Original documentation only; source and output rights governed separately.",
+      "publication_status": "owner_approved_public",
+      "rights_evidence": "Owner requested separation into two reusable activation entrypoints on 2026-12-24.",
+      "review_status": "Static design integration; runtime/audio/render NOT_RUN",
+      "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/linkedin-audio-video.txt",
+      "legacy_fallback": null,
+      "active_file": "linkedin-audio-video.txt",
+      "active_git_blob_sha": "b5e264090151f8eed20443f8cdb7e7e2b0e36891",
+      "active_sha256": "9c33996ca608b2a5a4b64331ae8c48e174081351ba7520ea4e6533116bc7318a",
+      "active_bytes": 5645,
+      "created": "2026-12-24"
+    },
+    {
+      "id": "audiobook-engine",
+      "title": "17B｜Ebook Audiobook Production Engine v1.0",
+      "kind": "entrypoint",
+      "owner": "Eliyah Oren",
+      "source_id": "PROJECT-CAE-17B",
+      "provenance": "Independently authored original project audio production design; reference to Module 17 shared core. No private original article, poster, book or audio assets imported.",
+      "rights_status": "project_owned",
+      "license": "CC-BY-4.0",
+      "license_note": "Original documentation only; source and output rights governed separately.",
+      "publication_status": "owner_approved_public",
+      "rights_evidence": "Owner requested separation into two reusable activation entrypoints on 2026-12-24.",
+      "review_status": "Static design integration; runtime/audio/render NOT_RUN",
+      "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/audiobook-engine.txt",
+      "legacy_fallback": null,
+      "active_file": "audiobook-engine.txt",
+      "active_git_blob_sha": "29023704679a92e3be7117a7ce364a18d32bf57a",
+      "active_sha256": "b70b3dac35aeaa640a692fb82778200a06825d33b445b4d9a54f45a36147535e",
+      "active_bytes": 6274,
       "created": "2026-12-24"
     }
   ],
@@ -1158,15 +1217,14 @@
       {
         "path": "raw/topaz-bass.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-        "sha256": "45815c4de02c1c12ae1430ffd5303a674d101eb2a9575adec91aa88044494b3c",
-        "bytes": 11703,
-        "git_blob_sha": "b1fe78a7afdca221eb0cc0fcdfbda7e18e973cb0",
+        "sha256": "fe097496807f113dc67556587c9c7e02f908dcc88f911eadc2403b094c10223f",
+        "bytes": 12637,
+        "git_blob_sha": "85ddc94dae147788461270642583cad39a31867c",
         "prior_release_revision": {
-          "commit": "5cd7e4b79aea521dac70f7596dc6dbb4c66f4fd8",
-          "title": "Manifest｜Knowledge OS v3.0",
-          "sha256": "667ed2560e835441f28fbd42d9a42b19e4d3f26eb880c248c5f16ef436a9045d",
-          "bytes": 10693,
-          "git_blob_sha": "b6aa9838bb2597d6895bd2e9e4c619475a287a68"
+          "commit": "58b5459d3768cf8aefe1acfd87f7f4a3905532e7",
+          "sha256": "45815c4de02c1c12ae1430ffd5303a674d101eb2a9575adec91aa88044494b3c",
+          "bytes": 11703,
+          "git_blob_sha": "b1fe78a7afdca221eb0cc0fcdfbda7e18e973cb0"
         }
       },
       {
@@ -1226,15 +1284,14 @@
       {
         "path": "raw/topaz-bass.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-        "sha256": "45815c4de02c1c12ae1430ffd5303a674d101eb2a9575adec91aa88044494b3c",
-        "bytes": 11703,
-        "git_blob_sha": "b1fe78a7afdca221eb0cc0fcdfbda7e18e973cb0",
+        "sha256": "fe097496807f113dc67556587c9c7e02f908dcc88f911eadc2403b094c10223f",
+        "bytes": 12637,
+        "git_blob_sha": "85ddc94dae147788461270642583cad39a31867c",
         "prior_release_revision": {
-          "commit": "5cd7e4b79aea521dac70f7596dc6dbb4c66f4fd8",
-          "title": "Manifest｜Knowledge OS v3.0",
-          "sha256": "667ed2560e835441f28fbd42d9a42b19e4d3f26eb880c248c5f16ef436a9045d",
-          "bytes": 10693,
-          "git_blob_sha": "b6aa9838bb2597d6895bd2e9e4c619475a287a68"
+          "commit": "58b5459d3768cf8aefe1acfd87f7f4a3905532e7",
+          "sha256": "45815c4de02c1c12ae1430ffd5303a674d101eb2a9575adec91aa88044494b3c",
+          "bytes": 11703,
+          "git_blob_sha": "b1fe78a7afdca221eb0cc0fcdfbda7e18e973cb0"
         }
       },
       {
@@ -1247,7 +1304,7 @@
     ]
   },
   "cinematic_audio_experience": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "compatible_director_version": "5.4",
     "status": "DESIGN_RELEASE",
     "module_id": 17,
@@ -1264,7 +1321,7 @@
       "tall-camel",
       "sharp-condor",
       "swift-hyena",
-      "cinematic-audio-experience"
+      "linkedin-audio-video"
     ],
     "routes": [
       "CAE-PLAN",
@@ -1279,23 +1336,88 @@
       {
         "path": "raw/cinematic-audio-experience.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-audio-experience.txt",
-        "sha256": "52ed5834b0bbb917db2d903457402b0e4bb729c827d2761e295c522b52f689c0",
-        "bytes": 9137,
-        "git_blob_sha": "066038c9dfced542b62e21882fe300a2fe54b195"
+        "sha256": "b2a6b6cb8c316cbeca9e233e4e84f356863e1004d237da2d2af78dd5673d7a4f",
+        "bytes": 8902,
+        "git_blob_sha": "8899373b471a017fc73db30680ad5f1df2e99807",
+        "prior_release_revision": {
+          "commit": "58b5459d3768cf8aefe1acfd87f7f4a3905532e7",
+          "sha256": "52ed5834b0bbb917db2d903457402b0e4bb729c827d2761e295c522b52f689c0",
+          "bytes": 9137,
+          "git_blob_sha": "066038c9dfced542b62e21882fe300a2fe54b195"
+        }
       },
       {
         "path": "raw/topaz-bass.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-        "sha256": "45815c4de02c1c12ae1430ffd5303a674d101eb2a9575adec91aa88044494b3c",
-        "bytes": 11703,
-        "git_blob_sha": "b1fe78a7afdca221eb0cc0fcdfbda7e18e973cb0"
+        "sha256": "fe097496807f113dc67556587c9c7e02f908dcc88f911eadc2403b094c10223f",
+        "bytes": 12637,
+        "git_blob_sha": "85ddc94dae147788461270642583cad39a31867c",
+        "prior_release_revision": {
+          "commit": "58b5459d3768cf8aefe1acfd87f7f4a3905532e7",
+          "sha256": "45815c4de02c1c12ae1430ffd5303a674d101eb2a9575adec91aa88044494b3c",
+          "bytes": 11703,
+          "git_blob_sha": "b1fe78a7afdca221eb0cc0fcdfbda7e18e973cb0"
+        }
       },
       {
         "path": "raw/README.md",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/README.md",
-        "sha256": "5b21d653e1a506ee4bbf6f9e0fb0f5b310376a825a4aabbcf5ea5e67ea51d386",
-        "bytes": 17718,
-        "git_blob_sha": "4b55d441cafeb8c9d66be4c9da289bd973da2b67"
+        "sha256": "d1e83a4e6f44d42515d6565953c2bfe0916d1abf954c110356d04907b3da139f",
+        "bytes": 19061,
+        "git_blob_sha": "f60d200e1f92faa2f0be9c0ae0634a09d74173b2",
+        "prior_release_revision": {
+          "commit": "58b5459d3768cf8aefe1acfd87f7f4a3905532e7",
+          "sha256": "5b21d653e1a506ee4bbf6f9e0fb0f5b310376a825a4aabbcf5ea5e67ea51d386",
+          "bytes": 17718,
+          "git_blob_sha": "4b55d441cafeb8c9d66be4c9da289bd973da2b67"
+        }
+      },
+      {
+        "path": "raw/linkedin-audio-video.txt",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/linkedin-audio-video.txt",
+        "bytes": 5645,
+        "sha256": "9c33996ca608b2a5a4b64331ae8c48e174081351ba7520ea4e6533116bc7318a",
+        "git_blob_sha": "b5e264090151f8eed20443f8cdb7e7e2b0e36891"
+      },
+      {
+        "path": "raw/audiobook-engine.txt",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/audiobook-engine.txt",
+        "bytes": 6274,
+        "sha256": "b70b3dac35aeaa640a692fb82778200a06825d33b445b4d9a54f45a36147535e",
+        "git_blob_sha": "29023704679a92e3be7117a7ce364a18d32bf57a"
+      }
+    ],
+    "default_duration_scope": "standalone_sound_story_only",
+    "fourth_deliverable": "linkedin-audio-video",
+    "independent_audiobook_entrypoint": "audiobook-engine",
+    "standalone_sound_story_retained": true,
+    "video_validation": "NOT_RUN",
+    "audiobook_validation": "NOT_RUN",
+    "entrypoints": [
+      {
+        "id": "linkedin-audio-video",
+        "module_id": "17A",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/linkedin-audio-video.txt",
+        "mode": "FULL_ARTICLE_PLUS_ORIGINAL_POSTER_MP4",
+        "duration": "actual narration length",
+        "outputs": [
+          "MP3",
+          "MP4"
+        ],
+        "music_default": "NONE"
+      },
+      {
+        "id": "audiobook-engine",
+        "module_id": "17B",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/audiobook-engine.txt",
+        "mode": "AUTHORIZED_LONG_FORM_CHAPTERS",
+        "duration": "actual chapter narration length",
+        "outputs": [
+          "chapter MP3",
+          "optional M4B"
+        ],
+        "music_default": "NONE",
+        "resumable": true
       }
     ]
   }
