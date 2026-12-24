@@ -27,9 +27,9 @@ Place the two owner files in `sources/private/`, or leave the original copies at
 
 Those directories are gitignored. Review-only extracts go to `build/private/`, which is also gitignored.
 
-## Director v5.6: mandatory camera, lens and rigging decisions
+## Director v5.7: mandatory camera, lens, rigging and invisible viewpoint
 
-The [Raw director](raw/swift-hyena.txt) requires [Module 18](raw/camera-lens-engine.txt) for every generated video shot. Structured plans must include an explicit `optics` object for every shot, selecting optical or graphic treatment, focus, depth layers, narrative intent, a support rig (RIG-01–24), independent residual stability (S0–S5), and an observable response cue. Existing plans without optics or the new v1.1 rigging fields must be migrated before rendering. The checker validates structural design, not actual model output.
+The [Raw director](raw/swift-hyena.txt) requires [Module 18](raw/camera-lens-engine.txt) for every generated video shot. Structured plans must include an explicit `optics` object for every shot, selecting optical or graphic treatment, focus, depth layers, narrative intent, a support rig (RIG-01–24), independent residual stability (S0–S5), and an observable response cue. Existing plans without optics or the new v1.1 rigging fields must be migrated before rendering. Module 18 v1.2 retains internal RIG and stability decisions but compiles common equipment/motion terms into observable viewpoint behavior. The Invisible Camera Protocol excludes accidental capture equipment and its reflections, except when explicitly part of the story. The checker validates structural design and selected text regressions, not actual model output.
 
 ## Commands
 
