@@ -1,7 +1,8 @@
 # SPDX-License-Identifier: Apache-2.0
-"""Module 18 v1.1: explicit camera support and residual stability decisions."""
+"""Module 18 v1.2: internal support decisions and invisible viewpoint compilation."""
 from __future__ import annotations
 
+import re
 from typing import Any
 from engine.camera import is_static
 
@@ -69,10 +70,75 @@ def rigging_errors(optics: dict[str, Any], camera: object) -> list[str]:
     return errors
 
 
+# Translate capture-control language only, never narrative action or scene objects.
+# Specific motions precede generic gear nouns; translations preserve the intended
+# optical/physical movement. This is a bounded lexical layer, not a model guarantee.
+VIEWPOINT_TRANSLATIONS = (
+    ("dolly zoom", "viewpoint travel with an opposing field-of-view change"),
+    ("dolly in", "viewpoint approaches physically"),
+    ("dolly out", "viewpoint retreats physically"),
+    ("dolly left", "viewpoint travels left"),
+    ("dolly right", "viewpoint travels right"),
+    ("dolly retreat", "physical viewpoint retreat"),
+    ("crane up", "viewpoint rises in a smooth arc"),
+    ("crane down", "viewpoint descends in a smooth arc"),
+    ("shoulder-mounted camera", "viewpoint"),
+    ("handheld smartphone shot", "view"),
+    ("smartphone handheld", "viewpoint"),
+    ("fluid-head tripod", "steadily pivoting viewpoint"),
+    ("stabilized slider", "stabilized viewpoint"),
+    ("locked-off fixed mount", "fixed viewpoint"),
+    ("robotic motion-control arm", "precisely controlled viewpoint"),
+    ("easyrig-style suspension", "supported viewpoint"),
+    ("aerial camera drone", "elevated moving viewpoint"),
+    ("fpv drone", "flying viewpoint"),
+    ("camera operator", "viewpoint"),
+    ("camera rig", "viewpoint"),
+    ("shoulder rig", "viewpoint"),
+    ("body-mounted", "body-relative viewpoint"),
+    ("helmet-mounted", "head-relative viewpoint"),
+    ("vehicle rig", "moving viewpoint"),
+    ("underwater rig", "submerged viewpoint"),
+    ("fixed cctv", "fixed observational viewpoint"),
+    ("virtual camera", "virtual viewpoint"),
+    ("camera tracks", "viewpoint tracks"),
+    ("camera position", "viewpoint position"),
+    ("camera rails", "linear viewpoint path"),
+    ("dolly tracks", "linear viewpoint path"),
+    ("fluid-head", "smooth"),
+    ("camera slider", "linear viewpoint"),
+    ("cable cam", "elevated linear viewpoint"),
+    ("snorricam", "subject-relative viewpoint"),
+    ("monopod", "supported viewpoint"),
+    ("tripod", "stable viewpoint"),
+    ("slider", "linear viewpoint"),
+    ("gimbal", "stabilized viewpoint"),
+    ("steadicam", "stabilized viewpoint"),
+    ("dolly", "physical viewpoint travel"),
+    ("crane", "rising or descending viewpoint"),
+    ("jib", "arcing viewpoint"),
+    ("drone", "elevated moving viewpoint"),
+    ("handheld", "observer-like viewpoint"),
+    ("smartphone", "viewpoint"),
+    ("camera", "viewpoint"),
+)
+
+def render_viewpoint(text: str) -> str:
+    """Describe observing-view behavior; retain unknown free text for review."""
+    # Match once so replacement text is not recursively rewritten.
+    substitutions = dict(VIEWPOINT_TRANSLATIONS)
+    pattern = r"(?<![\w-])(?:" + "|".join(
+        re.escape(term) for term in sorted(substitutions, key=len, reverse=True)
+    ) + r")(?![\w-])"
+    result = re.sub(pattern, lambda m: substitutions[m.group(0).casefold()], text,
+                    flags=re.IGNORECASE)
+    result = re.sub(r"\bRIG-\d{2}\b|\bS[0-5]\b", "", result,
+                    flags=re.IGNORECASE)
+    return result.strip()
+
 def render_rigging(optics: dict[str, Any]) -> str:
-    rig = optics["support_rig"]
     level = optics["stability_level"]
     return (
-        f"support: {RIGS[rig]} ({rig}); stability: {STABILITY[level]} ({level}); "
-        f"camera response: {optics['stability_cue']}"
+        f"view stability: {STABILITY[level]}; "
+        f"visible response: {render_viewpoint(optics['stability_cue'])}"
     )
