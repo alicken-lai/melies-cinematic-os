@@ -11,7 +11,7 @@ from jsonschema import Draft202012Validator
 
 from engine.plan import check_plan
 from engine.render import render_plan
-from engine.rigging import RIGS, STABILITY
+from engine.rigging import RIGS, STABILITY, render_viewpoint
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -71,16 +71,19 @@ class RiggingGate(unittest.TestCase):
                            ("S4", "Short irregular roll jolts settle on the subject")):
             o.update(support_rig="RIG-03", stability_level=level, stability_cue=cue)
             text = self.assert_valid(self.plan)
-            self.assertIn("Smartphone handheld", text)
+            self.assertNotIn("Smartphone handheld", text)
+            self.assertNotIn("RIG-03", text)
             self.assertIn(STABILITY[level], text)
             self.assertIn(cue, text)
 
     def test_s0_does_not_forbid_motion(self):
         text = self.assert_valid(self.plan)
-        self.assertIn("Dolly", text)
+        self.assertNotIn("Dolly", text)
+        self.assertIn("Viewpoint: slow push in", text)
         self.assertIn("no visible residual shake", text)
         # A controlled pan on a tripod is also valid at S0.
-        self.assertIn("Tripod", text)
+        self.assertNotIn("Tripod", text)
+        self.assertIn("steady horizon", text.lower())
 
     def test_fixed_rig_nonzero_shake_blocks(self):
         for rig in ("RIG-08", "RIG-23"):
@@ -105,7 +108,10 @@ class RiggingGate(unittest.TestCase):
             ("RIG-02", "S3", "Shoulder rig transmits gait-induced vertical bob"),
         ):
             self.plan["shots"][0]["optics"].update(support_rig=rig, stability_level=level, stability_cue=cue)
-            self.assertIn(RIGS[rig], self.assert_valid(self.plan))
+            rendered = self.assert_valid(self.plan)
+            self.assertNotIn(RIGS[rig], rendered)
+            self.assertIn(render_viewpoint(cue), rendered)
+            self.assertIn(STABILITY[level], rendered)
 
     def test_graphic_requires_virtual_camera(self):
         o = self.plan["shots"][4]["optics"]
@@ -113,15 +119,37 @@ class RiggingGate(unittest.TestCase):
                  lens_type="no lens", angle="orthographic", depth_of_field="not_applicable",
                  focus_behavior="graphic", focus_target="title", support_rig="RIG-24",
                  stability_level="S0", stability_cue="Clean virtual motion protects title clarity.")
-        self.assertIn("Virtual camera", self.assert_valid(self.plan))
+        self.assertNotIn("Virtual camera", self.assert_valid(self.plan))
         o["support_rig"] = "RIG-01"
         self.assertFalse(self.schema.is_valid(self.plan))
         self.assert_blocked(self.plan)
 
+    def test_invisible_camera_slider_leak_regression(self):
+        shot = self.plan["shots"][0]
+        shot["camera"] = "A stabilized slider tracks gently sideways without residual shake"
+        shot["optics"].update(support_rig="RIG-14", stability_level="S0",
+                              stability_cue="Slider movement creates natural parallax and no residual shake")
+        rendered = self.assert_valid(self.plan)
+        self.assertIn("stabilized viewpoint tracks gently sideways", rendered)
+        self.assertIn("natural parallax", rendered)
+        self.assertNotRegex(rendered, r"(?i)\bslider\b|RIG-14")
+        self.assertIn("Invisible Camera Protocol", rendered)
+        self.assertIn("shadows and reflections", rendered)
+
+    def test_movement_translation_preserves_semantics(self):
+        self.assertIn("retreats physically", render_viewpoint("dolly out"))
+        self.assertIn("opposing field-of-view change", render_viewpoint("dolly zoom"))
+        self.assertIn("rises in a smooth arc", render_viewpoint("crane up"))
+        self.assertEqual(render_viewpoint("zoom in"), "zoom in")
+
+    def test_diegetic_camera_subject_preserved(self):
+        self.plan["shots"][0]["action"] = "An antique camera on a tripod is the intended story object."
+        self.assertIn(self.plan["shots"][0]["action"], self.assert_valid(self.plan))
+
     def test_manifest_and_routes(self):
         m = json.loads(read("raw/manifest.json"))
         c = m["camera_lens"]
-        self.assertEqual(c["version"], "1.1.0")
+        self.assertEqual(c["version"], "1.2.0")
         self.assertEqual(c["dimension_count"], 10)
         self.assertEqual(c["rig_count"], 24)
         self.assertEqual(c["stability_level_count"], 6)
@@ -135,7 +163,7 @@ class RiggingGate(unittest.TestCase):
         for p in ("raw/swift-hyena.txt", "raw/programmatic-cinema-entrypoint.txt", "raw/topaz-bass.txt"):
             self.assertIn("RIG-01–24", read(p))
             self.assertIn("S0–S5", read(p))
-        self.assertIn("DIRECTOR ENGINE: 5.6", read("raw/swift-hyena.txt"))
+        self.assertIn("DIRECTOR ENGINE: 5.7", read("raw/swift-hyena.txt"))
 
 if __name__ == "__main__":
     unittest.main()
