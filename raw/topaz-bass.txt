@@ -76,6 +76,10 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 MÉLIÈS Cinematic Director Engine v5.4
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt
 
+PROGRAMMATIC EXPLAINER CINEMA ENTRYPOINT v1.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/programmatic-cinema-entrypoint.txt
+GitHub-only independent activation; retrieves Director + Module 15, adapter registry for code/hybrid and conditional 15-SE. MP-CODE planning default for this entry only; explicit prompt/static/hybrid routes and user locks prevail; no automatic execution, audio, publication or other artifacts.
+
 EBOOK SALES ENGINE v2.0
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt
 
