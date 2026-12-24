@@ -70,6 +70,11 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 - Default is an editable film PLAN, not execution; explicit prompt-only, static figure, hybrid and local planning override. Independent 15s / 9:16 / 24fps silent design target only when unspecified. Existing swift-hyena/ordinary trailer and other activation contracts unchanged.
 - [Static entrypoint contract tests](../tests/test_programmatic_cinema_entrypoint.py); no runtime, model, scientific or render validation.
 
+## 2026-12-24 — Fourth creative deliverable / Cinematic Audio Experience v1.0
+
+- [Module 17 and standalone activation](cinematic-audio-experience.txt): explicit fourth creative deliverable, independent sound story, 45-second stereo target, eight sound design domains, plan/produce/sync routes. Four-piece order: article, poster, trailer, audio experience. The original three-piece workflow and Director v5.4 are unchanged.
+- OpenAI Sound is the default when available for requested audio only; no automatic paid calls, public publishing, singing, voice cloning, or API/local capability claim. Original design release; actual audio output NOT_TESTED.
+
 ## Active files
 
 | Type | Document | GitHub Raw | ShareNotes fallback |
@@ -93,6 +98,7 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 | module | 15｜Programmatic Cinema Engine v1.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/programmatic-cinema-engine.txt) | GitHub only |
 | module | 15-SE｜Scientific & Engineering Cinema Layer v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/scientific-engineering-cinema-engine.txt) | GitHub only |
 | module | 16｜Logo Intro & Brand Identity Motion OS v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/logo-intro-engine.txt) | GitHub only |
+| module / entrypoint | 17｜Cinematic Audio Experience v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-audio-experience.txt) | GitHub only |
 | entrypoint | LinkedIn Strategic Content Engine v2.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt) | [Legacy](https://sharenotes.dev/tall-camel/raw) |
 | entrypoint | Movie Poster Engine v4.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt) | [Legacy](https://sharenotes.dev/sharp-condor/raw) |
 | entrypoint | MÉLIÈS Cinematic Director Engine v5.4 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
