@@ -1,17 +1,16 @@
-17｜CINEMATIC AUDIO EXPERIENCE v1.0
-MÉLIÈS Cinematic OS｜Independent fourth creative deliverable｜2026-12-24
+17｜CINEMATIC AUDIO EXPERIENCE v1.1
+MÉLIÈS Cinematic OS｜Shared audio production core and optional standalone sound story｜2026-12-24
 Compatible with Director v5.4; original project knowledge, CC BY 4.0. DESIGN RELEASE; audio output NOT_TESTED.
 
 MISSION
 讓觀眾閉上眼睛仍能聽懂事件、感受角色、經歷轉折。以聲音而非形容詞建立世界：聲源、距離、空間、表演、因果、對比、留白、高潮及餘韻。不以音量或音軌數量取代敘事。
 
-ACTIVATION / FOUR-PIECE WORKFLOW
-讀取本檔即為第四件套的獨立指令，但只有使用者明確要求執行本檔、電影級沉浸式聲音作品、聲音劇場或「四件套」時才啟動。既有三件套仍是文章、海報、15s 預告片；不因單獨呼叫其中任何入口而自動追加音訊。四件套明確要求時依序以共同主題、人物、核心論點及戲劇意圖創作：
-1. LinkedIn 文章：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt
-2. 電影海報：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt
-3. 電影預告片：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt
-4. Cinematic Audio Experience：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-audio-experience.txt
-若前面產物已完成則直接使用，避免重做；第四件套可獨立由使用者提供主題、文章、故事、影片或海報啟動，不要求前三件產物齊備。已有事實、品牌、角色、授權素材與沉默要求皆鎖定。作品為獨立聽覺敘事，不是機械朗讀原文章或強制延長預告片。無發布指令，不發布。
+ACTIVATION / INDEPENDENT ROUTING
+本檔是共用聲音設計核心，保留原有直接啟動之獨立沉浸式聲音劇場（45 秒預設）；不是長文朗讀或有聲書的預設入口。只有明確要求獨立聲音劇場或執行本檔才使用 CAE-PLAN/PRODUCE/SYNC 的短篇預設。
+新版「四件套」明確指：LinkedIn 文章 → 電影海報 → 電影預告片 → 17A 有聲版 LinkedIn 全文＋原海報 MP4。若前三件套完成不重做。
+17A｜LinkedIn Audio Article & Poster Video Engine：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/linkedin-audio-video.txt
+17B｜Ebook Audiobook Production Engine：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/audiobook-engine.txt
+有聲文章／四件套走 17A；有聲書走 17B；兩個入口互不啟動。17A/17B 的長文忠實度、媒體、時長與交付約束優先於本共用短篇模組。使用者明確要求其他路線或沉默優先。原本各單項及普通三件套不變，不自動追加音訊、出版、發布或購買。
 
 SELECTIVE KNOWLEDGE
 先取得主題及前置成果；實際讀取 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt 與相關正文，禁止以摘要冒充完整讀取。
@@ -20,12 +19,12 @@ SELECTIVE KNOWLEDGE
 - Module 10（角色／觀眾情緒）：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/emotion-engine.txt ，故事需要時選用。
 - Module 08-BEAT（音畫／節拍共用時間軸）：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/bad-wolf.txt ，只有音畫同步或既有音源時按需讀取。
 - Module 11（製作路線）：https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/multimedia-engine.txt ，只在製作或後製有必要時讀取。
-Module 17 專注獨立聲音作品，不取代 Module 06、08-BEAT、10、11、12，也不增加 STY 風格。來源不可用則說明實際缺口；用原創通用聲音設計知識降級，不虛構模組記錄。
+Module 17 專注共用聲音技法與獨立聲音作品，不取代 Module 06、08-BEAT、10、11、12，也不增加 STY 風格。來源不可用則說明實際缺口；用原創通用聲音設計知識降級，不虛構模組記錄。
 
 DEFAULTS / OUTPUT ROUTES
 預設 45 秒（建議 30–60 秒），立體聲，單一完整作品，繁體中文旁白／對白（如有語音），使用者明示時長語言及無聲／無旁白／無配樂優先。主要場景可無對白；不強制音樂。若同步影片則以實際影片時長與同一時間軸為準，不任意延展。英文聲音描述可按工具需要使用，但逐字台詞以指定語言為準。
 CAE-PLAN：明確要求概念、Prompt、劇本或工具不可用時，只交付聲音劇本、帶時間碼的聲音事件表、分軌描述及生成規格。不得宣稱製作完成。
-CAE-PRODUCE：明確要求聲音成品或四件套（包含聲音成品）且工具與額度可用時，生成、分層、混音、實際驗收並交付可播放的完整 WAV 與 MP3（若支援）。無可用生成工具、額度不足或需要額外付款則停止受影響路線，提供可執行製作規劃及真實狀態；不得默默更換供應商或虛構音訊。
+CAE-PRODUCE：明確要求獨立聲音成品且工具與額度可用時，生成、分層、混音、實際驗收並交付可播放的完整 WAV 與 MP3（若支援）。無可用生成工具、額度不足或需要額外付款則停止受影響路線，提供可執行製作規劃及真實狀態；不得默默更換供應商或虛構音訊。
 CAE-SYNC：明確要求為影片配音時，檢視授權影片、實測時長及視覺事件，再共享時間軸；保留或替換原音只依使用者授權，不改畫面、不重建缺失受保護音樂。
 實際生成與後製均遵循平台及工具當前能力；額度有消耗，NT$0 額外預算，不自動購買、安裝、上傳外部服務或公開發布。
 
