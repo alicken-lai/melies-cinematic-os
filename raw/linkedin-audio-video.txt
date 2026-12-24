@@ -1,0 +1,25 @@
+17A｜LINKEDIN AUDIO ARTICLE & POSTER VIDEO ENGINE v1.0
+MÉLIÈS Cinematic OS｜Fourth deliverable after the existing three-piece workflow｜2026-12-24
+Project-original design, CC BY 4.0. Compatible with Director v5.4. Actual audio/render validation NOT_RUN.
+
+ACTIVATION
+明確要求執行本指令、「LinkedIn 有聲文章」、「有聲文章＋海報 MP4」或四件套時啟動；四件套預設順序為 LinkedIn 文章、電影海報、電影預告片、本有聲文章影片。三件套已完成即直接使用，不重做，不要求將預告片插入影片。只要求本單項時，不啟動前三件套。實際讀取 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-audio-experience.txt 作為 Module 17 共用音訊技法，並以本 17A 的文章忠實度、長度與 MP4 交付規格優先。原始三件套入口：
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt
+不得自動觸發 Module 17B 有聲書或其他作品。
+
+SOURCE LOCK / ARTICLE
+取得本次已確認的完整 LinkedIn 文章正文、標題、作者署名，以及原始海報圖檔或經授權可讀取的素材。若只取得摘要、看不到原圖、或文章有多個候選，請釐清或要求提供缺少素材；不虛構正文、重生成海報或改用近似圖。保留核心論述、所有關鍵事實、數字、引述、資格與結論；不得改寫成廣告、預告片或 45 秒聲音劇場。預設全文朗讀（除純平台操作標記、URL、hashtags、emoji 及非正文排版），標題自然讀出，作者署名依原稿與用戶意圖處理。保留書面來源附註並在有聲版說明必要的實質來源；單純網址不逐字念。只調整論述不變的口語斷句、數字讀法、縮寫、外文專名和標點；需要摘要、重寫或刪減正文時另取得使用者指示。保留朗讀稿版本供核對。
+跟隨文章語言（預設繁中、台灣自然國語）；專業、清楚、有思想領導力的成熟敘述。語速隨停頓與內容調整，不能為了固定片長而砍文字或加快至難懂。可使用已批准的合成品牌語音，不冒充作者自然聲音、不模仿真人；新聲音保存需同意。聲音乾淨、單一旁白優先，無配樂與音效預設；明確要求且符合敘事才加入授權素材或 Sound 原創器樂／音效，對白始終優先，尊重靜音鎖。生成音樂、人聲、音效採合規工具，不以程式合成音樂、不取用未授權受保護音樂。
+
+PRODUCTION
+1. 鎖定正文及原海報，記錄來源、正文範圍、朗讀稿、語言、發音表。標示預計長度為估計，最終片長以生成後實測語音為準。
+2. 將文章依句與段落切成符合當下工具長度上限的乾淨語音片段，不切斷句意，不增寫內容。使用一致已選合成聲音；按工具指引生成及核對每段，保存原始音訊與必要續接資料，拒絕重複或漏讀。需長文時分批續製，沒有額度或工具則明示 BLOCKED/PARTIAL，不跳過中段或假稱已完成。
+3. 合併已生成且驗收人聲，依自然段落停頓處理接縫；不改語意、不重新合成缺失內容以規避工具限制。需要選擇合成聲音時先按工具規則試聽，取得必要同意。已有授權錄音可剪輯但不重建缺失的受保護音樂。
+4. 使用現有原海報作为影片全片主視覺；預設靜態、完整可見、不裁切、不變形、不改文字。畫布預設保留海報原比例、約 1080px 寬且編碼尺寸為偶數（依來源及使用者要求調整；不宣稱升頻增加細節）。指定 9:16、1:1、16:9 時以留白或簡潔背景 contain 原海報。不增加生成圖片、不添加浮水印或動畫；明確要求才採不損傷海報的動態、逐字同步字幕或已授權預告片片段。若要字幕，先以實測時間碼及原文校正，確保不遮擋海報文字。
+5. 以已實測、驗收的朗讀音軌全長為時間軸。使用可用的安全媒體封裝工具（如 FFmpeg）將原海報與音軌封裝為 H.264/AAC MP4（建議 24/30fps、相容像素格式 yuv420p；實際參數以驗證為準）。音訊是現有合法素材後製，不使用程式生成音樂、說話或音效。若封裝工具無法使用，交付已真實完成的音訊及精確規格，明示 MP4 未生成，不聲稱已完成。
+6. 驗收語音是否完整與可懂，原圖比例／字樣、片長、每個音訊接縫、解碼與實際影音流、全片首末幀，無黑尾或音軌提前結束。只將實際檢查通過標 PASS；無法聆聽或渲染時揭露。
+
+DELIVERY（實際成品）
+預設兩個主要成果：完整有聲文章 MP3、同一完整音軌搭配原海報的 MP4（可另保留 WAV 母帶；需要時提供）。作品名對應原文；附簡短片長及驗收狀態。不得以僅 Prompt 或假的下載按鈕充當實際成品。PLAN_ONLY 明確要求時才只交付規劃；工具或素材缺失時交付真實可用部分與下一步。額外預算 NT$0，遵守實際使用額度、人工作品批准、fail-closed。不自動公開、寄送、購買、外部上傳或安裝；不把文章、海報、授權或聲音身份寫進公開 Git。發布前確認平台規格，這個設計不保證任一平台上傳成功。
