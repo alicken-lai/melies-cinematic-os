@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "director_version": "5.3",
+  "module": "15",
+  "module_version": "1.0.0",
+  "status": "DESIGN_ONLY",
+  "execution_enabled": false,
+  "render_validation": "NOT_RUN",
+  "budget_twd": 0,
+  "default_route": "MP-PROMPT",
+  "explicit_routes": [
+    "MP-CODE",
+    "MP-LOCAL",
+    "MP-HYBRID"
+  ],
+  "output_default": "DD-FAST_SINGLE_ENGLISH_PROMPT",
+  "reference_only": true,
+  "backend_candidates": [
+    {
+      "id": "CINETIC-STUDIO",
+      "repository": "https://github.com/Leonxlnx/cinetic",
+      "reviewed_release": "v3.0.0",
+      "release_url": "https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0",
+      "license": "MIT",
+      "status": "RESEARCH_ONLY",
+      "runtime": "NOT_VERIFIED",
+      "documented_requirements": [
+        "Python 3.10+",
+        "FFmpeg with libx264 and ffprobe"
+      ],
+      "documented_optional_dependencies": [
+        "numpy",
+        "scipy",
+        "skia-python",
+        "uharfbuzz",
+        "opencv-python-headless"
+      ],
+      "licensed_assets_bundled_by_melies": false
+    },
+    {
+      "id": "REMOTION",
+      "status": "RESEARCH_ONLY",
+      "runtime": "NOT_VERIFIED",
+      "license": "VERIFY_SEPARATELY",
+      "note": "Separate kit and engine license; no bundled code."
+    },
+    {
+      "id": "PYTHON_SKIA_FFMPEG",
+      "status": "RESEARCH_ONLY",
+      "runtime": "NOT_VERIFIED",
+      "license": "VERIFY_SEPARATELY"
+    }
+  ],
+  "gates": [
+    "explicit_install_approval",
+    "explicit_execution_approval",
+    "version_and_dependency_review",
+    "license_and_asset_rights",
+    "local_resource_and_isolation_review",
+    "budget_ntd_zero",
+    "explicit_external_transfer_approval_if_applicable",
+    "decoded_output_review",
+    "explicit_publication_approval"
+  ],
+  "audio_policy": {
+    "protected_external_fetch": false,
+    "code_music_generation": false,
+    "default_original_audio_provider": "Sound plugin when requested and available",
+    "respect_silence": true
+  },
+  "plan_ids": [
+    "PC-01",
+    "PC-02",
+    "PC-03",
+    "PC-04",
+    "PC-05",
+    "PC-06",
+    "PC-07",
+    "PC-08",
+    "PC-09",
+    "PC-10"
+  ],
+  "source_note": "Research references only; no upstream import or capability claims."
+}

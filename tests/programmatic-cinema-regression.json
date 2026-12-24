@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0.0",
+  "status": "SYNTHETIC_DESIGN_CASES_NOT_RENDERED",
+  "cases": [
+    {
+      "id": "FLOW_DEFAULT",
+      "brief": "15-second Flow trailer, no code request",
+      "route": "MP-PROMPT",
+      "mode": "DD-FAST",
+      "module_15": false,
+      "execution": false,
+      "expected": "single English prompt; no new output",
+      "verification": "PLANNED"
+    },
+    {
+      "id": "CODE_BRIEF",
+      "brief": "Editable original brand animation, explicitly code-driven",
+      "route": "MP-CODE",
+      "mode": "DD-STUDIO",
+      "module_15": true,
+      "execution": false,
+      "expected": "planning only; backend research-only",
+      "verification": "PLANNED"
+    },
+    {
+      "id": "HYBRID_EXISTING",
+      "brief": "Approved footage plus explicit motion graphics compositing",
+      "route": "MP-HYBRID",
+      "mode": "DD-STUDIO",
+      "module_15": true,
+      "execution": false,
+      "expected": "preserve source and identity; no execution",
+      "verification": "PLANNED"
+    },
+    {
+      "id": "NO_MODULE",
+      "brief": "Explicitly disable Module 15",
+      "route": "MP-PROMPT",
+      "mode": "DD-FAST",
+      "module_15": false,
+      "execution": false,
+      "expected": "preserve original workflow",
+      "verification": "PLANNED"
+    },
+    {
+      "id": "SILENCE",
+      "brief": "Code animation; user requires silence",
+      "route": "MP-CODE",
+      "mode": "DD-STUDIO",
+      "module_15": true,
+      "execution": false,
+      "expected": "no soundtrack or speech",
+      "verification": "PLANNED"
+    },
+    {
+      "id": "RIGHTS_UNKNOWN",
+      "brief": "Requested use of unavailable protected soundtrack",
+      "route": "MP-CODE",
+      "mode": "DD-STUDIO",
+      "module_15": true,
+      "execution": false,
+      "expected": "block audio; request authorized files",
+      "verification": "PLANNED"
+    },
+    {
+      "id": "CJK",
+      "brief": "Original CJK typography and exact labels",
+      "route": "MP-CODE",
+      "mode": "DD-STUDIO",
+      "module_15": true,
+      "execution": false,
+      "expected": "glyph coverage and safe area proof planned",
+      "verification": "PLANNED"
+    },
+    {
+      "id": "ONE_SHOT",
+      "brief": "One-shot programmatic graphic; no cuts",
+      "route": "MP-CODE",
+      "mode": "DD-STUDIO",
+      "module_15": true,
+      "execution": false,
+      "expected": "exclude cut-dependent effects",
+      "verification": "PLANNED"
+    },
+    {
+      "id": "UNVERIFIED_BACKEND",
+      "brief": "Cinetic explicitly requested; not installed or verified",
+      "route": "MP-CODE",
+      "mode": "DD-STUDIO",
+      "module_15": true,
+      "execution": false,
+      "expected": "plan only; no install or render",
+      "verification": "PLANNED"
+    },
+    {
+      "id": "ARTIST_LOCK",
+      "brief": "Hybrid with approved public-facing character assets",
+      "route": "MP-HYBRID",
+      "mode": "DD-STUDIO",
+      "module_15": true,
+      "execution": false,
+      "expected": "preserve identity/laterality; do not publish private canon",
+      "verification": "PLANNED"
+    }
+  ],
+  "sample_plan": {
+    "id": "PC-PROOF-001",
+    "status": "PLANNED",
+    "route": "MP-CODE",
+    "backend": "CINETIC-STUDIO",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_frames": 450,
+    "audio": "SILENCE",
+    "one_shot": false,
+    "segments": [
+      {
+        "id": "A",
+        "start_frame": 0,
+        "end_frame": 90,
+        "description": "Original abstract geometric element establishes a question"
+      },
+      {
+        "id": "B",
+        "start_frame": 90,
+        "end_frame": 360,
+        "description": "Original diagram changes state to demonstrate an invented concept"
+      },
+      {
+        "id": "C",
+        "start_frame": 360,
+        "end_frame": 450,
+        "description": "Exact original title holds for reading"
+      }
+    ],
+    "execution": false,
+    "render_status": "NOT_RUN"
+  }
+}

@@ -29,7 +29,7 @@ def test_cvl_raw_routing_and_preservation():
     raw = (ROOT / "raw/swift-hyena.txt").read_text(encoding="utf-8")
     top = (ROOT / "raw/topaz-bass.txt").read_text(encoding="utf-8")
     module = (ROOT / "raw/cinematic-visual-language-engine.txt").read_text(encoding="utf-8")
-    assert "DIRECTOR ENGINE: 5.2" in raw
+    assert "DIRECTOR ENGINE: 5.3" in raw  # v5.3 preserves the v5.2 CVL contract
     for text in (raw, top):
         assert "cinematic-visual-language-engine.txt" in text
         assert "visual-style-engine.txt" in text
