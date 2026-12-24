@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0.0",
+  "director_version": "5.4",
+  "synthetic": true,
+  "status": "STATIC_DESIGN_ONLY",
+  "cases": [
+    {
+      "id": "ORDINARY_TRAILER",
+      "brief": "Ordinary Flow trailer without technical explanation",
+      "module_15_se": false,
+      "route": "MP-PROMPT",
+      "deliverable": "VIDEO_PROMPT",
+      "geometry_status": "NOT_APPLICABLE",
+      "gate": "NONE",
+      "execution": false,
+      "external_call": false,
+      "scientific_validation": "NOT_RUN",
+      "render_validation": "NOT_RUN"
+    },
+    {
+      "id": "EXPLICIT_DISABLE",
+      "brief": "User disables scientific extension",
+      "module_15_se": false,
+      "route": "MP-PROMPT",
+      "deliverable": "VIDEO_PROMPT",
+      "geometry_status": "NOT_APPLICABLE",
+      "gate": "NONE",
+      "execution": false,
+      "external_call": false,
+      "scientific_validation": "NOT_RUN",
+      "render_validation": "NOT_RUN"
+    },
+    {
+      "id": "TECH_PROMPT",
+      "brief": "Technical explainer requested as a single prompt",
+      "module_15_se": true,
+      "route": "MP-PROMPT",
+      "deliverable": "VIDEO_PROMPT",
+      "geometry_status": "SCHEMATIC",
+      "gate": "LABEL_ILLUSTRATIVE",
+      "execution": false,
+      "external_call": false,
+      "scientific_validation": "NOT_RUN",
+      "render_validation": "NOT_RUN"
+    },
+    {
+      "id": "EXACT_CHART",
+      "brief": "Verified data, explicit static figure",
+      "module_15_se": true,
+      "route": "STATIC_FIGURE",
+      "deliverable": "FIGURE",
+      "geometry_status": "EXACT_SOURCE",
+      "gate": "CHECK_DATA_AND_UNITS",
+      "execution": false,
+      "external_call": false,
+      "scientific_validation": "NOT_RUN",
+      "render_validation": "NOT_RUN"
+    },
+    {
+      "id": "SYNTHETIC_GREENAI",
+      "brief": "Synthetic RAPL series, explicit chart",
+      "module_15_se": true,
+      "route": "STATIC_FIGURE",
+      "deliverable": "FIGURE",
+      "geometry_status": "SCHEMATIC",
+      "gate": "LABEL_SYNTHETIC",
+      "execution": false,
+      "external_call": false,
+      "scientific_validation": "NOT_RUN",
+      "render_validation": "NOT_RUN"
+    },
+    {
+      "id": "UNKNOWN_CUTAWAY",
+      "brief": "Exact engineering cutaway requested without source geometry",
+      "module_15_se": true,
+      "route": "STATIC_FIGURE",
+      "deliverable": "FIGURE",
+      "geometry_status": "UNKNOWN",
+      "gate": "BLOCK_EXACT_OR_SCHEMATIC",
+      "execution": false,
+      "external_call": false,
+      "scientific_validation": "NOT_RUN",
+      "render_validation": "NOT_RUN"
+    },
+    {
+      "id": "MAP_MISSING_COORDS",
+      "brief": "Exact geographic map without verified coordinates",
+      "module_15_se": true,
+      "route": "STATIC_FIGURE",
+      "deliverable": "FIGURE",
+      "geometry_status": "UNKNOWN",
+      "gate": "BLOCK_EXACT_OR_SCHEMATIC",
+      "execution": false,
+      "external_call": false,
+      "scientific_validation": "NOT_RUN",
+      "render_validation": "NOT_RUN"
+    },
+    {
+      "id": "ANIMATED_MECHANISM",
+      "brief": "Explicit code-driven causal visual with known source direction",
+      "module_15_se": true,
+      "route": "MP-CODE",
+      "deliverable": "VIDEO_PLAN",
+      "geometry_status": "SCHEMATIC",
+      "gate": "LABEL_ILLUSTRATIVE",
+      "execution": false,
+      "external_call": false,
+      "scientific_validation": "NOT_RUN",
+      "render_validation": "NOT_RUN"
+    },
+    {
+      "id": "APPROVED_HYBRID",
+      "brief": "Explicit mix of approved footage and source data graphics",
+      "module_15_se": true,
+      "route": "MP-HYBRID",
+      "deliverable": "VIDEO_PLAN",
+      "geometry_status": "EXACT_SOURCE",
+      "gate": "PRESERVE_LOCKS",
+      "execution": false,
+      "external_call": false,
+      "scientific_validation": "NOT_RUN",
+      "render_validation": "NOT_RUN"
+    },
+    {
+      "id": "BLOGGER_TECH",
+      "brief": "Explicit Blogger article with relevant scientific figure",
+      "module_15_se": true,
+      "route": "BLOGGER",
+      "deliverable": "ARTICLE",
+      "geometry_status": "SCHEMATIC",
+      "gate": "NATIVE_TABLE_AND_CSS_QA",
+      "execution": false,
+      "external_call": false,
+      "scientific_validation": "NOT_RUN",
+      "render_validation": "NOT_RUN"
+    },
+    {
+      "id": "UNVERIFIED_API",
+      "brief": "Nano Banana requested but model access/cost unverified",
+      "module_15_se": true,
+      "route": "MP-PROMPT",
+      "deliverable": "VIDEO_PROMPT",
+      "geometry_status": "UNKNOWN",
+      "gate": "NO_API_CALL",
+      "execution": false,
+      "external_call": false,
+      "scientific_validation": "NOT_RUN",
+      "render_validation": "NOT_RUN"
+    },
+    {
+      "id": "CONFLICTING_EVIDENCE",
+      "brief": "Conflicting sources for essential claim",
+      "module_15_se": true,
+      "route": "MP-CODE",
+      "deliverable": "VIDEO_PLAN",
+      "geometry_status": "UNKNOWN",
+      "gate": "BLOCK_CLAIM",
+      "execution": false,
+      "external_call": false,
+      "scientific_validation": "NOT_RUN",
+      "render_validation": "NOT_RUN"
+    }
+  ],
+  "sample_evidence_asset": {
+    "claim_id": "SYN-CLAIM-01",
+    "evidence_ids": [
+      "SYN-EVID-01"
+    ],
+    "status": "SYNTHETIC",
+    "asset_id": "SYN-FIG-01",
+    "role": "DATA_GEOMETRY",
+    "source_locator": "synthetic fixture; not from an experiment",
+    "rights_status": "PROJECT_SYNTHETIC",
+    "geometry_status": "SCHEMATIC",
+    "scale_status": "NOT_TO_SCALE",
+    "annotations": [
+      {
+        "component_id": "SYN-POINT-01",
+        "anchor": [
+          0.25,
+          0.5
+        ],
+        "text": "示意值",
+        "unit": "W",
+        "evidence_ids": [
+          "SYN-EVID-01"
+        ]
+      }
+    ],
+    "values": [
+      {
+        "x": 0,
+        "value": 12,
+        "unit": "W"
+      },
+      {
+        "x": 1,
+        "value": 15,
+        "unit": "W"
+      }
+    ],
+    "caption": "合成示例，非 GreenAI 實測",
+    "alt_text": "兩個合成示例數值，非實測",
+    "version": "1.0.0",
+    "frame_clock": null,
+    "audio": "NONE"
+  }
+}

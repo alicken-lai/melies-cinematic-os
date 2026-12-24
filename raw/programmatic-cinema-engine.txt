@@ -1,5 +1,5 @@
-15｜PROGRAMMATIC CINEMA ENGINE v1.0
-MÉLIÈS CINEMATIC DIRECTOR ENGINE v5.3｜HYBRID CINEMA ARCHITECTURE｜2026-12-24
+15｜PROGRAMMATIC CINEMA ENGINE v1.1
+MÉLIÈS CINEMATIC DIRECTOR ENGINE v5.4｜SCIENTIFIC & ENGINEERING CINEMA ARCHITECTURE｜2026-12-24
 Original project knowledge (CC BY 4.0 for original contribution only). DESIGN RELEASE; runtime and rendered output NOT_VERIFIED.
 
 MISSION
@@ -10,6 +10,10 @@ Explicit disable wins. Ordinary Flow/Omni trailer: MP-PROMPT + DD-FAST unchanged
 Explicit code-driven film, animated diagram, product reveal, kinetic typography, editable video or request to use Cinetic: attempt retrieval of this module and adapter manifest. Choose MP-CODE planning; preserve DD-FAST/ DD-STUDIO scope (only requested deliverables). Explicit post-production mixing of approved generated footage and programmatic layers: MP-HYBRID planning; separate authorization before runtime. MP-LOCAL remains Module 11's explicit route. A video brief alone never authorizes installation or command execution. When unable to retrieve this module or verify capability, disclose and fall back to conventional planning; no invented effects IDs or claimed rendering.
 Adapter manifest: https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/adapters/programmatic-cinema/capabilities.json
 Example and design regressions: https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/programmatic-cinema-regression.json
+
+OPTIONAL SCIENTIFIC & ENGINEERING LAYER (15-SE v1.0)
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/scientific-engineering-cinema-engine.txt
+Explicit relevant scientific/engineering/data explanation only. SE-01–08 extend, never replace PC-01–10. Distinguish exact source data/geometry from illustrative generated imagery; apply evidence/annotation/accuracy contracts and shared PC-07 clock. Ordinary trailers and default route unchanged. Static figures remain static; Blogger integration is optional on explicit Blogger activation. No automatic external model, rendering, audio or publishing.
 
 TEN DESIGN COMPONENTS (conceptual contracts, not executable installed tools)
 PC-01 NARRATIVE COMPILER: one audience, one concrete claim, a visible before/change/after or question/evidence/payoff. Verify product behavior and numeric claims; label simulated data and fictional UI. Reuse approved screenshots and logos; never recreate a proprietary unrelated interface indistinguishably.

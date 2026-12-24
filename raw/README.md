@@ -58,6 +58,12 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 - [Blogger Engine](blogger-engine.txt) now imposes the mandatory CSS entity-safety gate. [Editorial template](blogger_example.txt) uses native ordered list markers; [visual effect index](blogger_visual_effects.txt) reinforces the same rule.
 - [Static regression](../tests/test_blogger_css_qa.py) checks the template and representative safe/unsafe CSS. Keep legitimate entities in the article body; preview/round-trip actual Blogger when available. No automatic publishing or blanket runtime compatibility claim.
 
+## 2026-12-24 — Director v5.4 / Scientific & Engineering Cinema Architecture
+
+- [Module 15 v1.1](programmatic-cinema-engine.txt) retains PC-01–10 and selectively activates [15-SE v1.0](scientific-engineering-cinema-engine.txt), eight new evidence, precision graphics, illustration, cutaway, annotation, mechanism, cinematic data and accuracy contracts.
+- [Director v5.4](swift-hyena.txt), [primary manifest](topaz-bass.txt) and [Blogger Engine](blogger-engine.txt) share an optional evidence/asset contract; normal trailer, STY-01–20, Logo Intro and Blogger CSS entity-safety unchanged.
+- [Synthetic regression cases](../tests/scientific-engineering-cinema-regression.json) and [static tests](../tests/test_scientific_engineering_cinema.py); [adapter registry](../adapters/programmatic-cinema/capabilities.json) still RESEARCH_ONLY. Google DemoLab reference-only; no imported code/prompts/outputs, model credentials, execution or render/engineering verification.
+
 ## Active files
 
 | Type | Document | GitHub Raw | ShareNotes fallback |
@@ -78,11 +84,12 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 | module | 12｜Cinematic Director Decision Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/director-decision-engine.txt) | GitHub only |
 | module | 13｜Visual Style Intelligence OS v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/visual-style-engine.txt) | GitHub only |
 | module | 14｜Cinematic Visual Language OS v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/cinematic-visual-language-engine.txt) | GitHub only |
-| module | 15｜Programmatic Cinema Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/programmatic-cinema-engine.txt) | GitHub only |
+| module | 15｜Programmatic Cinema Engine v1.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/programmatic-cinema-engine.txt) | GitHub only |
+| module | 15-SE｜Scientific & Engineering Cinema Layer v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/scientific-engineering-cinema-engine.txt) | GitHub only |
 | module | 16｜Logo Intro & Brand Identity Motion OS v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/logo-intro-engine.txt) | GitHub only |
 | entrypoint | LinkedIn Strategic Content Engine v2.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt) | [Legacy](https://sharenotes.dev/tall-camel/raw) |
 | entrypoint | Movie Poster Engine v4.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt) | [Legacy](https://sharenotes.dev/sharp-condor/raw) |
-| entrypoint | MÉLIÈS Cinematic Director Engine v5.3 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
+| entrypoint | MÉLIÈS Cinematic Director Engine v5.4 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
 | entrypoint | EBOOK SALES ENGINE v2.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt) | [Legacy](https://sharenotes.dev/old-beetle/raw) |
 | entrypoint | Blogger HTML Article Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt) | GitHub only |
 | reference | Blogger Editorial HTML Template v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger_example.txt) | GitHub only |

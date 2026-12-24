@@ -53,9 +53,13 @@ GitHub-only original module; 17 curated technique references, selective retrieva
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/director-decision-engine.txt
 GitHub-only original module; director decisions before techniques, DD-FAST default, DD-STUDIO explicit only. No automatic external execution.
 
-15｜Programmatic Cinema Engine v1.0
+15｜Programmatic Cinema Engine v1.1
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/programmatic-cinema-engine.txt
 GitHub-only original module: explicit MP-CODE/MP-HYBRID planning, no external execution; candidate Cinetic v3.0.0 NOT_VERIFIED. Standard MP-PROMPT/DD-FAST unchanged.
+
+15-SE｜Scientific & Engineering Cinema Layer v1.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/scientific-engineering-cinema-engine.txt
+GitHub-only optional extension of Module 15; eight SE evidence/visual/annotation/mechanism/accuracy contracts. No implicit execution, scientific validation or rendered output.
 
 16｜Logo Intro & Brand Identity Motion OS v1.0
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/logo-intro-engine.txt
@@ -69,7 +73,7 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 Movie Poster Engine v4.1
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt
 
-MÉLIÈS Cinematic Director Engine v5.3
+MÉLIÈS Cinematic Director Engine v5.4
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt
 
 EBOOK SALES ENGINE v2.0
@@ -104,7 +108,7 @@ Read actual content, not merely search snippets.
 
 Verify completeness and version compatibility.
 
-MODULE 10 is conditional: retrieve for narrative/emotion-led work or explicit request, and disclose if unavailable. Director v5.3 is the primary entrypoint; the legacy v4.5 cannot be represented as v5.3.
+MODULE 10 is conditional: retrieve for narrative/emotion-led work or explicit request, and disclose if unavailable. Director v5.4 is the primary entrypoint; the legacy v4.5 cannot be represented as v5.4.
 
 MODULE 11 is conditional: retrieve when production technique improves the film or on explicit request. Default MP-PROMPT; local/hybrid execution requires separate authorization and verified capability, rights and setup. No fallback for this new module. Preserve MODULE 10 and existing templates.
 
@@ -166,5 +170,7 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 Six independent original catalogs (36 design records): select CLR/LGT/CMP/CAM/MOT/TMP only when useful, preserve explicit constraints and authorized reference identity, DD-FAST output and shared timeline. No imported T8 content, no external execution, no legacy fallback. No rendered validation.
 
 MODULE 15: selective retrieval when explicitly relevant to code-driven work; no automatic install, render, upload, soundtrack fetch or publishing. Preserve the common timeline and existing user locks. No legacy fallback.
+
+MODULE 15-SE: select for explicit relevant scientific or engineering explainers; only requested medium, evidence-first, exact data vs illustrative assets, preserve normal trailer and Blogger boundaries. No external API, install, render, upload, audio or publishing without separate applicable approval. No legacy fallback.
 
 MODULE 16: explicit logo-intro or brand-ident request only; no automatic trigger for regular movie titles. Approved artwork is authoritative; exact final source mark and hero hold targeted. No source art or protected sound fetched, no execution, no legacy fallback.

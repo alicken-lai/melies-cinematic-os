@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "director_version": "5.3",
+  "director_version": "5.4",
   "module": "15",
-  "module_version": "1.0.0",
+  "module_version": "1.1.0",
   "status": "DESIGN_ONLY",
   "execution_enabled": false,
   "render_validation": "NOT_RUN",
@@ -80,5 +80,49 @@
     "PC-09",
     "PC-10"
   ],
-  "source_note": "Research references only; no upstream import or capability claims."
+  "source_note": "Research references only; no upstream import or capability claims.",
+  "scientific_engineering": {
+    "module": "15-SE",
+    "version": "1.0.0",
+    "status": "DESIGN_ONLY",
+    "execution_enabled": false,
+    "scientific_validation": "NOT_RUN",
+    "render_validation": "NOT_RUN",
+    "plan_ids": [
+      "SE-01",
+      "SE-02",
+      "SE-03",
+      "SE-04",
+      "SE-05",
+      "SE-06",
+      "SE-07",
+      "SE-08"
+    ],
+    "source": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/scientific-engineering-cinema-engine.txt",
+    "candidate_references": [
+      {
+        "id": "HTML_SVG",
+        "status": "RESEARCH_ONLY",
+        "runtime": "NOT_VERIFIED"
+      },
+      {
+        "id": "DEMOLAB_RESEARCH_VISUALS",
+        "repository": "https://github.com/google-gemini/demolab",
+        "skill_blob_sha": "f16edae055d5102e7825526d1939d4e8c1bcb5c7",
+        "status": "RESEARCH_ONLY",
+        "runtime": "NOT_VERIFIED",
+        "license": "Apache-2.0 skill; model/asset terms separate"
+      },
+      {
+        "id": "NANO_BANANA_3",
+        "status": "RESEARCH_ONLY",
+        "runtime": "NOT_VERIFIED",
+        "model_access": "NOT_VERIFIED",
+        "external_transfer_allowed": false
+      }
+    ],
+    "default_audio": "UNCHANGED_PC06",
+    "automatic_calls": false,
+    "budget_twd": 0
+  }
 }

@@ -16,7 +16,7 @@ class ProgrammaticCinemaContract(unittest.TestCase):
         for name in ("programmatic-cinema-engine.txt", "cinematic-visual-language-engine.txt", "visual-style-engine.txt"):
             self.assertIn(name, raw)
             self.assertIn(name, top)
-        self.assertIn("DIRECTOR ENGINE: 5.3", raw)
+        self.assertIn("DIRECTOR ENGINE: 5.4", raw)
         self.assertIn("MP-PROMPT DEFAULT", raw)
         self.assertIn("SINGLE ENGLISH VIDEO PROMPT", raw)
         self.assertIn("STY-20", raw)
@@ -27,7 +27,7 @@ class ProgrammaticCinemaContract(unittest.TestCase):
     def test_module_and_adapter_gates(self):
         module = read("raw/programmatic-cinema-engine.txt")
         cap = json.loads(read("adapters/programmatic-cinema/capabilities.json"))
-        self.assertEqual(cap["director_version"], "5.3")
+        self.assertEqual(cap["director_version"], "5.4")
         self.assertEqual(cap["default_route"], "MP-PROMPT")
         self.assertFalse(cap["execution_enabled"])
         self.assertEqual(cap["render_validation"], "NOT_RUN")
@@ -68,7 +68,7 @@ class ProgrammaticCinemaContract(unittest.TestCase):
 
     def test_manifest(self):
         manifest = json.loads(read("raw/manifest.json"))
-        self.assertIn("Director Engine v5.3", manifest["release"])
+        self.assertIn("Director Engine v5.4", manifest["release"])
         doc = [x for x in manifest["documents"] if x["id"] == "programmatic-cinema-engine"]
         self.assertEqual(len(doc), 1)
         self.assertEqual(doc[0]["license"], "CC-BY-4.0")
