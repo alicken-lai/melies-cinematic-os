@@ -5,7 +5,7 @@ from __future__ import annotations
 import math
 from typing import Any
 
-from engine.rigging import RIG_FIELDS, render_rigging, rigging_errors
+from engine.rigging import RIG_FIELDS, render_rigging, render_viewpoint, rigging_errors
 
 TEXT_FIELDS = (
     "shot_size", "angle", "lens_type", "focus_target",
@@ -88,6 +88,6 @@ def render_optics(optics: dict[str, Any]) -> str:
         f"focus: {optics['focus_behavior']} on {optics['focus_target']}{shift}; "
         f"foreground: {optics['foreground']}; midground: {optics['midground']}; "
         f"background: {optics['background']}; {optics['narrative_shot']}; "
-        f"time: {optics['time_treatment']}; intent: {optics['reason']}; "
+        f"time: {optics['time_treatment']}; intent: {render_viewpoint(optics['reason'])}; "
         f"{render_rigging(optics)}"
     )
