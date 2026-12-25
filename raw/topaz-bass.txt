@@ -210,3 +210,7 @@ MODULE 16: explicit logo-intro or brand-ident request only; no automatic trigger
 MODULE 17: shared sound technique core, no automatic additional audio; 17A is the fourth deliverable (full article + poster MP4), 17B is independent audiobook creation. Standalone immersive sound story remains explicit-only. NT$0 extra budget, rights, silence, no publishing; audio/render validation NOT_RUN.
 
 MODULE 19: audience-facing narrative selective retrieval; standalone viral-engine.txt activation is PLAN_ONLY. Read actual selected original catalog records; disclose unavailable items. No empirical performance, third-party IP or model claims. Preserve all Module 18 v1.2 Camera Gate and ICP, independent workflows, rights and human authorization.
+
+19-C｜Viral Concept Engine v1.0 (Module 19 extension)
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/viral-concept-engine.txt
+100 original VC concept operators, 10 families; selective ideation or direct plan-only activation. Existing Director v5.8, 10 VN, 20 STY, Module 18/ICP and three-piece workflow remain unchanged. No source material republication or performance claims.
