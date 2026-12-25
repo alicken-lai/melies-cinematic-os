@@ -66,3 +66,7 @@ MÉLIÈS Cinematic OS is an independent project. It is not officially affiliated
 Verified project-owned software is under the Apache License 2.0 (`LICENSE`, `LICENSES/Apache-2.0.txt`). Verified project-owned knowledge and prompts are under CC BY 4.0 (`LICENSES/CC-BY-4.0.txt`). The policy is `docs/licensing-policy.md`.
 
 Third-party source material is not under either license. Its rights stay unknown until a separate disposition. See `docs/third-party-content-policy.md`.
+
+## Module 19-C · Viral Concept Engine v1.0
+
+[Raw activation and 100 original concept operators](raw/viral-concept-engine.txt). Extends Module 19 with ten ideation families, selective audience/goal routing and novelty/rights gates. Source scenes and wording are withheld; no source verification or performance claim. Director v5.8 and existing output contract remain unchanged.
