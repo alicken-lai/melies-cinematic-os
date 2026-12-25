@@ -1,0 +1,45 @@
+{
+  "module": "19",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "provenance": "Original project synthesis of generic narrative mechanisms; no third-party footage, wording, protected characters or performance claims imported.",
+  "evidence_status": "DESIGN_HYPOTHESIS",
+  "records": [
+    {
+      "id": "TW01",
+      "name": "身份重新理解",
+      "method": "既有公平線索使身份揭露合理"
+    },
+    {
+      "id": "TW02",
+      "name": "因果重新理解",
+      "method": "先前事件獲得不同但合理解釋"
+    },
+    {
+      "id": "TW03",
+      "name": "時間回扣",
+      "method": "過往物件或動作在未來得到意義"
+    },
+    {
+      "id": "TW04",
+      "name": "視角揭露",
+      "method": "視點改變揭露先前沒看見的局部"
+    },
+    {
+      "id": "TW05",
+      "name": "價值反轉",
+      "method": "角色發現原先的目標不及真正需求"
+    },
+    {
+      "id": "TW06",
+      "name": "世界規則揭露",
+      "method": "規則造成的後果意料之外但一致"
+    },
+    {
+      "id": "TW07",
+      "name": "循環回扣",
+      "method": "末畫面與首畫面形成意義上的呼應，不要求無縫重播"
+    }
+  ],
+  "selection": "Select purposefully, not all; no misleading bait or forced twist."
+}

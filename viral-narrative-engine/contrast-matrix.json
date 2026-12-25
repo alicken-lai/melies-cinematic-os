@@ -1,0 +1,50 @@
+{
+  "module": "19",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "provenance": "Original project synthesis of generic narrative mechanisms; no third-party footage, wording, protected characters or performance claims imported.",
+  "evidence_status": "DESIGN_HYPOTHESIS",
+  "records": [
+    {
+      "id": "CT01",
+      "name": "身份",
+      "method": "角色社會期待 vs 實際身分"
+    },
+    {
+      "id": "CT02",
+      "name": "尺度",
+      "method": "巨大環境 vs 微小行動"
+    },
+    {
+      "id": "CT03",
+      "name": "情境",
+      "method": "日常目標 vs 史詩語彙"
+    },
+    {
+      "id": "CT04",
+      "name": "情緒",
+      "method": "平靜 vs 緊張"
+    },
+    {
+      "id": "CT05",
+      "name": "時間",
+      "method": "過去 vs 未來"
+    },
+    {
+      "id": "CT06",
+      "name": "材質",
+      "method": "熟悉介質 vs 意外介質"
+    },
+    {
+      "id": "CT07",
+      "name": "科技",
+      "method": "古老工具 vs 新能力"
+    },
+    {
+      "id": "CT08",
+      "name": "權力",
+      "method": "自以為控制 vs 互相依賴"
+    }
+  ],
+  "selection": "Select purposefully, not all; no misleading bait or forced twist."
+}

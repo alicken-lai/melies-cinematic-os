@@ -4,7 +4,7 @@
   "repository": "https://github.com/alicken-lai/melies-cinematic-os",
   "branch": "feat/v0.1-knowledge-foundation",
   "primary_manifest": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11. Module 13 adds attributed visual style index and explicit MP-CODE planning. Changed files use verified Git blob SHA; SHA-256 pending independent calculation. Module 14 / formal Director v5.2 (2026-12-24): original CVL planning catalogs, selective routing, locked-element precedence, no third-party assets, runtime or model-output claims. Existing historical rights unchanged. Module 15 / formal Director v5.3 knowledge release: explicit programmatic or hybrid planning, candidate backends RESEARCH_ONLY, existing default and locks preserved; no execution, installation, publishing or upstream materials imported. Module 16 optional extension: explicitly requested standalone or embedded brand intro only, LI design index separate from STY, original source mark and final hold, no automatic output, audio, install, execution or publishing; original attachment withheld. Blogger v1.0 CSS entity-safety QA compatibility patch (2026-12-24): no CSS-generated visible markers; native lists; inspect scoped style blocks, retain legitimate DOM entities; actual Blogger retest NOT_RUN. Director v5.4 extends Module 15 v1.1 with original optional 15-SE v1.0 evidence/precision graphics/illustration/cutaway/annotation/mechanism/data/accuracy design contracts and optional Blogger asset handoff. DemoLab and Nano Banana 3 reference-only; no model, upstream code or assets, installation, execution, publishing, rendered results or engineering-validation claims. Existing Logo Intro and Blogger entity-safety remain in force. Independent Programmatic Explainer Cinema entrypoint v1.0: one-link explicit planning, actual module retrieval, conditional 15-SE, no changed default of swift-hyena or automatic runtime, uploads, audio or publishing. Module 17 / Cinematic Audio Experience v1.0 independent fourth creative deliverable: explicit audio/four-piece activation, original knowledge only, Director v5.4 and ordinary three-piece workflow unchanged. Sound capability and authorization gates; no automatic audio, API, offline capability, purchases or publication claims. Module 17 v1.1 routing update: 17A replaces generic short sound story as the explicit fourth deliverable (full LinkedIn narration + original poster MP4). 17B independent authorized long-form audiobook with chapter-based batches and checkpoints. Module 17 standalone sound story remains explicit-only. No change to ordinary three-piece or Director v5.4; no source assets, audio, video or runtime execution claimed. Module 18 / Director v5.5: mandatory camera gate for every generated video shot, explicit optical or graphic route, structured validation and no generation-ready prompt if incomplete; prior scopes and rights remain unchanged. No new automatic execution, audio, publishing or model verification. Module 18 v1.1 / Director v5.6: expand Camera Gate to ten mandatory dimensions including 24 camera supports (RIG-01–24) and independent qualitative stability (S0–S5) with visible cue. No extra user form or automatic execution; actual render validation NOT_RUN. Module 18 v1.2 / Director v5.7: mandatory Invisible Camera Protocol, internal rigging separated from visible story world, observable viewpoint translation, targeted structural/text regression, original equipment-leak case from user-supplied screenshot (private, not published), corrected render NOT_RUN. No change to schema, automatic execution or rights.",
+  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11. Module 13 adds attributed visual style index and explicit MP-CODE planning. Changed files use verified Git blob SHA; SHA-256 pending independent calculation. Module 14 / formal Director v5.2 (2026-12-24): original CVL planning catalogs, selective routing, locked-element precedence, no third-party assets, runtime or model-output claims. Existing historical rights unchanged. Module 15 / formal Director v5.3 knowledge release: explicit programmatic or hybrid planning, candidate backends RESEARCH_ONLY, existing default and locks preserved; no execution, installation, publishing or upstream materials imported. Module 16 optional extension: explicitly requested standalone or embedded brand intro only, LI design index separate from STY, original source mark and final hold, no automatic output, audio, install, execution or publishing; original attachment withheld. Blogger v1.0 CSS entity-safety QA compatibility patch (2026-12-24): no CSS-generated visible markers; native lists; inspect scoped style blocks, retain legitimate DOM entities; actual Blogger retest NOT_RUN. Director v5.4 extends Module 15 v1.1 with original optional 15-SE v1.0 evidence/precision graphics/illustration/cutaway/annotation/mechanism/data/accuracy design contracts and optional Blogger asset handoff. DemoLab and Nano Banana 3 reference-only; no model, upstream code or assets, installation, execution, publishing, rendered results or engineering-validation claims. Existing Logo Intro and Blogger entity-safety remain in force. Independent Programmatic Explainer Cinema entrypoint v1.0: one-link explicit planning, actual module retrieval, conditional 15-SE, no changed default of swift-hyena or automatic runtime, uploads, audio or publishing. Module 17 / Cinematic Audio Experience v1.0 independent fourth creative deliverable: explicit audio/four-piece activation, original knowledge only, Director v5.4 and ordinary three-piece workflow unchanged. Sound capability and authorization gates; no automatic audio, API, offline capability, purchases or publication claims. Module 17 v1.1 routing update: 17A replaces generic short sound story as the explicit fourth deliverable (full LinkedIn narration + original poster MP4). 17B independent authorized long-form audiobook with chapter-based batches and checkpoints. Module 17 standalone sound story remains explicit-only. No change to ordinary three-piece or Director v5.4; no source assets, audio, video or runtime execution claimed. Module 18 / Director v5.5: mandatory camera gate for every generated video shot, explicit optical or graphic route, structured validation and no generation-ready prompt if incomplete; prior scopes and rights remain unchanged. No new automatic execution, audio, publishing or model verification. Module 18 v1.1 / Director v5.6: expand Camera Gate to ten mandatory dimensions including 24 camera supports (RIG-01–24) and independent qualitative stability (S0–S5) with visible cue. No extra user form or automatic execution; actual render validation NOT_RUN. Module 18 v1.2 / Director v5.7: mandatory Invisible Camera Protocol, internal rigging separated from visible story world, observable viewpoint translation, targeted structural/text regression, original equipment-leak case from user-supplied screenshot (private, not published), corrected render NOT_RUN. No change to schema, automatic execution or rights. Director v5.8 / Module 19 (2026-12-25): original narrative abstraction and design-only VPS, four modes, six purpose-driven subengines, 10 VN archetypes; selective audience-facing HYBRID; explicit SIGNATURE/CINEMATIC/VIRAL/OFF. Existing Module 18 v1.2 Camera Gate/ICP, Audio-First, lock precedence, DD-FAST, independent modules and user authorizations preserved. Third-party trend wording, examples, assets, metrics and unverified model claims withheld; no auto-execution, spend, posting or rendered/performance validation.",
   "documents": [
     {
       "id": "topaz-bass",
@@ -22,8 +22,8 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
       "legacy_fallback": "https://sharenotes.dev/topaz-bass/raw",
       "active_file": "topaz-bass.txt",
-      "active_sha256": "37cde932e0b0e0bbd18be125ae15a32d05ff5dc1df7482942813b170136945b8",
-      "active_bytes": 13399,
+      "active_sha256": "9485f45a9cd105897a3a7ab91a0c34d2a9ff4b431b033df99bbde32118c8ee30",
+      "active_bytes": 14291,
       "original_snapshot_file": "snapshot-topaz-bass.txt",
       "original_sha256": "13828c0b81708f723bda246c93fc454b1aca405eecbb6b6bb1dc455487884ddb",
       "original_bytes": 1351,
@@ -36,7 +36,7 @@
         "title": "Manifest｜Knowledge OS v3.0"
       },
       "content_updated_after_migration": true,
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-25",
       "prior_active_revisions": [
         {
           "commit": "c74188def9a1883ee5028bfddd7b1d90f3309d41",
@@ -130,9 +130,16 @@
           "sha256": "990f29341860f36708b6ab4eac7e15512062fcd0cea0d6bca78cb351c4878d4b",
           "bytes": 13200,
           "git_blob_sha": "a7c0cfb84b0cb99c4370b32b0bbb11117a57f3f8"
+        },
+        {
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c",
+          "title": "Manifest｜Knowledge OS v3.0",
+          "sha256": "37cde932e0b0e0bbd18be125ae15a32d05ff5dc1df7482942813b170136945b8",
+          "bytes": 13399,
+          "git_blob_sha": "f1b259af562246b9d80043f2b81e839538e44790"
         }
       ],
-      "active_git_blob_sha": "f1b259af562246b9d80043f2b81e839538e44790"
+      "active_git_blob_sha": "2203378887bf09db23c4a84467f332805c248e0c"
     },
     {
       "id": "ruby-zebra",
@@ -520,7 +527,7 @@
     },
     {
       "id": "swift-hyena",
-      "title": "MÉLIÈS Cinematic Director Engine v5.7",
+      "title": "MÉLIÈS Cinematic Director Engine v5.8",
       "kind": "entrypoint",
       "owner": "Original authors and contributors as credited in source; account holder confirmed redistribution (not blanket ownership)",
       "source_id": "SHARENOTES-swift-hyena",
@@ -529,13 +536,13 @@
       "license": null,
       "license_note": "Existing rights and attribution retained; migration grants no new blanket license.",
       "publication_status": "approved_for_public_raw_migration",
-      "review_status": "Static design integration; actual render/model output NOT_RUN",
+      "review_status": "Design and static regression; actual render NOT_RUN; performance NOT_MEASURED",
       "rights_evidence": "User explicitly approved public GitHub migration of all 15 ShareNotes Raw documents and confirmed rights on 2026-12-21.",
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
       "legacy_fallback": "https://sharenotes.dev/swift-hyena/raw",
       "active_file": "swift-hyena.txt",
-      "active_sha256": "69f842fcaf4b29bd932e497dc972caee61e95d0917e48f55642098ee0a42a5fc",
-      "active_bytes": 54273,
+      "active_sha256": "8486aa2b43aef1cee4425f7421aba466067f46321e15325a75422ad69df2eb8e",
+      "active_bytes": 56724,
       "original_snapshot_file": "snapshot-swift-hyena.txt",
       "original_sha256": "133a53fcf09c1b030aa48460d68749fed87ee39ef75fb95b0825ff7377a8e04b",
       "original_bytes": 32178,
@@ -548,7 +555,7 @@
         "title": "MÉLIÈS Cinematic Director Engine v5.0"
       },
       "content_updated_after_migration": true,
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-25",
       "legacy_fallback_version": "4.5",
       "prior_active_revisions": [
         {
@@ -616,9 +623,16 @@
           "sha256": "091a8b57542dcbfd6237272e51360c46b27501b62fe59100d113b097e1ea8cb3",
           "bytes": 53309,
           "git_blob_sha": "4302b55a683a85d3a4b9cb16058c9a5a6b99b397"
+        },
+        {
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c",
+          "title": "MÉLIÈS Cinematic Director Engine v5.7",
+          "sha256": "69f842fcaf4b29bd932e497dc972caee61e95d0917e48f55642098ee0a42a5fc",
+          "bytes": 54273,
+          "git_blob_sha": "b68352842bb3cb5680d014bf068ab0edf85e2fff"
         }
       ],
-      "active_git_blob_sha": "b68352842bb3cb5680d014bf068ab0edf85e2fff"
+      "active_git_blob_sha": "d7f062d71317b2cfa693ca7a21f8a2ddf25f43fd"
     },
     {
       "id": "old-beetle",
@@ -1020,10 +1034,31 @@
         }
       ],
       "last_updated": "2026-12-24"
+    },
+    {
+      "id": "viral-engine",
+      "title": "19｜Viral Narrative Intelligence Engine v1.0",
+      "kind": "module_and_entrypoint",
+      "owner": "Eliyah Oren",
+      "source_id": "PROJECT-VN-001",
+      "provenance": "Original project narrative design based on generic mechanisms; third-party source wording, assets and unverified performance claims withheld.",
+      "rights_status": "project_owned",
+      "license": "CC-BY-4.0",
+      "publication_status": "owner_approved_public_module",
+      "rights_evidence": "Owner approved original Module 19 integration and public Git upgrade on 2026-12-25.",
+      "review_status": "Static design release; actual video/audio render NOT_RUN and performance NOT_MEASURED",
+      "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/viral-engine.txt",
+      "legacy_fallback": null,
+      "active_file": "viral-engine.txt",
+      "active_git_blob_sha": "1c6830e64587e6d635fa734647f42fe473803ab3",
+      "active_sha256": "44b7661b12f46b93e760a9b5079ec9eb8c5fc337590124068bb384a906258859",
+      "active_bytes": 10512,
+      "created": "2026-12-25",
+      "last_updated": "2026-12-25"
     }
   ],
-  "last_updated": "2026-12-24",
-  "release": "Director Engine v5.7 / Camera & Lens Knowledge Base v1.2 (Module 18-RIG + Invisible Camera Protocol) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0",
+  "last_updated": "2026-12-25",
+  "release": "Director Engine v5.8 / Camera & Lens Knowledge Base v1.2 (Module 18-RIG + Invisible Camera Protocol) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0 / Viral Narrative Intelligence Engine v1.0 (Module 19)",
   "release_history": [
     "Cinematic Emotional Engine v1.0 / Director Engine v4.6",
     "Blogger HTML Article Engine v1.0 / original reference pack",
@@ -1034,7 +1069,8 @@
     "Director Engine v5.3 / Programmatic Cinema Engine v1.0 / Hybrid Cinema Architecture / Logo Intro OS v1.0",
     "Director Engine v5.4 / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0",
     "Director Engine v5.5 / Camera & Lens Knowledge Base v1.0 / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0",
-    "Director Engine v5.6 / Camera & Lens Knowledge Base v1.1 (Module 18-RIG) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0"
+    "Director Engine v5.6 / Camera & Lens Knowledge Base v1.1 (Module 18-RIG) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0",
+    "Director Engine v5.7 / Camera & Lens Knowledge Base v1.2 (Module 18-RIG + Invisible Camera Protocol) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0"
   ],
   "visual_style_index": {
     "url": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/visual-styles.json",
@@ -1124,14 +1160,14 @@
       {
         "path": "tests/test_cinematic_visual_language.py",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_cinematic_visual_language.py",
-        "sha256": "ce2e0f4f22fa41af279230d11a9d3af2f2e042e52e7908af1b420b325587085a",
+        "sha256": "1a8e545da3b57b728af871c232de29547803ad853bf16925f2a0e9798f4c4b28",
         "bytes": 2039,
-        "git_blob_sha": "61c383e187a743bb2fdd8fdfccaf7b9f83846e22",
+        "git_blob_sha": "bd78efba8436645f36307b254f8683fc434aa32d",
         "prior_release_revision": {
-          "commit": "5f55b9770a713176bd53bc16a0be1ec6812cade8",
-          "sha256": "c4cfb5707d44d191b08ddf7e4a644df56b5097d88ccc8718b701d2d1e3e079d8",
+          "sha256": "ce2e0f4f22fa41af279230d11a9d3af2f2e042e52e7908af1b420b325587085a",
           "bytes": 2039,
-          "git_blob_sha": "892eaec972e3ad50914486d6db4686c3829e1828"
+          "git_blob_sha": "61c383e187a743bb2fdd8fdfccaf7b9f83846e22",
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
         },
         "prior_release_revisions": [
           {
@@ -1145,6 +1181,12 @@
             "bytes": 2028,
             "git_blob_sha": "4740609cd1021c989f11fe1fb45e0ea28912045e",
             "commit": "2eadc411d9cbdfe9e3743c51df2e4027d66ffa96"
+          },
+          {
+            "commit": "5f55b9770a713176bd53bc16a0be1ec6812cade8",
+            "sha256": "c4cfb5707d44d191b08ddf7e4a644df56b5097d88ccc8718b701d2d1e3e079d8",
+            "bytes": 2039,
+            "git_blob_sha": "892eaec972e3ad50914486d6db4686c3829e1828"
           }
         ]
       }
@@ -1203,14 +1245,14 @@
       {
         "path": "tests/test_programmatic_cinema.py",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_programmatic_cinema.py",
-        "sha256": "c6223c0623a6459981bfbf974815a6d41f538244720b8ce413f0fa3d5e9b645a",
+        "sha256": "7cf7564fbb24e971a1c1a1b59ab6362dab743b0ba9b60a423f44d8ebbc98027b",
         "bytes": 3913,
-        "git_blob_sha": "decb994e8ab11eacf1d6a543766fde07a3b7f141",
+        "git_blob_sha": "597ac08ef12fc6d922e567083aecda4a83ec5379",
         "prior_release_revision": {
-          "commit": "5f55b9770a713176bd53bc16a0be1ec6812cade8",
-          "sha256": "3c214225ad70af1eb44a5c4350a197866ec4035a2b7f668d8e5a0d04f1819c07",
+          "sha256": "c6223c0623a6459981bfbf974815a6d41f538244720b8ce413f0fa3d5e9b645a",
           "bytes": 3913,
-          "git_blob_sha": "0abcaa20f2023723ae784fbbb72155205e6f82ba"
+          "git_blob_sha": "decb994e8ab11eacf1d6a543766fde07a3b7f141",
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
         },
         "prior_release_revisions": [
           {
@@ -1224,6 +1266,12 @@
             "bytes": 3913,
             "git_blob_sha": "cbf3364c41b6616b9b2c63adb4e49253545f167a",
             "commit": "2eadc411d9cbdfe9e3743c51df2e4027d66ffa96"
+          },
+          {
+            "commit": "5f55b9770a713176bd53bc16a0be1ec6812cade8",
+            "sha256": "3c214225ad70af1eb44a5c4350a197866ec4035a2b7f668d8e5a0d04f1819c07",
+            "bytes": 3913,
+            "git_blob_sha": "0abcaa20f2023723ae784fbbb72155205e6f82ba"
           }
         ]
       }
@@ -1262,14 +1310,14 @@
       {
         "path": "tests/test_logo_intro.py",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_logo_intro.py",
-        "sha256": "264073906d78d45dcd3caa7c7d1f4fbdcc2cbe74a08f00b8ef2d1f43a4e143b2",
+        "sha256": "2706e13876154f4eaaf74a5bb616b62df6e9de08849e4fd7bbfc3952a08b2548",
         "bytes": 2478,
-        "git_blob_sha": "fe3ddaf0d8070267c6c7319a196713af1f2ec849",
+        "git_blob_sha": "031e9d30db3a5aba0801d042e4cf1a527bf26637",
         "prior_release_revision": {
-          "commit": "5f55b9770a713176bd53bc16a0be1ec6812cade8",
-          "sha256": "0ebc5303e1ad174259cba33fb6bc0bd230c543fd512f81b6434a87acad1d4294",
+          "sha256": "264073906d78d45dcd3caa7c7d1f4fbdcc2cbe74a08f00b8ef2d1f43a4e143b2",
           "bytes": 2478,
-          "git_blob_sha": "1793d3a6f649b0710ba26525e3815581f6f0ee19"
+          "git_blob_sha": "fe3ddaf0d8070267c6c7319a196713af1f2ec849",
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
         },
         "prior_release_revisions": [
           {
@@ -1283,6 +1331,12 @@
             "bytes": 2478,
             "git_blob_sha": "a45f06e28e04d7dfd8632bf7ad59a2e61b7372a3",
             "commit": "2eadc411d9cbdfe9e3743c51df2e4027d66ffa96"
+          },
+          {
+            "commit": "5f55b9770a713176bd53bc16a0be1ec6812cade8",
+            "sha256": "0ebc5303e1ad174259cba33fb6bc0bd230c543fd512f81b6434a87acad1d4294",
+            "bytes": 2478,
+            "git_blob_sha": "1793d3a6f649b0710ba26525e3815581f6f0ee19"
           }
         ]
       }
@@ -1369,14 +1423,14 @@
       {
         "path": "raw/swift-hyena.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
-        "sha256": "69f842fcaf4b29bd932e497dc972caee61e95d0917e48f55642098ee0a42a5fc",
-        "bytes": 54273,
-        "git_blob_sha": "b68352842bb3cb5680d014bf068ab0edf85e2fff",
+        "sha256": "8486aa2b43aef1cee4425f7421aba466067f46321e15325a75422ad69df2eb8e",
+        "bytes": 56724,
+        "git_blob_sha": "d7f062d71317b2cfa693ca7a21f8a2ddf25f43fd",
         "prior_release_revision": {
-          "commit": "57d10c74f9b949849b841106b852065546b11ee2",
-          "sha256": "091a8b57542dcbfd6237272e51360c46b27501b62fe59100d113b097e1ea8cb3",
-          "bytes": 53309,
-          "git_blob_sha": "4302b55a683a85d3a4b9cb16058c9a5a6b99b397"
+          "sha256": "69f842fcaf4b29bd932e497dc972caee61e95d0917e48f55642098ee0a42a5fc",
+          "bytes": 54273,
+          "git_blob_sha": "b68352842bb3cb5680d014bf068ab0edf85e2fff",
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
         },
         "prior_release_revisions": [
           {
@@ -1390,20 +1444,26 @@
             "sha256": "98e921a8e222e02f668c445f436a8dd3fcd0e42fadc2d6212b601ddc31219417",
             "bytes": 52483,
             "git_blob_sha": "3a91a87795f7ad41a50d8ecb361e04900a640ac9"
+          },
+          {
+            "commit": "57d10c74f9b949849b841106b852065546b11ee2",
+            "sha256": "091a8b57542dcbfd6237272e51360c46b27501b62fe59100d113b097e1ea8cb3",
+            "bytes": 53309,
+            "git_blob_sha": "4302b55a683a85d3a4b9cb16058c9a5a6b99b397"
           }
         ]
       },
       {
         "path": "raw/topaz-bass.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-        "sha256": "37cde932e0b0e0bbd18be125ae15a32d05ff5dc1df7482942813b170136945b8",
-        "bytes": 13399,
-        "git_blob_sha": "f1b259af562246b9d80043f2b81e839538e44790",
+        "sha256": "9485f45a9cd105897a3a7ab91a0c34d2a9ff4b431b033df99bbde32118c8ee30",
+        "bytes": 14291,
+        "git_blob_sha": "2203378887bf09db23c4a84467f332805c248e0c",
         "prior_release_revision": {
-          "commit": "57d10c74f9b949849b841106b852065546b11ee2",
-          "sha256": "990f29341860f36708b6ab4eac7e15512062fcd0cea0d6bca78cb351c4878d4b",
-          "bytes": 13200,
-          "git_blob_sha": "a7c0cfb84b0cb99c4370b32b0bbb11117a57f3f8"
+          "sha256": "37cde932e0b0e0bbd18be125ae15a32d05ff5dc1df7482942813b170136945b8",
+          "bytes": 13399,
+          "git_blob_sha": "f1b259af562246b9d80043f2b81e839538e44790",
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
         },
         "prior_release_revisions": [
           {
@@ -1423,6 +1483,12 @@
             "sha256": "e844ec180b97d1028bf2d398b7befff572a59cca4a923de667882bb9afd0f5cc",
             "bytes": 13101,
             "git_blob_sha": "e719a194a94f675521ba54b170755407cd18de35"
+          },
+          {
+            "commit": "57d10c74f9b949849b841106b852065546b11ee2",
+            "sha256": "990f29341860f36708b6ab4eac7e15512062fcd0cea0d6bca78cb351c4878d4b",
+            "bytes": 13200,
+            "git_blob_sha": "a7c0cfb84b0cb99c4370b32b0bbb11117a57f3f8"
           }
         ]
       },
@@ -1450,14 +1516,14 @@
       {
         "path": "tests/test_scientific_engineering_cinema.py",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_scientific_engineering_cinema.py",
-        "sha256": "832e2fdaba9e15ac29e7e5cf1d54ceb46c84ccaa0fe4d95d63e351acf4dfbc1b",
+        "sha256": "e5f717b64373cf15866c5c1b9bb5b4fda0cc2dae62aa5425b3a96bca3f455b4f",
         "bytes": 5064,
-        "git_blob_sha": "e29a77b74ee137bf11bad9e0cfe4241c11928f97",
+        "git_blob_sha": "6f3bd76b85cf2cad89060d8307ee90762cb2d1b3",
         "prior_release_revision": {
-          "commit": "5f55b9770a713176bd53bc16a0be1ec6812cade8",
-          "sha256": "6636316a59dd1b77ed6a2dafa60581540a32aa9d433afeb92c815159358ddfd0",
+          "sha256": "832e2fdaba9e15ac29e7e5cf1d54ceb46c84ccaa0fe4d95d63e351acf4dfbc1b",
           "bytes": 5064,
-          "git_blob_sha": "a2613cb9893ee13f50baa125b3c55630a48308ac"
+          "git_blob_sha": "e29a77b74ee137bf11bad9e0cfe4241c11928f97",
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
         },
         "prior_release_revisions": [
           {
@@ -1465,6 +1531,12 @@
             "bytes": 5064,
             "git_blob_sha": "8857445d7199815c2b60ad6640d1aab9e830d09b",
             "commit": "2eadc411d9cbdfe9e3743c51df2e4027d66ffa96"
+          },
+          {
+            "commit": "5f55b9770a713176bd53bc16a0be1ec6812cade8",
+            "sha256": "6636316a59dd1b77ed6a2dafa60581540a32aa9d433afeb92c815159358ddfd0",
+            "bytes": 5064,
+            "git_blob_sha": "a2613cb9893ee13f50baa125b3c55630a48308ac"
           }
         ]
       }
@@ -1517,14 +1589,14 @@
       {
         "path": "raw/topaz-bass.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-        "sha256": "37cde932e0b0e0bbd18be125ae15a32d05ff5dc1df7482942813b170136945b8",
-        "bytes": 13399,
-        "git_blob_sha": "f1b259af562246b9d80043f2b81e839538e44790",
+        "sha256": "9485f45a9cd105897a3a7ab91a0c34d2a9ff4b431b033df99bbde32118c8ee30",
+        "bytes": 14291,
+        "git_blob_sha": "2203378887bf09db23c4a84467f332805c248e0c",
         "prior_release_revision": {
-          "commit": "57d10c74f9b949849b841106b852065546b11ee2",
-          "sha256": "990f29341860f36708b6ab4eac7e15512062fcd0cea0d6bca78cb351c4878d4b",
-          "bytes": 13200,
-          "git_blob_sha": "a7c0cfb84b0cb99c4370b32b0bbb11117a57f3f8"
+          "sha256": "37cde932e0b0e0bbd18be125ae15a32d05ff5dc1df7482942813b170136945b8",
+          "bytes": 13399,
+          "git_blob_sha": "f1b259af562246b9d80043f2b81e839538e44790",
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
         },
         "prior_release_revisions": [
           {
@@ -1544,20 +1616,26 @@
             "sha256": "e844ec180b97d1028bf2d398b7befff572a59cca4a923de667882bb9afd0f5cc",
             "bytes": 13101,
             "git_blob_sha": "e719a194a94f675521ba54b170755407cd18de35"
+          },
+          {
+            "commit": "57d10c74f9b949849b841106b852065546b11ee2",
+            "sha256": "990f29341860f36708b6ab4eac7e15512062fcd0cea0d6bca78cb351c4878d4b",
+            "bytes": 13200,
+            "git_blob_sha": "a7c0cfb84b0cb99c4370b32b0bbb11117a57f3f8"
           }
         ]
       },
       {
         "path": "tests/test_programmatic_cinema_entrypoint.py",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_programmatic_cinema_entrypoint.py",
-        "sha256": "cb5c1008b37402feed0ccb4c4177d69cf0a4c77591bb1fad836fcdf3f9b3413d",
+        "sha256": "de8ff0b7d264fe13d45252ad2153fbdea129509028f2b0a0e8c9275c441105e2",
         "bytes": 3331,
-        "git_blob_sha": "d42fbfaa7b4758a2df12a61d32692ac25b61c1d6",
+        "git_blob_sha": "51b6234c4abf6871ce05baf288d98c8c972fb4b4",
         "prior_release_revision": {
-          "commit": "5f55b9770a713176bd53bc16a0be1ec6812cade8",
-          "sha256": "a5fc13ec29d663d9449e09f4b8b29df8c3ba60837e88e195b3dc2ab54b2a3b62",
+          "sha256": "cb5c1008b37402feed0ccb4c4177d69cf0a4c77591bb1fad836fcdf3f9b3413d",
           "bytes": 3331,
-          "git_blob_sha": "297204f2ce5bb53a276d2e54cf7bd3f2aebae782"
+          "git_blob_sha": "d42fbfaa7b4758a2df12a61d32692ac25b61c1d6",
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
         },
         "prior_release_revisions": [
           {
@@ -1565,6 +1643,12 @@
             "bytes": 3331,
             "git_blob_sha": "ff1154c04b3024e36d943dadbe3e0a1c07231407",
             "commit": "2eadc411d9cbdfe9e3743c51df2e4027d66ffa96"
+          },
+          {
+            "commit": "5f55b9770a713176bd53bc16a0be1ec6812cade8",
+            "sha256": "a5fc13ec29d663d9449e09f4b8b29df8c3ba60837e88e195b3dc2ab54b2a3b62",
+            "bytes": 3331,
+            "git_blob_sha": "297204f2ce5bb53a276d2e54cf7bd3f2aebae782"
           }
         ]
       }
@@ -1616,14 +1700,14 @@
       {
         "path": "raw/topaz-bass.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-        "sha256": "37cde932e0b0e0bbd18be125ae15a32d05ff5dc1df7482942813b170136945b8",
-        "bytes": 13399,
-        "git_blob_sha": "f1b259af562246b9d80043f2b81e839538e44790",
+        "sha256": "9485f45a9cd105897a3a7ab91a0c34d2a9ff4b431b033df99bbde32118c8ee30",
+        "bytes": 14291,
+        "git_blob_sha": "2203378887bf09db23c4a84467f332805c248e0c",
         "prior_release_revision": {
-          "commit": "57d10c74f9b949849b841106b852065546b11ee2",
-          "sha256": "990f29341860f36708b6ab4eac7e15512062fcd0cea0d6bca78cb351c4878d4b",
-          "bytes": 13200,
-          "git_blob_sha": "a7c0cfb84b0cb99c4370b32b0bbb11117a57f3f8"
+          "sha256": "37cde932e0b0e0bbd18be125ae15a32d05ff5dc1df7482942813b170136945b8",
+          "bytes": 13399,
+          "git_blob_sha": "f1b259af562246b9d80043f2b81e839538e44790",
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
         },
         "prior_release_revisions": [
           {
@@ -1643,20 +1727,26 @@
             "sha256": "e844ec180b97d1028bf2d398b7befff572a59cca4a923de667882bb9afd0f5cc",
             "bytes": 13101,
             "git_blob_sha": "e719a194a94f675521ba54b170755407cd18de35"
+          },
+          {
+            "commit": "57d10c74f9b949849b841106b852065546b11ee2",
+            "sha256": "990f29341860f36708b6ab4eac7e15512062fcd0cea0d6bca78cb351c4878d4b",
+            "bytes": 13200,
+            "git_blob_sha": "a7c0cfb84b0cb99c4370b32b0bbb11117a57f3f8"
           }
         ]
       },
       {
         "path": "raw/README.md",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/README.md",
-        "sha256": "a4d2eff06e674135fd857b6551a35f1295c8ff0a9e860a05f0e6646480ed9174",
-        "bytes": 20726,
-        "git_blob_sha": "baefc5068b4ba701a6028852bce55b92eb1b58b2",
+        "sha256": "66e2823e6d1afbc609aa164548f5a6222652931d2033e541ba0f7bbd04522559",
+        "bytes": 21715,
+        "git_blob_sha": "fe6ad9304850b77dd55e2a0c424bcdeef9a6e47d",
         "prior_release_revision": {
-          "commit": "5f55b9770a713176bd53bc16a0be1ec6812cade8",
-          "sha256": "d1e83a4e6f44d42515d6565953c2bfe0916d1abf954c110356d04907b3da139f",
-          "bytes": 19061,
-          "git_blob_sha": "f60d200e1f92faa2f0be9c0ae0634a09d74173b2"
+          "sha256": "a4d2eff06e674135fd857b6551a35f1295c8ff0a9e860a05f0e6646480ed9174",
+          "bytes": 20726,
+          "git_blob_sha": "baefc5068b4ba701a6028852bce55b92eb1b58b2",
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
         },
         "prior_release_revisions": [
           {
@@ -1664,6 +1754,12 @@
             "sha256": "5b21d653e1a506ee4bbf6f9e0fb0f5b310376a825a4aabbcf5ea5e67ea51d386",
             "bytes": 17718,
             "git_blob_sha": "4b55d441cafeb8c9d66be4c9da289bd973da2b67"
+          },
+          {
+            "commit": "5f55b9770a713176bd53bc16a0be1ec6812cade8",
+            "sha256": "d1e83a4e6f44d42515d6565953c2bfe0916d1abf954c110356d04907b3da139f",
+            "bytes": 19061,
+            "git_blob_sha": "f60d200e1f92faa2f0be9c0ae0634a09d74173b2"
           }
         ]
       },
@@ -1825,14 +1921,14 @@
       {
         "path": "tests/test_camera_lens.py",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_camera_lens.py",
-        "sha256": "fb5e7ce18ecc4d70fb8c6a74e836dc2dda192ff82a878c9fd2cd4ca4afbe86af",
+        "sha256": "9cd2f26e222f556ae5cfa39c9f81994efd81f772b49b49ac04d5138e5d919a28",
         "bytes": 4335,
-        "git_blob_sha": "20dd8386526bad1c114b466464787c1ea367399c",
+        "git_blob_sha": "2f89949fe64ba9531861aa4500e7f74075d8ab27",
         "prior_release_revision": {
-          "commit": "57d10c74f9b949849b841106b852065546b11ee2",
-          "sha256": "0b6fcb9c25593407bfe896b19ad005df46f1e4a048c5f938c5fb0ac2dbc3c81c",
+          "sha256": "fb5e7ce18ecc4d70fb8c6a74e836dc2dda192ff82a878c9fd2cd4ca4afbe86af",
           "bytes": 4335,
-          "git_blob_sha": "0304b3e7104a619b6a404adc501301e22281d66a"
+          "git_blob_sha": "20dd8386526bad1c114b466464787c1ea367399c",
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
         },
         "prior_release_revisions": [
           {
@@ -1840,6 +1936,12 @@
             "sha256": "df3555bfda6d4c7b6fce0f10d1efb8013b208c4f3684416aac0ccb17e1c04ae1",
             "bytes": 4210,
             "git_blob_sha": "41c0f13938a003af953410509fe6ef24e14e1c7e"
+          },
+          {
+            "commit": "57d10c74f9b949849b841106b852065546b11ee2",
+            "sha256": "0b6fcb9c25593407bfe896b19ad005df46f1e4a048c5f938c5fb0ac2dbc3c81c",
+            "bytes": 4335,
+            "git_blob_sha": "0304b3e7104a619b6a404adc501301e22281d66a"
           }
         ]
       },
@@ -1859,14 +1961,14 @@
       {
         "path": "raw/swift-hyena.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
-        "sha256": "69f842fcaf4b29bd932e497dc972caee61e95d0917e48f55642098ee0a42a5fc",
-        "bytes": 54273,
-        "git_blob_sha": "b68352842bb3cb5680d014bf068ab0edf85e2fff",
+        "sha256": "8486aa2b43aef1cee4425f7421aba466067f46321e15325a75422ad69df2eb8e",
+        "bytes": 56724,
+        "git_blob_sha": "d7f062d71317b2cfa693ca7a21f8a2ddf25f43fd",
         "prior_release_revision": {
-          "commit": "57d10c74f9b949849b841106b852065546b11ee2",
-          "sha256": "091a8b57542dcbfd6237272e51360c46b27501b62fe59100d113b097e1ea8cb3",
-          "bytes": 53309,
-          "git_blob_sha": "4302b55a683a85d3a4b9cb16058c9a5a6b99b397"
+          "sha256": "69f842fcaf4b29bd932e497dc972caee61e95d0917e48f55642098ee0a42a5fc",
+          "bytes": 54273,
+          "git_blob_sha": "b68352842bb3cb5680d014bf068ab0edf85e2fff",
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
         },
         "prior_release_revisions": [
           {
@@ -1874,20 +1976,26 @@
             "sha256": "98e921a8e222e02f668c445f436a8dd3fcd0e42fadc2d6212b601ddc31219417",
             "bytes": 52483,
             "git_blob_sha": "3a91a87795f7ad41a50d8ecb361e04900a640ac9"
+          },
+          {
+            "commit": "57d10c74f9b949849b841106b852065546b11ee2",
+            "sha256": "091a8b57542dcbfd6237272e51360c46b27501b62fe59100d113b097e1ea8cb3",
+            "bytes": 53309,
+            "git_blob_sha": "4302b55a683a85d3a4b9cb16058c9a5a6b99b397"
           }
         ]
       },
       {
         "path": "raw/topaz-bass.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-        "sha256": "37cde932e0b0e0bbd18be125ae15a32d05ff5dc1df7482942813b170136945b8",
-        "bytes": 13399,
-        "git_blob_sha": "f1b259af562246b9d80043f2b81e839538e44790",
+        "sha256": "9485f45a9cd105897a3a7ab91a0c34d2a9ff4b431b033df99bbde32118c8ee30",
+        "bytes": 14291,
+        "git_blob_sha": "2203378887bf09db23c4a84467f332805c248e0c",
         "prior_release_revision": {
-          "commit": "57d10c74f9b949849b841106b852065546b11ee2",
-          "sha256": "990f29341860f36708b6ab4eac7e15512062fcd0cea0d6bca78cb351c4878d4b",
-          "bytes": 13200,
-          "git_blob_sha": "a7c0cfb84b0cb99c4370b32b0bbb11117a57f3f8"
+          "sha256": "37cde932e0b0e0bbd18be125ae15a32d05ff5dc1df7482942813b170136945b8",
+          "bytes": 13399,
+          "git_blob_sha": "f1b259af562246b9d80043f2b81e839538e44790",
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
         },
         "prior_release_revisions": [
           {
@@ -1895,6 +2003,12 @@
             "sha256": "e844ec180b97d1028bf2d398b7befff572a59cca4a923de667882bb9afd0f5cc",
             "bytes": 13101,
             "git_blob_sha": "e719a194a94f675521ba54b170755407cd18de35"
+          },
+          {
+            "commit": "57d10c74f9b949849b841106b852065546b11ee2",
+            "sha256": "990f29341860f36708b6ab4eac7e15512062fcd0cea0d6bca78cb351c4878d4b",
+            "bytes": 13200,
+            "git_blob_sha": "a7c0cfb84b0cb99c4370b32b0bbb11117a57f3f8"
           }
         ]
       },
@@ -1922,9 +2036,15 @@
       {
         "path": "engine/rights.py",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/engine/rights.py",
-        "sha256": "e76499368e2906d9db61540632c18b239ad12d322885d4abeaac2ebfa38bc089",
-        "bytes": 7953,
-        "git_blob_sha": "bb13681134c063682358d4fd2b3ea1e27b2969fb"
+        "sha256": "093aae1c3dd5559de7e57f91be75d8944afd9c77d5f68cb0b08a4d8107029af3",
+        "bytes": 8107,
+        "git_blob_sha": "d4cf7be5905bc312d1beca63ffaf5cf55f5d3ff3",
+        "prior_release_revision": {
+          "sha256": "e76499368e2906d9db61540632c18b239ad12d322885d4abeaac2ebfa38bc089",
+          "bytes": 7953,
+          "git_blob_sha": "bb13681134c063682358d4fd2b3ea1e27b2969fb",
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
+        }
       },
       {
         "path": "engine/rigging.py",
@@ -1942,15 +2062,23 @@
       {
         "path": "tests/test_camera_rigging.py",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_camera_rigging.py",
-        "sha256": "cd8f324f465c6b22d4301ca994ae686cb44f7918a010529bae4ff701e16b9abe",
+        "sha256": "4504c26f900262c0623f9bc7841396925384b989d3c0c9854d925e78393ed0c1",
         "bytes": 8124,
-        "git_blob_sha": "c6a58264d48f24886f3049dc469cea20d8983383",
+        "git_blob_sha": "b319be4889337b7a4ad47fe21d76e70a206938fd",
         "prior_release_revision": {
-          "commit": "57d10c74f9b949849b841106b852065546b11ee2",
-          "sha256": "ef4885edee48d6f278421f3a22f16262916ae852549903ac52e2847be6ebb23b",
-          "bytes": 6443,
-          "git_blob_sha": "996deb4c5c3d909eaac00a93dc5005bba3a87b70"
-        }
+          "sha256": "cd8f324f465c6b22d4301ca994ae686cb44f7918a010529bae4ff701e16b9abe",
+          "bytes": 8124,
+          "git_blob_sha": "c6a58264d48f24886f3049dc469cea20d8983383",
+          "commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
+        },
+        "prior_release_revisions": [
+          {
+            "commit": "57d10c74f9b949849b841106b852065546b11ee2",
+            "sha256": "ef4885edee48d6f278421f3a22f16262916ae852549903ac52e2847be6ebb23b",
+            "bytes": 6443,
+            "git_blob_sha": "996deb4c5c3d909eaac00a93dc5005bba3a87b70"
+          }
+        ]
       }
     ],
     "rig_count": 24,
@@ -1971,5 +2099,270 @@
       "corrected_render_validation": "NOT_RUN",
       "compiler_validation": "bounded lexical translation; human semantic review required"
     }
+  },
+  "viral_narrative": {
+    "module_id": "19",
+    "version": "1.0.0",
+    "director_version": "5.8",
+    "activation": "SELECTIVE_OR_EXPLICIT_STANDALONE",
+    "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/viral-engine.txt",
+    "legacy_fallback": null,
+    "mode_default": "HYBRID",
+    "artist_mode_default": "SIGNATURE",
+    "modes": [
+      "CINEMATIC",
+      "VIRAL",
+      "HYBRID",
+      "SIGNATURE"
+    ],
+    "archetype_count": 10,
+    "subengine_count": 6,
+    "vps_dimension_count": 9,
+    "execution_enabled": false,
+    "render_validation": "NOT_RUN",
+    "performance_validation": "NOT_MEASURED",
+    "verified_case_count": 0,
+    "status": "DESIGN_RELEASE",
+    "assets": [
+      {
+        "path": "CHANGELOG.md",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/CHANGELOG.md",
+        "sha256": "d4322fdce49f4224b6e3e87ad4bda798c006b9327efd2886e761707ce97d5be6",
+        "bytes": 2113,
+        "git_blob_sha": "9f0df59026e4df624109742665954b7ab839bdaf"
+      },
+      {
+        "path": "README.md",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/README.md",
+        "sha256": "cc7746e924bf7f296acc62bc3c0660a143852e74612eda55d59eb2a2804ff606",
+        "bytes": 4380,
+        "git_blob_sha": "da27850c716eb9536f320154b4eca5887e2cc5bf"
+      },
+      {
+        "path": "README.zh-TW.md",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/README.zh-TW.md",
+        "sha256": "666aa2cf1fcb638f4386c66e1e0f231f655325d06f05d2618a7b08b2b5bac3f7",
+        "bytes": 2684,
+        "git_blob_sha": "577c1b0e717e84329cda6ab73cf3818d9446ac6e"
+      },
+      {
+        "path": "engine/rights.py",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/engine/rights.py",
+        "sha256": "093aae1c3dd5559de7e57f91be75d8944afd9c77d5f68cb0b08a4d8107029af3",
+        "bytes": 8107,
+        "git_blob_sha": "d4cf7be5905bc312d1beca63ffaf5cf55f5d3ff3"
+      },
+      {
+        "path": "engine/viral_score.py",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/engine/viral_score.py",
+        "sha256": "931f23aa7d21fe596a865d8075482a4a8e6a6bc2bf7a54184bf26f4a6d4ac0c9",
+        "bytes": 3109,
+        "git_blob_sha": "4dad70b6e6fb9599f778463ea08d71b73008f1bf"
+      },
+      {
+        "path": "llms.txt",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/llms.txt",
+        "sha256": "02dcaf4c08beb66b6550f250f0ff3b4dd92d265c9e9e41579902e794303da478",
+        "bytes": 1659,
+        "git_blob_sha": "a90097a83fa2d182f5efc2a50b89589193bc59d8"
+      },
+      {
+        "path": "raw/README.md",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/README.md",
+        "sha256": "66e2823e6d1afbc609aa164548f5a6222652931d2033e541ba0f7bbd04522559",
+        "bytes": 21715,
+        "git_blob_sha": "fe6ad9304850b77dd55e2a0c424bcdeef9a6e47d"
+      },
+      {
+        "path": "raw/swift-hyena.txt",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
+        "sha256": "8486aa2b43aef1cee4425f7421aba466067f46321e15325a75422ad69df2eb8e",
+        "bytes": 56724,
+        "git_blob_sha": "d7f062d71317b2cfa693ca7a21f8a2ddf25f43fd"
+      },
+      {
+        "path": "raw/topaz-bass.txt",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
+        "sha256": "9485f45a9cd105897a3a7ab91a0c34d2a9ff4b431b033df99bbde32118c8ee30",
+        "bytes": 14291,
+        "git_blob_sha": "2203378887bf09db23c4a84467f332805c248e0c"
+      },
+      {
+        "path": "raw/viral-engine.txt",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/viral-engine.txt",
+        "sha256": "44b7661b12f46b93e760a9b5079ec9eb8c5fc337590124068bb384a906258859",
+        "bytes": 10512,
+        "git_blob_sha": "1c6830e64587e6d635fa734647f42fe473803ab3"
+      },
+      {
+        "path": "tests/test_camera_lens.py",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_camera_lens.py",
+        "sha256": "9cd2f26e222f556ae5cfa39c9f81994efd81f772b49b49ac04d5138e5d919a28",
+        "bytes": 4335,
+        "git_blob_sha": "2f89949fe64ba9531861aa4500e7f74075d8ab27"
+      },
+      {
+        "path": "tests/test_camera_rigging.py",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_camera_rigging.py",
+        "sha256": "4504c26f900262c0623f9bc7841396925384b989d3c0c9854d925e78393ed0c1",
+        "bytes": 8124,
+        "git_blob_sha": "b319be4889337b7a4ad47fe21d76e70a206938fd"
+      },
+      {
+        "path": "tests/test_cinematic_visual_language.py",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_cinematic_visual_language.py",
+        "sha256": "1a8e545da3b57b728af871c232de29547803ad853bf16925f2a0e9798f4c4b28",
+        "bytes": 2039,
+        "git_blob_sha": "bd78efba8436645f36307b254f8683fc434aa32d"
+      },
+      {
+        "path": "tests/test_logo_intro.py",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_logo_intro.py",
+        "sha256": "2706e13876154f4eaaf74a5bb616b62df6e9de08849e4fd7bbfc3952a08b2548",
+        "bytes": 2478,
+        "git_blob_sha": "031e9d30db3a5aba0801d042e4cf1a527bf26637"
+      },
+      {
+        "path": "tests/test_programmatic_cinema.py",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_programmatic_cinema.py",
+        "sha256": "7cf7564fbb24e971a1c1a1b59ab6362dab743b0ba9b60a423f44d8ebbc98027b",
+        "bytes": 3913,
+        "git_blob_sha": "597ac08ef12fc6d922e567083aecda4a83ec5379"
+      },
+      {
+        "path": "tests/test_programmatic_cinema_entrypoint.py",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_programmatic_cinema_entrypoint.py",
+        "sha256": "de8ff0b7d264fe13d45252ad2153fbdea129509028f2b0a0e8c9275c441105e2",
+        "bytes": 3331,
+        "git_blob_sha": "51b6234c4abf6871ce05baf288d98c8c972fb4b4"
+      },
+      {
+        "path": "tests/test_scientific_engineering_cinema.py",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_scientific_engineering_cinema.py",
+        "sha256": "e5f717b64373cf15866c5c1b9bb5b4fda0cc2dae62aa5425b3a96bca3f455b4f",
+        "bytes": 5064,
+        "git_blob_sha": "6f3bd76b85cf2cad89060d8307ee90762cb2d1b3"
+      },
+      {
+        "path": "tests/test_viral_narrative.py",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/tests/test_viral_narrative.py",
+        "sha256": "287fc7cf1cf6a792049b2f4b5b155f1b40953506ce81c3c8a9827059b431f04e",
+        "bytes": 6332,
+        "git_blob_sha": "42845b1b6dfafbaf0bdc35d143313ab90637cdb6"
+      },
+      {
+        "path": "viral-narrative-engine/ENGINE_SPEC.md",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/ENGINE_SPEC.md",
+        "sha256": "2143c61ceff6a29172c65989aeea8e99c927508e96a12d31b6842e26482dcb45",
+        "bytes": 3132,
+        "git_blob_sha": "785a96d849490ed2dda0ddc99e4d68d865d09c77"
+      },
+      {
+        "path": "viral-narrative-engine/README.md",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/README.md",
+        "sha256": "bd91a236d08e4dee0b3339c845c0ec17ecda17c383bad6afed5dd45e6001932a",
+        "bytes": 1216,
+        "git_blob_sha": "12ad7b6f9b5523b6366bb3ba9ca72fd7e031420d"
+      },
+      {
+        "path": "viral-narrative-engine/case-studies/unverified/README.md",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/case-studies/unverified/README.md",
+        "sha256": "37c1dd99e26ef2468edac4aed5de10a20d341c9d98238a9164415b70bb914abd",
+        "bytes": 560,
+        "git_blob_sha": "8822474995386ec288993edcb92417f164ce358c"
+      },
+      {
+        "path": "viral-narrative-engine/case-studies/verified/README.md",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/case-studies/verified/README.md",
+        "sha256": "c9790cc1a53ebba43825dacf1001bf3647a22afc078c90b285fd7642bd8e6f8c",
+        "bytes": 333,
+        "git_blob_sha": "2ea0ac18f0ab05f8c72a7143c7041d6f5fa8706a"
+      },
+      {
+        "path": "viral-narrative-engine/contrast-matrix.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/contrast-matrix.json",
+        "sha256": "c070d8f06eb37bf9f69e3f7532ed9cadd40aac39b840cf6b40f5df19a569f540",
+        "bytes": 1193,
+        "git_blob_sha": "8dddb1ec0e23e5dd766cb2245ebbeadc86fd650b"
+      },
+      {
+        "path": "viral-narrative-engine/copyright-authenticity-gate.md",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/copyright-authenticity-gate.md",
+        "sha256": "4ab0192312ae07ffbc3ccfc6790f0f5ddd052c54a8f261242cc84a52fccfc268",
+        "bytes": 1550,
+        "git_blob_sha": "c0ed4727780e9c0d6de10b021ef2620f7dc816d6"
+      },
+      {
+        "path": "viral-narrative-engine/hook-library.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/hook-library.json",
+        "sha256": "0b0e737ae72d667cd05483e70ea3c1ed8063141e0de53dd9803bfecdbaa93a63",
+        "bytes": 1428,
+        "git_blob_sha": "29dd0ef1bd77a6597401e90e4807c9779339ca94"
+      },
+      {
+        "path": "viral-narrative-engine/mutation-engine.md",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/mutation-engine.md",
+        "sha256": "5852d18e94d85818cb3ab03ad4f1b78ab281bb376418541acd22d55c775c87d3",
+        "bytes": 1384,
+        "git_blob_sha": "74a16dfc1c0c24c06306df2d8b832449243bab85"
+      },
+      {
+        "path": "viral-narrative-engine/narrative-archetypes.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/narrative-archetypes.json",
+        "sha256": "52b58fcdea1327ac0108170bf0d2a653b941bb0015fdfce16ae06d832f46cd58",
+        "bytes": 7233,
+        "git_blob_sha": "11536cb43948ebdcb654a98a4b6c2d1e602b74fc"
+      },
+      {
+        "path": "viral-narrative-engine/performance-feedback.md",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/performance-feedback.md",
+        "sha256": "1cb8eef88a4d85e5a3d5ebddd7abded0ac78413ebe8f0cac3b698b6b1de8740e",
+        "bytes": 1071,
+        "git_blob_sha": "266d0c9758fed4127a4a1fd65a5b86a1c0552cac"
+      },
+      {
+        "path": "viral-narrative-engine/platform-adaptation.md",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/platform-adaptation.md",
+        "sha256": "d6f05c35d1ccd478b5244d3088bb25a2673315a5d2164550958675df2e74e735",
+        "bytes": 1282,
+        "git_blob_sha": "88ed7c295a9098e88d443875c0b498b5efe92bb0"
+      },
+      {
+        "path": "viral-narrative-engine/retention-patterns.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/retention-patterns.json",
+        "sha256": "dc55cf20607ee312def64df5294b517e2a4d4ad1590783447bb05761d19dc851",
+        "bytes": 1375,
+        "git_blob_sha": "87dd8b97e2979b04bdec730972b3673c92917bcb"
+      },
+      {
+        "path": "viral-narrative-engine/shareability-model.md",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/shareability-model.md",
+        "sha256": "eeb5fe81d5a54ca5c793abe5724aea3c5dae031d9b409272e683ef6ebb90e6f6",
+        "bytes": 552,
+        "git_blob_sha": "41fbfefd529fa83048842963f5f9210b01175f55"
+      },
+      {
+        "path": "viral-narrative-engine/tests/acceptance-tests.md",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/tests/acceptance-tests.md",
+        "sha256": "35aca35a94b8a43a71f3d49482c094b7cedeab94b76c88b348da5c21e746c941",
+        "bytes": 1473,
+        "git_blob_sha": "b4a7106902cb465cee6efb40ccc34cec8e8ec3b5"
+      },
+      {
+        "path": "viral-narrative-engine/twist-library.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/twist-library.json",
+        "sha256": "026fe01032f645bfaa820ada58700a9074dcabf01127dfaae01b5c5b00a5df31",
+        "bytes": 1289,
+        "git_blob_sha": "d3022790f935115fb697dc946860aba9eb95e6ad"
+      },
+      {
+        "path": "viral-narrative-engine/viral-potential-score.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/viral-narrative-engine/viral-potential-score.json",
+        "sha256": "d27b6c85b633a41565551fe974f2a062952d97802cc5fb0cf5ec386e731ec9fd",
+        "bytes": 1522,
+        "git_blob_sha": "d9e5faeb959f5138638c74d9c03a5ef4d3409849"
+      }
+    ],
+    "baseline_commit": "9585e9e35de5d9afae573ff4775c8b4778e7d97c"
   }
 }

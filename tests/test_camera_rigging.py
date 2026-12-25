@@ -163,7 +163,7 @@ class RiggingGate(unittest.TestCase):
         for p in ("raw/swift-hyena.txt", "raw/programmatic-cinema-entrypoint.txt", "raw/topaz-bass.txt"):
             self.assertIn("RIG-01–24", read(p))
             self.assertIn("S0–S5", read(p))
-        self.assertIn("DIRECTOR ENGINE: 5.7", read("raw/swift-hyena.txt"))
+        self.assertIn("DIRECTOR ENGINE: 5.8", read("raw/swift-hyena.txt"))
 
 if __name__ == "__main__":
     unittest.main()

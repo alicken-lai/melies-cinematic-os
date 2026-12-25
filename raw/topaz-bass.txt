@@ -77,6 +77,10 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/camera-lens-engine.txt
 REQUIRED for every generated video shot, ten-dimensional optical or graphic decision per actual shot; purposeful depth, focus, spatial layers, 24 support options RIG-01–24 and independent stability S0–S5 plus visible cue; mandatory Invisible Camera Protocol translates internal equipment into viewpoint movement/stability, excludes unintended visible filming equipment/reflections, and preserves intentional story props; no generation-ready prompt without CAMERA GATE. No legacy fallback, no external execution. Static poster, audio-only and non-generated fixed poster-video exempt.
 
+19｜Viral Narrative Intelligence Engine v1.0
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/viral-engine.txt
+10 VN narrative archetypes, six subengines, 9-dimension VPS rubric and hard gates. HYBRID default for audience-facing trailer planning; explicit CINEMATIC/VIRAL/SIGNATURE/OFF; no legacy fallback; independent idea planning or selective director retrieval. Camera Gate/ICP, locks, Audio-First, DD-FAST and no auto-publishing preserved. Actual performance NOT_MEASURED.
+
 ACTIVATION ENTRYPOINTS
 
 LinkedIn Strategic Content Engine v2.1
@@ -85,7 +89,7 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 Movie Poster Engine v4.1
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt
 
-MÉLIÈS Cinematic Director Engine v5.7
+MÉLIÈS Cinematic Director Engine v5.8
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt
 
 PROGRAMMATIC EXPLAINER CINEMA ENTRYPOINT v1.0
@@ -136,7 +140,7 @@ Read actual content, not merely search snippets.
 
 Verify completeness and version compatibility.
 
-MODULE 10 is conditional: retrieve for narrative/emotion-led work or explicit request, and disclose if unavailable. Director v5.4 is the primary entrypoint; the legacy v4.5 cannot be represented as v5.4.
+MODULE 10 is conditional: retrieve for narrative/emotion-led work or explicit request, and disclose if unavailable. Director v5.8 is the primary entrypoint; the legacy v4.5 cannot be represented as v5.8.
 
 MODULE 11 is conditional: retrieve when production technique improves the film or on explicit request. Default MP-PROMPT; local/hybrid execution requires separate authorization and verified capability, rights and setup. No fallback for this new module. Preserve MODULE 10 and existing templates.
 
@@ -204,3 +208,5 @@ MODULE 15-SE: select for explicit relevant scientific or engineering explainers;
 MODULE 16: explicit logo-intro or brand-ident request only; no automatic trigger for regular movie titles. Approved artwork is authoritative; exact final source mark and hero hold targeted. No source art or protected sound fetched, no execution, no legacy fallback.
 
 MODULE 17: shared sound technique core, no automatic additional audio; 17A is the fourth deliverable (full article + poster MP4), 17B is independent audiobook creation. Standalone immersive sound story remains explicit-only. NT$0 extra budget, rights, silence, no publishing; audio/render validation NOT_RUN.
+
+MODULE 19: audience-facing narrative selective retrieval; standalone viral-engine.txt activation is PLAN_ONLY. Read actual selected original catalog records; disclose unavailable items. No empirical performance, third-party IP or model claims. Preserve all Module 18 v1.2 Camera Gate and ICP, independent workflows, rights and human authorization.

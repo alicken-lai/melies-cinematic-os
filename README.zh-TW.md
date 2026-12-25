@@ -27,6 +27,10 @@ v0.1.0：可稽核的電影知識與提示詞基礎。
 
 這兩個路徑與 `build/private/` 都在 `.gitignore`。審閱用摘錄只留在本機。
 
+## Director v5.8｜Module 19 爆款敘事與傳播智能
+
+[獨立啟動指令](raw/viral-engine.txt)｜[原創敘事知識庫](viral-narrative-engine/README.md)。十種原型、六大子引擎、四種模式與 100 分設計評分；HYBRID 預告片預設，藝術家 IP 為 SIGNATURE，顯式要求優先。保留 Module 18 攝影與隱形攝影機協議、單一英文 Prompt、Audio-First 和既有交付格式。無自動生成、發布、付費或流量保證。
+
 ## 指令
 
 ```bash

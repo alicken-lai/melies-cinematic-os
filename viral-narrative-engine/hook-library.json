@@ -1,0 +1,50 @@
+{
+  "module": "19",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "provenance": "Original project synthesis of generic narrative mechanisms; no third-party footage, wording, protected characters or performance claims imported.",
+  "evidence_status": "DESIGN_HYPOTHESIS",
+  "records": [
+    {
+      "id": "HK01",
+      "name": "異常先現",
+      "method": "先看見一個違反世界常態的事件"
+    },
+    {
+      "id": "HK02",
+      "name": "結果先現",
+      "method": "展示結果，保留可回收的因果疑問"
+    },
+    {
+      "id": "HK03",
+      "name": "認知矛盾",
+      "method": "將兩個可理解但看似不相容的概念並列"
+    },
+    {
+      "id": "HK04",
+      "name": "情緒需求",
+      "method": "一個具體表情或困難令觀眾理解角色想要什麼"
+    },
+    {
+      "id": "HK05",
+      "name": "尺度移位",
+      "method": "同一參照揭露意想不到的大小"
+    },
+    {
+      "id": "HK06",
+      "name": "時間錯位",
+      "method": "同一角色或物件出現不同時間狀態"
+    },
+    {
+      "id": "HK07",
+      "name": "未完成動作",
+      "method": "有明確方向的動作開場，後續完成或變化"
+    },
+    {
+      "id": "HK08",
+      "name": "規則實驗",
+      "method": "可視化世界中的一條規則及其第一個例外"
+    }
+  ],
+  "selection": "Select purposefully, not all; no misleading bait or forced twist."
+}

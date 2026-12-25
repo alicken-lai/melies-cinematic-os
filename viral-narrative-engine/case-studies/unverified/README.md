@@ -1,0 +1,2 @@
+# Hypothesis register
+The owner supplied a trend digest covering ten general short-form narrative mechanisms on 2026-12-25. Its underlying posts, metrics, attribution, provider versions and rights were not independently verified. No third-party wording, names, copyrighted images, clips or numeric claims are retained in the public catalog. The VN01–10 records are original abstractions and original examples, not verified case studies. Verification requires primary URLs, date, metric definitions and rights review before moving case metadata to verified/.

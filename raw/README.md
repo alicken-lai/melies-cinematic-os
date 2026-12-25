@@ -81,6 +81,12 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 - [17B Ebook Audiobook Production Engine](audiobook-engine.txt) is independent: authorized complete book, voice sample/approval, chapter segmentation, resumable batch generation, MP3 chapters, optional full audiobook M4B, no automatic publication.
 - [Module 17 v1.1](cinematic-audio-experience.txt) is shared audio core and retains the original explicitly requested standalone sound story. Existing Director v5.4 and three-piece activation unchanged. Static design integration; no audio or video rendered/tested.
 
+## 2026-12-25 — Director v5.8 / Module 19 Viral Narrative Intelligence
+
+- [Module 19 / standalone activation](viral-engine.txt), [original archetypes and catalogs](../viral-narrative-engine/README.md), six purpose-driven narrative subengines, four modes and an uncalibrated VPS rubric.
+- HYBRID default for audience-facing trailer plans, SIGNATURE for artist IP, explicit mode/disable wins. No forced cut, loop, audio, extra artifact or external execution. Module 18 Camera Gate/ICP and DD-FAST remain mandatory when applicable.
+- No third-party source wording, footage, protected IP, platform metric or model capability claims; design release only. Performance NOT_MEASURED, render NOT_RUN. Existing migration rights and historical revisions unchanged.
+
 ## Active files
 
 | Type | Document | GitHub Raw | ShareNotes fallback |
@@ -110,7 +116,8 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 | module | 18｜Camera & Lens Knowledge Base v1.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/camera-lens-engine.txt) | GitHub only; mandatory for generated video shots |
 | entrypoint | LinkedIn Strategic Content Engine v2.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt) | [Legacy](https://sharenotes.dev/tall-camel/raw) |
 | entrypoint | Movie Poster Engine v4.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt) | [Legacy](https://sharenotes.dev/sharp-condor/raw) |
-| entrypoint | MÉLIÈS Cinematic Director Engine v5.6 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
+| module / entrypoint | 19｜Viral Narrative Intelligence Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/viral-engine.txt) | None (GitHub only) |
+| entrypoint | MÉLIÈS Cinematic Director Engine v5.8 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
 | entrypoint | Programmatic Explainer Cinema Entrypoint v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/programmatic-cinema-entrypoint.txt) | GitHub only |
 | entrypoint | EBOOK SALES ENGINE v2.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt) | [Legacy](https://sharenotes.dev/old-beetle/raw) |
 | entrypoint | Blogger HTML Article Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt) | GitHub only |
@@ -128,3 +135,4 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 - [Module 18 v1.1](camera-lens-engine.txt) adds Module 18-RIG: 24 camera support choices and six independent qualitative stability levels, mandatory per actual generated video shot. The 10-dimensional Camera Gate requires a visible response cue and purpose, not mere codes.
 - Preserve optical/graphic, purposeful depth, single English prompt, 15s/9:16 and existing standalone scopes. GRAPHIC selects a virtual camera; locked-off frames require S0; S0 is compatible with smooth deliberate movement.
 - Existing structured v1.0 plans must migrate support_rig, stability_level and stability_cue in every optics object. Schema, validator, renderer and fixtures updated. Actual rendered validation NOT_RUN.
+

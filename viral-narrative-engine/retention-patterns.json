@@ -1,0 +1,51 @@
+{
+  "module": "19",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "provenance": "Original project synthesis of generic narrative mechanisms; no third-party footage, wording, protected characters or performance claims imported.",
+  "evidence_status": "DESIGN_HYPOTHESIS",
+  "duration_seconds": 15,
+  "adaptive": true,
+  "stages": [
+    {
+      "start": 0,
+      "end": 1.5,
+      "goal": "停止滑動：異常、角色需求或具體事件"
+    },
+    {
+      "start": 1.5,
+      "end": 3,
+      "goal": "提出可理解的疑問"
+    },
+    {
+      "start": 3,
+      "end": 6,
+      "goal": "建立規則或承諾"
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "goal": "進展或選擇升級"
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "goal": "預期被重新理解"
+    },
+    {
+      "start": 12,
+      "end": 14,
+      "goal": "因果性情緒/認知回報"
+    },
+    {
+      "start": 14,
+      "end": 15,
+      "goal": "記憶錨點；必要時預留片名可讀性"
+    }
+  ],
+  "rules": [
+    "One shared timeline with EDR, emotional curve, audio and camera. Scale/merge stages to stated duration; no fixed number of shots.",
+    "Do not force a cut, intense music or a twist per phase. One-take and silence valid. Protect title readability and necessary explanation.",
+    "Beat and view retention are PLANNED until actual measurement."
+  ]
+}

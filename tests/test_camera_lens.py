@@ -83,7 +83,7 @@ class CameraGate(unittest.TestCase):
         for p in ("raw/swift-hyena.txt", "raw/topaz-bass.txt", "raw/programmatic-cinema-entrypoint.txt"):
             self.assertIn("camera-lens-engine.txt", read(p))
         raw = read("raw/swift-hyena.txt")
-        self.assertIn("DIRECTOR ENGINE: 5.7", raw)
+        self.assertIn("DIRECTOR ENGINE: 5.8", raw)
         self.assertIn("MANDATORY CAMERA GATE", raw)
         self.assertIn("SINGLE ENGLISH VIDEO PROMPT", raw)
         self.assertIn("DURATION: 15 SECONDS", raw)

@@ -1,0 +1,165 @@
+{
+  "module": "19",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "provenance": "Original project synthesis of generic narrative mechanisms; no third-party footage, wording, protected characters or performance claims imported.",
+  "evidence_status": "DESIGN_HYPOTHESIS",
+  "records": [
+    {
+      "id": "VN01",
+      "zh": "跨維度穿行",
+      "en": "Transdimensional Journey",
+      "mechanism": "連續性中的視覺新奇與預期",
+      "pattern": "同一物件跨過門檻，在不同世界保留輪廓與運動方向，最後揭露門檻的真正意義。",
+      "design": "單一主角；每次轉換保留形狀、動勢或視線錨點；末次回報最初線索。",
+      "example": "一枚種子穿過紙雕、玻璃、陶土與光點世界，最後回到掌心。",
+      "conditional_module_routes": [
+        "13",
+        "14",
+        "18"
+      ],
+      "guard": "避免照搬既有藝術作品、人物、構圖或他人素材；限制媒材轉場數。"
+    },
+    {
+      "id": "VN02",
+      "zh": "日常史詩化",
+      "en": "Everyday Epic",
+      "mechanism": "共同困境、反差及釋放",
+      "pattern": "把小而真實的阻礙轉為具有因果的宏大行動，讓日常目標始終可辨。",
+      "design": "日常細節先立 stakes；誇張動作仍有目的；以人性或幽默回扣。",
+      "example": "一位工程師把快要失效的備份流程想像成守護最後燈塔的行動。",
+      "conditional_module_routes": [
+        "09",
+        "10",
+        "07",
+        "18"
+      ],
+      "guard": "不羞辱勞工、弱勢或真實個人；不將誇張等同於高速剪輯。"
+    },
+    {
+      "id": "VN03",
+      "zh": "跨時間自我相遇",
+      "en": "Temporal Self Encounter",
+      "mechanism": "自我投射、懷舊、和解",
+      "pattern": "將同一角色的不同生命狀態放在共同空間，讓某次選擇或交接成為情緒回報。",
+      "design": "身份標誌一致；年齡、動作與視線有因果；時間轉換從同一物件或手勢發生。",
+      "example": "一位旅人把年少時留下的未寄信交給未來自己，兩人共同讀完。",
+      "conditional_module_routes": [
+        "10",
+        "12",
+        "14",
+        "18"
+      ],
+      "guard": "有權使用的角色身份；不冒充真實個人；GALADÉA 使用已批准年齡/身份鎖。"
+    },
+    {
+      "id": "VN04",
+      "zh": "非人類人格化",
+      "en": "Anthropomorphic Drama",
+      "mechanism": "親近感、身分落差、連載期待",
+      "pattern": "原創動物或物件承擔清楚的人類目標，在擬人規則中解決一個小衝突。",
+      "design": "一致角色輪廓；一句可理解的欲望；表情與動作先於台詞。",
+      "example": "一隻羊毛製的虛構兔子主持月球郵局，為最後一封迷路信找到主人。",
+      "conditional_module_routes": [
+        "09",
+        "10",
+        "11",
+        "18"
+      ],
+      "guard": "不使用現有商業角色，不傷害動物，不強制聲音或未授權口型模型。"
+    },
+    {
+      "id": "VN05",
+      "zh": "超自然人性寓言",
+      "en": "Supernatural Allegory",
+      "mechanism": "未知、道德抉擇、理解反差",
+      "pattern": "先展示一則反常世界規則，再以角色選擇揭示其人性意義。",
+      "design": "只設定必要規則；線索公平；異象服務角色而不是堆獵奇。",
+      "example": "夜間市場只接受已忘記的承諾；一名旅人用真誠道歉付清欠款。",
+      "conditional_module_routes": [
+        "10",
+        "12",
+        "14",
+        "18"
+      ],
+      "guard": "尊重文化與信仰，不呈現虛構怪談為已證實現實。"
+    },
+    {
+      "id": "VN06",
+      "zh": "復古類型重構",
+      "en": "Retro Genre Reframing",
+      "mechanism": "類型記憶與新情境的衝突",
+      "pattern": "以廣泛歷史影像語彙重構原創現代事件，讓復古表現與敘事相互作用。",
+      "design": "選時代感色彩、剪接、表演與視角，不複製品牌片頭、鏡頭或角色。",
+      "example": "復古舞台劇式拍攝兩位老鐘錶師爭論是否修復一顆停擺的城市時鐘。",
+      "conditional_module_routes": [
+        "14",
+        "18",
+        "07"
+      ],
+      "guard": "原創或授權世界、聲音、字形；不冒充電影公司或重現受保護片段。"
+    },
+    {
+      "id": "VN07",
+      "zh": "微縮世界沉浸",
+      "en": "Miniature Immersion",
+      "mechanism": "尺度錯覺、觸感及好奇",
+      "pattern": "用明顯的尺度參照物與可信的物理細節呈現一段微型勞作或事件。",
+      "design": "環境比例可參照；材質與接觸有因果；焦點層次支持一個主要動作。",
+      "example": "微型園丁在一片巨大葉脈旁修建雨水橋。",
+      "conditional_module_routes": [
+        "08-REALISM",
+        "14",
+        "18"
+      ],
+      "guard": "不為微距虛化而遮蔽重點；音效可選且須尊重沉默。"
+    },
+    {
+      "id": "VN08",
+      "zh": "史詩敘事延伸",
+      "en": "Original Epic Continuation",
+      "mechanism": "既有世界規則、期待與回報",
+      "pattern": "在自有或已授權世界內延伸尚未完成的角色目標，以清楚空間及因果動作回報。",
+      "design": "角色弧與地理一致；動作可讀；高潮有代價或意義。",
+      "example": "原創森林守護者帶領受傷同伴越過結冰河面，決定放下象徵權力的旗幟。",
+      "conditional_module_routes": [
+        "11",
+        "12",
+        "07",
+        "18"
+      ],
+      "guard": "不續寫未授權特定番劇場面、角色、音樂或標誌；權利不足改為新的世界。"
+    },
+    {
+      "id": "VN09",
+      "zh": "擬真現場異常事件",
+      "en": "Fictional Live-Format Anomaly",
+      "mechanism": "熟悉視角下無害的意外",
+      "pattern": "在明確虛構的活動場地，以旁觀視點揭示一個幽默、超現實的入鏡事件。",
+      "design": "先立普通情境；清楚可見的虛構標示；原創非品牌 UI 或不加 UI。",
+      "example": "虛構紙飛機競賽的看台出現一排互相鼓掌的紙鶴，標示 FICTIONAL SCENE。",
+      "conditional_module_routes": [
+        "08-REALISM",
+        "14",
+        "18"
+      ],
+      "guard": "禁止冒充真實新聞、體育直播、官方介面、名人或事件；標示不得藏在描述中。"
+    },
+    {
+      "id": "VN10",
+      "zh": "抽象概念視覺化",
+      "en": "Conceptual Motion Metaphor",
+      "mechanism": "認知頓悟、清晰因果",
+      "pattern": "將一個抽象主張轉化為可追蹤物件或幾何關係的變化，再對回核心概念。",
+      "design": "一項概念、一個主隱喻、一個回報；數值/機制另有證據，示意必須標記。",
+      "example": "一座透明橋以不同尺寸的彈性接點承受象徵壓力的光波，表示韌性而非無損。",
+      "conditional_module_routes": [
+        "15",
+        "15-SE",
+        "14",
+        "18"
+      ],
+      "guard": "不把比喻冒充實證；程式只在明確要求時規劃；數據/文字精確性優先。"
+    }
+  ]
+}

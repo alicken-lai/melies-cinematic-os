@@ -1,0 +1,5 @@
+# Performance feedback
+
+Initial VPS is a design rubric, not a trained model. Only collect authorized, user-supplied or permitted aggregate performance. Keep one anonymous project/variant ID; platform; publish date and window; duration; views/impressions (definitions and source); 3-second hold if provided; average watch duration; completion count/rate; shares, saves, conversion count and their denominator; creative mode, VN, hook, score, and notes. Record null on missing data, never zero-impute. Separate organic/paid and comparable format/time windows; do not compare incompatible definitions or infer causality from an uncontrolled before/after.
+
+Compare matched creative variants within one objective, with consent and meaningful sample sizes. Keep raw audience details/private account data outside public repo. Separate observed, estimated, simulated and missing data. Update weights only after explicit review of evidence and versioned rubric; preserve previous scores, limitations and negative outcomes. No automated social scraping, posting or paid campaigns.

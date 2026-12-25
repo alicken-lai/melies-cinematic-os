@@ -1,0 +1,15 @@
+# Engine specification
+
+## Scope and interface
+Input: brief, target audience, intended emotion/message, optional platform, requested duration/aspect ratio, mode, source assets/rights, brand/story locks, audio preference, requested output. Missing nonessential details use transparent assumptions; critical unknowns fail closed for execution-ready claims.
+Output (standalone): up to three original concept candidates (one if asked), chosen mode and VN/hook IDs, audience promise, single shared beat timeline, primary motivation/contrast/payoff, reasoned VPS, gate status and next step. If user asks for a prompt, route through swift-hyena and its Module 18 Camera Gate; DD-FAST still only Template, compact Technique Selection and one English Video Prompt. No unsolicited separate deliverables.
+
+## Routing
+Director intent (Module 12) → Module 19 audience promise and story archetype → Module 10 (if emotion-led) → template/style and other conditional modules → Module 18 Camera Gate + ICP → single timeline with EDR/audio → prompted design QA. For existing music/MV, approved audio and emotional arc dictate the shared timeline first; no forced edits, cuts or music. For static logo intro, audio-only or fixed-poster narration, do not introduce narrative shots. Standalone dedicated logo intro uses Module 16.
+Four modes: HYBRID (swift-hyena default); CINEMATIC (explicit); VIRAL (explicit); SIGNATURE (artist IP, including GALADÉA). Explicit disable or other user choice wins. Selective attempts for relevant audience-facing work; retrieve actual module body; if unavailable disclose and proceed with prior director logic, no invented VN IDs/score. In standalone activation, missing body/catalog means provisional and no claim of applied catalog.
+## Six subengines
+Hook (HK), Retention (flexible 15s map), Contrast (CT), Twist (TW, optional), Shareability (primary motivation), Mutation (limited combinations). Use minimum effective elements. Keep one dominant subject/action and a causal payoff; no artificial constraint or mandatory plateau. IDs are independent of STY and existing VIR taxonomy. Route VN01 to 13/14 when relevant, VN02 to 09/10 only as appropriate, VN10 to 15/15-SE only when justified, retaining MP-PROMPT default and accurate graphics.
+## VPS
+Rate dimensions using 0 absent, 1 weak, 2 underdeveloped, 3 adequate, 4 strong, 5 clearly demonstrated in proposed design. For each, provide a specific rationale in standalone report. Weighted total = sum(weight * rating/5), nearest integer (half up); exactly 100 weight. Unknown ratings don't produce a definitive score. Use tier thresholds only after hard gates; blocked if FAIL/UNKNOWN even with high score. A provisional score can aid ideation; it does not authorize anything or predict views. See rubric JSON and optional deterministic utility `engine/viral_score.py`.
+## Evidence
+Design validation is not render validation or market validation. No model versions, popularity, plays or conversion promises assumed. Project-owned knowledge only; use source provenance and permission before including case data. No automated publishing/paid services.

@@ -1,0 +1,63 @@
+{
+  "module": "19",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "provenance": "Original project synthesis of generic narrative mechanisms; no third-party footage, wording, protected characters or performance claims imported.",
+  "evidence_status": "DESIGN_HYPOTHESIS",
+  "score_scale": "0-5 per dimension, integer",
+  "weights": {
+    "hook": 20,
+    "emotion": 15,
+    "visual_identity": 10,
+    "retention": 15,
+    "contrast": 10,
+    "shareability": 10,
+    "replay": 5,
+    "brand_fit": 10,
+    "feasibility": 5
+  },
+  "tiers": [
+    {
+      "min": 90,
+      "max": 100,
+      "decision": "PRIORITIZE"
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "decision": "RECOMMEND"
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "decision": "REFINE"
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "decision": "REDESIGN"
+    },
+    {
+      "min": 0,
+      "max": 59,
+      "decision": "HOLD"
+    }
+  ],
+  "hard_gates": [
+    "rights",
+    "authenticity",
+    "user_locks",
+    "truthfulness",
+    "capability",
+    "camera_design",
+    "cost_and_authorization"
+  ],
+  "gate_statuses": [
+    "PASS",
+    "FAIL",
+    "UNKNOWN",
+    "NOT_APPLICABLE"
+  ],
+  "rule": "PASS or reasoned NOT_APPLICABLE only; any FAIL/UNKNOWN blocks READY regardless of score; not an execution permission.",
+  "calibration": "Uncalibrated design rubric, never a prediction or measured performance. Record rationale per score; compare variants of same brief; unknown ratings yield provisional assessment, not invented values."
+}

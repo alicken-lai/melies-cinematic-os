@@ -40,3 +40,9 @@ Full exports are split by category so a reader can load one chunk instead of a w
 - VIR viral-looks: dist/categories/VIR.json
 
 Raw source files are local and gitignored. Do not expect them at a public raw URL.
+
+## Director v5.8 original narrative design (Module 19)
+- raw/viral-engine.txt
+- viral-narrative-engine/README.md
+- raw/swift-hyena.txt
+- raw/camera-lens-engine.txt (mandatory design gate for every generated shot)
