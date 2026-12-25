@@ -94,6 +94,19 @@ class ViralDesignContract(unittest.TestCase):
         self.assertIn("viral-engine.txt",read("raw/topaz-bass.txt"))
         self.assertIn("viral-engine.txt",read("raw/README.md"))
 
+    def test_concept_extension(self):
+        import re
+        raw = read("raw/viral-concept-engine.txt")
+        ids = re.findall(r"^VC-([A-J][0-9]{2}) \|", raw, re.M)
+        self.assertEqual(ids, [f"{family}{i:02}" for family in "ABCDEFGHIJ" for i in range(1, 11)])
+        for path in ("raw/swift-hyena.txt", "raw/viral-engine.txt", "raw/topaz-bass.txt"):
+            self.assertIn("viral-concept-engine.txt", read(path))
+        for marker in ("PLAN_ONLY", "WITHHELD", "UNKNOWN", "NOT_MEASURED", "NOT_RUN", "Module 18", "Audio-First"):
+            self.assertIn(marker, raw)
+        rights = classify_path("raw/viral-concept-engine.txt")
+        self.assertEqual(rights["license"], "CC-BY-4.0")
+        self.assertEqual(fail_closed_errors(rights, label="raw/viral-concept-engine.txt"), [])
+
     def test_manifest_integrity_and_rights(self):
         m = data("raw/manifest.json")
         module = m["viral_narrative"]
