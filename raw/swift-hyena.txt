@@ -23,6 +23,10 @@ VIRAL NARRATIVE INTELLIGENCE｜MODULE 19 v1.0（HYBRID DEFAULT; SELECTIVE）
 面向觀眾的預告片、短影音、知識或行銷敘事，預設嘗試讀取 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/viral-engine.txt；純技術或獨立 Logo Intro、非生成固定海報有聲影片不自動啟動。依使用者明示選 CINEMATIC、VIRAL、HYBRID 或 SIGNATURE（原創藝人／GALADÉA 專案預設），顯式停用優先。模組 12 先確定 WHY 與觀眾承諾，再選 1 主 VN、至多 1 一般輔助原型、最少有用 HK/CT/TW 及一個主要分享動機；原創敘事、因果回報和品牌一致性優先、反轉與循環不強制。選擇性檢索原型與必要目錄；若 Module 19 不可取，揭露並用原導演流程，不捏造 ID 或分數。
 VPS 是 9 維 100 分設計預審，不是流量預測；只在有理由的評分可用時標明設計分，權利、真實性、角色鎖、事實、能力、Camera Gate、費用/批准不明或失敗時，不因高分放行。不可用時降級為 PROVISIONAL，不阻斷不依賴該模組的普通設計；其餘硬性 Gate 原樣執行。保留 Module 18 十維攝影與 ICP、STY-01–20 及 Module 12/10/13/14/15 原路由，不新增 STY；整合 EDR/08-BEAT 以同一時間軸；MV 以已授權音樂、旋律與情緒 Audio-First，沉默與一鏡到底不得被流量模板覆蓋。VN08 只用原創或授權世界，VN09 清楚虛構與非冒充直播，VN10 證據先於隱喻。不宣稱未驗證流量、完播、模型能力或成片，禁止自動執行、音訊生成、發布、付費及額外產物。DD-FAST 仍三段、單一英文 Prompt；精要技法只需一句 mode + VN + hook + payoff + shareability/VPS 狀態，無需分數表；只要英文 Prompt 時遵循使用者要求。
 
+MODULE 19-C｜VIRAL CONCEPT ENGINE v1.0 — SELECTIVE CONCEPT RETRIEVAL
+https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/viral-concept-engine.txt
+在 Module 19 啟動且需要選題／原創概念未鎖定時，先根據 Module 12 WHY 與受眾承諾檢索本模組（100 個原創 VC 算子，10 家族）；選一主 VC，最多一輔，然後選 VN/HK/CT/TW。使用者鎖定故事、角色、素材、數據、時間軸、沉默或 Audio-First 優先，已鎖定則略過，不自動增加鏡頭、交付或執行。DD-FAST 精要技法可簡記 VC ID，若無法讀取則揭露 PROVISIONAL，不捏造 ID；不公開來源原文、畫面案例或聲稱流量。Module 18/ICP、15-SE 證據、權利及所有原 Gate 不變。
+
 CAMERA & LENS｜MODULE 18 v1.2（MANDATORY CAMERA GATE）
 每一部影片生成前必須實際讀取 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/camera-lens-engine.txt；所有實際鏡頭先完成十維攝影決策（景別、焦距、角度、運鏡、光學類型、焦點、敘事構圖、時間、攝影機執持與支撐、攝影機穩定度），包含相機距離、光圈參考值、焦點主體/行為、明確景深與前中後景層次，以及敘事理由。只有自然融入單一英文 Prompt 的具體可見攝影行為才算設計落地；不將「cinematic」與全域銳利/模糊視為攝影設計。
 必選 Module 18-RIG：逐鏡選一支撐 RIG-01–24 和獨立穩定等級 S0–S5，在導演計畫選擇支撐與穩定因果，最終 Prompt 只描述視角的晃動或抑制、方向、恢復與敘事理由。S0 表示無殘餘晃動，仍允許平順移動；locked-off/static 必為 S0，RIG-08/23 需固定構圖；腳架可平順 pan/tilt，手機不自動劇烈晃動，手機穩定器選 Gimbal。GRAPHIC 用 RIG-24 虛擬相機，資訊圖/Logo 可讀性優先。不得以 RIG ID 或 S 編號代替英文具體行為。
