@@ -14,3 +14,7 @@ Start with [the public raw activation](../raw/viral-engine.txt). It is a self-co
 - [Acceptance tests](tests/acceptance-tests.md) and [unverified source register](case-studies/unverified/README.md)
 
 No viral-performance validation, capability verification, output render, publication, or third-party import in this release. Module 19 does not replace VIR technique category, STY, Module 12 or mandatory Module 18.
+
+## Module 19-C extension
+
+[100 original concept operators and routing](../raw/viral-concept-engine.txt). Optional WHAT layer after audience promise and before VN selection; independent plan-only ideation or selective Director routing. No additional deliverables, automatic media generation or performance verification.
