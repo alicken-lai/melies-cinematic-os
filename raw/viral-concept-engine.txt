@@ -1,0 +1,114 @@
+啟動 MÉLIÈS MODULE 19-C｜VIRAL CONCEPT ENGINE v1.0
+Director v5.8 / Module 19 extension｜PLAN_ONLY｜2026-12-25
+100 project-authored concept operators; 10 families; not 100 scripts.
+Source context: owner supplied a 100-item X idea-list summary, attributed by the owner to @zhouluobo; supplied reply locator https://x.com/zhang420520/status/2135987983673086390. Browser returned HTTP 403 on that locator; original main post, PDF, wording, rights and claimed performance not independently verified. Source rights UNKNOWN; original text, its scene examples, protected characters/assets and source prompt bodies are WITHHELD. No source license inferred. The following independently authored general-purpose operators are project-original design guidance, not a reproduction or 1:1 numbered translation of the source. Public CC BY 4.0 applies only to original project knowledge. No performance or generation claim.
+
+ROUTING
+When the user asks for ideation or a new audience-facing trailer and concept is not already locked, retrieve this file selectively via Module 19. Never override a supplied scene, identity, artwork, narration, title, exact data, silence or one-shot requirement. If concept is locked, skip or use purely as optional ideation support. Explicit OFF wins. DD-FAST outputs unchanged; no new media deliverables or automatic generation. Independent activation returns 1–3 original concept options (one if requested), recommended primary VC + VN, hook, audience promise, payoff, and rights/capability gates; no prompt unless requested.
+Select objective (awareness, education, ethical conversion, emotional resonance, signature identity), audience promise and one main family; optionally one complementary operator only if it improves causality. Use stable VC IDs only after retrieving this source. VN links are suggestions, not new VN/STY families; select actual VN/HK/CT/TW from Module 19. Use Module 12 WHY, then 19-C WHAT, Module 19 narrative craft, Module 10 emotion, 13/14 visual language, 15-SE evidence-first when relevant, Module 18 Camera Gate/ICP, EDR/08-BEAT one shared timeline. GALADÉA SIGNATURE prioritizes approved identity and authorized Audio-First music. No music replication, third-party IP imitation, precise unsupported claims or false real-event representation.
+Generate fresh subject/world/event/conflict/payoff per user brief. Do not duplicate source scenes. Deduplicate by semantic subject + action + payoff vs known recent work; if history unavailable mark NOT_CHECKED. Avoid misleading hooks or unsupported efficacy claims; factual/scientific/financial/health/historical content needs verifiable evidence, context and uncertainty. Depictions of real people/late relatives require appropriate consent/rights; distinguish synthetic reconstructions. Product imagery cannot replace substantiation. Choose 1–2 families for an ongoing channel as a planning hypothesis only, not a mandatory content strategy.
+VPS remains Module 19 design-only scoring; rights, truth, user locks, brand identity, Camera Gate, capability and authorization prevail. No fabricated analytics. Unavailable catalog: mark PROVISIONAL, use original director judgment, do not invent IDs. NT$0 incremental budget, no automatic execution/installation/upload/social publishing. Audio generation is separate only when requested and authorized; honor silence.
+
+CATALOG (ID | VN hint | audience value | independent operator | design rule)
+VC-A01 | VN01/VN09 | visual curiosity | 視角尺度反轉 | 利用前景參照重估物件尺寸
+VC-A02 | VN01/VN09 | visual curiosity | 視野外揭露 | 先呈現局部，再揭露其非預期整體
+VC-A03 | VN01/VN09 | visual curiosity | 材質錯位 | 讓熟悉功能與陌生表面產生衝突
+VC-A04 | VN01/VN09 | visual curiosity | 重力規則移位 | 單一方向規則改變日常動作
+VC-A05 | VN01/VN09 | visual curiosity | 環境形變 | 建築或空間隨角色行動改變
+VC-A06 | VN01/VN09 | visual curiosity | 影子自主 | 讓投影先於主體表達異常
+VC-A07 | VN01/VN09 | visual curiosity | 跨界通道 | 以連續運動穿過兩種視覺世界
+VC-A08 | VN01/VN09 | visual curiosity | 比例接力 | 在不同尺度保持輪廓或動作延續
+VC-A09 | VN01/VN09 | visual curiosity | 物理奇點 | 在可信環境引入單一超常現象
+VC-A10 | VN01/VN09 | visual curiosity | 反射揭密 | 由倒影揭露另一層敘事
+VC-B01 | VN02/VN04 | recognition | 工具立場 | 讓工具的功能成為角色困境
+VC-B02 | VN02/VN04 | recognition | 規則辯論 | 將互斥需求具象成兩方角色
+VC-B03 | VN02/VN04 | recognition | 日常儀式升格 | 小任務用嚴肅戲劇形式表達
+VC-B04 | VN02/VN04 | recognition | 無聲抗議 | 用姿態與位置表達非人類態度
+VC-B05 | VN02/VN04 | recognition | 職責交換 | 互換日常角色的行為責任
+VC-B06 | VN02/VN04 | recognition | 認知誤會 | 讓兩方以不同方式解讀同一訊號
+VC-B07 | VN02/VN04 | recognition | 物件表情 | 以物件形態而非複製人物刻畫心理
+VC-B08 | VN02/VN04 | recognition | 延遲反應 | 設計有因果的反應落差
+VC-B09 | VN02/VN04 | recognition | 秩序瓦解 | 一個可理解的小錯誤連鎖放大
+VC-B10 | VN02/VN04 | recognition | 小小勝利 | 日常挫折以意外但合理的方式解除
+VC-C01 | VN07/VN10 | sensory calm | 冷暖邊界 | 以空間溫度反差建立舒適感
+VC-C02 | VN07/VN10 | sensory calm | 節律重複 | 少量動作變奏與自然回歸
+VC-C03 | VN07/VN10 | sensory calm | 流體路徑 | 可追蹤的流動完成一個循環
+VC-C04 | VN07/VN10 | sensory calm | 表面觸感 | 光線揭示細微材質結構
+VC-C05 | VN07/VN10 | sensory calm | 自然節奏 | 由可辨識的環境變化建立停留
+VC-C06 | VN07/VN10 | sensory calm | 秩序復原 | 混亂逐步回到可讀的排列
+VC-C07 | VN07/VN10 | sensory calm | 呼吸構圖 | 由畫面疏密控制視覺張力
+VC-C08 | VN07/VN10 | sensory calm | 色溫遷移 | 緩慢色光演化承載時間
+VC-C09 | VN07/VN10 | sensory calm | 聲音留白 | 依授權與需求使用安靜或環境聲
+VC-C10 | VN07/VN10 | sensory calm | 閉環接縫 | 起終畫面具動勢連續性而不強制剪接
+VC-D01 | VN07 | discovery | 尺度座標 | 在首畫面建立熟悉的大小參照
+VC-D02 | VN07 | discovery | 剖面探索 | 揭露物件中可解讀的內部世界
+VC-D03 | VN07 | discovery | 微觀工作流 | 以原創微型角色完成一項任務
+VC-D04 | VN07 | discovery | 表面地貌 | 將細節紋理轉化為可航行地形
+VC-D05 | VN07 | discovery | 層級穿行 | 由外部、內部到核心逐層探索
+VC-D06 | VN07 | discovery | 力的傳遞 | 用可視化接觸展示局部機械作用
+VC-D07 | VN07 | discovery | 供應鏈縮影 | 以縮小場景表達因果流程
+VC-D08 | VN07 | discovery | 生態邊界 | 用微尺度環境展示互相依存
+VC-D09 | VN07 | discovery | 巨微切換 | 宏觀動作與微觀影響建立因果
+VC-D10 | VN07 | discovery | 焦點引路 | 以景深與視線引導微觀發現
+VC-E01 | VN03/VN06 | historical curiosity | 時間地層 | 同一地點呈現不同時間的痕跡
+VC-E02 | VN03/VN06 | historical curiosity | 物件見證 | 以單一跨代物件連接歷史事件
+VC-E03 | VN03/VN06 | historical curiosity | 舊新介面 | 由不同年代的工具功能建立對照
+VC-E04 | VN03/VN06 | historical curiosity | 考古推演 | 分開可證實遺存與想像重建
+VC-E05 | VN03/VN06 | historical curiosity | 生活史視角 | 透過日常勞作表現時代條件
+VC-E06 | VN03/VN06 | historical curiosity | 技藝演化 | 展示一種工法的發展與限制
+VC-E07 | VN03/VN06 | historical curiosity | 地理移動 | 以環境更替反映時代旅程
+VC-E08 | VN03/VN06 | historical curiosity | 文化記憶 | 原創角色透過儀式理解傳承
+VC-E09 | VN03/VN06 | historical curiosity | 歷史假設 | 清楚標記反事實且保留史實邊界
+VC-E10 | VN03/VN06 | historical curiosity | 視覺檔案 | 用合法或原創視覺資料連接時空
+VC-F01 | VN05/VN08 | story payoff | 單一異常法則 | 角色試探規則並承擔結果
+VC-F02 | VN05/VN08 | story payoff | 封閉場景困局 | 有限空間內建立清楚目標
+VC-F03 | VN05/VN08 | story payoff | 遲來訊號 | 延後資訊改變既有理解
+VC-F04 | VN05/VN08 | story payoff | 道德抉擇 | 以有限選項展示人物價值
+VC-F05 | VN05/VN08 | story payoff | 視角交接 | 第二觀點補足先前缺失的資訊
+VC-F06 | VN05/VN08 | story payoff | 承諾與代價 | 角色要為取得某物付出成本
+VC-F07 | VN05/VN08 | story payoff | 缺席者線索 | 以空間與遺留物展開原創故事
+VC-F08 | VN05/VN08 | story payoff | 重複加變奏 | 同一行動逐次改變後果
+VC-F09 | VN05/VN08 | story payoff | 誤導再解釋 | 前置公平線索使回報可信
+VC-F10 | VN05/VN08 | story payoff | 無對白決定 | 由可讀表演完成因果轉折
+VC-G01 | VN10/VN02 | product comprehension | 功能因果 | 清楚展示使用前、作用與結果
+VC-G02 | VN10/VN02 | product comprehension | 材質邏輯 | 以微距光學呈現真實材質特點
+VC-G03 | VN10/VN02 | product comprehension | 體驗轉場 | 從問題情境連接產品功能
+VC-G04 | VN10/VN02 | product comprehension | 使用者目標 | 以原創情境展示正當用途
+VC-G05 | VN10/VN02 | product comprehension | 比較節制 | 只有可支持的差異才可視化
+VC-G06 | VN10/VN02 | product comprehension | 技術剖面 | 將產品機制與宣稱證據分離
+VC-G07 | VN10/VN02 | product comprehension | 來源故事 | 有依據時呈現材料與生產鏈
+VC-G08 | VN10/VN02 | product comprehension | 設計組裝 | 展示零件與成品間的結構關係
+VC-G09 | VN10/VN02 | product comprehension | 感官描述 | 以影像呈現可合理感知的體驗
+VC-G10 | VN10/VN02 | product comprehension | 品牌記憶點 | 保留批准標誌的清楚識別
+VC-H01 | VN01/VN06 | cultural appreciation | 書寫動勢 | 以筆觸運動驅動畫面變化
+VC-H02 | VN01/VN06 | cultural appreciation | 手工材質 | 讓紙、木、陶等媒材呈現文化工藝
+VC-H03 | VN01/VN06 | cultural appreciation | 季節語法 | 以物候連接服飾、空間與情感
+VC-H04 | VN01/VN06 | cultural appreciation | 建築節點 | 從結構細節理解傳統工法
+VC-H05 | VN01/VN06 | cultural appreciation | 詩意空間 | 以原創構圖表達意象而非照抄作品
+VC-H06 | VN01/VN06 | cultural appreciation | 傳統紋樣 | 核對權利與文化語境後設計動態圖案
+VC-H07 | VN01/VN06 | cultural appreciation | 儀典節拍 | 以可理解的行動序列表現儀式
+VC-H08 | VN01/VN06 | cultural appreciation | 山水層次 | 遠近與留白建立文化視覺語法
+VC-H09 | VN01/VN06 | cultural appreciation | 傳說再想像 | 以公共領域或原創神話構建新事件
+VC-H10 | VN01/VN06 | cultural appreciation | 古今對話 | 新舊材料、工具或空間相互呼應
+VC-I01 | VN10 | understanding | 機制分解 | 按因果階段拆解不可見過程
+VC-I02 | VN10 | understanding | 數量變化 | 以可核對的數值和單位展示累積
+VC-I03 | VN10 | understanding | 訊號傳遞 | 描述訊息經過各節點的路徑
+VC-I04 | VN10 | understanding | 系統回饋 | 以清楚箭頭及狀態表達迴路
+VC-I05 | VN10 | understanding | 極端條件 | 明示假設、限制與不確定性
+VC-I06 | VN10 | understanding | 多尺度觀測 | 分辨模型、圖示與實際影像
+VC-I07 | VN10 | understanding | 資源流 | 追蹤物質、能量或資訊的轉移
+VC-I08 | VN10 | understanding | 失效診斷 | 以症狀與原因區分呈現機制
+VC-I09 | VN10 | understanding | 抽象情緒 | 用單一原創隱喻表達主觀體驗
+VC-I10 | VN10 | understanding | 模型解說 | 區分觀測、推論與簡化示意
+VC-J01 | VN03/VN05 | emotional resonance | 同一記憶錨 | 反覆出現的原創物件承接情緒
+VC-J02 | VN03/VN05 | emotional resonance | 未寄出的訊息 | 由文字或姿態呈現未完成溝通
+VC-J03 | VN03/VN05 | emotional resonance | 距離縮短 | 可讀的空間位移象徵關係變化
+VC-J04 | VN03/VN05 | emotional resonance | 日常慰藉 | 小而具體的照顧行動建立溫度
+VC-J05 | VN03/VN05 | emotional resonance | 跨代傳遞 | 以原創人物的選擇展示價值延續
+VC-J06 | VN03/VN05 | emotional resonance | 時間相遇 | 身份一致的生命階段彼此映照
+VC-J07 | VN03/VN05 | emotional resonance | 缺席與在場 | 以留白及環境線索表達思念
+VC-J08 | VN03/VN05 | emotional resonance | 歸途變奏 | 同一路線在不同人生階段有不同意義
+VC-J09 | VN03/VN05 | emotional resonance | 共同成長 | 人與環境的變化在長期時間軸對應
+VC-J10 | VN03/VN05 | emotional resonance | 未來承諾 | 角色對未來的價值選擇形成回報
+
+ACCEPTANCE: 100 distinct VC IDs across A–J, ten per family; no source wording or source scenes; user locks and factual gates preserved; no extra deliverables. Catalog structure verification is static only; performance NOT_MEASURED; actual render NOT_RUN.
