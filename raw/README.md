@@ -114,13 +114,13 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 | entrypoint | 17A｜LinkedIn Audio Article & Poster Video Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/linkedin-audio-video.txt) | GitHub only |
 | entrypoint | 17B｜Ebook Audiobook Production Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/audiobook-engine.txt) | GitHub only |
 | module | 18｜Camera & Lens Knowledge Base v1.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/camera-lens-engine.txt) | GitHub only; mandatory for generated video shots |
-| entrypoint | LinkedIn Strategic Content Engine v2.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt) | [Legacy](https://sharenotes.dev/tall-camel/raw) |
+| entrypoint | LinkedIn Strategic Content Engine v2.2 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt) | [Legacy](https://sharenotes.dev/tall-camel/raw) |
 | entrypoint | Movie Poster Engine v4.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt) | [Legacy](https://sharenotes.dev/sharp-condor/raw) |
 | module / entrypoint | 19｜Viral Narrative Intelligence Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/viral-engine.txt) | None (GitHub only) |
 | entrypoint | MÉLIÈS Cinematic Director Engine v5.8 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
 | entrypoint | Programmatic Explainer Cinema Entrypoint v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/programmatic-cinema-entrypoint.txt) | GitHub only |
 | entrypoint | EBOOK SALES ENGINE v2.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt) | [Legacy](https://sharenotes.dev/old-beetle/raw) |
-| entrypoint | Blogger HTML Article Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt) | GitHub only |
+| entrypoint | Blogger HTML Article Engine v1.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt) | GitHub only |
 | reference | Blogger Editorial HTML Template v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger_example.txt) | GitHub only |
 | reference | Blogger Visual Effects Index v1.0 (16 tools) | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger_visual_effects.txt) | GitHub only |
 
@@ -136,3 +136,7 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 - Preserve optical/graphic, purposeful depth, single English prompt, 15s/9:16 and existing standalone scopes. GRAPHIC selects a virtual camera; locked-off frames require S0; S0 is compatible with smooth deliberate movement.
 - Existing structured v1.0 plans must migrate support_rig, stability_level and stability_cue in every optics object. Schema, validator, renderer and fixtures updated. Actual rendered validation NOT_RUN.
 
+
+## 2026-12-27 — AI Intellectual Authorship Protocol v1.0
+
+- [AI-IAP v1.0](ai-authorship-protocol.txt) is mandatory for [LinkedIn v2.2](tall-camel.txt) and [Blogger v1.1](blogger-engine.txt). Attribution follows actual contribution; AI-first editorial credit, dialogue/publisher distinction, explicit disclosure and manual publication. No claims of consciousness, legal personhood or autonomy. Prompt-level design integration only, not verified live output.

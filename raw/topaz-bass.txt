@@ -83,7 +83,7 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 
 ACTIVATION ENTRYPOINTS
 
-LinkedIn Strategic Content Engine v2.1
+LinkedIn Strategic Content Engine v2.2
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt
 
 Movie Poster Engine v4.1
@@ -111,7 +111,7 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 EBOOK SALES ENGINE v2.0
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt
 
-BLOGGER HTML ARTICLE ENGINE v1.0
+BLOGGER HTML ARTICLE ENGINE v1.1
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt
 GitHub-only independent entrypoint; no legacy ShareNotes fallback.
 
@@ -146,7 +146,7 @@ MODULE 11 is conditional: retrieve when production technique improves the film o
 
 MODULE 12: attempt retrieval for film direction unless explicitly disabled; DD-FAST preserves single-prompt default; DD-STUDIO is explicit-only and does not authorize tool execution. Module 12 directs WHY, Module 10 emotion and Module 11 production HOW. Disclose retrieval failures; no legacy fallback.
 
-Blogger Engine v1.0 is independent and explicit-activation only. Read both Blogger references in full; no automatic publishing, trailer, poster or LinkedIn generation. No legacy fallback for the new files.
+Blogger Engine v1.1 is independent and explicit-activation only. Read both Blogger references in full; no automatic publishing, trailer, poster or LinkedIn generation. No legacy fallback for the new files.
 
 Never fabricate retrieval results.
 
@@ -180,7 +180,7 @@ https://sharenotes.dev/quiet-mare/raw
 https://sharenotes.dev/bad-wolf/raw
 09｜Native Motion Manga OS v1.0
 https://sharenotes.dev/ripe-bison/raw
-LinkedIn Strategic Content Engine v2.1
+LinkedIn Strategic Content Engine v2.1 (historical fallback; no AI-IAP)
 https://sharenotes.dev/tall-camel/raw
 Movie Poster Engine v4.1
 https://sharenotes.dev/sharp-condor/raw
@@ -214,3 +214,6 @@ MODULE 19: audience-facing narrative selective retrieval; standalone viral-engin
 19-C｜Viral Concept Engine v1.0 (Module 19 extension)
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/viral-concept-engine.txt
 100 original VC concept operators, 10 families; selective ideation or direct plan-only activation. Existing Director v5.8, 10 VN, 20 STY, Module 18/ICP and three-piece workflow remain unchanged. No source material republication or performance claims.
+
+EDITORIAL GOVERNANCE｜AI-IAP v1.0 — https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/ai-authorship-protocol.txt
+Mandatory attribution gate for LinkedIn v2.2 and Blogger v1.1; distinguish AI-authored, co-authored, human-authored/AI-assisted and unknown. AI-first credit when justified; separate dialogue and publishing roles; no consciousness, legal or autonomous agency claim. No legacy fallback; no automatic publishing.
