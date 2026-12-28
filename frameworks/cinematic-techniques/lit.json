@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0.0",
+  "atlas_version": "0.1.0",
+  "owner": "Eliyah Oren",
+  "license": "CC-BY-4.0",
+  "rights_status": "project_owned",
+  "rights_evidence": "D04: verified project-owned knowledge; owner authorized original knowledge expansion",
+  "provenance": "independently authored project design cards based on general film craft; no imported external catalog, sample prompt, media or proprietary taxonomy",
+  "status": "MICRO_POC_DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "performance_validation": "NOT_MEASURED",
+  "family": "LIT",
+  "title_zh": "光影因果與曝光可讀性",
+  "title_en": "Lighting and exposure",
+  "records": [
+    {
+      "id": "CTA-LIT-001",
+      "title_zh": "光源動機定位",
+      "title_en": "Motivated source",
+      "cg_operator": "CG-LIGHTSTATE",
+      "when": "室內光影方向需要物理或故事理由",
+      "prompt_visible_en": "Anchor directional light to an established or brief-appropriate source and keep its shadow direction consistent.",
+      "avoid": "不憑空新增指定場景燈具",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-LIT-002",
+      "title_zh": "局部遮光突出角色",
+      "title_en": "Selective negative fill",
+      "cg_operator": "CG-REVEAL",
+      "when": "背景亮度與人物情緒需分離",
+      "prompt_visible_en": "Limit bounced light on one side while retaining key facial information.",
+      "avoid": "不要純黑吞噬臉與必要細節",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-LIT-003",
+      "title_zh": "輪廓邊緣分離",
+      "title_en": "Controlled edge light",
+      "cg_operator": "CG-SPACE",
+      "when": "深色角色需要與深色背景分開",
+      "prompt_visible_en": "Use a motivated narrow highlight along the silhouette with plausible spill.",
+      "avoid": "不任意加入霓虹線框",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-LIT-004",
+      "title_zh": "低調光線可讀",
+      "title_en": "Low-key legibility",
+      "cg_operator": "CG-HOLD",
+      "when": "陰影支援張力但仍需辨識",
+      "prompt_visible_en": "Keep one meaningful directional source and selectively readable shadow details.",
+      "avoid": "不要全片欠曝或犧牲文字",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-LIT-005",
+      "title_zh": "高調明亮不過曝",
+      "title_en": "High-key detail retention",
+      "cg_operator": "CG-CONTRAST",
+      "when": "柔亮場景仍需材質與臉部層次",
+      "prompt_visible_en": "Use broad soft illumination and preserve highlight detail on skin and key surfaces.",
+      "avoid": "不把高調等同白色一片",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-LIT-006",
+      "title_zh": "實用光色溫差",
+      "title_en": "Motivated color-temperature contrast",
+      "cg_operator": "CG-CONTRAST",
+      "when": "不同既有光源可呈現空間分區",
+      "prompt_visible_en": "Let the established warmer and cooler sources affect eligible nearby surfaces coherently.",
+      "avoid": "不強制藍橙對比或改鎖定品牌色",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-LIT-007",
+      "title_zh": "視覺亮度階層",
+      "title_en": "Luminance hierarchy",
+      "cg_operator": "CG-REVEAL",
+      "when": "觀眾需要先看到一個重要物件",
+      "prompt_visible_en": "Make the key action the clearest readable luminance relation while keeping surrounding context subordinate.",
+      "avoid": "不靠無動機閃爍搶焦點",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-LIT-008",
+      "title_zh": "光束只在介質中可見",
+      "title_en": "Motivated volumetric light",
+      "cg_operator": "CG-ATMOS",
+      "when": "空氣中已有煙霧、塵或薄霧",
+      "prompt_visible_en": "Show a coherent beam only where the participating medium and source geometry justify it.",
+      "avoid": "不要憑空加煙霧、粒子或光球",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-LIT-009",
+      "title_zh": "曝光轉移",
+      "title_en": "Exposure transition",
+      "cg_operator": "CG-LIGHTSTATE",
+      "when": "人物穿越明暗區域",
+      "prompt_visible_en": "Let brightness or adaptation change gradually as the established subject crosses the light boundary.",
+      "avoid": "不要瞬間全畫面跳亮或改時間軸",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-LIT-010",
+      "title_zh": "反射高光控制",
+      "title_en": "Specular highlight placement",
+      "cg_operator": "CG-EVIDENCE",
+      "when": "商品材質與輪廓需要證據",
+      "prompt_visible_en": "Allow a controlled reflection to track the surface curvature and established light angle.",
+      "avoid": "不改商品幾何或使用虛假金屬反射",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-LIT-011",
+      "title_zh": "陰影方向連戲",
+      "title_en": "Shadow continuity",
+      "cg_operator": "CG-RELATION",
+      "when": "多鏡共享同一時空與光源",
+      "prompt_visible_en": "Keep cast shadow direction and relative softness coherent across viewpoint changes.",
+      "avoid": "不任意旋轉太陽位置",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-LIT-012",
+      "title_zh": "狀態光結尾",
+      "title_en": "Story-light resolution",
+      "cg_operator": "CG-RESOLVE",
+      "when": "光線的改變是敘事回報",
+      "prompt_visible_en": "Resolve the existing light state on the concluding action, preserving the final readable frame.",
+      "avoid": "不為收尾硬加無因果光爆",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    }
+  ]
+}

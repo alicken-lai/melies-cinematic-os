@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "atlas_version": "0.1.0",
+  "owner": "Eliyah Oren",
+  "license": "CC-BY-4.0",
+  "rights_status": "project_owned",
+  "rights_evidence": "D04: verified project-owned knowledge; owner authorized original knowledge expansion",
+  "provenance": "independently authored project design cards based on general film craft; no imported external catalog, sample prompt, media or proprietary taxonomy",
+  "status": "MICRO_POC_DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "performance_validation": "NOT_MEASURED",
+  "family": "FRM",
+  "title_zh": "角色與場景資訊",
+  "title_en": "Scene information and framing",
+  "records": [
+    {
+      "id": "CTA-FRM-001",
+      "title_zh": "空間定位鏡頭",
+      "title_en": "Spatial orientation",
+      "cg_operator": "CG-ORIENT",
+      "when": "新地點中人物與目標的距離影響因果",
+      "prompt_visible_en": "Show the subject, destination and one stable spatial anchor together before narrowing attention.",
+      "avoid": "已建立的空間不重複交代；不必遠景",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-FRM-002",
+      "title_zh": "細節代替全景",
+      "title_en": "Identifying detail",
+      "cg_operator": "CG-CLUE",
+      "when": "一個合法物件足以辨識場景或時段",
+      "prompt_visible_en": "Hold on the already established identifying detail, then reveal the relevant action nearby.",
+      "avoid": "辨識物件不可憑空新增或使用未授權品牌",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-FRM-003",
+      "title_zh": "主體與障礙同框",
+      "title_en": "Goal-obstacle frame",
+      "cg_operator": "CG-RELATION",
+      "when": "需理解角色要抵達何處及阻礙",
+      "prompt_visible_en": "Frame the subject and visible obstacle in the same readable geometry.",
+      "avoid": "不要只顯示主角而裁去因果證據",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-FRM-004",
+      "title_zh": "雙人關係構圖",
+      "title_en": "Relational two-shot",
+      "cg_operator": "CG-RELATION",
+      "when": "對話距離、拒絕或接近具有意義",
+      "prompt_visible_en": "Keep both participants and the changing space between them readable.",
+      "avoid": "不以固定景別取代情緒理由",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-FRM-005",
+      "title_zh": "孤立人物與群體",
+      "title_en": "Group contrast",
+      "cg_operator": "CG-CONTRAST",
+      "when": "群體與個體的關係改變",
+      "prompt_visible_en": "Let the individual remain legible against coherent group placement and movement.",
+      "avoid": "不新增群眾或改變指定人物",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-FRM-006",
+      "title_zh": "物件作用特寫",
+      "title_en": "Functional insert",
+      "cg_operator": "CG-CLUE",
+      "when": "手部、零件或物件是下一事件原因",
+      "prompt_visible_en": "Isolate the object and contact point long enough to understand the change.",
+      "avoid": "不截斷必要操作順序或用虛焦掩蓋機制",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-FRM-007",
+      "title_zh": "反應而非資訊",
+      "title_en": "Reaction framing",
+      "cg_operator": "CG-REVEAL",
+      "when": "已知事件後觀眾需感受其影響",
+      "prompt_visible_en": "Hold on the visible reaction after the triggering event rather than restating it.",
+      "avoid": "不要無因果地添加哭喊或驚嚇",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-FRM-008",
+      "title_zh": "比例線索入鏡",
+      "title_en": "Scale anchor",
+      "cg_operator": "CG-SCALE",
+      "when": "陌生物體只有相對比例才能理解",
+      "prompt_visible_en": "Keep a familiar authorized object in the same depth relation as the subject.",
+      "avoid": "不可憑空捏造精確尺寸",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-FRM-009",
+      "title_zh": "遮擋後揭露",
+      "title_en": "Occlusion reveal",
+      "cg_operator": "CG-REVEAL",
+      "when": "觀眾先不能看見的重要資訊可自然揭露",
+      "prompt_visible_en": "Use an existing foreground occluder and reveal the subject by motivated subject or viewpoint motion.",
+      "avoid": "禁止新增遮擋物強造轉場",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-FRM-010",
+      "title_zh": "框外資訊回收",
+      "title_en": "Offscreen expectation",
+      "cg_operator": "CG-ORIENT",
+      "when": "需要讓觀眾關注鏡頭外既已建立的事物",
+      "prompt_visible_en": "Hold the subject's attention toward established offscreen space before a motivated reveal.",
+      "avoid": "不得把未建立方位當作既知",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-FRM-011",
+      "title_zh": "表情與手勢互證",
+      "title_en": "Gesture-face evidence",
+      "cg_operator": "CG-RELATION",
+      "when": "角色表情容易被單獨誤讀",
+      "prompt_visible_en": "Frame face and meaningful gesture together where both remain legible.",
+      "avoid": "非必要不增加手部動作或情緒",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-FRM-012",
+      "title_zh": "結尾回到初始構圖",
+      "title_en": "Visual return",
+      "cg_operator": "CG-CONTRAST",
+      "when": "結局與開頭形成可辨認改變",
+      "prompt_visible_en": "Revisit the same viewpoint and stable anchors so the changed state is apparent.",
+      "avoid": "可長鏡回位或剪接；不硬套循環",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    }
+  ]
+}

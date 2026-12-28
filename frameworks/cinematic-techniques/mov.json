@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0.0",
+  "atlas_version": "0.1.0",
+  "owner": "Eliyah Oren",
+  "license": "CC-BY-4.0",
+  "rights_status": "project_owned",
+  "rights_evidence": "D04: verified project-owned knowledge; owner authorized original knowledge expansion",
+  "provenance": "independently authored project design cards based on general film craft; no imported external catalog, sample prompt, media or proprietary taxonomy",
+  "status": "MICRO_POC_DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "performance_validation": "NOT_MEASURED",
+  "family": "MOV",
+  "title_zh": "視點軌跡與空間運動",
+  "title_en": "Viewpoint path and spatial movement",
+  "records": [
+    {
+      "id": "CTA-MOV-001",
+      "title_zh": "同距跟拍",
+      "title_en": "Constant-distance follow",
+      "cg_operator": "CG-EMBODY",
+      "when": "需要跟隨角色又保持可辨識尺度",
+      "prompt_visible_en": "Translate alongside the established route while preserving a readable subject distance and grounded foot contact.",
+      "avoid": "不與反向主軌跡矛盾",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MOV-002",
+      "title_zh": "有動機的後退",
+      "title_en": "Retreat for context",
+      "cg_operator": "CG-ORIENT",
+      "when": "角色或物件所在環境比表情更重要",
+      "prompt_visible_en": "Move the viewpoint backward along a feasible path until the relevant surroundings are revealed.",
+      "avoid": "不是反向變焦；不可穿牆",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MOV-003",
+      "title_zh": "弧線揭露關係",
+      "title_en": "Arc relation reveal",
+      "cg_operator": "CG-RELATION",
+      "when": "角度改變能展示原本遮蔽的關係",
+      "prompt_visible_en": "Travel along a limited arc, holding the subject and resolving to the newly visible relation.",
+      "avoid": "不自動360度繞行，保持軸線可讀",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MOV-004",
+      "title_zh": "視線跟搖",
+      "title_en": "Motivated pan",
+      "cg_operator": "CG-OBSERVE",
+      "when": "固定位置需追蹤橫向活動",
+      "prompt_visible_en": "Rotate horizontally from one established anchor to the moving subject while the viewpoint stays in place.",
+      "avoid": "勿同時描述側向位移",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MOV-005",
+      "title_zh": "由因到果俯仰",
+      "title_en": "Cause-to-effect tilt",
+      "cg_operator": "CG-REVEAL",
+      "when": "同一垂直空間內因果有上下關係",
+      "prompt_visible_en": "Tilt from the causal detail toward its visible consequence, retaining the fixed viewpoint.",
+      "avoid": "不要把俯仰誤當垂直升降",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MOV-006",
+      "title_zh": "升降改變可見層次",
+      "title_en": "Vertical reveal",
+      "cg_operator": "CG-ORIENT",
+      "when": "上下高度能揭露障礙後方",
+      "prompt_visible_en": "Raise or lower the viewpoint smoothly until the established obstacle clears the target.",
+      "avoid": "不可穿越實體障礙",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MOV-007",
+      "title_zh": "前景視差檢查",
+      "title_en": "Layered parallax",
+      "cg_operator": "CG-SCALE",
+      "when": "深度與位置感本身重要",
+      "prompt_visible_en": "Translate laterally so nearby surfaces shift faster than distant anchors while keeping the horizon coherent.",
+      "avoid": "純變焦不能製造機位視差",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MOV-008",
+      "title_zh": "延遲起步追隨",
+      "title_en": "Delayed pursuit",
+      "cg_operator": "CG-HOLD",
+      "when": "角色先作決定，觀眾再跟上",
+      "prompt_visible_en": "Hold briefly on the starting composition, then follow after the character initiates the action.",
+      "avoid": "不任意加入剪接或節奏超時",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MOV-009",
+      "title_zh": "運動後安定",
+      "title_en": "Motion-to-settle",
+      "cg_operator": "CG-RESOLVE",
+      "when": "場景高潮後需要恢復閱讀",
+      "prompt_visible_en": "Decelerate the viewpoint into a settled composition around the consequential state.",
+      "avoid": "不能用抖動持續遮掩片尾文字",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MOV-010",
+      "title_zh": "反向變焦位移",
+      "title_en": "Dolly-zoom relation",
+      "cg_operator": "CG-CONTRAST",
+      "when": "空間感突變有明確心理用途",
+      "prompt_visible_en": "Change viewpoint distance and field of view in opposing directions so subject scale stays broadly stable while background relation changes.",
+      "avoid": "複合行為須相容；勿聲稱精準光學控制",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MOV-011",
+      "title_zh": "停留式長焦觀察",
+      "title_en": "Distant fixed observation",
+      "cg_operator": "CG-OBSERVE",
+      "when": "遠距離觀察本身呈現疏離",
+      "prompt_visible_en": "Retain a distant fixed viewpoint and readable framing while the subject moves within it.",
+      "avoid": "避免用無因果的全域模糊假造距離",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MOV-012",
+      "title_zh": "穩定中有殘餘步態",
+      "title_en": "Supported micro-motion",
+      "cg_operator": "CG-EMBODY",
+      "when": "移動需要有機的人體感但畫面仍可讀",
+      "prompt_visible_en": "Keep the primary tracking path smooth with a restrained coherent secondary vertical response.",
+      "avoid": "依 Module18 獨立選支撐與穩定；非強制震動",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    }
+  ]
+}

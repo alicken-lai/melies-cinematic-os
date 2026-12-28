@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "atlas_version": "0.1.0",
+  "owner": "Eliyah Oren",
+  "license": "CC-BY-4.0",
+  "rights_status": "project_owned",
+  "rights_evidence": "D04: verified project-owned knowledge; owner authorized original knowledge expansion",
+  "provenance": "independently authored project design cards based on general film craft; no imported external catalog, sample prompt, media or proprietary taxonomy",
+  "status": "MICRO_POC_DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "performance_validation": "NOT_MEASURED",
+  "family": "EDT",
+  "title_zh": "剪輯、信息連接與時間省略",
+  "title_en": "Editorial connections",
+  "records": [
+    {
+      "id": "CTA-EDT-001",
+      "title_zh": "動作中接切",
+      "title_en": "Cut through action",
+      "cg_operator": "CG-BRIDGE",
+      "when": "一個動作需由兩個視角連續理解",
+      "prompt_visible_en": "Carry the same action phase and screen direction across the cut.",
+      "avoid": "僅允許剪接時；勿重複動作",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": true,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-EDT-002",
+      "title_zh": "視線後見目標",
+      "title_en": "Eyeline reveal cut",
+      "cg_operator": "CG-REVEAL",
+      "when": "角色目光引導觀眾看見目標",
+      "prompt_visible_en": "Cut from established gaze to its correct spatial target, preserving orientation.",
+      "avoid": "不要把主觀所見當作必然POV",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": true,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-EDT-003",
+      "title_zh": "反應接切",
+      "title_en": "Reaction cut",
+      "cg_operator": "CG-REVEAL",
+      "when": "新的反應而非重複事件具價值",
+      "prompt_visible_en": "Cut to the causally relevant observer only after the triggering event is clear.",
+      "avoid": "不強制臉部特寫或情緒誇張",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": true,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-EDT-004",
+      "title_zh": "物件接切後回場",
+      "title_en": "Detail-and-return",
+      "cg_operator": "CG-CLUE",
+      "when": "細節是解釋因果的中介",
+      "prompt_visible_en": "Insert a necessary detail, then return to the unchanged action state or consequence.",
+      "avoid": "不增加無用插鏡或破壞時間",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": true,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-EDT-005",
+      "title_zh": "圖形關係轉場",
+      "title_en": "Graphic relation match",
+      "cg_operator": "CG-BRIDGE",
+      "when": "兩個不同場域有相似形態且意義相連",
+      "prompt_visible_en": "Align a relevant shape or composition through the cut without pretending the spaces are identical.",
+      "avoid": "不可從受保護電影重製識別性轉場",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": true,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-EDT-006",
+      "title_zh": "聲音先行跨鏡",
+      "title_en": "Sound leads picture",
+      "cg_operator": "CG-BRIDGE",
+      "when": "下一場聲音是有效的預告",
+      "prompt_visible_en": "If authorized sound is available, let a motivated upcoming sound precede the picture transition on the same timeline.",
+      "avoid": "不自動生成新音軌或要求精準原生能力",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": true,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-EDT-007",
+      "title_zh": "畫面先行留聲",
+      "title_en": "Picture leads sound end",
+      "cg_operator": "CG-BRIDGE",
+      "when": "前一場聲音餘韻能連接下一場",
+      "prompt_visible_en": "If authorized sound permits, carry the prior sound briefly under the new picture before resolving it.",
+      "avoid": "不延長整片或遮住旁白",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": true,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-EDT-008",
+      "title_zh": "省略非關鍵路程",
+      "title_en": "Action ellipsis",
+      "cg_operator": "CG-TEMPORAL",
+      "when": "中間步驟不影響故事理解",
+      "prompt_visible_en": "Skip only the redundant interval and retain clear state before and after the omission.",
+      "avoid": "科學操作或安全必要步驟不可省略",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": true,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-EDT-009",
+      "title_zh": "對照式雙線",
+      "title_en": "Parallel contrast",
+      "cg_operator": "CG-CONTRAST",
+      "when": "兩條已建立事件線可互相解釋",
+      "prompt_visible_en": "Alternate only meaningful causal or thematic beats, each with coherent internal geography.",
+      "avoid": "不能假裝兩線同時發生或新增事件",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": true,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-EDT-010",
+      "title_zh": "節奏切換",
+      "title_en": "Pace contrast",
+      "cg_operator": "CG-TEMPORAL",
+      "when": "情節速度變化需要被感知",
+      "prompt_visible_en": "Contrast a sustained readable beat with shorter consequential views where cuts are allowed.",
+      "avoid": "不把快剪當作必須高燃",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": true,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-EDT-011",
+      "title_zh": "硬切到新狀態",
+      "title_en": "Consequential hard cut",
+      "cg_operator": "CG-CONTRAST",
+      "when": "前後狀態差需要明確衝擊",
+      "prompt_visible_en": "Cut cleanly between established cause and readable changed state.",
+      "avoid": "鎖定過程不能無理由省略",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": true,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-EDT-012",
+      "title_zh": "結尾視覺停止",
+      "title_en": "Final readable hold",
+      "cg_operator": "CG-RESOLVE",
+      "when": "資訊、片名或情緒需完整停留",
+      "prompt_visible_en": "Hold the resolved final image long enough for its intended reading and let motion settle.",
+      "avoid": "不可擅改指定時長或文字",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    }
+  ]
+}

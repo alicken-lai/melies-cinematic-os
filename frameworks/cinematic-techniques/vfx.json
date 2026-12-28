@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0.0",
+  "atlas_version": "0.1.0",
+  "owner": "Eliyah Oren",
+  "license": "CC-BY-4.0",
+  "rights_status": "project_owned",
+  "rights_evidence": "D04: verified project-owned knowledge; owner authorized original knowledge expansion",
+  "provenance": "independently authored project design cards based on general film craft; no imported external catalog, sample prompt, media or proprietary taxonomy",
+  "status": "MICRO_POC_DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "performance_validation": "NOT_MEASURED",
+  "family": "VFX",
+  "title_zh": "時間變形與視覺效果意圖",
+  "title_en": "Time and effect intentions",
+  "records": [
+    {
+      "id": "CTA-VFX-001",
+      "title_zh": "事件細節慢動作",
+      "title_en": "Action expansion",
+      "cg_operator": "CG-TEMPORAL",
+      "when": "微小動作值得觀眾充分感知",
+      "prompt_visible_en": "Expand an appropriate action phase while maintaining physical continuity and readable endpoints.",
+      "avoid": "僅設計意圖，非承諾模型慢放精度",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-VFX-002",
+      "title_zh": "省略式時間壓縮",
+      "title_en": "State progression",
+      "cg_operator": "CG-TEMPORAL",
+      "when": "長時間變化可用狀態展示",
+      "prompt_visible_en": "Show recognizable intermediate states of an established process in causal order.",
+      "avoid": "不得捏造實際測量或科學因果",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-VFX-003",
+      "title_zh": "速度變化有節點",
+      "title_en": "Motivated speed ramp",
+      "cg_operator": "CG-TEMPORAL",
+      "when": "同一行動關鍵瞬間需改變節奏",
+      "prompt_visible_en": "Change apparent motion speed around the decisive observable phase while retaining coherent direction.",
+      "avoid": "禁止指定精準平台未驗證能力",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-VFX-004",
+      "title_zh": "定格理解",
+      "title_en": "Still moment",
+      "cg_operator": "CG-HOLD",
+      "when": "需要停留於重要單一信息",
+      "prompt_visible_en": "Hold or intentionally freeze the established visible state for reading.",
+      "avoid": "聲音、時間與角色連續性仍要符合約束",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-VFX-005",
+      "title_zh": "循環接縫可辨識",
+      "title_en": "Seam-aware loop",
+      "cg_operator": "CG-RESOLVE",
+      "when": "使用者要求循環片段",
+      "prompt_visible_en": "End on a state and motion phase compatible with the beginning so the repeat does not invent a jump.",
+      "avoid": "不強迫每個故事循環",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-VFX-006",
+      "title_zh": "運動尾跡節制",
+      "title_en": "Motion-trail emphasis",
+      "cg_operator": "CG-EMBODY",
+      "when": "速度需要可見而清晰度仍重要",
+      "prompt_visible_en": "Use a restrained directional trail tied to the moving subject while retaining key identity and action.",
+      "avoid": "非全畫面模糊或偽造速度數值",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-VFX-007",
+      "title_zh": "變形前後有因果",
+      "title_en": "Motivated transformation",
+      "cg_operator": "CG-CONTRAST",
+      "when": "敘事允許風格化物件狀態變化",
+      "prompt_visible_en": "Preserve identifiable anchors while the allowed element changes through readable intermediate states.",
+      "avoid": "禁止換臉、品牌變形或假科學",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-VFX-008",
+      "title_zh": "局部世界尺度變化",
+      "title_en": "Relative-scale visualization",
+      "cg_operator": "CG-SCALE",
+      "when": "示意不同尺度但需避免錯誤量測",
+      "prompt_visible_en": "Move between clearly labeled representative scales using stable comparison anchors.",
+      "avoid": "不把示意尺度當精準測量",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-VFX-009",
+      "title_zh": "分層視差動畫",
+      "title_en": "Layered depth animation",
+      "cg_operator": "CG-SCALE",
+      "when": "2D媒介需要有限深度感",
+      "prompt_visible_en": "Move graphic foreground, middle and background layers at visibly distinct relative rates.",
+      "avoid": "不宣稱真實光學、不得改原圖角色",
+      "medium": [
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-VFX-010",
+      "title_zh": "遮罩揭露",
+      "title_en": "Mask reveal",
+      "cg_operator": "CG-REVEAL",
+      "when": "畫面分層或圖形信息需要逐步展開",
+      "prompt_visible_en": "Animate an intentional clipping boundary to reveal only the approved content in sequence.",
+      "avoid": "不憑空新增藏在遮罩後的資訊",
+      "medium": [
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-VFX-011",
+      "title_zh": "逐格質感",
+      "title_en": "Intentional stepped motion",
+      "cg_operator": "CG-TEMPORAL",
+      "when": "使用者選定停格或逐格視覺風格",
+      "prompt_visible_en": "Show deliberate discrete pose changes while preserving object identity and consistent rules.",
+      "avoid": "不得強迫真人寫實影片變頓格",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-VFX-012",
+      "title_zh": "顆粒轉場守恆",
+      "title_en": "Coherent fragment transition",
+      "cg_operator": "CG-BRIDGE",
+      "when": "使用者要求風格化碎片重組或轉場",
+      "prompt_visible_en": "Keep recognizable source fragments tied to the intended object and resolve them into the specified final state.",
+      "avoid": "不任意摧毀內容或重製他人標誌",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    }
+  ]
+}

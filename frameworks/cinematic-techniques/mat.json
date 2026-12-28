@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0.0",
+  "atlas_version": "0.1.0",
+  "owner": "Eliyah Oren",
+  "license": "CC-BY-4.0",
+  "rights_status": "project_owned",
+  "rights_evidence": "D04: verified project-owned knowledge; owner authorized original knowledge expansion",
+  "provenance": "independently authored project design cards based on general film craft; no imported external catalog, sample prompt, media or proprietary taxonomy",
+  "status": "MICRO_POC_DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "performance_validation": "NOT_MEASURED",
+  "family": "MAT",
+  "title_zh": "色彩、表面與環境物理",
+  "title_en": "Color, material and atmosphere",
+  "records": [
+    {
+      "id": "CTA-MAT-001",
+      "title_zh": "選擇性色彩焦點",
+      "title_en": "Selective color emphasis",
+      "cg_operator": "CG-REVEAL",
+      "when": "一個已存在的物件需比背景醒目",
+      "prompt_visible_en": "Keep eligible surrounding surfaces subdued and retain the object's established color.",
+      "avoid": "不重上色鎖定產品或人物",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MAT-002",
+      "title_zh": "冷暖關係保持",
+      "title_en": "Relational warmth",
+      "cg_operator": "CG-CONTRAST",
+      "when": "場景內兩個情緒空間有差異",
+      "prompt_visible_en": "Assign warmth differences only to permitted established light and surface roles.",
+      "avoid": "不要將任何人必然對應冷或暖",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MAT-003",
+      "title_zh": "單色對比",
+      "title_en": "Monochrome value separation",
+      "cg_operator": "CG-CONTRAST",
+      "when": "使用者指定單色或以明暗說故事",
+      "prompt_visible_en": "Separate subjects by value, texture and outline rather than color.",
+      "avoid": "不得無故取消原作識別色",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MAT-004",
+      "title_zh": "材質近遠一致",
+      "title_en": "Surface identity continuity",
+      "cg_operator": "CG-RELATION",
+      "when": "同一物件由全景轉近景",
+      "prompt_visible_en": "Preserve its known grain, finish, edge geometry and color as scale changes.",
+      "avoid": "不可將塑膠、玻璃、金屬互換",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MAT-005",
+      "title_zh": "濕面反光",
+      "title_en": "Wet-surface response",
+      "cg_operator": "CG-ATMOS",
+      "when": "雨水或濕度本身已是場景事實",
+      "prompt_visible_en": "Let established wet surfaces darken and reflect local light according to surface shape.",
+      "avoid": "不要把所有地面變成鏡面或無故下雨",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MAT-006",
+      "title_zh": "霧層空間深度",
+      "title_en": "Atmospheric depth",
+      "cg_operator": "CG-SCALE",
+      "when": "霧氣有故事或環境理由",
+      "prompt_visible_en": "Let distant contrast reduce relative to nearer anchors while maintaining readable subject depth.",
+      "avoid": "不要把整幅畫面糊成同一平面",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MAT-007",
+      "title_zh": "煙霧受風向約束",
+      "title_en": "Directional medium drift",
+      "cg_operator": "CG-ATMOS",
+      "when": "可見氣溶膠已存在",
+      "prompt_visible_en": "Move the established smoke or mist coherently with the scene's indicated airflow.",
+      "avoid": "不讓煙霧隨意反重力或吞沒資訊",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MAT-008",
+      "title_zh": "衣料重量與形變",
+      "title_en": "Fabric response",
+      "cg_operator": "CG-EMBODY",
+      "when": "衣物運動能呈現速度或情緒",
+      "prompt_visible_en": "Let cloth follow body motion with plausible lag and settle according to its established material.",
+      "avoid": "禁止把造型鎖定服裝變形為另一款",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MAT-009",
+      "title_zh": "透明物折射節制",
+      "title_en": "Transparent surface clarity",
+      "cg_operator": "CG-EVIDENCE",
+      "when": "透明物件需要可懂的前後關係",
+      "prompt_visible_en": "Retain visible edges, coherent background distortion and plausible light interaction.",
+      "avoid": "不要讓容器內物件消失；不造假量化結果",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MAT-010",
+      "title_zh": "火光局部變化",
+      "title_en": "Practical flicker response",
+      "cg_operator": "CG-LIGHTSTATE",
+      "when": "已建立火焰或閃動光源",
+      "prompt_visible_en": "Let nearby illumination fluctuate in response to that visible source.",
+      "avoid": "不強制危險場景或全屏快速閃光",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MAT-011",
+      "title_zh": "顆粒與畫幅一致",
+      "title_en": "Texture consistency",
+      "cg_operator": "CG-CONTRAST",
+      "when": "原始風格要求特定影像質地",
+      "prompt_visible_en": "Keep film-like or digital texture consistent across adjacent views and protected faces.",
+      "avoid": "不以顆粒遮掩失真；不複製特定作品",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MAT-012",
+      "title_zh": "色彩狀態回收",
+      "title_en": "Palette state return",
+      "cg_operator": "CG-RESOLVE",
+      "when": "開頭與片尾色彩關係應有回報",
+      "prompt_visible_en": "Return to a recognizable color role while changing only the permitted element that signals resolution.",
+      "avoid": "品牌鎖和敘事事實優先",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    }
+  ]
+}

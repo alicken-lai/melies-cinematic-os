@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "atlas_version": "0.1.0",
+  "owner": "Eliyah Oren",
+  "license": "CC-BY-4.0",
+  "rights_status": "project_owned",
+  "rights_evidence": "D04: verified project-owned knowledge; owner authorized original knowledge expansion",
+  "provenance": "independently authored project design cards based on general film craft; no imported external catalog, sample prompt, media or proprietary taxonomy",
+  "status": "MICRO_POC_DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "performance_validation": "NOT_MEASURED",
+  "family": "BLK",
+  "title_zh": "表演、視線與空間連續性",
+  "title_en": "Blocking and continuity",
+  "records": [
+    {
+      "id": "CTA-BLK-001",
+      "title_zh": "視線目標先建立",
+      "title_en": "Eyeline target setup",
+      "cg_operator": "CG-RELATION",
+      "when": "角色注視場外目標前觀眾需理解方位",
+      "prompt_visible_en": "Establish the gaze target in the scene map and keep head orientation consistent.",
+      "avoid": "不新增未授權物件或使雙方視線對不上",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-BLK-002",
+      "title_zh": "主動跨越距離",
+      "title_en": "Motivated approach",
+      "cg_operator": "CG-APPROACH",
+      "when": "角色願意靠近或退讓",
+      "prompt_visible_en": "Let one participant change interpersonal distance through a clear action on stable floor geometry.",
+      "avoid": "不要靠鏡頭變焦假造人物步行",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-BLK-003",
+      "title_zh": "地面路徑可追蹤",
+      "title_en": "Readable blocking path",
+      "cg_operator": "CG-ORIENT",
+      "when": "行動路線是機制或人物選擇的一部分",
+      "prompt_visible_en": "Keep entrance, destination and turning point aligned in an intelligible route.",
+      "avoid": "避免瞬移或封閉物體穿越",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-BLK-004",
+      "title_zh": "換軸空間重建",
+      "title_en": "Axis reset",
+      "cg_operator": "CG-ORIENT",
+      "when": "必須改變觀看方向",
+      "prompt_visible_en": "Show the intervening movement or a neutral orienting view before adopting the new screen direction.",
+      "avoid": "無理由不要反轉人物左右關係",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-BLK-005",
+      "title_zh": "門檻動作連續",
+      "title_en": "Threshold continuity",
+      "cg_operator": "CG-RELATION",
+      "when": "角色進出房間或世界交界",
+      "prompt_visible_en": "Keep approach, crossing and arrival phases coherent with spatial anchors.",
+      "avoid": "莫因換鏡重複進門或瞬移",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-BLK-006",
+      "title_zh": "道具狀態傳遞",
+      "title_en": "Prop-state handoff",
+      "cg_operator": "CG-RELATION",
+      "when": "物品被移動、交付或打開",
+      "prompt_visible_en": "Track ownership, grip, location and open state across adjacent beats.",
+      "avoid": "不可用特寫掩蓋無因果的物件替換",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-BLK-007",
+      "title_zh": "關節重量傳遞",
+      "title_en": "Weighted performance",
+      "cg_operator": "CG-EMBODY",
+      "when": "真實姿勢變化必須反映平衡",
+      "prompt_visible_en": "Show weight transferring through planted feet and torso before the next reach or turn.",
+      "avoid": "避免漂浮腳、無支撐移動",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-BLK-008",
+      "title_zh": "對話停頓與反應",
+      "title_en": "Listen before response",
+      "cg_operator": "CG-HOLD",
+      "when": "沉默或猶豫本身具有意義",
+      "prompt_visible_en": "Let the listener complete a visible pause before delivering a small response.",
+      "avoid": "不自動加入對白或替換指定語音",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-BLK-009",
+      "title_zh": "遮擋中的身份保持",
+      "title_en": "Occluded identity hold",
+      "cg_operator": "CG-RELATION",
+      "when": "人物短暫被柱子或移動物遮住",
+      "prompt_visible_en": "Preserve clothing, face identity, direction and motion phase on reappearance.",
+      "avoid": "不讓遮擋成為換臉藉口",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-BLK-010",
+      "title_zh": "物件對齊再結合",
+      "title_en": "Contact alignment",
+      "cg_operator": "CG-EVIDENCE",
+      "when": "手部組裝或精密動作重要",
+      "prompt_visible_en": "Keep contact points and component orientations readable along a feasible assembly path.",
+      "avoid": "未知規格不假裝工程驗證",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-BLK-011",
+      "title_zh": "前景配角讓出焦點",
+      "title_en": "Blocking handoff",
+      "cg_operator": "CG-REVEAL",
+      "when": "表演焦點從一人轉到另一人",
+      "prompt_visible_en": "Have the established foreground participant settle or yield space as the intended action becomes visible.",
+      "avoid": "不要讓不相關角色突然喧賓奪主",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-BLK-012",
+      "title_zh": "長鏡段內節點",
+      "title_en": "Continuous blocking beats",
+      "cg_operator": "CG-TEMPORAL",
+      "when": "使用者鎖定單鏡或實時過程",
+      "prompt_visible_en": "Use blocking changes and motivated attention shifts as distinct beats without cutting.",
+      "avoid": "不得插入另個機位或增加剪接",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": true
+    }
+  ]
+}

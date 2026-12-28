@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0.0",
+  "atlas_version": "0.1.0",
+  "owner": "Eliyah Oren",
+  "license": "CC-BY-4.0",
+  "rights_status": "project_owned",
+  "rights_evidence": "D04: verified project-owned knowledge; owner authorized original knowledge expansion",
+  "provenance": "independently authored project design cards based on general film craft; no imported external catalog, sample prompt, media or proprietary taxonomy",
+  "status": "MICRO_POC_DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "performance_validation": "NOT_MEASURED",
+  "title": "Cinematic Technique Atlas (CTA) — incremental applied decision cards",
+  "record_count": 120,
+  "family_count": 10,
+  "distinct_card_ids": true,
+  "scope": "Independent practical cards; may elaborate general concepts previously present in Module 12/14/18/07/08. Not a count of unique global techniques, not a 263-entry Screenweaver collection, not imported source records.",
+  "selective_routing": "Read this index only when a specific creative decision needs richer language. Fetch 1–2 relevant family files, use the smallest number of useful cards, or skip. Explicit OFF wins. No bulk loading or additional required output.",
+  "locks": "User constraints, authorized references, identity, facts, text, time, audio and one-take locks take precedence. Module 18 camera gate including ICP unchanged. Cut-only cards excluded for one-take; optical-only not applied to purely graphic plans. Unknown model capability remains UNKNOWN. No code execution, downloads, external tool calls, payment, generation or publishing.",
+  "field_contract": {
+    "when": "trigger condition, not mandatory",
+    "prompt_visible_en": "original observable direction fragment, tailor to actual scene; do not paste all cards",
+    "avoid": "reason to exclude or adjust",
+    "medium": "allowed route types",
+    "requires_cuts": "exclude if no-cut lock",
+    "continuous_preferred": "favor continuous execution",
+    "cg_operator": "link to existing original CINEGRAM function, not a canonical technique ID"
+  },
+  "existing_complement": {
+    "CVL": "6 catalogs, 36 starter entries as of baseline; unchanged, counts not summed as unique techniques",
+    "Module18": "existing ten camera dimensions with 24 supports and 6 stability levels; unchanged",
+    "Module07/08": "existing edit/music timing and shared time base; unchanged",
+    "CINEGRAM": "18 existing reasoning operator identifiers; unchanged",
+    "source_catalog": "third-party source records/legacy taxonomy not modified; D05 remains pending"
+  },
+  "families": [
+    {
+      "family": "FRM",
+      "title_zh": "角色與場景資訊",
+      "title_en": "Scene information and framing",
+      "count": 12,
+      "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/frm.json",
+      "sha256": "fc69e993450292422e787e4b04770480ca6b9f94198b7679035c9c3d328f3bac",
+      "git_blob_sha": "d859e77d57864902aa87e599416bb944cc88aa5a",
+      "bytes": 6853
+    },
+    {
+      "family": "BLK",
+      "title_zh": "表演、視線與空間連續性",
+      "title_en": "Blocking and continuity",
+      "count": 12,
+      "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/blk.json",
+      "sha256": "cbf68bb82ba2c58d0f8c89fea316c21fe1781228ea5159c002da16802fb4c20d",
+      "git_blob_sha": "bda4ca91fc85b9c2fcc3a06486976382578b6a0c",
+      "bytes": 6842
+    },
+    {
+      "family": "MOV",
+      "title_zh": "視點軌跡與空間運動",
+      "title_en": "Viewpoint path and spatial movement",
+      "count": 12,
+      "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/mov.json",
+      "sha256": "466298ee7af5b3b54ed1948024a97062138785b2db69844738e5caed2360ae18",
+      "git_blob_sha": "eb7fad8b7f5eacb3038886bde2b383efae40f2c6",
+      "bytes": 6768
+    },
+    {
+      "family": "OPT",
+      "title_zh": "光學、焦平面與資訊可讀性",
+      "title_en": "Optics and attention",
+      "count": 12,
+      "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/opt.json",
+      "sha256": "427d454743ca5a46e45773b1e2e87ab9e609319c47cae190a2b1f88cdc63d6da",
+      "git_blob_sha": "9028cf1b16cd1d7aae7e0dcc9034b68ae744203f",
+      "bytes": 6781
+    },
+    {
+      "family": "LIT",
+      "title_zh": "光影因果與曝光可讀性",
+      "title_en": "Lighting and exposure",
+      "count": 12,
+      "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/lit.json",
+      "sha256": "597d81674c35ec2a5cb888906ab9a947477afd2c30099b4d46a9f4c52428cd66",
+      "git_blob_sha": "6639b7466e1329c0772ea426705a746a5d8e63ae",
+      "bytes": 6821
+    },
+    {
+      "family": "MAT",
+      "title_zh": "色彩、表面與環境物理",
+      "title_en": "Color, material and atmosphere",
+      "count": 12,
+      "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/mat.json",
+      "sha256": "7c6406add4defc473704522a44b309462cb58f42ffc0be06ffc110e9cddd34ec",
+      "git_blob_sha": "a1f82d7d5711e047dc87bd6f3c10c3078d8627e6",
+      "bytes": 6865
+    },
+    {
+      "family": "EDT",
+      "title_zh": "剪輯、信息連接與時間省略",
+      "title_en": "Editorial connections",
+      "count": 12,
+      "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/edt.json",
+      "sha256": "61177036aa093b97fb347e068aa006729161c3ef8a22d4560ab451118f6e593a",
+      "git_blob_sha": "26f15c0ad1401ce66d4ede7c45f2f8d31186cd48",
+      "bytes": 6821
+    },
+    {
+      "family": "VFX",
+      "title_zh": "時間變形與視覺效果意圖",
+      "title_en": "Time and effect intentions",
+      "count": 12,
+      "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/vfx.json",
+      "sha256": "e9d0254ee5545ad7bc3e7b0a13c4c94ff690530ff7d1561ed1a8ea11b976bf59",
+      "git_blob_sha": "39cff6ab1b9d1f8dcb0cea8051826fcd86d93632",
+      "bytes": 6933
+    },
+    {
+      "family": "AV",
+      "title_zh": "視聽時間與聲音敘事",
+      "title_en": "Audio-visual timing",
+      "count": 12,
+      "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/av.json",
+      "sha256": "177ca3f21d67c7db0f91074f6212a934aa6373e4810cf86f17df795ac8d01e8d",
+      "git_blob_sha": "008af1303184ec3665003dc895657e99292b3d2d",
+      "bytes": 6859
+    },
+    {
+      "family": "MED",
+      "title_zh": "媒介、資訊精度與場景語態",
+      "title_en": "Media and precision",
+      "count": 12,
+      "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/med.json",
+      "sha256": "7aafdc97c001c464ce47fcbef20f6326dd6c01dc16030ed265445a5be96a427c",
+      "git_blob_sha": "db4c2925d9d08ed09b76c3fa08f3dcd02c873f63",
+      "bytes": 6989
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "atlas_version": "0.1.0",
+  "owner": "Eliyah Oren",
+  "license": "CC-BY-4.0",
+  "rights_status": "project_owned",
+  "rights_evidence": "D04: verified project-owned knowledge; owner authorized original knowledge expansion",
+  "provenance": "independently authored project design cards based on general film craft; no imported external catalog, sample prompt, media or proprietary taxonomy",
+  "status": "MICRO_POC_DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "performance_validation": "NOT_MEASURED",
+  "family": "AV",
+  "title_zh": "視聽時間與聲音敘事",
+  "title_en": "Audio-visual timing",
+  "records": [
+    {
+      "id": "CTA-AV-001",
+      "title_zh": "預留關鍵詞畫面",
+      "title_en": "Speech emphasis frame",
+      "cg_operator": "CG-AUDIO",
+      "when": "已指定旁白含關鍵概念",
+      "prompt_visible_en": "Keep its directly relevant visual evidence legible when the authorized spoken phrase occurs.",
+      "avoid": "未實測音檔只標設計目標",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-AV-002",
+      "title_zh": "旁白後留白",
+      "title_en": "Post-speech breathing room",
+      "cg_operator": "CG-HOLD",
+      "when": "結尾一句需完整說完",
+      "prompt_visible_en": "Reserve a brief quiet readable visual state after the final planned spoken phrase.",
+      "avoid": "不刪句、快轉或假稱精準同步",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-AV-003",
+      "title_zh": "動作因果聲",
+      "title_en": "Causal action sound cue",
+      "cg_operator": "CG-AUDIO",
+      "when": "動作需理解接觸或結果",
+      "prompt_visible_en": "Align the planned or authorized contact sound with the visible contact event.",
+      "avoid": "無聲鎖定時跳過；不自動生成聲音",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-AV-004",
+      "title_zh": "環境聲跨鏡一致",
+      "title_en": "Ambience continuity",
+      "cg_operator": "CG-RELATION",
+      "when": "鏡頭在同一時空",
+      "prompt_visible_en": "Keep the authorized ambience consistent unless viewpoint or source state changes demonstrably.",
+      "avoid": "不增加不明聲源或重新配樂",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-AV-005",
+      "title_zh": "聲音遠近與視點",
+      "title_en": "Auditory distance intent",
+      "cg_operator": "CG-OBSERVE",
+      "when": "聲源距離變化具有敘事意義",
+      "prompt_visible_en": "If audio is authorized, let its relative presence follow the established viewpoint and space.",
+      "avoid": "未知混音能力不要承諾精準聲場",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-AV-006",
+      "title_zh": "音樂段落驅動動作",
+      "title_en": "Phrase-led visual beat",
+      "cg_operator": "CG-AUDIO",
+      "when": "有合法音樂段落或時間碼",
+      "prompt_visible_en": "Align major visual changes to the known phrase boundaries rather than every beat.",
+      "avoid": "無音源不猜BPM；不得重建受保護旋律",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-AV-007",
+      "title_zh": "節奏不機械剪接",
+      "title_en": "Beat restraint",
+      "cg_operator": "CG-HOLD",
+      "when": "音樂節拍密集但畫面需要閱讀",
+      "prompt_visible_en": "Hold a meaningful visual action through intermediate beats and only transition at a motivated change.",
+      "avoid": "使用者單鏡鎖與音樂先行優先",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-AV-008",
+      "title_zh": "聲音讓出人聲",
+      "title_en": "Dialogue priority",
+      "cg_operator": "CG-AUDIO",
+      "when": "旁白與音樂或音效並存",
+      "prompt_visible_en": "Plan the authorized sound bed to leave intelligible space for the key spoken line.",
+      "avoid": "不可宣稱已完成混音或逐字驗證",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-AV-009",
+      "title_zh": "停頓建立張力",
+      "title_en": "Silence as contrast",
+      "cg_operator": "CG-HOLD",
+      "when": "使用者允許留白且情節需要等待",
+      "prompt_visible_en": "Let the visual action settle while the authorized sound bed briefly rests.",
+      "avoid": "不擅自刪除已鎖定音樂和對白",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-AV-010",
+      "title_zh": "明示音標收尾",
+      "title_en": "Requested sound mark hold",
+      "cg_operator": "CG-RESOLVE",
+      "when": "使用者明確指定已有權利的品牌音標",
+      "prompt_visible_en": "Keep the title resolved while the approved sound mark completes without masking speech.",
+      "avoid": "不自動加入品牌音或生成新音樂",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-AV-011",
+      "title_zh": "無聲敘事先行",
+      "title_en": "Silent visual clarity",
+      "cg_operator": "CG-EVIDENCE",
+      "when": "使用者明確要求無聲",
+      "prompt_visible_en": "Make every necessary cause, action and result understandable visually without new sound.",
+      "avoid": "不得擅加音訊、字幕或畫外聲",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-AV-012",
+      "title_zh": "一條共用聲畫時基",
+      "title_en": "Shared timeline budget",
+      "cg_operator": "CG-TEMPORAL",
+      "when": "聲音與畫面長度同時受限",
+      "prompt_visible_en": "Keep every visual and authorized audio event on the same planned duration and reserve final recovery time.",
+      "avoid": "不硬承諾原生秒數或延長影片",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    }
+  ]
+}

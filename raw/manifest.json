@@ -4,7 +4,7 @@
   "repository": "https://github.com/alicken-lai/melies-cinematic-os",
   "branch": "feat/v0.1-knowledge-foundation",
   "primary_manifest": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11. Module 13 adds attributed visual style index and explicit MP-CODE planning. Changed files use verified Git blob SHA; SHA-256 pending independent calculation. Module 14 / formal Director v5.2 (2026-12-24): original CVL planning catalogs, selective routing, locked-element precedence, no third-party assets, runtime or model-output claims. Existing historical rights unchanged. Module 15 / formal Director v5.3 knowledge release: explicit programmatic or hybrid planning, candidate backends RESEARCH_ONLY, existing default and locks preserved; no execution, installation, publishing or upstream materials imported. Module 16 optional extension: explicitly requested standalone or embedded brand intro only, LI design index separate from STY, original source mark and final hold, no automatic output, audio, install, execution or publishing; original attachment withheld. Blogger v1.0 CSS entity-safety QA compatibility patch (2026-12-24): no CSS-generated visible markers; native lists; inspect scoped style blocks, retain legitimate DOM entities; actual Blogger retest NOT_RUN. Director v5.4 extends Module 15 v1.1 with original optional 15-SE v1.0 evidence/precision graphics/illustration/cutaway/annotation/mechanism/data/accuracy design contracts and optional Blogger asset handoff. DemoLab and Nano Banana 3 reference-only; no model, upstream code or assets, installation, execution, publishing, rendered results or engineering-validation claims. Existing Logo Intro and Blogger entity-safety remain in force. Independent Programmatic Explainer Cinema entrypoint v1.0: one-link explicit planning, actual module retrieval, conditional 15-SE, no changed default of swift-hyena or automatic runtime, uploads, audio or publishing. Module 17 / Cinematic Audio Experience v1.0 independent fourth creative deliverable: explicit audio/four-piece activation, original knowledge only, Director v5.4 and ordinary three-piece workflow unchanged. Sound capability and authorization gates; no automatic audio, API, offline capability, purchases or publication claims. Module 17 v1.1 routing update: 17A replaces generic short sound story as the explicit fourth deliverable (full LinkedIn narration + original poster MP4). 17B independent authorized long-form audiobook with chapter-based batches and checkpoints. Module 17 standalone sound story remains explicit-only. No change to ordinary three-piece or Director v5.4; no source assets, audio, video or runtime execution claimed. Module 18 / Director v5.5: mandatory camera gate for every generated video shot, explicit optical or graphic route, structured validation and no generation-ready prompt if incomplete; prior scopes and rights remain unchanged. No new automatic execution, audio, publishing or model verification. Module 18 v1.1 / Director v5.6: expand Camera Gate to ten mandatory dimensions including 24 camera supports (RIG-01–24) and independent qualitative stability (S0–S5) with visible cue. No extra user form or automatic execution; actual render validation NOT_RUN. Module 18 v1.2 / Director v5.7: mandatory Invisible Camera Protocol, internal rigging separated from visible story world, observable viewpoint translation, targeted structural/text regression, original equipment-leak case from user-supplied screenshot (private, not published), corrected render NOT_RUN. No change to schema, automatic execution or rights. Director v5.8 / Module 19 (2026-12-25): original narrative abstraction and design-only VPS, four modes, six purpose-driven subengines, 10 VN archetypes; selective audience-facing HYBRID; explicit SIGNATURE/CINEMATIC/VIRAL/OFF. Existing Module 18 v1.2 Camera Gate/ICP, Audio-First, lock precedence, DD-FAST, independent modules and user authorizations preserved. Third-party trend wording, examples, assets, metrics and unverified model claims withheld; no auto-execution, spend, posting or rendered/performance validation. Module 19-C extension (2026-12-25): 100 independently authored concept operators, 10 families, selective WHAT layer; source text/scenes and claims withheld, no change to Director v5.8 or VN count, rights/ICP/Audio-First/authorization gates preserved. AI-IAP v1.0 (2026-12-27): mandatory truthful editorial attribution for LinkedIn v2.2 and Blogger v1.1; distinct AI intellectual contribution without consciousness, personhood or autonomy claims; no automatic publication. Existing media and rights gates unchanged. Director v5.8.1 integrates CINEGRAM v0.1 original grammar into Module 12 in Micro-PoC mode: selective creative guidance and adaptive timing checks; no additional approval workflow, external services, third-party content import, automatic execution or verified performance claim.",
+  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11. Module 13 adds attributed visual style index and explicit MP-CODE planning. Changed files use verified Git blob SHA; SHA-256 pending independent calculation. Module 14 / formal Director v5.2 (2026-12-24): original CVL planning catalogs, selective routing, locked-element precedence, no third-party assets, runtime or model-output claims. Existing historical rights unchanged. Module 15 / formal Director v5.3 knowledge release: explicit programmatic or hybrid planning, candidate backends RESEARCH_ONLY, existing default and locks preserved; no execution, installation, publishing or upstream materials imported. Module 16 optional extension: explicitly requested standalone or embedded brand intro only, LI design index separate from STY, original source mark and final hold, no automatic output, audio, install, execution or publishing; original attachment withheld. Blogger v1.0 CSS entity-safety QA compatibility patch (2026-12-24): no CSS-generated visible markers; native lists; inspect scoped style blocks, retain legitimate DOM entities; actual Blogger retest NOT_RUN. Director v5.4 extends Module 15 v1.1 with original optional 15-SE v1.0 evidence/precision graphics/illustration/cutaway/annotation/mechanism/data/accuracy design contracts and optional Blogger asset handoff. DemoLab and Nano Banana 3 reference-only; no model, upstream code or assets, installation, execution, publishing, rendered results or engineering-validation claims. Existing Logo Intro and Blogger entity-safety remain in force. Independent Programmatic Explainer Cinema entrypoint v1.0: one-link explicit planning, actual module retrieval, conditional 15-SE, no changed default of swift-hyena or automatic runtime, uploads, audio or publishing. Module 17 / Cinematic Audio Experience v1.0 independent fourth creative deliverable: explicit audio/four-piece activation, original knowledge only, Director v5.4 and ordinary three-piece workflow unchanged. Sound capability and authorization gates; no automatic audio, API, offline capability, purchases or publication claims. Module 17 v1.1 routing update: 17A replaces generic short sound story as the explicit fourth deliverable (full LinkedIn narration + original poster MP4). 17B independent authorized long-form audiobook with chapter-based batches and checkpoints. Module 17 standalone sound story remains explicit-only. No change to ordinary three-piece or Director v5.4; no source assets, audio, video or runtime execution claimed. Module 18 / Director v5.5: mandatory camera gate for every generated video shot, explicit optical or graphic route, structured validation and no generation-ready prompt if incomplete; prior scopes and rights remain unchanged. No new automatic execution, audio, publishing or model verification. Module 18 v1.1 / Director v5.6: expand Camera Gate to ten mandatory dimensions including 24 camera supports (RIG-01–24) and independent qualitative stability (S0–S5) with visible cue. No extra user form or automatic execution; actual render validation NOT_RUN. Module 18 v1.2 / Director v5.7: mandatory Invisible Camera Protocol, internal rigging separated from visible story world, observable viewpoint translation, targeted structural/text regression, original equipment-leak case from user-supplied screenshot (private, not published), corrected render NOT_RUN. No change to schema, automatic execution or rights. Director v5.8 / Module 19 (2026-12-25): original narrative abstraction and design-only VPS, four modes, six purpose-driven subengines, 10 VN archetypes; selective audience-facing HYBRID; explicit SIGNATURE/CINEMATIC/VIRAL/OFF. Existing Module 18 v1.2 Camera Gate/ICP, Audio-First, lock precedence, DD-FAST, independent modules and user authorizations preserved. Third-party trend wording, examples, assets, metrics and unverified model claims withheld; no auto-execution, spend, posting or rendered/performance validation. Module 19-C extension (2026-12-25): 100 independently authored concept operators, 10 families, selective WHAT layer; source text/scenes and claims withheld, no change to Director v5.8 or VN count, rights/ICP/Audio-First/authorization gates preserved. AI-IAP v1.0 (2026-12-27): mandatory truthful editorial attribution for LinkedIn v2.2 and Blogger v1.1; distinct AI intellectual contribution without consciousness, personhood or autonomy claims; no automatic publication. Existing media and rights gates unchanged. Director v5.8.1 integrates CINEGRAM v0.1 original grammar into Module 12 in Micro-PoC mode: selective creative guidance and adaptive timing checks; no additional approval workflow, external services, third-party content import, automatic execution or verified performance claim. Director v5.8.2 adds an independently authored optional Cinematic Technique Atlas (120 applied design cards / 10 task families), not imported source records or a unique-technique count. Selectively retrieve 1–2 relevant family shards; no new mandatory workflow or capability claim.",
   "documents": [
     {
       "id": "topaz-bass",
@@ -552,7 +552,7 @@
     },
     {
       "id": "swift-hyena",
-      "title": "MÉLIÈS Cinematic Director Engine v5.8.1",
+      "title": "MÉLIÈS Cinematic Director Engine v5.8.2",
       "kind": "entrypoint",
       "owner": "Original authors and contributors as credited in source; account holder confirmed redistribution (not blanket ownership)",
       "source_id": "SHARENOTES-swift-hyena",
@@ -561,13 +561,13 @@
       "license": null,
       "license_note": "Existing rights and attribution retained; migration grants no new blanket license.",
       "publication_status": "approved_for_public_raw_migration",
-      "review_status": "Micro-PoC original incremental design integration; targeted static checks; real render NOT_RUN; performance NOT_MEASURED",
+      "review_status": "Micro-PoC original applied technique atlas; targeted static checks; actual render NOT_RUN; performance NOT_MEASURED",
       "rights_evidence": "User explicitly approved public GitHub migration of all 15 ShareNotes Raw documents and confirmed rights on 2026-12-21.",
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
       "legacy_fallback": "https://sharenotes.dev/swift-hyena/raw",
       "active_file": "swift-hyena.txt",
-      "active_sha256": "facd307ec17aa18248cd4a93e8a02052ac9dddc0ec834cb5f842612172d90d98",
-      "active_bytes": 62959,
+      "active_sha256": "e293d4e458b684f230ed5b219c3af73f72bac6dd09509d57e427eaa6eedbc8b2",
+      "active_bytes": 64484,
       "original_snapshot_file": "snapshot-swift-hyena.txt",
       "original_sha256": "133a53fcf09c1b030aa48460d68749fed87ee39ef75fb95b0825ff7377a8e04b",
       "original_bytes": 32178,
@@ -668,9 +668,16 @@
           "sha256": "b8b5965f879a925b303a92d44397c564cd6071be3e275b12ece83a65eac961d3",
           "bytes": 57519,
           "git_blob_sha": "94bb9d4aac240e0417b9ac6525a6bea0a5d8bb2f"
+        },
+        {
+          "commit": "b98a0ba302b6f59e47ae9ce6e6b0daa56fd54dd5",
+          "title": "MÉLIÈS Cinematic Director Engine v5.8.1",
+          "sha256": "facd307ec17aa18248cd4a93e8a02052ac9dddc0ec834cb5f842612172d90d98",
+          "git_blob_sha": "2c12500e3450b6be703a6ee36aef0636b529f632",
+          "bytes": 62959
         }
       ],
-      "active_git_blob_sha": "2c12500e3450b6be703a6ee36aef0636b529f632"
+      "active_git_blob_sha": "60b360a47b264fbeab6a34c1abe175ac4abbcd3f"
     },
     {
       "id": "old-beetle",
@@ -1154,7 +1161,7 @@
     }
   ],
   "last_updated": "2026-12-28",
-  "release": "Director Engine v5.8.1 (CINEGRAM v0.1 Micro-PoC increment) / Camera & Lens Knowledge Base v1.2 (Module 18-RIG + Invisible Camera Protocol) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0 / Viral Narrative Intelligence Engine v1.0 (Module 19) / Viral Concept Engine v1.0 (Module 19-C) / AI-IAP v1.0 (LinkedIn v2.2 + Blogger v1.1)",
+  "release": "Director Engine v5.8.2 (CINEGRAM v0.1 + CTA v0.1 Micro-PoC increment) / Camera & Lens Knowledge Base v1.2 (Module 18-RIG + Invisible Camera Protocol) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0 / Viral Narrative Intelligence Engine v1.0 (Module 19) / Viral Concept Engine v1.0 (Module 19-C) / AI-IAP v1.0 (LinkedIn v2.2 + Blogger v1.1)",
   "release_history": [
     "Cinematic Emotional Engine v1.0 / Director Engine v4.6",
     "Blogger HTML Article Engine v1.0 / original reference pack",
@@ -1521,9 +1528,9 @@
       {
         "path": "raw/swift-hyena.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
-        "sha256": "facd307ec17aa18248cd4a93e8a02052ac9dddc0ec834cb5f842612172d90d98",
-        "bytes": 62959,
-        "git_blob_sha": "2c12500e3450b6be703a6ee36aef0636b529f632",
+        "sha256": "e293d4e458b684f230ed5b219c3af73f72bac6dd09509d57e427eaa6eedbc8b2",
+        "bytes": 64484,
+        "git_blob_sha": "60b360a47b264fbeab6a34c1abe175ac4abbcd3f",
         "prior_release_revision": {
           "sha256": "69f842fcaf4b29bd932e497dc972caee61e95d0917e48f55642098ee0a42a5fc",
           "bytes": 54273,
@@ -2059,9 +2066,9 @@
       {
         "path": "raw/swift-hyena.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
-        "sha256": "facd307ec17aa18248cd4a93e8a02052ac9dddc0ec834cb5f842612172d90d98",
-        "bytes": 62959,
-        "git_blob_sha": "2c12500e3450b6be703a6ee36aef0636b529f632",
+        "sha256": "e293d4e458b684f230ed5b219c3af73f72bac6dd09509d57e427eaa6eedbc8b2",
+        "bytes": 64484,
+        "git_blob_sha": "60b360a47b264fbeab6a34c1abe175ac4abbcd3f",
         "prior_release_revision": {
           "sha256": "69f842fcaf4b29bd932e497dc972caee61e95d0917e48f55642098ee0a42a5fc",
           "bytes": 54273,
@@ -2274,9 +2281,9 @@
       {
         "path": "raw/swift-hyena.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
-        "sha256": "facd307ec17aa18248cd4a93e8a02052ac9dddc0ec834cb5f842612172d90d98",
-        "bytes": 62959,
-        "git_blob_sha": "2c12500e3450b6be703a6ee36aef0636b529f632"
+        "sha256": "e293d4e458b684f230ed5b219c3af73f72bac6dd09509d57e427eaa6eedbc8b2",
+        "bytes": 64484,
+        "git_blob_sha": "60b360a47b264fbeab6a34c1abe175ac4abbcd3f"
       },
       {
         "path": "raw/topaz-bass.txt",
@@ -2546,7 +2553,7 @@
   },
   "cinegram_increment": {
     "version": "0.1.0",
-    "director_version": "5.8.1",
+    "director_version": "5.8.2",
     "module_scope": "12 adjunct; not new module number",
     "activation": "MICRO_POC_SELECTIVE; normal design flow; user OFF wins; no additional mandatory workflow",
     "original_operator_count": 18,
@@ -2562,10 +2569,114 @@
     "base_commit": "8b03e311040b9739724cb75fde240dae4860b20a",
     "asset": {
       "path": "raw/swift-hyena.txt",
-      "sha256": "facd307ec17aa18248cd4a93e8a02052ac9dddc0ec834cb5f842612172d90d98",
-      "git_blob_sha": "2c12500e3450b6be703a6ee36aef0636b529f632",
-      "bytes": 62959
+      "sha256": "e293d4e458b684f230ed5b219c3af73f72bac6dd09509d57e427eaa6eedbc8b2",
+      "git_blob_sha": "60b360a47b264fbeab6a34c1abe175ac4abbcd3f",
+      "bytes": 64484
     },
     "mode": "MICRO_POC"
+  },
+  "technique_atlas": {
+    "version": "0.1.0",
+    "director_version": "5.8.2",
+    "module_scope": "CINEGRAM + optional Module14 adjunct; no new module number",
+    "mode": "MICRO_POC",
+    "record_count": 120,
+    "family_count": 10,
+    "rights_status": "project_owned",
+    "license": "CC-BY-4.0",
+    "source_reuse": "NONE",
+    "activation": "SELECTIVE; explicit OFF wins; no extra deliverable",
+    "external_mcp": "DENIED",
+    "execution_enabled": false,
+    "authoritative_registry_write": false,
+    "render_validation": "NOT_RUN",
+    "performance_validation": "NOT_MEASURED",
+    "index": {
+      "path": "frameworks/cinematic-techniques/index.json",
+      "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/index.json",
+      "sha256": "65cc4bb9371a15e8a172131239fa65f94d3a49be5f24f5fb1f7f0e9c6242a254",
+      "git_blob_sha": "53214c778c57fd23f2c78cf45d429a77462a064f",
+      "bytes": 7452
+    },
+    "assets": [
+      {
+        "path": "frameworks/cinematic-techniques/frm.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/frm.json",
+        "sha256": "fc69e993450292422e787e4b04770480ca6b9f94198b7679035c9c3d328f3bac",
+        "git_blob_sha": "d859e77d57864902aa87e599416bb944cc88aa5a",
+        "bytes": 6853
+      },
+      {
+        "path": "frameworks/cinematic-techniques/blk.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/blk.json",
+        "sha256": "cbf68bb82ba2c58d0f8c89fea316c21fe1781228ea5159c002da16802fb4c20d",
+        "git_blob_sha": "bda4ca91fc85b9c2fcc3a06486976382578b6a0c",
+        "bytes": 6842
+      },
+      {
+        "path": "frameworks/cinematic-techniques/mov.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/mov.json",
+        "sha256": "466298ee7af5b3b54ed1948024a97062138785b2db69844738e5caed2360ae18",
+        "git_blob_sha": "eb7fad8b7f5eacb3038886bde2b383efae40f2c6",
+        "bytes": 6768
+      },
+      {
+        "path": "frameworks/cinematic-techniques/opt.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/opt.json",
+        "sha256": "427d454743ca5a46e45773b1e2e87ab9e609319c47cae190a2b1f88cdc63d6da",
+        "git_blob_sha": "9028cf1b16cd1d7aae7e0dcc9034b68ae744203f",
+        "bytes": 6781
+      },
+      {
+        "path": "frameworks/cinematic-techniques/lit.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/lit.json",
+        "sha256": "597d81674c35ec2a5cb888906ab9a947477afd2c30099b4d46a9f4c52428cd66",
+        "git_blob_sha": "6639b7466e1329c0772ea426705a746a5d8e63ae",
+        "bytes": 6821
+      },
+      {
+        "path": "frameworks/cinematic-techniques/mat.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/mat.json",
+        "sha256": "7c6406add4defc473704522a44b309462cb58f42ffc0be06ffc110e9cddd34ec",
+        "git_blob_sha": "a1f82d7d5711e047dc87bd6f3c10c3078d8627e6",
+        "bytes": 6865
+      },
+      {
+        "path": "frameworks/cinematic-techniques/edt.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/edt.json",
+        "sha256": "61177036aa093b97fb347e068aa006729161c3ef8a22d4560ab451118f6e593a",
+        "git_blob_sha": "26f15c0ad1401ce66d4ede7c45f2f8d31186cd48",
+        "bytes": 6821
+      },
+      {
+        "path": "frameworks/cinematic-techniques/vfx.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/vfx.json",
+        "sha256": "e9d0254ee5545ad7bc3e7b0a13c4c94ff690530ff7d1561ed1a8ea11b976bf59",
+        "git_blob_sha": "39cff6ab1b9d1f8dcb0cea8051826fcd86d93632",
+        "bytes": 6933
+      },
+      {
+        "path": "frameworks/cinematic-techniques/av.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/av.json",
+        "sha256": "177ca3f21d67c7db0f91074f6212a934aa6373e4810cf86f17df795ac8d01e8d",
+        "git_blob_sha": "008af1303184ec3665003dc895657e99292b3d2d",
+        "bytes": 6859
+      },
+      {
+        "path": "frameworks/cinematic-techniques/med.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/med.json",
+        "sha256": "7aafdc97c001c464ce47fcbef20f6326dd6c01dc16030ed265445a5be96a427c",
+        "git_blob_sha": "db4c2925d9d08ed09b76c3fa08f3dcd02c873f63",
+        "bytes": 6989
+      },
+      {
+        "path": "frameworks/cinematic-techniques/index.json",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/cinematic-techniques/index.json",
+        "sha256": "65cc4bb9371a15e8a172131239fa65f94d3a49be5f24f5fb1f7f0e9c6242a254",
+        "git_blob_sha": "53214c778c57fd23f2c78cf45d429a77462a064f",
+        "bytes": 7452
+      }
+    ],
+    "base_commit": "b98a0ba302b6f59e47ae9ce6e6b0daa56fd54dd5"
   }
 }

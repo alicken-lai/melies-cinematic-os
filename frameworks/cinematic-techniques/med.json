@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0.0",
+  "atlas_version": "0.1.0",
+  "owner": "Eliyah Oren",
+  "license": "CC-BY-4.0",
+  "rights_status": "project_owned",
+  "rights_evidence": "D04: verified project-owned knowledge; owner authorized original knowledge expansion",
+  "provenance": "independently authored project design cards based on general film craft; no imported external catalog, sample prompt, media or proprietary taxonomy",
+  "status": "MICRO_POC_DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "performance_validation": "NOT_MEASURED",
+  "family": "MED",
+  "title_zh": "媒介、資訊精度與場景語態",
+  "title_en": "Media and precision",
+  "records": [
+    {
+      "id": "CTA-MED-001",
+      "title_zh": "工程剖視因果",
+      "title_en": "Mechanism section",
+      "cg_operator": "CG-EVIDENCE",
+      "when": "內部工程機制需清楚解釋",
+      "prompt_visible_en": "Reveal a clearly designated section with components aligned and operation sequence readable.",
+      "avoid": "未提供結構資料時標示示意；不假造精度",
+      "medium": [
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MED-002",
+      "title_zh": "比較對齊參數",
+      "title_en": "Aligned comparison",
+      "cg_operator": "CG-CONTRAST",
+      "when": "讀者需比較兩個狀態或方案",
+      "prompt_visible_en": "Hold a common comparison frame and consistent labels or scale where evidence permits.",
+      "avoid": "不得把不同量綱強行等同",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MED-003",
+      "title_zh": "程序動畫分步",
+      "title_en": "Process progression",
+      "cg_operator": "CG-EVIDENCE",
+      "when": "操作順序有教育價值",
+      "prompt_visible_en": "Expose one essential step at a time and preserve the completed state while advancing.",
+      "avoid": "不可省略安全必要步驟或新增未證實結果",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MED-004",
+      "title_zh": "動畫姿勢先於速度",
+      "title_en": "Pose-readability beat",
+      "cg_operator": "CG-EMBODY",
+      "when": "風格化動畫需要清楚動作意圖",
+      "prompt_visible_en": "Define a readable starting pose, decisive motion and settled ending pose within the chosen medium.",
+      "avoid": "不強行挪用具識別性的現有角色動作",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MED-005",
+      "title_zh": "圖形層級導視",
+      "title_en": "Graphic hierarchy",
+      "cg_operator": "CG-REVEAL",
+      "when": "資訊動畫有多個閱讀層次",
+      "prompt_visible_en": "Reveal the primary labeled element before subordinate detail and maintain readable contrast.",
+      "avoid": "不使用實拍光學參數假裝圖形精度",
+      "medium": [
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MED-006",
+      "title_zh": "標籤錨定",
+      "title_en": "Label-to-object anchor",
+      "cg_operator": "CG-EVIDENCE",
+      "when": "圖示文字必須對應具體物件",
+      "prompt_visible_en": "Keep each required label attached to its intended object as it changes state.",
+      "avoid": "不添加錯誤數值、文字或漂移標籤",
+      "medium": [
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MED-007",
+      "title_zh": "素材邊界維持",
+      "title_en": "Panel boundary continuity",
+      "cg_operator": "CG-RELATION",
+      "when": "漫畫、分格或拼貼有明確視覺邊界",
+      "prompt_visible_en": "Treat each approved panel as its own graphic layer and keep handoffs readable.",
+      "avoid": "單鏡或不拆格指定優先；勿抄現有作品",
+      "medium": [
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MED-008",
+      "title_zh": "紀錄觀察語態",
+      "title_en": "Observational restraint",
+      "cg_operator": "CG-OBSERVE",
+      "when": "需要可信、非表演化的觀看姿態",
+      "prompt_visible_en": "Use a restrained viewpoint that lets established actions unfold without unnecessary visual spectacle.",
+      "avoid": "虛構或重演務必清楚，不冒充真實紀錄",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MED-009",
+      "title_zh": "產品幾何展示",
+      "title_en": "Product form read",
+      "cg_operator": "CG-EVIDENCE",
+      "when": "商品外觀、組裝與材料優先",
+      "prompt_visible_en": "Choose views that preserve approved product geometry, marks and material transitions.",
+      "avoid": "不重新設計商品或變造品牌字樣",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MED-010",
+      "title_zh": "抽象化與事實分隔",
+      "title_en": "Abstract metaphor boundary",
+      "cg_operator": "CG-CONTRAST",
+      "when": "研究思想需要象徵性畫面",
+      "prompt_visible_en": "Present the metaphor clearly as an illustration and keep factual claims on verifiable separate elements.",
+      "avoid": "不用象徵畫面冒稱實驗證據",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MED-011",
+      "title_zh": "角色表演簽名鎖",
+      "title_en": "Character identity performance",
+      "cg_operator": "CG-EMBODY",
+      "when": "藝人或長期角色已有形象設定",
+      "prompt_visible_en": "Make the performance readable within the approved character's identity and authorized motion/audio intent.",
+      "avoid": "不任意換年齡、服裝、左右側特徵或仿真人",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-MED-012",
+      "title_zh": "片尾標誌與閱讀",
+      "title_en": "End-card fidelity",
+      "cg_operator": "CG-RESOLVE",
+      "when": "需要顯示指定片名或標誌",
+      "prompt_visible_en": "Resolve the approved mark or text into a stable final position with adequate contrast and reading time.",
+      "avoid": "不新造Logo、不改字、不承諾未測文字精度",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    }
+  ]
+}

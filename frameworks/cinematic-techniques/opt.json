@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0.0",
+  "atlas_version": "0.1.0",
+  "owner": "Eliyah Oren",
+  "license": "CC-BY-4.0",
+  "rights_status": "project_owned",
+  "rights_evidence": "D04: verified project-owned knowledge; owner authorized original knowledge expansion",
+  "provenance": "independently authored project design cards based on general film craft; no imported external catalog, sample prompt, media or proprietary taxonomy",
+  "status": "MICRO_POC_DESIGN_ONLY",
+  "render_validation": "NOT_RUN",
+  "performance_validation": "NOT_MEASURED",
+  "family": "OPT",
+  "title_zh": "光學、焦平面與資訊可讀性",
+  "title_en": "Optics and attention",
+  "records": [
+    {
+      "id": "CTA-OPT-001",
+      "title_zh": "焦點由物到人",
+      "title_en": "Object-to-person focus handoff",
+      "cg_operator": "CG-REVEAL",
+      "when": "前後景兩個線索需依序理解",
+      "prompt_visible_en": "Shift the focus plane from the nearby established object to the person behind it without moving the viewpoint.",
+      "avoid": "清楚起訖焦點；不要叫作運鏡",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-OPT-002",
+      "title_zh": "追蹤焦點",
+      "title_en": "Tracking focus",
+      "cg_operator": "CG-EMBODY",
+      "when": "移動人物仍需維持臉部可讀",
+      "prompt_visible_en": "Keep the intended subject clear as its distance changes while background blur evolves plausibly.",
+      "avoid": "不要求模型精確鎖眼參數",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-OPT-003",
+      "title_zh": "雙層閱讀",
+      "title_en": "Two-plane legibility",
+      "cg_operator": "CG-RELATION",
+      "when": "兩個深度平面均含必要信息",
+      "prompt_visible_en": "Choose sufficient depth of field for both required subjects, preserving legible separation by light and framing.",
+      "avoid": "不強制淺景深而抹去證據",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-OPT-004",
+      "title_zh": "極近細節",
+      "title_en": "Macro detail",
+      "cg_operator": "CG-CLUE",
+      "when": "紋理、裂縫或零件作用是資訊",
+      "prompt_visible_en": "Reveal a small surface or contact detail through close optical framing and controlled focus.",
+      "avoid": "不偽造表面或材質；非每個長焦都是微距",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-OPT-005",
+      "title_zh": "遠距狹視角壓縮關係",
+      "title_en": "Distant narrow field",
+      "cg_operator": "CG-SCALE",
+      "when": "需要同時看到遠近主體表觀重疊",
+      "prompt_visible_en": "Place the viewpoint farther away and use a narrower field of view to frame their apparent relation.",
+      "avoid": "透視由距離決定而非焦距單獨決定",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-OPT-006",
+      "title_zh": "近距廣視角強化深度",
+      "title_en": "Near wide-field relation",
+      "cg_operator": "CG-SCALE",
+      "when": "前景尺度差異支援空間敘事",
+      "prompt_visible_en": "Use a near viewpoint and wider field to show meaningful depth separation.",
+      "avoid": "不扭曲鎖定臉部或冒稱鏡頭參數",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-OPT-007",
+      "title_zh": "鏡面有據反射",
+      "title_en": "Coherent reflection",
+      "cg_operator": "CG-CLUE",
+      "when": "藉現有反射面揭露世界另一方向",
+      "prompt_visible_en": "Show reflection consistent with the surface, relative viewpoint and lighting.",
+      "avoid": "不要把非敘事攝影器材映入畫面",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-OPT-008",
+      "title_zh": "散景與識別保護",
+      "title_en": "Background point separation",
+      "cg_operator": "CG-REVEAL",
+      "when": "主體需要與複雜環境分離",
+      "prompt_visible_en": "Render background highlights softly while keeping identity and relevant silhouette clear.",
+      "avoid": "保留必要環境信息；不全域虛化",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-OPT-009",
+      "title_zh": "焦外轉清晰",
+      "title_en": "Defocus-to-clarity",
+      "cg_operator": "CG-REVEAL",
+      "when": "清楚與模糊轉換本身表達發現",
+      "prompt_visible_en": "Start with intentionally unresolved detail and settle focus on the one decisive subject.",
+      "avoid": "不得無限漂焦或遮住核心文字",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-OPT-010",
+      "title_zh": "光學與數位縮放區別",
+      "title_en": "Field-of-view change",
+      "cg_operator": "CG-CONTRAST",
+      "when": "視野變化而機位不宜移動",
+      "prompt_visible_en": "Change the visible field around the anchored viewpoint without inventing travel parallax.",
+      "avoid": "不要把裁切畫面假稱為推軌",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-OPT-011",
+      "title_zh": "可讀字幕光學分離",
+      "title_en": "Optical title boundary",
+      "cg_operator": "CG-RESOLVE",
+      "when": "片尾文字與背景需要同時可讀",
+      "prompt_visible_en": "Keep the text layer or designated title surface crisp while limiting distracting background detail.",
+      "avoid": "實體文字不冒稱後製；不改字詞",
+      "medium": [
+        "optical",
+        "graphic"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    },
+    {
+      "id": "CTA-OPT-012",
+      "title_zh": "焦點深度由距離動機",
+      "title_en": "Depth with distance",
+      "cg_operator": "CG-OBSERVE",
+      "when": "景深與情緒距離需要一致",
+      "prompt_visible_en": "Choose readable focus behavior that follows subject distance and intended world depth.",
+      "avoid": "不以固定 f-stop 或8K標籤替代設計",
+      "medium": [
+        "optical"
+      ],
+      "requires_cuts": false,
+      "continuous_preferred": false
+    }
+  ]
+}
