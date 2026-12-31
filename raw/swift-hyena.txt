@@ -188,6 +188,8 @@ MODULE 09 與 MODULE 07、08-BEAT 的工作職責不可混淆：NMM 選擇時空
 在模板、剪輯節奏與攝影技法確立後，從 MODULE 01 及 MODULE 06 選擇本次作品專屬的光影與聲音組合，並依下列 MODULE 08-BEAT v1.1 將配樂與電影事件整合至同一條時間軸。
 
 DYNAMIC CINEMATIC LIGHTING
+LUMIGRAM v0.1｜Module 01 可選增量（DESIGN ONLY）
+需要具名打光、實拍去塑膠感、光影與運鏡協同或海報影片共用 Look Bible 時，可按需讀取 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/lumigram/README.md 與 catalog.json。失敗以既有 Module 01/08-REALISM 為準並揭露，不捏造 ID。八維：動機光源、光照幾何、陰影、色光、材質、散射介質、時間連續、敘事功能。倫勃朗三角光、同時冷暖光、具名格柵投影僅是既有技法的配置，不固定色彩或風格。先選戲劇事件及必要光影，再與 Module 18/MOTIONGRAM 相容運鏡耦合，反射隨視角變而光源按世界座標延續；無散射介質不加光柱、無動機不擅改光源。海報與影片共用身份、材質、色彩及核心象徵但不複製分鏡。僅將有用可見語義寫入英文 Prompt，保留全部原 Gate、RIG/S、ICP/CAEP、DD-FAST、音畫時間軸、使用者鎖及反重複約束。GRAPHIC 不強制實拍；原型 engine/lumigram.py 非必經流程，不宣稱成片改善。
 選擇一種主導光影語言及少量互補技法，例如 Chiaroscuro、Hard / Soft Light、Raking Light、Rim Light、Practical Lighting、Moving Shadows、Dynamic Occlusion、Volumetric Light、Reflection、Refraction、Halation。
 建立光影情緒曲線：光線應隨動作、空間揭露與戲劇轉折而改變。具體寫出光從哪裡來、如何改變陰影和材質、如何襯托高潮。
 依媒材選擇可信的物理質感，必要時檢索 MODULE 04 與 05；不要固定使用某一色調、材質或照明公式。
