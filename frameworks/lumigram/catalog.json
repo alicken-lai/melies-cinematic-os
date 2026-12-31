@@ -1,0 +1,35 @@
+{
+  "version": "0.1.0",
+  "status": "DESIGN_ONLY",
+  "provenance": "Project-owned original bounded prototype; generic cinematography terminology, no third-party prompt bodies",
+  "axes": {
+    "source": {"window_left":"A broad window at world-left supplies the key light","lamp_left":"A warm practical lamp at world-left supplies the key light","door_back":"Daylight enters from the opening behind the subject","sky":"An overcast sky supplies broad soft illumination","graphic":""},
+    "geometry": {"rembrandt":"A small connected triangle of light remains below the far eye as the near cheek falls into gentle shadow","rim":"Restrained backlight picks out edge detail without a luminous outline","soft":"Broad soft light models the form without flattening it","side":"Side illumination reveals the surface relief","graphic":""},
+    "shadow": {"soft":"Shadow edges soften with the apparent source size","slats":"Window slats project aligned bands across the subject and wall; the bands conform to the surfaces","contact":"Contact shadows ground the objects","graphic":""},
+    "spectrum": {"neutral":"Retain natural color and restrained saturation","dual":"A warm motivated key is separated from cooler ambient fill while skin color remains plausible","warm":"Keep warm illumination with neutral shadow detail","cool":"Keep a cool ambient baseline","graphic":""},
+    "material": {"skin":"Preserve subtle skin texture and varied specular response at the visible scale","industrial":"Separate brushed metal highlights from matte ceramic and coarse fabric","landscape":"Distinguish wet stone, foliage and rough earth by their optical response","artist":"Preserve skin and hair texture, directional strand highlights and fabric weight","graphic":""},
+    "atmosphere": {"clear":"Keep clear air without artificial light shafts","dust":"Sparse particles near the opening reveal only the illuminated volume","graphic":""},
+    "temporal": {"stable":"Maintain world-space source direction and exposure while reflections update with viewpoint","opening":"The opening gradually exposes the subject; shadows retreat and bounced light grows","turn":"As the subject turns the illuminated areas change coherently","graphic":""},
+    "narrative": {"intimacy":"Direct attention to the expression","discovery":"Reveal new spatial information","shock":"Make the change in perspective convey recognition","resolve":"Reveal a deliberate change in the subject's emotional state","graphic":"Use a deliberate graphic contrast to direct attention"}
+  },
+  "motion": {
+    "hold":"Maintain a fixed viewpoint",
+    "arc":"The viewpoint moves along a short arc with natural parallax and coherent highlights",
+    "dolly_zoom":"The viewpoint retreats while the field of view narrows, keeping the subject nearly the same size as background perspective changes",
+    "low":"View from below at a plausible distance, preserving scale",
+    "tilt_shift":"Use an intentionally narrow tilted focus plane; miniature effect is stylization, not realism",
+    "fly_through":"The viewpoint travels through the opening with continuous parallax and settles to reveal the space"
+  },
+  "events":["observe","reveal","decision","shock"],
+  "crosswalk":[
+    {"name":"Rembrandt lighting","parent":"DCL-01 / PR-11 / PR-14","action":"named geometry"},
+    {"name":"Volumetric lighting","parent":"PR-13 / DCL-05","action":"alias and medium constraint"},
+    {"name":"Rim lighting","parent":"PR-12 / DCL-06","action":"alias and material constraint"},
+    {"name":"Teal and orange","parent":"DCL-14 / Module 08-REALISM","action":"simultaneous motivated dual-source variant; not a grade preset"},
+    {"name":"Venetian blinds shadow","parent":"DCL-07","action":"named occluder"},
+    {"name":"Dolly zoom","parent":"Module 18-D / MOTIONGRAM","action":"reuse"},
+    {"name":"Low angle hero","parent":"Module 18-C/E","action":"reuse"},
+    {"name":"Tilt-shift miniature","parent":"Module 18-E","action":"reuse; style exception"},
+    {"name":"Continuous FPV one-take","parent":"Module 18-D / MOTIONGRAM / F-RHYTHM","action":"reuse continuous trajectory; CAEP"}
+  ]
+}
