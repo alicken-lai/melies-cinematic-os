@@ -1,0 +1,92 @@
+{
+  "seconds": 70.0,
+  "frames": 1680,
+  "fps": "24/1",
+  "dimensions": [
+    640,
+    360
+  ],
+  "audio_seconds": 70.0,
+  "sample_rate": "48000",
+  "pcm_samples": 3360000,
+  "repair_plan": {
+    "shots": [
+      "S04",
+      "S05"
+    ],
+    "acts": [
+      2
+    ],
+    "master": true
+  },
+  "changed_hashes": [
+    "S04.mp4",
+    "S05.mp4",
+    "act2.mp4"
+  ],
+  "before": {
+    "S01.mp4": "4cd930412897cb16ee97a5ef41f0a08d37ea4f9ff157fb9afaeaa73d86aa64cb",
+    "S02.mp4": "7ba66b88ca2404b03308ab10fb4db758abb23d1759d761e397f0efc2a019d66c",
+    "S03.mp4": "1a83c202102323c0f92b9fc3d44e072459c4a3488ae68778e0b0966f9fa5d15f",
+    "S04.mp4": "389f2abb75ee9812619f9771795657f96513cfc8096920d6c59e5a476c62cd6f",
+    "S05.mp4": "46e84b09fdf5a22c1668156cce6b2a9c7855c9dca4c85093ccfa0293f4cef279",
+    "S06.mp4": "f7600f852e3c62467e1a230b42b4846f08830ee3ee057e0becbf9e92affa4241",
+    "S07.mp4": "6854fce359065ea447896c4590b4d4c156c559854643d64c7896271a5556acca",
+    "S08.mp4": "2cb73657f82d7b2a5f913af698e44969bb0a1a0e7588d7b39c932ac6b907be97",
+    "S09.mp4": "29cf52b9ce6cb35a70458afd5339a7a79f824a76ab47909acee6dfc72cd199d2",
+    "act1.mp4": "86152ae69074c91c993570f9ebdcaabcab8bd144ffcb205b12a74f8e38e0e620",
+    "act2.mp4": "54cefb729f0eea32be15677d52811ce15f5f682b1fa5037a44a250b0530b6545",
+    "act3.mp4": "c3ab861c71fa6e77b22bc2f9983c0a2cad9ad4487e2cd78a9f0d8e2e0feb756b"
+  },
+  "after": {
+    "S01.mp4": "4cd930412897cb16ee97a5ef41f0a08d37ea4f9ff157fb9afaeaa73d86aa64cb",
+    "S02.mp4": "7ba66b88ca2404b03308ab10fb4db758abb23d1759d761e397f0efc2a019d66c",
+    "S03.mp4": "1a83c202102323c0f92b9fc3d44e072459c4a3488ae68778e0b0966f9fa5d15f",
+    "S04.mp4": "f87174b8daa2b0309b83db2d61a139267cba2cfb4919ac81bc32a3f31beb66cd",
+    "S05.mp4": "f74819d19398421cb6fbade928d0d69bc8c0b276dc05b8d2213c017a7f9f4016",
+    "S06.mp4": "f7600f852e3c62467e1a230b42b4846f08830ee3ee057e0becbf9e92affa4241",
+    "S07.mp4": "6854fce359065ea447896c4590b4d4c156c559854643d64c7896271a5556acca",
+    "S08.mp4": "2cb73657f82d7b2a5f913af698e44969bb0a1a0e7588d7b39c932ac6b907be97",
+    "S09.mp4": "29cf52b9ce6cb35a70458afd5339a7a79f824a76ab47909acee6dfc72cd199d2",
+    "act1.mp4": "86152ae69074c91c993570f9ebdcaabcab8bd144ffcb205b12a74f8e38e0e620",
+    "act2.mp4": "d5f3b59dd6a6b63b021c213eb9b5d2d05cc4bdd386f488d260e2bb843fd14b44",
+    "act3.mp4": "c3ab861c71fa6e77b22bc2f9983c0a2cad9ad4487e2cd78a9f0d8e2e0feb756b"
+  },
+  "tail_mean_abs_pixel_error": 1.0961357060185186,
+  "measured_speech": [
+    {
+      "id": "S01",
+      "text": "A signal is still alive.",
+      "samples": 93600,
+      "duration_sec": 1.95,
+      "slot_samples": 240000
+    },
+    {
+      "id": "S03",
+      "text": "I will bring it home.",
+      "samples": 70800,
+      "duration_sec": 1.475,
+      "slot_samples": 240000
+    },
+    {
+      "id": "S06",
+      "text": "The line is broken.",
+      "samples": 71520,
+      "duration_sec": 1.49,
+      "slot_samples": 240000
+    },
+    {
+      "id": "S08",
+      "text": "We have a reply.",
+      "samples": 67680,
+      "duration_sec": 1.41,
+      "slot_samples": 240000
+    }
+  ],
+  "speech_listening_qa": "NOT_RUN",
+  "duck_gain_active": 0.25,
+  "duck_gain_idle": 1,
+  "score": "none; nonmusical seeded noise test",
+  "model_render": "NOT_RUN",
+  "master_sha256": "a47767aa6eec6cad57a520f7561ddd0d1d840690b9af4dadb136854d68d5437e"
+}

@@ -1,0 +1,241 @@
+{
+  "title": "The Last Signal \u2014 original technical fixture",
+  "mode": "DD-CINEMA",
+  "fps": 24,
+  "sample_rate": 48000,
+  "budget_ntd": 0,
+  "target_frames": 1680,
+  "narrative": "pure_dialogue",
+  "audio_route": "master",
+  "identities": {
+    "ADA": {
+      "variants": {
+        "dry": "ADA_DRY",
+        "wet": "ADA_WET"
+      },
+      "voice": "ADA_V",
+      "rights": "original"
+    }
+  },
+  "worlds": {
+    "LAB": {
+      "ref": "LAB_REF",
+      "rights": "original"
+    },
+    "RIDGE": {
+      "ref": "RIDGE_REF",
+      "rights": "original"
+    }
+  },
+  "voices": {
+    "ADA_V": {
+      "description": "fictional calm English voice, measured cadence",
+      "rights": "original"
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "act": 1,
+      "frames": 192,
+      "identity": "ADA",
+      "variant": "dry",
+      "voice": "ADA_V",
+      "world": "LAB",
+      "refs": [
+        "ADA_DRY",
+        "LAB_REF"
+      ],
+      "state_in": "idle",
+      "state_out": "signal",
+      "function": "discover signal",
+      "view": "wide observation",
+      "chain_from": null,
+      "speech": [
+        {
+          "kind": "dialogue",
+          "voice": "ADA_V",
+          "text": "A signal is still alive.",
+          "start_frame": 24,
+          "end_frame": 144
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "act": 1,
+      "frames": 192,
+      "identity": "ADA",
+      "variant": "dry",
+      "voice": "ADA_V",
+      "world": "LAB",
+      "refs": [
+        "ADA_DRY",
+        "LAB_REF"
+      ],
+      "state_in": "signal",
+      "state_out": "located",
+      "function": "locate source",
+      "view": "close detail of the receiver",
+      "chain_from": null,
+      "speech": []
+    },
+    {
+      "id": "S03",
+      "act": 1,
+      "frames": 192,
+      "identity": "ADA",
+      "variant": "dry",
+      "voice": "ADA_V",
+      "world": "LAB",
+      "refs": [
+        "ADA_DRY",
+        "LAB_REF"
+      ],
+      "state_in": "located",
+      "state_out": "ready",
+      "function": "choose rescue",
+      "view": "medium profile of Ada",
+      "chain_from": null,
+      "speech": [
+        {
+          "kind": "dialogue",
+          "voice": "ADA_V",
+          "text": "I will bring it home.",
+          "start_frame": 24,
+          "end_frame": 144
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "act": 2,
+      "frames": 192,
+      "identity": "ADA",
+      "variant": "wet",
+      "voice": "ADA_V",
+      "world": "RIDGE",
+      "refs": [
+        "ADA_WET",
+        "RIDGE_REF"
+      ],
+      "state_in": "ready",
+      "state_out": "ascending",
+      "function": "approach storm",
+      "view": "wide lateral view of ridge",
+      "chain_from": null,
+      "speech": []
+    },
+    {
+      "id": "S05",
+      "act": 2,
+      "frames": 192,
+      "identity": "ADA",
+      "variant": "wet",
+      "voice": "ADA_V",
+      "world": "RIDGE",
+      "refs": [
+        "ADA_WET",
+        "RIDGE_REF"
+      ],
+      "state_in": "ascending",
+      "state_out": "at_beacon",
+      "function": "continue ascent",
+      "view": "medium view moving uphill",
+      "chain_from": "S04",
+      "speech": []
+    },
+    {
+      "id": "S06",
+      "act": 2,
+      "frames": 192,
+      "identity": "ADA",
+      "variant": "wet",
+      "voice": "ADA_V",
+      "world": "RIDGE",
+      "refs": [
+        "ADA_WET",
+        "RIDGE_REF"
+      ],
+      "state_in": "at_beacon",
+      "state_out": "fault",
+      "function": "inspect broken connector",
+      "view": "high angle detail",
+      "chain_from": null,
+      "speech": [
+        {
+          "kind": "dialogue",
+          "voice": "ADA_V",
+          "text": "The line is broken.",
+          "start_frame": 24,
+          "end_frame": 144
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "act": 3,
+      "frames": 192,
+      "identity": "ADA",
+      "variant": "wet",
+      "voice": "ADA_V",
+      "world": "RIDGE",
+      "refs": [
+        "ADA_WET",
+        "RIDGE_REF"
+      ],
+      "state_in": "fault",
+      "state_out": "restored",
+      "function": "restore connector",
+      "view": "tight view of hands and connector",
+      "chain_from": null,
+      "speech": []
+    },
+    {
+      "id": "S08",
+      "act": 3,
+      "frames": 192,
+      "identity": "ADA",
+      "variant": "wet",
+      "voice": "ADA_V",
+      "world": "RIDGE",
+      "refs": [
+        "ADA_WET",
+        "RIDGE_REF"
+      ],
+      "state_in": "restored",
+      "state_out": "reply",
+      "function": "receive reply",
+      "view": "medium frontal view",
+      "chain_from": null,
+      "speech": [
+        {
+          "kind": "dialogue",
+          "voice": "ADA_V",
+          "text": "We have a reply.",
+          "start_frame": 24,
+          "end_frame": 144
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "act": 3,
+      "frames": 144,
+      "identity": "ADA",
+      "variant": "wet",
+      "voice": "ADA_V",
+      "world": "RIDGE",
+      "refs": [
+        "ADA_WET",
+        "RIDGE_REF"
+      ],
+      "state_in": "reply",
+      "state_out": "safe",
+      "function": "resolve signal",
+      "view": "wide still view of light in sky",
+      "chain_from": null,
+      "speech": []
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+CONTINUUM v0.1 | Cinematic Continuity & Long-form Production Engine | OPTIONAL DD-CINEMA | MICRO-POC
+啟用：只有使用者明確要求 DD-CINEMA、CONTINUUM 或跨幕長片製片管線；DD-FAST / DD-STUDIO 原預設不變。按需讀取 frameworks/continuum/README.md；不得假稱能力或檔案已驗。單鏡、靜默、原創素材、事實與既有 Audio-First 鎖優先。
+IDENTITY / WORLD / VOICE：建立具授權的角色母圖和同身份多狀態派生、場景錨點、聲線 ID；逐鏡清除舊參考，僅使用當鏡所需素材。角色聲線描述不是聲紋保證。STATE：維持服裝、位置、動作、視線、物件、環境與光聲狀態；正當敘事跳躍需可辨識。
+CHAIN：只有連續動作才使用已驗收尾幀，切換視點採狀態繼承而不是重複構圖；REPAIR：單鏡及依賴其尾幀的下游失效，再合成受影響分幕；其餘保留。F-RHYTHM、MOTIONGRAM、CINEGRAM、LUMIGRAM 選擇性工作，無固定美學或剪接網格。
+TIMELINE：與 SYNCHRONIA/08-BEAT 共用唯一時間軸；核對 frame/sample 及實際成片。DIALOGUE COMPILER：依語言與停頓預留尾端，先估再量；多音字標記、保留專名及逐字鎖、改寫須批准，逐鏡聽審；不得保證原生口型。
+MASTER：按要求選 native AV、分鏡原聲＋獨立母帶、Audio-First；若獨立母帶才禁止各鏡生成配樂，對白窗閃避不受環境噪音誤觸，保留授權音訊、字幕與片尾的可選性。無固定歷史片配樂、名牌、色盤或圖式。
+DD-CINEMA = requested continuity bible + timeline/shot manifest + per-shot generation prompts or master plan as requested. Each independently submitted prompt obeys existing Camera Gate, ICP and exactly one CAEP exclusion at end; retain RIG/S0–S5 internally, exact diegetic exceptions unchanged. Do not insert gear in positive prompts. Existing DD-FAST unified prompt stays unchanged.
+GALADÉA preserves Artist OS identity, performance and Audio-First; LUMIÈRE STUDIO/CINESTAGE use stage/world state; EXOPY/PHOENIX optional offline workers. No automatic execution, uploads, paid requests, external music generation, social publishing, or EXOMEM sync without authorized channel. Technical prototype does not establish production renderer/model integrations.
