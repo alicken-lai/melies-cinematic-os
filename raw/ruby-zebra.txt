@@ -106,6 +106,8 @@ PBR 是材質與光照建模的原則；光線追蹤與路徑追蹤是相關的�
 
 動態電影光影：16 種敘事技法
 
+LUMIGRAM v0.1（可選設計語法）：八維 Source/Geometry/Shadow/Spectrum/Material/Atmosphere/Temporal/Narrative。倫勃朗光映射 DCL-01；體積光 PR-13/DCL-05；輪廓光 PR-12/DCL-06；冷暖同時光源補足 DCL-14 時間轉折；百葉窗映射 DCL-07。選一主導光影、少量必要互補，避免固定青橙色、高光描邊及灰霧。詳 frameworks/lumigram/README.md，原型不代表實際成片。
+
 動態光影可由光源運動、遮擋物運動、人物與攝影機運動或環境變化引發。最值得利用的是這些變化所揭示的新資訊，而非亮度本身。以下 DCL 編號為本次研究新增的創作索引。
 
 代號／技法 | 電影化應用 | 英文指令片段
