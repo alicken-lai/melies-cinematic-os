@@ -1,0 +1,102 @@
+{
+  "status": "DESIGN_ONLY",
+  "note": "C/D are lighting fragments appended to common brief; not standalone prompts. B adds named lighting only. A is synthetic baseline not executed director output.",
+  "scenes": [
+    {
+      "id": "portrait",
+      "brief": "An adult considers a difficult decision beside a shuttered window.",
+      "plan": {
+        "source": "window_left",
+        "geometry": "rembrandt",
+        "shadow": "slats",
+        "spectrum": "neutral",
+        "material": "skin",
+        "atmosphere": "clear",
+        "temporal": "turn",
+        "narrative": "resolve",
+        "motion": "arc",
+        "event": "decision",
+        "medium": "optical"
+      },
+      "variants": {
+        "A": "An adult considers a difficult decision beside a shuttered window.",
+        "B": "An adult considers a difficult decision beside a shuttered window. Rembrandt lighting and slatted shadow.",
+        "C": "A broad window at world-left supplies the key light. A small connected triangle of light remains below the far eye as the near cheek falls into gentle shadow. Window slats project aligned bands across the subject and wall; the bands conform to the surfaces. Retain natural color and restrained saturation. Preserve subtle skin texture and varied specular response at the visible scale. Keep clear air without artificial light shafts. As the subject turns the illuminated areas change coherently. Reveal a deliberate change in the subject's emotional state. Maintain a fixed viewpoint.",
+        "D": "A broad window at world-left supplies the key light. A small connected triangle of light remains below the far eye as the near cheek falls into gentle shadow. Window slats project aligned bands across the subject and wall; the bands conform to the surfaces. Retain natural color and restrained saturation. Preserve subtle skin texture and varied specular response at the visible scale. Keep clear air without artificial light shafts. As the subject turns the illuminated areas change coherently. Reveal a deliberate change in the subject's emotional state. The viewpoint moves along a short arc with natural parallax and coherent highlights."
+      },
+      "render": "NOT_RUN"
+    },
+    {
+      "id": "industrial",
+      "brief": "An industrial worker discovers an empty hangar as a door opens.",
+      "plan": {
+        "source": "door_back",
+        "geometry": "rim",
+        "shadow": "contact",
+        "spectrum": "dual",
+        "material": "industrial",
+        "atmosphere": "dust",
+        "temporal": "opening",
+        "narrative": "discovery",
+        "motion": "fly_through",
+        "event": "reveal",
+        "medium": "optical"
+      },
+      "variants": {
+        "A": "An industrial worker discovers an empty hangar as a door opens.",
+        "B": "An industrial worker discovers an empty hangar as a door opens. Volumetric light and restrained rim lighting.",
+        "C": "Daylight enters from the opening behind the subject. Restrained backlight picks out edge detail without a luminous outline. Contact shadows ground the objects. A warm motivated key is separated from cooler ambient fill while skin color remains plausible. Separate brushed metal highlights from matte ceramic and coarse fabric. Sparse particles near the opening reveal only the illuminated volume. The opening gradually exposes the subject; shadows retreat and bounced light grows. Reveal new spatial information. Maintain a fixed viewpoint.",
+        "D": "Daylight enters from the opening behind the subject. Restrained backlight picks out edge detail without a luminous outline. Contact shadows ground the objects. A warm motivated key is separated from cooler ambient fill while skin color remains plausible. Separate brushed metal highlights from matte ceramic and coarse fabric. Sparse particles near the opening reveal only the illuminated volume. The opening gradually exposes the subject; shadows retreat and bounced light grows. Reveal new spatial information. The viewpoint travels through the opening with continuous parallax and settles to reveal the space."
+      },
+      "render": "NOT_RUN"
+    },
+    {
+      "id": "landscape",
+      "brief": "A lone traveler recognizes that the familiar valley has changed.",
+      "plan": {
+        "source": "sky",
+        "geometry": "soft",
+        "shadow": "soft",
+        "spectrum": "neutral",
+        "material": "landscape",
+        "atmosphere": "clear",
+        "temporal": "stable",
+        "narrative": "shock",
+        "motion": "dolly_zoom",
+        "event": "shock",
+        "medium": "optical"
+      },
+      "variants": {
+        "A": "A lone traveler recognizes that the familiar valley has changed.",
+        "B": "A lone traveler recognizes that the familiar valley has changed. Broad soft daylight and natural color.",
+        "C": "An overcast sky supplies broad soft illumination. Broad soft light models the form without flattening it. Shadow edges soften with the apparent source size. Retain natural color and restrained saturation. Distinguish wet stone, foliage and rough earth by their optical response. Keep clear air without artificial light shafts. Maintain world-space source direction and exposure while reflections update with viewpoint. Make the change in perspective convey recognition. Maintain a fixed viewpoint.",
+        "D": "An overcast sky supplies broad soft illumination. Broad soft light models the form without flattening it. Shadow edges soften with the apparent source size. Retain natural color and restrained saturation. Distinguish wet stone, foliage and rough earth by their optical response. Keep clear air without artificial light shafts. Maintain world-space source direction and exposure while reflections update with viewpoint. Make the change in perspective convey recognition. The viewpoint retreats while the field of view narrows, keeping the subject nearly the same size as background perspective changes."
+      },
+      "render": "NOT_RUN"
+    },
+    {
+      "id": "artist",
+      "brief": "An original virtual performer stands at stage edge before a quiet entrance.",
+      "plan": {
+        "source": "lamp_left",
+        "geometry": "side",
+        "shadow": "soft",
+        "spectrum": "dual",
+        "material": "artist",
+        "atmosphere": "clear",
+        "temporal": "stable",
+        "narrative": "intimacy",
+        "motion": "low",
+        "event": "observe",
+        "medium": "optical"
+      },
+      "variants": {
+        "A": "An original virtual performer stands at stage edge before a quiet entrance.",
+        "B": "An original virtual performer stands at stage edge before a quiet entrance. Motivated warm key and cooler fill.",
+        "C": "A warm practical lamp at world-left supplies the key light. Side illumination reveals the surface relief. Shadow edges soften with the apparent source size. A warm motivated key is separated from cooler ambient fill while skin color remains plausible. Preserve skin and hair texture, directional strand highlights and fabric weight. Keep clear air without artificial light shafts. Maintain world-space source direction and exposure while reflections update with viewpoint. Direct attention to the expression. Maintain a fixed viewpoint.",
+        "D": "A warm practical lamp at world-left supplies the key light. Side illumination reveals the surface relief. Shadow edges soften with the apparent source size. A warm motivated key is separated from cooler ambient fill while skin color remains plausible. Preserve skin and hair texture, directional strand highlights and fabric weight. Keep clear air without artificial light shafts. Maintain world-space source direction and exposure while reflections update with viewpoint. Direct attention to the expression. View from below at a plausible distance, preserving scale."
+      },
+      "render": "NOT_RUN"
+    }
+  ]
+}
