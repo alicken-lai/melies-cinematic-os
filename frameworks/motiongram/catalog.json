@@ -1,0 +1,368 @@
+{
+  "version": "0.1.0",
+  "license": "CC-BY-4.0",
+  "status": "DESIGN_ONLY",
+  "source_note": "30 general film-craft terms verified against three user-provided images plus 20 independently proposed terms; no artwork, source prompts or diagrams copied. 50 candidate labels, not 50 unique or novel techniques.",
+  "dimensions": [
+    "trajectory",
+    "orientation",
+    "velocity",
+    "target_lock",
+    "reference_frame",
+    "optical_behavior",
+    "stability",
+    "transition"
+  ],
+  "candidates": [
+    {
+      "id": "MG-01",
+      "name": "Slow Dolly In",
+      "recipe": "line/in",
+      "disposition": "reuse",
+      "existing": "M18-D; CVL-MOT-002"
+    },
+    {
+      "id": "MG-02",
+      "name": "Dolly Out",
+      "recipe": "line/out",
+      "disposition": "reuse",
+      "existing": "M18-D; CTA-MOV-002"
+    },
+    {
+      "id": "MG-03",
+      "name": "Pan Left",
+      "recipe": "pivot/yaw_left",
+      "disposition": "reuse",
+      "existing": "M18-D; CTA-MOV-004"
+    },
+    {
+      "id": "MG-04",
+      "name": "Pan Right",
+      "recipe": "pivot/yaw_right",
+      "disposition": "reuse",
+      "existing": "M18-D; CTA-MOV-004"
+    },
+    {
+      "id": "MG-05",
+      "name": "Tilt Up",
+      "recipe": "pivot/pitch_up",
+      "disposition": "reuse",
+      "existing": "M18-D; CTA-MOV-005"
+    },
+    {
+      "id": "MG-06",
+      "name": "Tilt Down",
+      "recipe": "pivot/pitch_down",
+      "disposition": "reuse",
+      "existing": "M18-D; CTA-MOV-005"
+    },
+    {
+      "id": "MG-07",
+      "name": "Truck Left",
+      "recipe": "line/left",
+      "disposition": "reuse",
+      "existing": "M18-D; CVL-MOT-003; CTA-MOV-007"
+    },
+    {
+      "id": "MG-08",
+      "name": "Truck Right",
+      "recipe": "line/right",
+      "disposition": "reuse",
+      "existing": "M18-D; CVL-MOT-003; CTA-MOV-007"
+    },
+    {
+      "id": "MG-09",
+      "name": "Pedestal Up",
+      "recipe": "line/up",
+      "disposition": "reuse",
+      "existing": "M18-D; CTA-MOV-006"
+    },
+    {
+      "id": "MG-10",
+      "name": "Pedestal Down",
+      "recipe": "line/down",
+      "disposition": "reuse",
+      "existing": "M18-D; CTA-MOV-006"
+    },
+    {
+      "id": "MG-11",
+      "name": "180° Orbit",
+      "recipe": "orbit/180",
+      "disposition": "parameter",
+      "existing": "M18-D; CTA-MOV-003; CVL-MOT-004"
+    },
+    {
+      "id": "MG-12",
+      "name": "360° Orbit",
+      "recipe": "orbit/360",
+      "disposition": "parameter",
+      "existing": "M18-D; CTA-MOV-003; CVL-MOT-004"
+    },
+    {
+      "id": "MG-13",
+      "name": "Arc Shot",
+      "recipe": "orbit/limited",
+      "disposition": "reuse",
+      "existing": "M18-D; CTA-MOV-003"
+    },
+    {
+      "id": "MG-14",
+      "name": "Front Tracking",
+      "recipe": "follow/front",
+      "disposition": "parameter",
+      "existing": "M18-D; CTA-MOV-001; CVL-MOT-005"
+    },
+    {
+      "id": "MG-15",
+      "name": "Rear Tracking",
+      "recipe": "follow/rear",
+      "disposition": "parameter",
+      "existing": "M18-D; CTA-MOV-001; CVL-MOT-005"
+    },
+    {
+      "id": "MG-16",
+      "name": "Side Tracking",
+      "recipe": "follow/side",
+      "disposition": "parameter",
+      "existing": "M18-D; CTA-MOV-001; CVL-MOT-005"
+    },
+    {
+      "id": "MG-17",
+      "name": "Crane Up",
+      "recipe": "arc/rise",
+      "disposition": "reuse",
+      "existing": "M18-D; RIG-15/16; CTA-MOV-006"
+    },
+    {
+      "id": "MG-18",
+      "name": "Crane Down",
+      "recipe": "arc/descend",
+      "disposition": "reuse",
+      "existing": "M18-D; RIG-15/16; CTA-MOV-006"
+    },
+    {
+      "id": "MG-19",
+      "name": "Fly Through",
+      "recipe": "through/forward",
+      "disposition": "reuse",
+      "existing": "M18-D"
+    },
+    {
+      "id": "MG-20",
+      "name": "Spiral Shot",
+      "recipe": "helix/rise",
+      "disposition": "extension",
+      "existing": "M18-D orbit+crane; CG-RELATION"
+    },
+    {
+      "id": "MG-21",
+      "name": "Handheld",
+      "recipe": "support/handheld",
+      "disposition": "existing_modifier",
+      "existing": "RIG-01; S0–S5; CTA-MOV-012"
+    },
+    {
+      "id": "MG-22",
+      "name": "Steadicam Shot",
+      "recipe": "support/stabilized",
+      "disposition": "existing_modifier",
+      "existing": "RIG-11; S0–S5; CTA-MOV-001"
+    },
+    {
+      "id": "MG-23",
+      "name": "Whip Pan",
+      "recipe": "pivot/yaw_fast",
+      "disposition": "reuse",
+      "existing": "M18-D; CTA-MOV-004"
+    },
+    {
+      "id": "MG-24",
+      "name": "Crash Dolly In",
+      "recipe": "line/in_fast",
+      "disposition": "parameter",
+      "existing": "M18-D; CVL-MOT-002; CTA-MOV-009"
+    },
+    {
+      "id": "MG-25",
+      "name": "Dolly Zoom",
+      "recipe": "line/counter_fov",
+      "disposition": "reuse",
+      "existing": "M18-D; CTA-MOV-010"
+    },
+    {
+      "id": "MG-26",
+      "name": "Optical Zoom",
+      "recipe": "hold/fov",
+      "disposition": "existing_modifier",
+      "existing": "M18-D/E; CTA-OPT-010"
+    },
+    {
+      "id": "MG-27",
+      "name": "Dutch Angle Roll",
+      "recipe": "pivot/roll",
+      "disposition": "extension",
+      "existing": "M18-C; M18-D; CG-EMBODY"
+    },
+    {
+      "id": "MG-28",
+      "name": "POV Shot",
+      "recipe": "reference/subject",
+      "disposition": "existing_modifier",
+      "existing": "M18-C/G; CVL-CAM-006"
+    },
+    {
+      "id": "MG-29",
+      "name": "FPV Dive",
+      "recipe": "dive/level",
+      "disposition": "extension",
+      "existing": "M18-D; RIG-20; CTA-MOV-009"
+    },
+    {
+      "id": "MG-30",
+      "name": "Foreground Reveal",
+      "recipe": "line/occlusion",
+      "disposition": "parameter",
+      "existing": "CTA-FRM-009; CTA-MOV-007; CG-REVEAL"
+    },
+    {
+      "id": "MG-31",
+      "name": "SnorriCam",
+      "recipe": "reference/body",
+      "disposition": "existing_modifier",
+      "existing": "RIG-06; CG-EMBODY"
+    },
+    {
+      "id": "MG-32",
+      "name": "Macro Fly-through",
+      "recipe": "through/macro",
+      "disposition": "compound",
+      "existing": "M18-D/E; CTA-OPT-004"
+    },
+    {
+      "id": "MG-33",
+      "name": "Bullet Time Orbit",
+      "recipe": "orbit/time_hold",
+      "disposition": "compound",
+      "existing": "M18-H; CTA-VFX-004; CG-TEMPORAL"
+    },
+    {
+      "id": "MG-34",
+      "name": "Moving Rack Focus",
+      "recipe": "line/rack",
+      "disposition": "compound",
+      "existing": "M18-F; CTA-OPT-001; CVL-MOT-006"
+    },
+    {
+      "id": "MG-35",
+      "name": "Overhead Rotation",
+      "recipe": "pivot/overhead_roll",
+      "disposition": "compound",
+      "existing": "M18-C/D; CVL-CAM-005"
+    },
+    {
+      "id": "MG-36",
+      "name": "Snap Zoom",
+      "recipe": "hold/fov_fast",
+      "disposition": "parameter",
+      "existing": "M18-D/E; CTA-OPT-010"
+    },
+    {
+      "id": "MG-37",
+      "name": "Whip Tilt",
+      "recipe": "pivot/pitch_fast",
+      "disposition": "parameter",
+      "existing": "M18-D; CTA-MOV-005"
+    },
+    {
+      "id": "MG-38",
+      "name": "Barrel Roll",
+      "recipe": "pivot/roll_360",
+      "disposition": "parameter",
+      "existing": "M18-C; Dutch Angle Roll extension"
+    },
+    {
+      "id": "MG-39",
+      "name": "Corkscrew Dive",
+      "recipe": "helix/descend",
+      "disposition": "compound",
+      "existing": "Spiral Shot + FPV Dive extensions"
+    },
+    {
+      "id": "MG-40",
+      "name": "Low Ground Tracking",
+      "recipe": "follow/low",
+      "disposition": "compound",
+      "existing": "M18-C/D; CVL-CAM-003; CTA-MOV-001"
+    },
+    {
+      "id": "MG-41",
+      "name": "Overhead Tracking",
+      "recipe": "follow/overhead",
+      "disposition": "compound",
+      "existing": "M18-C/D; CVL-CAM-005; CTA-MOV-001"
+    },
+    {
+      "id": "MG-42",
+      "name": "Parallax Orbit",
+      "recipe": "orbit/parallax",
+      "disposition": "compound",
+      "existing": "CTA-MOV-003/007; CVL-MOT-004"
+    },
+    {
+      "id": "MG-43",
+      "name": "Counter-motion Tracking",
+      "recipe": "follow/counter",
+      "disposition": "extension",
+      "existing": "CTA-MOV-001/008; CG-CONTRAST"
+    },
+    {
+      "id": "MG-44",
+      "name": "Push-through Reveal",
+      "recipe": "through/reveal",
+      "disposition": "compound",
+      "existing": "M18-D; CTA-FRM-009; CVL-MOT-002"
+    },
+    {
+      "id": "MG-45",
+      "name": "Pull-back Reveal",
+      "recipe": "line/out",
+      "disposition": "alias",
+      "existing": "Dolly Out; CTA-MOV-002"
+    },
+    {
+      "id": "MG-46",
+      "name": "Hyperlapse Tracking",
+      "recipe": "follow/time_compress",
+      "disposition": "compound",
+      "existing": "M18-H; CTA-VFX-003; CG-TEMPORAL"
+    },
+    {
+      "id": "MG-47",
+      "name": "Underwater Drift",
+      "recipe": "line/fluid",
+      "disposition": "compound",
+      "existing": "RIG-22; S0–S5; CG-ATMOS"
+    },
+    {
+      "id": "MG-48",
+      "name": "Pendulum Shot",
+      "recipe": "pendulum/swing",
+      "disposition": "extension",
+      "existing": "M18-D arc; CG-RELATION"
+    },
+    {
+      "id": "MG-49",
+      "name": "Figure-eight Orbit",
+      "recipe": "figure8/dual_target",
+      "disposition": "extension",
+      "existing": "M18-D orbit; CG-RELATION"
+    },
+    {
+      "id": "MG-50",
+      "name": "Impossible Camera",
+      "recipe": "through/virtual",
+      "disposition": "compound",
+      "existing": "RIG-24; M18-D; CTA-VFX-009"
+    }
+  ]
+}

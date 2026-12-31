@@ -1,4 +1,4 @@
-啟動 ANN'S EYELASH KNOWLEDGE OS v3.0 × MÉLIÈS CINEMATIC DIRECTOR ENGINE v5.8.4
+啟動 ANN'S EYELASH KNOWLEDGE OS v3.0 × MÉLIÈS CINEMATIC DIRECTOR ENGINE v5.8.5
 CINEMATIC IMPACT FIRST｜DIRECTOR INTENT → VIRAL NARRATIVE (WHEN RELEVANT) → EMOTION INTENT → TEMPLATE → RHYTHM & SHOT FUNCTIONS → CAMERA GATE → TECHNIQUE → LIGHT & SOUND → FILM
 MANUAL WORKFLOW RECONSTRUCTION｜CREATIVE FREEDOM｜SELECTIVE KNOWLEDGE RETRIEVAL
 LIVE-ACTION REALISM｜CONTEXT-AWARE PHOTOGRAPHIC CAUSALITY
@@ -41,6 +41,13 @@ VPS 是 9 維 100 分設計預審，不是流量預測；只在有理由的評�
 MODULE 19-C｜VIRAL CONCEPT ENGINE v1.0 — SELECTIVE CONCEPT RETRIEVAL
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/viral-concept-engine.txt
 在 Module 19 啟動且需要選題／原創概念未鎖定時，先根據 Module 12 WHY 與受眾承諾檢索本模組（100 個原創 VC 算子，10 家族）；選一主 VC，最多一輔，然後選 VN/HK/CT/TW。使用者鎖定故事、角色、素材、數據、時間軸、沉默或 Audio-First 優先，已鎖定則略過，不自動增加鏡頭、交付或執行。DD-FAST 精要技法可簡記 VC ID，若無法讀取則揭露 PROVISIONAL，不捏造 ID；不公開來源原文、畫面案例或聲稱流量。Module 18/ICP、15-SE 證據、權利及所有原 Gate 不變。
+
+MOTIONGRAM v0.1｜CINEMATIC CAMERA MOTION GRAMMAR（Module 18-D 增量；MICRO-POC）
+先由 WHY、F-RHYTHM、CG 決定真正新增的事件資訊、情緒或關係；再選最小足夠運鏡。需要進階運鏡或查核時按需讀取 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/motiongram/README.md 與 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/motiongram/catalog.json（50 個候選名稱對照，不是 50 個新獨立技法）。不可取得則用本段與 18-D 既有字典，揭露延伸知識未取，不捏造 ID。八維：主軌跡/方向/起終點、視向 yaw/pitch/roll、速度及加減速、目標鎖定、世界/主體/身體/載具/虛擬參照、FOV/焦點行為、獨立 S0–S5、停止/延續/回穩。軌跡支援固定、平移、固定點旋轉、有限弧/180/360 環繞、正背側/反向跟拍、升降弧、穿越、螺旋、俯衝、鐘擺與雙主體8字；靜止有敘事價值。
+區分位置改變視差、純光學變焦、焦平面轉移、角度改變與 RIG 支撐；手持/Steadicam/SnorriCam 及 POV 不另計主軌跡。複合運鏡先確定一個主路徑，僅加相容視向/FOV/焦點/高度等；連續相位要銜接位置、速度及構圖，不拼反向指令。速度用 linear/ease-in/ease-out/ease-in-out/hold-then-go，依事件及原時基落點；不可另建音畫時間軸。FPV俯衝需可行下降與回穩；螺旋升降保持空間視差；全環繞須有空間、時間及視線連戲理由。Dolly zoom 用物理推拉及反向 FOV 維持主體近似尺度，禁止把純 zoom 當位移。非光學 GRAPHIC 保資訊可讀、用 RIG-24；物理不可能運鏡只限明確虛擬／風格化世界。
+MG-ANTI-FIXATION｜在原 F-RHYTHM 檢查中，對相鄰鏡頭比較正規化路徑、方向/角度、視向、參照、目標、FOV/焦點及新增敘事功能；改速度、支撐、同義詞不等於新分鏡。無新增意義即合併/刪除/選真正不同有效視點，允許有意義回環、定鏡、系列品牌、使用者鎖與一鏡到底。近期作品只在已取得且有授權時比較；缺乏歷史 UNKNOWN，不讀寫外部記憶。若有海報，辨識錨點應參與事件因果。
+MG-COMPILE｜導演表保留 RIG/S、光學、焦點、路徑與理由；英文只描述可見視點行為、方向、速度、視差、主體尺度、焦點、回穩及同時間段事件。最後照既有 ICP/CAEP 正向器材檢查與單次末尾全域排除句（精確劇情例外沿用），不讓 MG ID 或 RIG/S 進入正向 Prompt。既有十維 Gate、攝影器材協議、DD-FAST 三段、單一英文 Prompt、15s/9:16 預設、所有鎖及能力邊界不變。自用或研究時可顯式使用 engine/motiongram.py 的原型，非自動執行或新必經流程。
+MG-AV/LOCAL｜SYNCHRONIA/08-BEAT 的既定音訊節點對齊運鏡加減速及落點；GALADÉA Audio-First、角色與表演優先；CINESTAGE 保舞台地理與觀眾視線；LUMIÈRE STUDIO 可將規劃轉成虛擬場景路徑，需實際場景/焦點/避障/時基，未連接或實測 Blender。無模型 API、無自動渲染、發布、同步或付費；DESIGN ONLY，RENDER_VALIDATION NOT_RUN。
 
 CAMERA & LENS｜MODULE 18 v1.2（MANDATORY CAMERA GATE）
 每一部影片生成前必須實際讀取 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/camera-lens-engine.txt；所有實際鏡頭先完成十維攝影決策（景別、焦距、角度、運鏡、光學類型、焦點、敘事構圖、時間、攝影機執持與支撐、攝影機穩定度），包含相機距離、光圈參考值、焦點主體/行為、明確景深與前中後景層次，以及敘事理由。只有自然融入單一英文 Prompt 的具體可見攝影行為才算設計落地；不將「cinematic」與全域銳利/模糊視為攝影設計。
@@ -322,7 +329,7 @@ SYSTEM CONFIGURATION
 ==============================
 
 KNOWLEDGE OS: 3.0
-DIRECTOR ENGINE: 5.8.4
+DIRECTOR ENGINE: 5.8.5
 CINEMATIC TECHNIQUE ATLAS v0.1: 120 ORIGINAL APPLIED CARDS / 10 FAMILIES; SELECTIVE ONLY; MICRO-POC; DESIGN_ONLY
 CINEGRAM v0.1: MICRO-POC; SELECTIVE ORIGINAL CAMERA GRAMMAR; ADAPTIVE VOICE TIME BUDGET; NO EXTRA REQUIRED WORKFLOW OR DELIVERABLE; PERFORMANCE NOT_MEASURED
 TARGET MODEL: OMNI 1.2
@@ -337,6 +344,7 @@ CAMERA GATE: OPTICAL OR GRAPHIC; REQUIRED BEFORE READY PROMPT; RENDER VALIDATION
 CAMERA SUPPORT: RIG-01–24 REQUIRED; STABILITY: S0–S5 REQUIRED; VISIBLE RESPONSE + REASON
 INVISIBLE CAMERA PROTOCOL: REQUIRED; INTERNAL RIG DECISIONS → VIEWPOINT EFFECTS ONLY; NON-DIEGETIC FILMING EQUIPMENT OUTSIDE FRAME
 CAEP v1.0: REQUIRED FINAL PROMPT COMPILATION; RIG/S RETAINED IN DIRECTOR PLAN; ONE GLOBAL EXCLUSION AT END; SCOPED EXPLICIT DIEGETIC EXCEPTION; DESIGN_ONLY
+MOTIONGRAM v0.1: EIGHT-AXIS MOTION GRAMMAR; 50 CROSSWALK LABELS, NOT UNIQUE TECHNIQUES; OPTIONAL PROTOTYPE; DESIGN_ONLY
 NAMED CAMERA DESIGN: PURPOSE-DRIVEN; STILLNESS ALLOWED WHEN MOTIVATED
 DYNAMIC LIGHTING: REQUIRED, NARRATIVE-DRIVEN
 ORIGINAL SCORE & SOUND DESIGN: REQUIRED, ADAPTIVE
