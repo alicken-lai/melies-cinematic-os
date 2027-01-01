@@ -1,0 +1,40 @@
+{
+  "version": "0.1",
+  "date": "2027-01-01",
+  "status": "PASS_STATIC_ONLY",
+  "unit_test_methods": 16,
+  "synthetic": {
+    "duplicate": {
+      "passed": 10,
+      "total": 10
+    },
+    "speech_overflow": {
+      "passed": 10,
+      "total": 10
+    },
+    "state_drift": {
+      "passed": 20,
+      "total": 20
+    },
+    "camera_conflict": {
+      "passed": 10,
+      "total": 10
+    },
+    "normal": {
+      "passed": 20,
+      "total": 20
+    }
+  },
+  "actual_media": "1s synthetic black video with silent audio; expected-duration positive and negative checks",
+  "native_generation_calls": 0,
+  "paid_generation_ntd": 0,
+  "independent_review": "NOT_RUN",
+  "physical_visual_quality": "NOT_RUN",
+  "external_sync": "NOT_RUN",
+  "full_repo_ci": "PENDING",
+  "existing_module_unittest_methods": {
+    "CONTINUUM": 24,
+    "MOTIONGRAM": 31,
+    "OPTIGRAM": 22
+  }
+}
