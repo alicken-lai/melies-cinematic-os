@@ -1,0 +1,21 @@
+test_adapter_reuse (test_cineguard.TestCineguard.test_adapter_reuse) ... ok
+test_audio_lock_and_ref (test_cineguard.TestCineguard.test_audio_lock_and_ref) ... ok
+test_baseline (test_cineguard.TestCineguard.test_baseline) ... ok
+test_caep (test_cineguard.TestCineguard.test_caep) ... ok
+test_camera (test_cineguard.TestCineguard.test_camera) ... ok
+test_compile (test_cineguard.TestCineguard.test_compile) ... ok
+test_duplicates (test_cineguard.TestCineguard.test_duplicates) ... ok
+test_global_change (test_cineguard.TestCineguard.test_global_change) ... ok
+test_ledger (test_cineguard.TestCineguard.test_ledger) ... ok
+test_measured_speech (test_cineguard.TestCineguard.test_measured_speech) ... ok
+test_normal (test_cineguard.TestCineguard.test_normal) ... ok
+test_qa_missing (test_cineguard.TestCineguard.test_qa_missing) ... ok
+test_qa_render (test_cineguard.TestCineguard.test_qa_render) ... ok
+test_repeat_lock (test_cineguard.TestCineguard.test_repeat_lock) ... ok
+test_speech (test_cineguard.TestCineguard.test_speech) ... ok
+test_state (test_cineguard.TestCineguard.test_state) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.095s
+
+OK
