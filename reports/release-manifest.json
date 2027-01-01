@@ -944,7 +944,7 @@
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 9440,
+      "byte_length": 9712,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "engine/rights.py",
@@ -953,7 +953,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "2d1a6acd555c51144ec02d3979d237ca7a05f8f64520d02ff67e13c2dd0a6b7d",
+      "sha256": "a75b140b3c73e5907edfa93a13de280cc455d8cc8289707a67ca52553ff9f743",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
