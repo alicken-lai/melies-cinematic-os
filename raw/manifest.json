@@ -176,7 +176,13 @@
       "original_sha256": "56f6ba8d9753d57af4d35090f00da956ac4b9b96e27d6308ec438d8a1f66fc7f",
       "original_bytes": 27543,
       "content_modified_for_migration": false,
-      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/ruby-zebra.txt"
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/ruby-zebra.txt",
+      "closure_prior_recorded_active_digest": {
+        "active_sha256": "56f6ba8d9753d57af4d35090f00da956ac4b9b96e27d6308ec438d8a1f66fc7f",
+        "active_bytes": 27543,
+        "active_git_blob_sha": null
+      },
+      "active_git_blob_sha": "208aebf1c64177a635c1a5db043e065844bb9285"
     },
     {
       "id": "teal-dog",
@@ -200,7 +206,13 @@
       "original_sha256": "56a95c78be047569e4941d30c812a8c383efb5234a2cd121d6b36461d215a3c8",
       "original_bytes": 62365,
       "content_modified_for_migration": false,
-      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/teal-dog.txt"
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/teal-dog.txt",
+      "closure_prior_recorded_active_digest": {
+        "active_sha256": "56a95c78be047569e4941d30c812a8c383efb5234a2cd121d6b36461d215a3c8",
+        "active_bytes": 62365,
+        "active_git_blob_sha": null
+      },
+      "active_git_blob_sha": "061498852a2ba29e1fea9c60de6de13c0bd6587a"
     },
     {
       "id": "merry-ox",
@@ -224,7 +236,13 @@
       "original_sha256": "3147020b4f821fe3292d5b57418b96357212a86b626364aa5418cfc7c428d614",
       "original_bytes": 8388,
       "content_modified_for_migration": false,
-      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/merry-ox.txt"
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/merry-ox.txt",
+      "closure_prior_recorded_active_digest": {
+        "active_sha256": "3147020b4f821fe3292d5b57418b96357212a86b626364aa5418cfc7c428d614",
+        "active_bytes": 8388,
+        "active_git_blob_sha": null
+      },
+      "active_git_blob_sha": "e90d00898e2194c0586c20df2d9b8afaff12abfd"
     },
     {
       "id": "keen-panda",
@@ -248,7 +266,13 @@
       "original_sha256": "f96c278f48e5e97c426e6908e70e210f7ebb69a405dcfcdb8c82ab712fb9fbbc",
       "original_bytes": 20569,
       "content_modified_for_migration": false,
-      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/keen-panda.txt"
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/keen-panda.txt",
+      "closure_prior_recorded_active_digest": {
+        "active_sha256": "f96c278f48e5e97c426e6908e70e210f7ebb69a405dcfcdb8c82ab712fb9fbbc",
+        "active_bytes": 20569,
+        "active_git_blob_sha": null
+      },
+      "active_git_blob_sha": "78a742aee1e7022936d6af896e0c3924d19e6350"
     },
     {
       "id": "blue-osprey",
@@ -272,7 +296,13 @@
       "original_sha256": "1f24086e8aaf35430bc2038c82bc250c4e75dcea6376db5bdf15edbb3077365d",
       "original_bytes": 33033,
       "content_modified_for_migration": false,
-      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blue-osprey.txt"
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blue-osprey.txt",
+      "closure_prior_recorded_active_digest": {
+        "active_sha256": "1f24086e8aaf35430bc2038c82bc250c4e75dcea6376db5bdf15edbb3077365d",
+        "active_bytes": 33033,
+        "active_git_blob_sha": null
+      },
+      "active_git_blob_sha": "875b6a619acba4c77aa01230126525d73db0c918"
     },
     {
       "id": "young-jay",
@@ -296,7 +326,13 @@
       "original_sha256": "c3d8d4af71f6a997e62e4c6969d90a0578ae29fadef0932e84e9600259e8d2be",
       "original_bytes": 72444,
       "content_modified_for_migration": false,
-      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/young-jay.txt"
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/young-jay.txt",
+      "closure_prior_recorded_active_digest": {
+        "active_sha256": "c3d8d4af71f6a997e62e4c6969d90a0578ae29fadef0932e84e9600259e8d2be",
+        "active_bytes": 72444,
+        "active_git_blob_sha": null
+      },
+      "active_git_blob_sha": "1e56c20d287c2aff948c87aa7d0bb08bac63f3ac"
     },
     {
       "id": "slow-bobcat",
@@ -320,7 +356,13 @@
       "original_sha256": "06b8fafa29e13ad8edf20a1ed662f5e9d6db6e89c4d4c5eec64828085e6f3878",
       "original_bytes": 22366,
       "content_modified_for_migration": false,
-      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/slow-bobcat.txt"
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/slow-bobcat.txt",
+      "closure_prior_recorded_active_digest": {
+        "active_sha256": "06b8fafa29e13ad8edf20a1ed662f5e9d6db6e89c4d4c5eec64828085e6f3878",
+        "active_bytes": 22366,
+        "active_git_blob_sha": null
+      },
+      "active_git_blob_sha": "c9cfb7f05b397d6fe5cb78a94edaa5228ade8622"
     },
     {
       "id": "quiet-mare",
@@ -379,7 +421,13 @@
       "original_sha256": "c5c7815889c7bdb638390c2d8b2b4263c4570d0e84cd6c5a7abe3d578a867391",
       "original_bytes": 25708,
       "content_modified_for_migration": false,
-      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/bad-wolf.txt"
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/bad-wolf.txt",
+      "closure_prior_recorded_active_digest": {
+        "active_sha256": "c5c7815889c7bdb638390c2d8b2b4263c4570d0e84cd6c5a7abe3d578a867391",
+        "active_bytes": 25708,
+        "active_git_blob_sha": null
+      },
+      "active_git_blob_sha": "8e55a90d70fa0a8803fe059bf272a32b4964a33b"
     },
     {
       "id": "ripe-bison",
@@ -403,7 +451,13 @@
       "original_sha256": "005c7cc610fdbf9b7c88726612f23511fdd2527c1409a809d2e0db4a2d6ab0fb",
       "original_bytes": 39832,
       "content_modified_for_migration": false,
-      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/ripe-bison.txt"
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/ripe-bison.txt",
+      "closure_prior_recorded_active_digest": {
+        "active_sha256": "005c7cc610fdbf9b7c88726612f23511fdd2527c1409a809d2e0db4a2d6ab0fb",
+        "active_bytes": 39832,
+        "active_git_blob_sha": null
+      },
+      "active_git_blob_sha": "1a9a8ee131013099bbc67281d606ec142caf1825"
     },
     {
       "id": "emotion-engine",
@@ -428,7 +482,13 @@
       "original_bytes": 15398,
       "content_modified_for_migration": false,
       "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/emotion-engine.txt",
-      "created": "2026-12-23"
+      "created": "2026-12-23",
+      "closure_prior_recorded_active_digest": {
+        "active_sha256": "4919c6ffb9de9aaa9b7bb01a5fe24377a5e907977758e79ebceb48b3c3bc861f",
+        "active_bytes": 15398,
+        "active_git_blob_sha": null
+      },
+      "active_git_blob_sha": "f606540027b4f492f3aa013b3fedabd7f257b6a9"
     },
     {
       "id": "multimedia-engine",
@@ -446,7 +506,7 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/multimedia-engine.txt",
       "legacy_fallback": null,
       "active_file": "multimedia-engine.txt",
-      "active_sha256": null,
+      "active_sha256": "bafde35963273e2f55827009039be11f4a94614678c78d3da269fce39c3bea82",
       "active_bytes": 11580,
       "original_snapshot_file": "multimedia-engine.txt",
       "original_sha256": "19b2ec6f8c14b6bfb0047328c39bf1275efa1f68177d7f0005491b5b97b7cfcc",
@@ -463,7 +523,12 @@
       ],
       "active_git_blob_sha": "fbc15a9e5bfe14b3c40b84a955ca61760ed05dd8",
       "last_updated": "2026-12-23",
-      "content_updated_after_migration": true
+      "content_updated_after_migration": true,
+      "closure_prior_recorded_active_digest": {
+        "active_sha256": null,
+        "active_bytes": 11580,
+        "active_git_blob_sha": "fbc15a9e5bfe14b3c40b84a955ca61760ed05dd8"
+      }
     },
     {
       "id": "director-decision-engine",
@@ -749,7 +814,13 @@
       "original_sha256": "0a18f970d755153349361f952cf66dc08ca00715b9a95a63209cb2cc4d1318b9",
       "original_bytes": 9161,
       "content_modified_for_migration": false,
-      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt"
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/old-beetle.txt",
+      "closure_prior_recorded_active_digest": {
+        "active_sha256": "0a18f970d755153349361f952cf66dc08ca00715b9a95a63209cb2cc4d1318b9",
+        "active_bytes": 9161,
+        "active_git_blob_sha": null
+      },
+      "active_git_blob_sha": "00a82a9ef3d28688b18fd6d9b9698edfd4177a7e"
     },
     {
       "id": "blogger-engine",
@@ -885,9 +956,15 @@
       "legacy_fallback": null,
       "active_file": "visual-style-engine.txt",
       "active_git_blob_sha": "dbe9d89bf88caef0da24bd322011b4f4f07fe6f4",
-      "active_sha256": null,
+      "active_sha256": "3312e13f1451157baee0c5f733b9f0431348ea14a0376052edde22899ed53c86",
       "review_status": "Static integration; runtime unverified",
-      "created": "2026-12-23"
+      "created": "2026-12-23",
+      "closure_prior_recorded_active_digest": {
+        "active_sha256": null,
+        "active_bytes": null,
+        "active_git_blob_sha": "dbe9d89bf88caef0da24bd322011b4f4f07fe6f4"
+      },
+      "active_bytes": 3154
     },
     {
       "id": "cinematic-visual-language-engine",
@@ -1072,10 +1149,15 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/linkedin-audio-video.txt",
       "legacy_fallback": null,
       "active_file": "linkedin-audio-video.txt",
-      "active_git_blob_sha": "b5e264090151f8eed20443f8cdb7e7e2b0e36891",
-      "active_sha256": "9c33996ca608b2a5a4b64331ae8c48e174081351ba7520ea4e6533116bc7318a",
-      "active_bytes": 5645,
-      "created": "2026-12-24"
+      "active_git_blob_sha": "f6efb137ee394a38cf764e9a257a973a786a6409",
+      "active_sha256": "8498074db2cba592ea6492296cf9138850be18d3df1fdfbc304d285a981c6134",
+      "active_bytes": 9417,
+      "created": "2026-12-24",
+      "closure_prior_recorded_active_digest": {
+        "active_sha256": "9c33996ca608b2a5a4b64331ae8c48e174081351ba7520ea4e6533116bc7318a",
+        "active_bytes": 5645,
+        "active_git_blob_sha": "b5e264090151f8eed20443f8cdb7e7e2b0e36891"
+      }
     },
     {
       "id": "audiobook-engine",
@@ -1560,14 +1642,19 @@
       {
         "path": "raw/blogger-engine.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt",
-        "sha256": "e817690eea8b185d7d37c87d71b6bc2e2a89e0cbe04ee8ba1ca80be04749a69e",
-        "bytes": 14333,
-        "git_blob_sha": "4032f251b786d52e142d800d0b7b86b11bf1a77e",
+        "sha256": "e8ee62544ab473ec276bc3355b8bdbd572d7632c7ca0af3be3b14f7225255035",
+        "bytes": 15966,
+        "git_blob_sha": "38ea44fb523b7341c45abfa0d816d0fb518ab683",
         "prior_release_revision": {
           "commit": "56c8fbdcd5c6295be30372c185c8aa111553dd1d",
           "sha256": "cb0047b28591147151bc52695114f63432b4cbf00a1546abb0e90e4390c2e22f",
           "bytes": 13533,
           "git_blob_sha": "1145f11d18bf3cd22e07d27799db998b5d91a076"
+        },
+        "closure_prior_recorded_digest": {
+          "sha256": "e817690eea8b185d7d37c87d71b6bc2e2a89e0cbe04ee8ba1ca80be04749a69e",
+          "bytes": 14333,
+          "git_blob_sha": "4032f251b786d52e142d800d0b7b86b11bf1a77e"
         }
       },
       {
@@ -1630,9 +1717,9 @@
       {
         "path": "raw/swift-hyena.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
-        "sha256": "e293d4e458b684f230ed5b219c3af73f72bac6dd09509d57e427eaa6eedbc8b2",
-        "bytes": 64484,
-        "git_blob_sha": "60b360a47b264fbeab6a34c1abe175ac4abbcd3f",
+        "sha256": "37ec5355f3e743c11fecd9a743aba80470dac1b442d584dd7b56d4f86f2e8d94",
+        "bytes": 80021,
+        "git_blob_sha": "3c0730d3cd9a496aeb8475e88fe73783e8d08fe3",
         "prior_release_revision": {
           "sha256": "69f842fcaf4b29bd932e497dc972caee61e95d0917e48f55642098ee0a42a5fc",
           "bytes": 54273,
@@ -1658,14 +1745,19 @@
             "bytes": 53309,
             "git_blob_sha": "4302b55a683a85d3a4b9cb16058c9a5a6b99b397"
           }
-        ]
+        ],
+        "closure_prior_recorded_digest": {
+          "sha256": "e293d4e458b684f230ed5b219c3af73f72bac6dd09509d57e427eaa6eedbc8b2",
+          "bytes": 64484,
+          "git_blob_sha": "60b360a47b264fbeab6a34c1abe175ac4abbcd3f"
+        }
       },
       {
         "path": "raw/topaz-bass.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-        "sha256": "9485f45a9cd105897a3a7ab91a0c34d2a9ff4b431b033df99bbde32118c8ee30",
-        "bytes": 14291,
-        "git_blob_sha": "2203378887bf09db23c4a84467f332805c248e0c",
+        "sha256": "21d8b8034db585ced2fd71efff2d5aae10727bcf1ca19a687097aa273b73dee1",
+        "bytes": 15257,
+        "git_blob_sha": "992684e5449ee3eae239494444d2b96fd3186d87",
         "prior_release_revision": {
           "sha256": "37cde932e0b0e0bbd18be125ae15a32d05ff5dc1df7482942813b170136945b8",
           "bytes": 13399,
@@ -1697,14 +1789,24 @@
             "bytes": 13200,
             "git_blob_sha": "a7c0cfb84b0cb99c4370b32b0bbb11117a57f3f8"
           }
-        ]
+        ],
+        "closure_prior_recorded_digest": {
+          "sha256": "9485f45a9cd105897a3a7ab91a0c34d2a9ff4b431b033df99bbde32118c8ee30",
+          "bytes": 14291,
+          "git_blob_sha": "2203378887bf09db23c4a84467f332805c248e0c"
+        }
       },
       {
         "path": "raw/blogger-engine.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt",
-        "sha256": "e817690eea8b185d7d37c87d71b6bc2e2a89e0cbe04ee8ba1ca80be04749a69e",
-        "bytes": 14333,
-        "git_blob_sha": "4032f251b786d52e142d800d0b7b86b11bf1a77e"
+        "sha256": "e8ee62544ab473ec276bc3355b8bdbd572d7632c7ca0af3be3b14f7225255035",
+        "bytes": 15966,
+        "git_blob_sha": "38ea44fb523b7341c45abfa0d816d0fb518ab683",
+        "closure_prior_recorded_digest": {
+          "sha256": "e817690eea8b185d7d37c87d71b6bc2e2a89e0cbe04ee8ba1ca80be04749a69e",
+          "bytes": 14333,
+          "git_blob_sha": "4032f251b786d52e142d800d0b7b86b11bf1a77e"
+        }
       },
       {
         "path": "adapters/programmatic-cinema/capabilities.json",
@@ -1796,9 +1898,9 @@
       {
         "path": "raw/topaz-bass.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-        "sha256": "9485f45a9cd105897a3a7ab91a0c34d2a9ff4b431b033df99bbde32118c8ee30",
-        "bytes": 14291,
-        "git_blob_sha": "2203378887bf09db23c4a84467f332805c248e0c",
+        "sha256": "21d8b8034db585ced2fd71efff2d5aae10727bcf1ca19a687097aa273b73dee1",
+        "bytes": 15257,
+        "git_blob_sha": "992684e5449ee3eae239494444d2b96fd3186d87",
         "prior_release_revision": {
           "sha256": "37cde932e0b0e0bbd18be125ae15a32d05ff5dc1df7482942813b170136945b8",
           "bytes": 13399,
@@ -1830,7 +1932,12 @@
             "bytes": 13200,
             "git_blob_sha": "a7c0cfb84b0cb99c4370b32b0bbb11117a57f3f8"
           }
-        ]
+        ],
+        "closure_prior_recorded_digest": {
+          "sha256": "9485f45a9cd105897a3a7ab91a0c34d2a9ff4b431b033df99bbde32118c8ee30",
+          "bytes": 14291,
+          "git_blob_sha": "2203378887bf09db23c4a84467f332805c248e0c"
+        }
       },
       {
         "path": "tests/test_programmatic_cinema_entrypoint.py",
@@ -1907,9 +2014,9 @@
       {
         "path": "raw/topaz-bass.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-        "sha256": "9485f45a9cd105897a3a7ab91a0c34d2a9ff4b431b033df99bbde32118c8ee30",
-        "bytes": 14291,
-        "git_blob_sha": "2203378887bf09db23c4a84467f332805c248e0c",
+        "sha256": "21d8b8034db585ced2fd71efff2d5aae10727bcf1ca19a687097aa273b73dee1",
+        "bytes": 15257,
+        "git_blob_sha": "992684e5449ee3eae239494444d2b96fd3186d87",
         "prior_release_revision": {
           "sha256": "37cde932e0b0e0bbd18be125ae15a32d05ff5dc1df7482942813b170136945b8",
           "bytes": 13399,
@@ -1941,14 +2048,19 @@
             "bytes": 13200,
             "git_blob_sha": "a7c0cfb84b0cb99c4370b32b0bbb11117a57f3f8"
           }
-        ]
+        ],
+        "closure_prior_recorded_digest": {
+          "sha256": "9485f45a9cd105897a3a7ab91a0c34d2a9ff4b431b033df99bbde32118c8ee30",
+          "bytes": 14291,
+          "git_blob_sha": "2203378887bf09db23c4a84467f332805c248e0c"
+        }
       },
       {
         "path": "raw/README.md",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/README.md",
-        "sha256": "66e2823e6d1afbc609aa164548f5a6222652931d2033e541ba0f7bbd04522559",
-        "bytes": 21715,
-        "git_blob_sha": "fe6ad9304850b77dd55e2a0c424bcdeef9a6e47d",
+        "sha256": "f2a5fc36e19496f6dc58fdcb8a775247e72d7a5a6c10bd61165fb8fc20fc226d",
+        "bytes": 22175,
+        "git_blob_sha": "332b98b4aa7342730880df8dbaf180c903b193d6",
         "prior_release_revision": {
           "sha256": "a4d2eff06e674135fd857b6551a35f1295c8ff0a9e860a05f0e6646480ed9174",
           "bytes": 20726,
@@ -1968,14 +2080,24 @@
             "bytes": 19061,
             "git_blob_sha": "f60d200e1f92faa2f0be9c0ae0634a09d74173b2"
           }
-        ]
+        ],
+        "closure_prior_recorded_digest": {
+          "sha256": "66e2823e6d1afbc609aa164548f5a6222652931d2033e541ba0f7bbd04522559",
+          "bytes": 21715,
+          "git_blob_sha": "fe6ad9304850b77dd55e2a0c424bcdeef9a6e47d"
+        }
       },
       {
         "path": "raw/linkedin-audio-video.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/linkedin-audio-video.txt",
-        "bytes": 5645,
-        "sha256": "9c33996ca608b2a5a4b64331ae8c48e174081351ba7520ea4e6533116bc7318a",
-        "git_blob_sha": "b5e264090151f8eed20443f8cdb7e7e2b0e36891"
+        "bytes": 9417,
+        "sha256": "8498074db2cba592ea6492296cf9138850be18d3df1fdfbc304d285a981c6134",
+        "git_blob_sha": "f6efb137ee394a38cf764e9a257a973a786a6409",
+        "closure_prior_recorded_digest": {
+          "sha256": "9c33996ca608b2a5a4b64331ae8c48e174081351ba7520ea4e6533116bc7318a",
+          "bytes": 5645,
+          "git_blob_sha": "b5e264090151f8eed20443f8cdb7e7e2b0e36891"
+        }
       },
       {
         "path": "raw/audiobook-engine.txt",
@@ -2039,9 +2161,9 @@
       {
         "path": "raw/camera-lens-engine.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/camera-lens-engine.txt",
-        "sha256": "abbd17e35205397b23b548466de7787cd7d9aa49b944ff12b49343158dbf3141",
-        "bytes": 22901,
-        "git_blob_sha": "c0af2e289fc65601bc4d8996cb5fe2b5545666ca",
+        "sha256": "c504cf2375e7ab114a80da1468aa2d37dfe37669f5ef0d7779a8cf9fe50bb3a2",
+        "bytes": 23540,
+        "git_blob_sha": "66a6bc3b98a19292300c4fe7c2274ba90da91525",
         "prior_release_revision": {
           "commit": "57d10c74f9b949849b841106b852065546b11ee2",
           "sha256": "a3c515c5511b7cc33c2c50cd7dd66e3535c343e70a26ccf3807dab52aafd4807",
@@ -2061,7 +2183,12 @@
             "git_blob_sha": "f7c5367b2ab1f0a3ff1ff4a54fd1f737232b7eb5",
             "commit": "a3ca6429f12fe0a1fb558fdcbfbcebdba2880152"
           }
-        ]
+        ],
+        "closure_prior_recorded_digest": {
+          "sha256": "abbd17e35205397b23b548466de7787cd7d9aa49b944ff12b49343158dbf3141",
+          "bytes": 22901,
+          "git_blob_sha": "c0af2e289fc65601bc4d8996cb5fe2b5545666ca"
+        }
       },
       {
         "path": "engine/optics.py",
@@ -2174,9 +2301,9 @@
       {
         "path": "raw/swift-hyena.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
-        "sha256": "a7eafb85d92d28cab88b5f0f25cecf2fe72a7df7eb0d3ed13853f14955521b21",
-        "bytes": 79237,
-        "git_blob_sha": "ecdc3b2e58941819815fe2b1c5a9cdcaec16abf3",
+        "sha256": "37ec5355f3e743c11fecd9a743aba80470dac1b442d584dd7b56d4f86f2e8d94",
+        "bytes": 80021,
+        "git_blob_sha": "3c0730d3cd9a496aeb8475e88fe73783e8d08fe3",
         "prior_release_revision": {
           "sha256": "69f842fcaf4b29bd932e497dc972caee61e95d0917e48f55642098ee0a42a5fc",
           "bytes": 54273,
@@ -2208,7 +2335,12 @@
             "bytes": 78000,
             "git_blob_sha": "94c0d7a836a33d0a3bba47d7ac440acdbc1bb0bd"
           }
-        ]
+        ],
+        "closure_prior_recorded_digest": {
+          "sha256": "a7eafb85d92d28cab88b5f0f25cecf2fe72a7df7eb0d3ed13853f14955521b21",
+          "bytes": 79237,
+          "git_blob_sha": "ecdc3b2e58941819815fe2b1c5a9cdcaec16abf3"
+        }
       },
       {
         "path": "raw/topaz-bass.txt",
@@ -2266,9 +2398,9 @@
       {
         "path": "engine/rights.py",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/engine/rights.py",
-        "sha256": "bbdb487a3d29e7833a09ccf2ced527fa371ed658342c676fe98e0091655592c2",
-        "bytes": 8224,
-        "git_blob_sha": "5edfa5e5b0de4125453435570d289c5b2236fd87",
+        "sha256": "2d1a6acd555c51144ec02d3979d237ca7a05f8f64520d02ff67e13c2dd0a6b7d",
+        "bytes": 9440,
+        "git_blob_sha": "582414d6f6a2fa257f7ce13bf84c6a38fb756a27",
         "prior_release_revision": {
           "sha256": "e76499368e2906d9db61540632c18b239ad12d322885d4abeaac2ebfa38bc089",
           "bytes": 7953,
@@ -2281,7 +2413,12 @@
             "bytes": 8107,
             "git_blob_sha": "d4cf7be5905bc312d1beca63ffaf5cf55f5d3ff3"
           }
-        ]
+        ],
+        "closure_prior_recorded_digest": {
+          "sha256": "bbdb487a3d29e7833a09ccf2ced527fa371ed658342c676fe98e0091655592c2",
+          "bytes": 8224,
+          "git_blob_sha": "5edfa5e5b0de4125453435570d289c5b2236fd87"
+        }
       },
       {
         "path": "engine/rigging.py",
@@ -2385,9 +2522,14 @@
       {
         "path": "engine/rights.py",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/engine/rights.py",
-        "sha256": "bbdb487a3d29e7833a09ccf2ced527fa371ed658342c676fe98e0091655592c2",
-        "bytes": 8224,
-        "git_blob_sha": "5edfa5e5b0de4125453435570d289c5b2236fd87"
+        "sha256": "2d1a6acd555c51144ec02d3979d237ca7a05f8f64520d02ff67e13c2dd0a6b7d",
+        "bytes": 9440,
+        "git_blob_sha": "582414d6f6a2fa257f7ce13bf84c6a38fb756a27",
+        "closure_prior_recorded_digest": {
+          "sha256": "bbdb487a3d29e7833a09ccf2ced527fa371ed658342c676fe98e0091655592c2",
+          "bytes": 8224,
+          "git_blob_sha": "5edfa5e5b0de4125453435570d289c5b2236fd87"
+        }
       },
       {
         "path": "engine/viral_score.py",
@@ -2399,30 +2541,50 @@
       {
         "path": "llms.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/llms.txt",
-        "sha256": "02dcaf4c08beb66b6550f250f0ff3b4dd92d265c9e9e41579902e794303da478",
-        "bytes": 1659,
-        "git_blob_sha": "a90097a83fa2d182f5efc2a50b89589193bc59d8"
+        "sha256": "bb0db7c140dc54a0c7606cffda53cce177e7c407d8e1129567c4aa85227c0c3a",
+        "bytes": 1816,
+        "git_blob_sha": "1abae9858f40279a39d1479d78bb3f5dcf68c123",
+        "closure_prior_recorded_digest": {
+          "sha256": "02dcaf4c08beb66b6550f250f0ff3b4dd92d265c9e9e41579902e794303da478",
+          "bytes": 1659,
+          "git_blob_sha": "a90097a83fa2d182f5efc2a50b89589193bc59d8"
+        }
       },
       {
         "path": "raw/README.md",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/README.md",
-        "sha256": "66e2823e6d1afbc609aa164548f5a6222652931d2033e541ba0f7bbd04522559",
-        "bytes": 21715,
-        "git_blob_sha": "fe6ad9304850b77dd55e2a0c424bcdeef9a6e47d"
+        "sha256": "f2a5fc36e19496f6dc58fdcb8a775247e72d7a5a6c10bd61165fb8fc20fc226d",
+        "bytes": 22175,
+        "git_blob_sha": "332b98b4aa7342730880df8dbaf180c903b193d6",
+        "closure_prior_recorded_digest": {
+          "sha256": "66e2823e6d1afbc609aa164548f5a6222652931d2033e541ba0f7bbd04522559",
+          "bytes": 21715,
+          "git_blob_sha": "fe6ad9304850b77dd55e2a0c424bcdeef9a6e47d"
+        }
       },
       {
         "path": "raw/swift-hyena.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
-        "sha256": "e293d4e458b684f230ed5b219c3af73f72bac6dd09509d57e427eaa6eedbc8b2",
-        "bytes": 64484,
-        "git_blob_sha": "60b360a47b264fbeab6a34c1abe175ac4abbcd3f"
+        "sha256": "37ec5355f3e743c11fecd9a743aba80470dac1b442d584dd7b56d4f86f2e8d94",
+        "bytes": 80021,
+        "git_blob_sha": "3c0730d3cd9a496aeb8475e88fe73783e8d08fe3",
+        "closure_prior_recorded_digest": {
+          "sha256": "e293d4e458b684f230ed5b219c3af73f72bac6dd09509d57e427eaa6eedbc8b2",
+          "bytes": 64484,
+          "git_blob_sha": "60b360a47b264fbeab6a34c1abe175ac4abbcd3f"
+        }
       },
       {
         "path": "raw/topaz-bass.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-        "sha256": "61a74c0e4fc90a1885da5d3f95b4c6b6c555f7bd96626e76e96bd72fe1be2aaf",
-        "bytes": 14735,
-        "git_blob_sha": "93b6a8c8d90a756039f70a907e278ec7430841e8"
+        "sha256": "21d8b8034db585ced2fd71efff2d5aae10727bcf1ca19a687097aa273b73dee1",
+        "bytes": 15257,
+        "git_blob_sha": "992684e5449ee3eae239494444d2b96fd3186d87",
+        "closure_prior_recorded_digest": {
+          "sha256": "61a74c0e4fc90a1885da5d3f95b4c6b6c555f7bd96626e76e96bd72fe1be2aaf",
+          "bytes": 14735,
+          "git_blob_sha": "93b6a8c8d90a756039f70a907e278ec7430841e8"
+        }
       },
       {
         "path": "raw/viral-engine.txt",
@@ -2701,9 +2863,14 @@
     "base_commit": "8b03e311040b9739724cb75fde240dae4860b20a",
     "asset": {
       "path": "raw/swift-hyena.txt",
-      "sha256": "e293d4e458b684f230ed5b219c3af73f72bac6dd09509d57e427eaa6eedbc8b2",
-      "git_blob_sha": "60b360a47b264fbeab6a34c1abe175ac4abbcd3f",
-      "bytes": 64484
+      "sha256": "37ec5355f3e743c11fecd9a743aba80470dac1b442d584dd7b56d4f86f2e8d94",
+      "git_blob_sha": "3c0730d3cd9a496aeb8475e88fe73783e8d08fe3",
+      "bytes": 80021,
+      "closure_prior_recorded_digest": {
+        "sha256": "e293d4e458b684f230ed5b219c3af73f72bac6dd09509d57e427eaa6eedbc8b2",
+        "bytes": 64484,
+        "git_blob_sha": "60b360a47b264fbeab6a34c1abe175ac4abbcd3f"
+      }
     },
     "mode": "MICRO_POC"
   },
@@ -2827,9 +2994,9 @@
     "assets": [
       {
         "path": "raw/swift-hyena.txt",
-        "sha256": "a7eafb85d92d28cab88b5f0f25cecf2fe72a7df7eb0d3ed13853f14955521b21",
-        "bytes": 79237,
-        "git_blob_sha": "ecdc3b2e58941819815fe2b1c5a9cdcaec16abf3",
+        "sha256": "37ec5355f3e743c11fecd9a743aba80470dac1b442d584dd7b56d4f86f2e8d94",
+        "bytes": 80021,
+        "git_blob_sha": "3c0730d3cd9a496aeb8475e88fe73783e8d08fe3",
         "prior_release_revisions": [
           {
             "commit": "82cf5a73b45306439c0b97337ebc05c50259b555",
@@ -2837,13 +3004,23 @@
             "bytes": 78000,
             "git_blob_sha": "94c0d7a836a33d0a3bba47d7ac440acdbc1bb0bd"
           }
-        ]
+        ],
+        "closure_prior_recorded_digest": {
+          "sha256": "a7eafb85d92d28cab88b5f0f25cecf2fe72a7df7eb0d3ed13853f14955521b21",
+          "bytes": 79237,
+          "git_blob_sha": "ecdc3b2e58941819815fe2b1c5a9cdcaec16abf3"
+        }
       },
       {
         "path": "raw/camera-lens-engine.txt",
-        "sha256": "abbd17e35205397b23b548466de7787cd7d9aa49b944ff12b49343158dbf3141",
-        "bytes": 22901,
-        "git_blob_sha": "c0af2e289fc65601bc4d8996cb5fe2b5545666ca"
+        "sha256": "c504cf2375e7ab114a80da1468aa2d37dfe37669f5ef0d7779a8cf9fe50bb3a2",
+        "bytes": 23540,
+        "git_blob_sha": "66a6bc3b98a19292300c4fe7c2274ba90da91525",
+        "closure_prior_recorded_digest": {
+          "sha256": "abbd17e35205397b23b548466de7787cd7d9aa49b944ff12b49343158dbf3141",
+          "bytes": 22901,
+          "git_blob_sha": "c0af2e289fc65601bc4d8996cb5fe2b5545666ca"
+        }
       },
       {
         "path": "frameworks/motiongram/catalog.json",
@@ -2963,9 +3140,14 @@
       },
       {
         "path": "raw/swift-hyena.txt",
-        "sha256": "a7eafb85d92d28cab88b5f0f25cecf2fe72a7df7eb0d3ed13853f14955521b21",
-        "bytes": 79237,
-        "git_blob_sha": "ecdc3b2e58941819815fe2b1c5a9cdcaec16abf3"
+        "sha256": "37ec5355f3e743c11fecd9a743aba80470dac1b442d584dd7b56d4f86f2e8d94",
+        "bytes": 80021,
+        "git_blob_sha": "3c0730d3cd9a496aeb8475e88fe73783e8d08fe3",
+        "closure_prior_recorded_digest": {
+          "sha256": "a7eafb85d92d28cab88b5f0f25cecf2fe72a7df7eb0d3ed13853f14955521b21",
+          "bytes": 79237,
+          "git_blob_sha": "ecdc3b2e58941819815fe2b1c5a9cdcaec16abf3"
+        }
       },
       {
         "path": "tests/test_continuum.py",
@@ -2988,7 +3170,7 @@
     "director_version": "5.8.7",
     "activation": "CONTEXTUAL_OPTICAL_ONLY",
     "budget_ntd": 0,
-    "status": "TECHNICAL_MICRO_POC_REVIEW_CANDIDATE",
+    "status": "TECHNICAL_MICRO_POC_PUBLIC_VALIDATION_REPAIRED",
     "base_commit": "e16a779dff48a2563f7efa0e77efde62532579df",
     "assets": [
       {
@@ -2999,9 +3181,14 @@
       },
       {
         "path": "engine/rights.py",
-        "sha256": "11410866ffccd5878f7995d6d3a1494c910f271dfbfc137f830355aff2456a61",
-        "bytes": 8485,
-        "git_blob_sha": "9f31782ee2ef1585e3dd29e2d0495c89e59b6b0e"
+        "sha256": "2d1a6acd555c51144ec02d3979d237ca7a05f8f64520d02ff67e13c2dd0a6b7d",
+        "bytes": 9440,
+        "git_blob_sha": "582414d6f6a2fa257f7ce13bf84c6a38fb756a27",
+        "closure_prior_recorded_digest": {
+          "sha256": "11410866ffccd5878f7995d6d3a1494c910f271dfbfc137f830355aff2456a61",
+          "bytes": 8485,
+          "git_blob_sha": "9f31782ee2ef1585e3dd29e2d0495c89e59b6b0e"
+        }
       },
       {
         "path": "tests/test_optigram.py",
@@ -3077,8 +3264,24 @@
       "full_suite": "NOT_RUN",
       "baseline_release_validate": "FAIL_63_PREEXISTING",
       "generative_model": "NOT_RUN",
-      "human_blind_test": "NOT_RUN"
+      "human_blind_test": "NOT_RUN",
+      "full_public_suite": "PASS_162",
+      "full_private_suite": "NOT_RUN"
     },
     "external_execution_enabled": false
+  },
+  "release_closure": {
+    "status": "PUBLIC_VALIDATION_REPAIR",
+    "source_commit": "672844f1c44367c61def48ef72118a7c2c2707d5",
+    "live_digest_updates": 35,
+    "historical_snapshots": "unchanged",
+    "private_source_verification": "NOT_RUN",
+    "generative_validation": "NOT_RUN",
+    "rights_scope": "No D05 approval; existing restricted bytes pinned; original registered knowledge only.",
+    "public_tests": {
+      "passed": 162,
+      "deselected_private": 1,
+      "failed": 0
+    }
   }
 }

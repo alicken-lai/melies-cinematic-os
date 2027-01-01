@@ -69,7 +69,18 @@ def _llms_text(categories: list[dict[str, Any]], approved_count: int) -> str:
     lines.extend(
         [
             "",
-            "Raw source files are local and gitignored. Do not expect them at a public raw URL.",
+            "Private source files are local and gitignored. Public Raw activation modules are separately inventoried.",
+            "",
+            "## Director v5.8 original narrative design (Module 19)",
+            "- raw/viral-engine.txt",
+            "- viral-narrative-engine/README.md",
+            "- raw/swift-hyena.txt",
+            "- raw/camera-lens-engine.txt (mandatory design gate for every generated shot)",
+            "",
+            "## OPTIGRAM v0.1 (conditional physical optical realism)",
+            "- raw/optigram-engine.txt",
+            "- frameworks/optigram/README.md",
+            "- raw/manifest.json",
             "",
         ]
     )
