@@ -5,6 +5,8 @@ from __future__ import annotations
 
 from typing import Any
 
+from engine.legacy_rights import ORIGINAL_KNOWLEDGE, RESTRICTED_PUBLISHED
+
 OWNER = "Eliyah Oren"
 PROJECT = "PROJECT"
 
@@ -147,12 +149,29 @@ def classify_path(rel: str) -> dict[str, Any]:
         return _unlicensed(source, "source_structure_or_counts_only")
     if path.startswith("reports/ingestion-audit"):
         return _software("project_audit_record_without_source_wording")
+    if path in ORIGINAL_KNOWLEDGE:
+        return _knowledge("previously_registered_project_original")
+    if path in RESTRICTED_PUBLISHED:
+        digest, evidence = RESTRICTED_PUBLISHED[path]
+        return _record(
+            provenance="historical_existing_public_bytes_only",
+            rights_status="restricted", publication_status="existing_publication_only",
+            review_status="no_new_license_or_distribution_scope",
+            rights_evidence=evidence, source_id="LEGACY-PINNED",
+            spdx=None,
+        )
+    if path == "raw/manifest.json":
+        return _software("project_authored_registry_metadata_only")
     if path == "raw/viral-concept-engine.txt":
         return _knowledge("project_original_viral_concept_operators")
     if path == "raw/viral-engine.txt" or path.startswith("viral-narrative-engine/"):
         return _knowledge("project_original_viral_narrative_design")
     if path == "raw/camera-lens-engine.txt":
         return _knowledge("project_original_camera_lens")
+    if path == "raw/optigram-engine.txt":
+        return _knowledge("project_original_optigram_design")
+    if path in {"frameworks/optigram/render_poc.py", "frameworks/optigram/measure_poc.py"}:
+        return _software("project_original_optigram_validation")
     if path.startswith("frameworks/") or path.startswith("prompts/modules/") or path.startswith("evals/"):
         return _knowledge()
     if path.startswith("tests/fixtures/"):
@@ -209,6 +228,9 @@ def fail_closed_errors(record: dict[str, Any], *, label: str) -> list[str]:
         errors.append(f"{label} unsupported license {license_name}")
     if rights == "project_owned" and license_name not in {"Apache-2.0", "CC-BY-4.0"}:
         errors.append(f"{label} project-owned content needs an approved license")
+    if rights == "restricted":
+        if license_name not in (None, "") or publication != "existing_publication_only":
+            errors.append(f"{label} restricted historical bytes cannot receive a blanket license or broader publication")
     if rights == "license_text" and publication != "license_text_reproduction":
         errors.append(f"{label} license text must stay a reproduction, not a relicensed work")
     if rights not in {None, "", "unknown", "missing", "project_owned", "license_text", "restricted"}:

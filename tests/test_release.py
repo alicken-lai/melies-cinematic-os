@@ -42,3 +42,23 @@ def test_unknown_rights_cannot_carry_a_license() -> None:
 def test_unclassified_path_fails_closed() -> None:
     with pytest.raises(KeyError):
         classify_path("unexpected/path.txt")
+
+def test_legacy_restricted_bytes_cannot_be_resealed(tmp_path):
+    from engine.legacy_rights import RESTRICTED_PUBLISHED
+    from engine.release_audit import classify_tree
+    path = "raw/snapshot-topaz-bass.txt"
+    assert path in RESTRICTED_PUBLISHED
+    meta = classify_path(path)
+    assert meta["rights_status"] == "restricted" and meta["license"] is None
+    assert fail_closed_errors(meta, label=path) == []
+    bad = dict(meta, license="CC-BY-4.0", publication_status="licensed_publication")
+    assert fail_closed_errors(bad, label=path)
+    target = tmp_path / path
+    target.parent.mkdir()
+    target.write_bytes(b"changed bytes")
+    _, errors = classify_tree(tmp_path)
+    assert any("restricted historical byte drift" in e for e in errors)
+
+def test_unregistered_raw_still_fails_closed():
+    with pytest.raises(KeyError):
+        classify_path("raw/new-unreviewed-input.txt")

@@ -1,0 +1,115 @@
+{
+  "renderer": "Blender 4.3.2 Cycles CPU, 48 samples, seed 17, no denoising",
+  "design": {
+    "beta_m_inv": 0.014,
+    "focal_mm": 45,
+    "f_number": 2.8,
+    "focus_m": 4,
+    "depth_m": [
+      2,
+      4,
+      8
+    ],
+    "analytic_transmission": [
+      0.9723883668012469,
+      0.9455391358903963,
+      0.8940442575003572
+    ],
+    "analytic_coc_mm": [
+      0.1828607549214376,
+      0.0,
+      0.0914303774607188
+    ],
+    "analytic_dof_m": [
+      3.4362511772341997,
+      4.785028178499273
+    ]
+  },
+  "metric_scope": "display-referred luma proxy; mean ROI rows, not physical radiance or human preference; 3 fixed target ROIs",
+  "results": {
+    "A_baseline": {
+      "sha256": "795756128a800f60b79431667b03004b7d068fa90458921fcc57b55697959ed8",
+      "resolution": [
+        640,
+        360
+      ],
+      "near_mid_far": [
+        {
+          "contrast_display_luma": 0.74643,
+          "edge_gradient_p95": 0.28909
+        },
+        {
+          "contrast_display_luma": 0.61627,
+          "edge_gradient_p95": 0.3308
+        },
+        {
+          "contrast_display_luma": 0.524,
+          "edge_gradient_p95": 0.32957
+        }
+      ]
+    },
+    "B_atmosphere": {
+      "sha256": "93e5b2abad36b3b32cecbfc05d536f391e940a1f71853aa002c3d671155d759b",
+      "resolution": [
+        640,
+        360
+      ],
+      "near_mid_far": [
+        {
+          "contrast_display_luma": 0.58679,
+          "edge_gradient_p95": 0.23612
+        },
+        {
+          "contrast_display_luma": 0.46643,
+          "edge_gradient_p95": 0.28843
+        },
+        {
+          "contrast_display_luma": 0.36429,
+          "edge_gradient_p95": 0.24982
+        }
+      ]
+    },
+    "C_focus": {
+      "sha256": "2a74f12768b00c01a64ecc5b7676f92ae678f183aedcb3dd93675abea9ecdb86",
+      "resolution": [
+        640,
+        360
+      ],
+      "near_mid_far": [
+        {
+          "contrast_display_luma": 0.73541,
+          "edge_gradient_p95": 0.21702
+        },
+        {
+          "contrast_display_luma": 0.61607,
+          "edge_gradient_p95": 0.33085
+        },
+        {
+          "contrast_display_luma": 0.51692,
+          "edge_gradient_p95": 0.27561
+        }
+      ]
+    },
+    "D_combined": {
+      "sha256": "628c6f687e18bc5a737e1f6df6dcd89521af06484fba1a5c53f8af7ea5f676ba",
+      "resolution": [
+        640,
+        360
+      ],
+      "near_mid_far": [
+        {
+          "contrast_display_luma": 0.57934,
+          "edge_gradient_p95": 0.18473
+        },
+        {
+          "contrast_display_luma": 0.46626,
+          "edge_gradient_p95": 0.28865
+        },
+        {
+          "contrast_display_luma": 0.36161,
+          "edge_gradient_p95": 0.20682
+        }
+      ]
+    }
+  }
+}

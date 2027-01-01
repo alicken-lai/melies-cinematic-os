@@ -1,0 +1,11 @@
+OPTIGRAM v0.1 | Physical Optical Realism Engine | Technical Micro-PoC
+2027-01-01 | CC BY 4.0 | Local synthetic renderer tested; generative-model validation NOT_RUN.
+啟動：寫實真人、寫實 CGI、光學攝影式海報／影片按需選擇；GRAPHIC、平面文字、精確圖表、固定海報原檔、使用者鎖定媒介不套入光學效果。其他風格僅有敘事必要時選用。與 Module 08-REALISM 和 Module 18 共用既有決策，不增加必填欄位或交付表。
+ATMOSPHERE：先辨識既有場景的能見度、介質種類與距離；乾淨室內／清澈戶外可近似無可見霧，未知則保守，不聲稱實測濕度、粉塵或消光。水氣本身通常不可見，液滴/氣膠可散射；不要把折射、散射、失焦混為同一效果。
+SCATTERING：均勻介質 t(d)=exp(-βd)，I=Jt+A(1-t)；β m⁻¹，A 為簡化大氣光，非固定全畫面百分比。僅在已建立光源、介質和視角一致時描述可見光束，勿新添無因果煙霧。
+DEPTH：分開距離造成的對比衰減、透視、遮擋與光學失焦；按近中遠空間錨點選可見差異，不全域銳化或一律遠景霧化。
+FOCUS：沿用 M18-F 焦點目標、焦距、光圈、對焦距離與媒介。薄透鏡彌散圈 c=f²|z-s|/[Nz(s-f)]（長度同單位），可接受 c 是觀看條件假設。對焦轉移沿同時間軸，必要時維持深焦；重要文字/身份/數據不可被模糊。
+LENS：鏡頭色差、呼吸、耀光、暗角與散景只在有動機時啟動，非必備濾鏡。SURFACE：沿用材質粗糙度、微觀紋理、反射、既定磨損，乾淨物件仍合法。SENSOR：曝光、高光過渡、噪聲、動態模糊按媒介和光線選擇，不預設膠片顆粒。PERCEPTION：單次觀察焦點與觀看意圖，不將人眼等同固定鏡頭；深焦/清澈/圖形刻意清晰皆合法。
+REALISM-QA：設計時查霧的因果、深度/焦點/可讀性、材質與光源一致、過度全域銳化或過度瑕疵。成片再查焦點漂移、遮擋邊界、非物理光束、體積跳變與資訊損失；實際圖像未取得則 NOT_RUN。局部修復優先。物理公式/本地合成實驗不代表生成模型遵守率或人類盲測。
+編譯：只選最有用的可見英文語義，如 "Subtle distance-dependent contrast falloff; the intended focal plane remains crisp." 保留 LUMIGRAM 的光源意圖、MOTIONGRAM 的視點運動及既有 RIG/S0–S5 控制層；ICP/CAEP 正向器材排除、末端單次排除句及精確劇情例外原樣。DD-FAST 三段與單一英文 Prompt、Audio-First、沉默、逐字、唯一時間軸、角色/素材/文字/科學鎖不變；不因新模組而添加剪接、音效、煙霧或風格。
+NT$0；無額外模型調用、上傳、安裝、社群發布、自動 EXOMEM 同步；獨立原型 engine/optigram.py 按需使用。

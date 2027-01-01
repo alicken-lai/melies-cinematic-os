@@ -15,6 +15,7 @@ from typing import Any
 from engine.build_public import build_public
 from engine.ingest import run_audit
 from engine.jsonio import dump_json, dump_text, load_json
+from engine.legacy_rights import RESTRICTED_PUBLISHED
 from engine.rights import REQUIRED_RIGHTS_FIELDS, classify_path, fail_closed_errors
 from engine.scan import public_leak_errors
 
@@ -112,6 +113,8 @@ def classify_tree(root: Path) -> tuple[list[dict[str, Any]], list[str]]:
             continue
         errors.extend(fail_closed_errors(meta, label=rel))
         data = path.read_bytes()
+        if rel in RESTRICTED_PUBLISHED and _sha256(data) != RESTRICTED_PUBLISHED[rel][0]:
+            errors.append(f"restricted historical byte drift {rel}; explicit rights review required")
         records.append(
             {
                 "byte_length": len(data),

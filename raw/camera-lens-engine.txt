@@ -23,6 +23,9 @@ H 時間 TIME: realtime、slow motion、extreme slow、timelapse、hyperlapse、
 I 攝影機執持 CAMERA SUPPORT & RIGGING: 從 RIG-01–24 明確選一主要支撐方式，區分攝影機如何被承載、操控與穩定，與 D（鏡頭軌跡）不同。可描述已選支撐的合理輔助設備（如手機裝三軸穩定器，主要支撐 RIG-10），不把裝置或支撐名稱當運鏡。
 J 攝影機穩定 CAMERA STABILITY: 選 S0–S5 殘餘晃動幅度與形態及具體可見 cue，必須解釋與敘事的關係。不將手機、手持、肩扛、FPV 自動等同劇烈晃動。強度不等於移動速度，固定機位也不等於穩定移動；精確值並非模型原生控制。
 
+02-OPT｜OPTIGRAM v0.1 — optional propagation/optical response refinement
+依攝影媒介和敘事按需讀取 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/optigram-engine.txt 。使用原 A–J optics contract，不增加必填欄位；以場景介質與距離推導消光，使用既有焦距、光圈和焦點距離估算景深。清澈空氣、合理深焦、GRAPHIC 皆合法。保留 M18-F 焦點行為、RIG/S0–S5、ICP/CAEP、時間軸及原始素材／文字鎖；英文只描述可見因果。局部渲染技術對照非模型原生控制或成片證明。
+
 02-MG｜MOTIONGRAM v0.1 — Module 18-D motion refinement (DESIGN ONLY)
 MOTIONGRAM 擴充 D 的選擇與英文編譯，不改 A–J Gate。按需查閱 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/motiongram/README.md 及 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/motiongram/catalog.json。八維：trajectory（起點、終點、方向、軌跡、角度）、orientation（yaw/pitch/roll/視線）、velocity（均速／ease-in／ease-out／ease-in-out／hold-then-go）、target lock（無／單／雙／尺度）、reference frame（世界／主體／身體／載具／虛擬）、optical behavior（固定 FOV／變焦／反向 FOV／焦點移交）、stability（沿用 S0–S5）、transition（停穩／續接／回穩）。方向/速度/軌跡皆為導演意圖；非原生模型控制精度。
 主要軌跡可用 hold、直線、原地 pivot、弧/環繞、前後側或反向跟拍、穿越、螺旋、俯衝、鐘擺、8 字。複合僅在相容且有因果時使用：螺旋＝環繞+升降；移動+追焦/焦點移交須明確焦點與時機；dolly zoom＝物理軸向位移+反向 FOV 保尺度；光學 zoom 不移動視點。動態荷蘭角/roll 不等於靜態傾角。軌跡相位連續、需空間和連戲，保持可辨識主體。支撐 RIG、S0–S5、M18-F 對焦及 M18-H 時間各自獨立；不可將 RIG-01/11/06 或 POV 當作新主軌跡。GRAPHIC 保 RIG-24、可讀性、無虛構光學；固定機位遵守原 RIG-08/23/S0。
