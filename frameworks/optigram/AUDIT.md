@@ -1,0 +1,10 @@
+# Baseline audit — e16a779dff48a2563f7efa0e77efde62532579df
+- AGENTS.md: original software Apache-2.0, original knowledge CC BY 4.0, unknown-rights material withheld; no paid model API.
+- raw/camera-lens-engine.txt (blob c0af2e289fc65601bc4d8996cb5fe2b5545666ca), lines 7–29, 74–109: complete A–J gate incl focal/aperture/distance/focus, RIG and stability; deep and graphic routes valid. Extend without required fields.
+- engine/optics.py: structural optics validation already exists, no physical propagation or numeric CoC. Do not replace it.
+- engine/motiongram.py + frameworks/motiongram/README.md: path, orientation, timing/stability, focus behavior and visual semantics; independent layer, no new trajectory.
+- raw/quiet-mare.txt sections 02/03/06/07: physically motivated light, organic surfaces and optical response; avoid duplicate Look Bible. Add quantitative depth-specific extinction and CoC.
+- raw/swift-hyena.txt (blob ecdc3b2e58941819815fe2b1c5a9cdcaec16abf3), lines 48–65, 159–171, 191–208, 233–258: minimum necessary techniques, ICP/CAEP, existing single timeline and Audio-First. Append contextual routing only.
+- raw/sharp-condor.txt (blob c87cd1bc31f809e025e4f6b35e822154b1f217ac), lines 40–92: diverse media, ASC-LITE, title readability, flexible lighting. Photographic optics only when appropriate.
+- LUMIGRAM: full selected Git tree has no independent file named LUMIGRAM; CONTINUUM references it. Existing Module 01 lighting entry and data/cinematic-lighting.json, CTA LIT/OPT cards are verified adjacent interfaces; standalone historical LUMIGRAM package not read, not claimed audited. No imported examples.
+- Release integrity: pre-existing baseline `engine validate` reports 63 errors (unclassified historical raw/data paths and stale release manifest/hash drift). Do not relabel unknown rights or bypass global gate. Candidate is isolated to review branch; existing production branch unchanged pending overall release repair. Exact old raw entrypoint text is preserved except the Director version header.

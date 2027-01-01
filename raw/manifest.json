@@ -554,17 +554,30 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt",
       "legacy_fallback": "https://sharenotes.dev/sharp-condor/raw",
       "active_file": "sharp-condor.txt",
-      "active_sha256": "8fafd81b45ddf924914bf21172e3b9bd7a84e3b3388bc15f455c13aed7f4c6ab",
-      "active_bytes": 7792,
+      "active_sha256": "9218d05b0665924e63a9c58ad03d905227f855348b00246ba203bb7c8f72dc7e",
+      "active_bytes": 13100,
       "original_snapshot_file": "snapshot-sharp-condor.txt",
       "original_sha256": "509119f95a7181472443afcf70ad69c09da0018b03981c9b99e2b511971cdf9e",
       "original_bytes": 6812,
       "content_modified_for_migration": true,
-      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/snapshot-sharp-condor.txt"
+      "original_snapshot_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/snapshot-sharp-condor.txt",
+      "prior_active_revisions": [
+        {
+          "commit": "e16a779dff48a2563f7efa0e77efde62532579df",
+          "title": "Movie Poster Engine v4.1",
+          "recorded_manifest_metadata": {
+            "active_sha256": "8fafd81b45ddf924914bf21172e3b9bd7a84e3b3388bc15f455c13aed7f4c6ab",
+            "active_bytes": 7792
+          },
+          "note": "Some prior metadata was stale; audited Git blob in OPTIGRAM AUDIT.md"
+        }
+      ],
+      "active_git_blob_sha": "a0bc499077122d3a4c83f40412c38b27a2abd9f3",
+      "last_updated": "2027-01-01"
     },
     {
       "id": "swift-hyena",
-      "title": "MÉLIÈS Cinematic Director Engine v5.8.6",
+      "title": "MÉLIÈS Cinematic Director Engine v5.8.7",
       "kind": "entrypoint",
       "owner": "Original authors and contributors as credited in source; account holder confirmed redistribution (not blanket ownership)",
       "source_id": "SHARENOTES-swift-hyena",
@@ -578,8 +591,8 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt",
       "legacy_fallback": "https://sharenotes.dev/swift-hyena/raw",
       "active_file": "swift-hyena.txt",
-      "active_sha256": "a7eafb85d92d28cab88b5f0f25cecf2fe72a7df7eb0d3ed13853f14955521b21",
-      "active_bytes": 79237,
+      "active_sha256": "37ec5355f3e743c11fecd9a743aba80470dac1b442d584dd7b56d4f86f2e8d94",
+      "active_bytes": 80021,
       "original_snapshot_file": "snapshot-swift-hyena.txt",
       "original_sha256": "133a53fcf09c1b030aa48460d68749fed87ee39ef75fb95b0825ff7377a8e04b",
       "original_bytes": 32178,
@@ -592,7 +605,7 @@
         "title": "MÉLIÈS Cinematic Director Engine v5.0"
       },
       "content_updated_after_migration": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "legacy_fallback_version": "4.5",
       "prior_active_revisions": [
         {
@@ -700,9 +713,19 @@
           "sha256": "e34db70c07cd61d52de0c78385965d695906dc6d3c62a69d9a4687bc1dbccdd8",
           "bytes": 78000,
           "git_blob_sha": "94c0d7a836a33d0a3bba47d7ac440acdbc1bb0bd"
+        },
+        {
+          "commit": "e16a779dff48a2563f7efa0e77efde62532579df",
+          "title": "MÉLIÈS Cinematic Director Engine v5.8.6",
+          "recorded_manifest_metadata": {
+            "active_sha256": "a7eafb85d92d28cab88b5f0f25cecf2fe72a7df7eb0d3ed13853f14955521b21",
+            "active_bytes": 79237,
+            "active_git_blob_sha": "ecdc3b2e58941819815fe2b1c5a9cdcaec16abf3"
+          },
+          "note": "Some prior metadata was stale; audited Git blob in OPTIGRAM AUDIT.md"
         }
       ],
-      "active_git_blob_sha": "ecdc3b2e58941819815fe2b1c5a9cdcaec16abf3"
+      "active_git_blob_sha": "3c0730d3cd9a496aeb8475e88fe73783e8d08fe3"
     },
     {
       "id": "old-beetle",
@@ -1090,9 +1113,9 @@
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/camera-lens-engine.txt",
       "legacy_fallback": null,
       "active_file": "camera-lens-engine.txt",
-      "active_git_blob_sha": "f7c5367b2ab1f0a3ff1ff4a54fd1f737232b7eb5",
-      "active_sha256": "c6d711d8d1451f0c23700859833143f4542d8332f65a41618ea5bbbe2ac28cfd",
-      "active_bytes": 20731,
+      "active_git_blob_sha": "66a6bc3b98a19292300c4fe7c2274ba90da91525",
+      "active_sha256": "c504cf2375e7ab114a80da1468aa2d37dfe37669f5ef0d7779a8cf9fe50bb3a2",
+      "active_bytes": 23540,
       "created": "2026-12-24",
       "prior_active_revisions": [
         {
@@ -1108,9 +1131,19 @@
           "sha256": "a3c515c5511b7cc33c2c50cd7dd66e3535c343e70a26ccf3807dab52aafd4807",
           "bytes": 16850,
           "git_blob_sha": "7fe2e089858a4aa2327334588670e311863a9dd4"
+        },
+        {
+          "commit": "e16a779dff48a2563f7efa0e77efde62532579df",
+          "title": "18｜Camera & Lens Knowledge Base v1.2",
+          "recorded_manifest_metadata": {
+            "active_sha256": "c6d711d8d1451f0c23700859833143f4542d8332f65a41618ea5bbbe2ac28cfd",
+            "active_bytes": 20731,
+            "active_git_blob_sha": "f7c5367b2ab1f0a3ff1ff4a54fd1f737232b7eb5"
+          },
+          "note": "Some prior metadata was stale; audited Git blob in OPTIGRAM AUDIT.md"
         }
       ],
-      "last_updated": "2026-12-24"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "viral-engine",
@@ -1204,10 +1237,30 @@
       "active_bytes": 2302,
       "active_git_blob_sha": "7582f49b3ca20a2388225dea34d4e0b989603ccb",
       "created": "2026-12-31"
+    },
+    {
+      "id": "optigram-engine",
+      "title": "OPTIGRAM v0.1",
+      "kind": "module",
+      "owner": "MÉLIÈS project",
+      "source_id": "MELIES-OPTIGRAM-001",
+      "provenance": "Original physical optics design; synthetic calibration scene",
+      "rights_status": "project_original",
+      "license": "CC-BY-4.0",
+      "publication_status": "approved_for_public_raw_release",
+      "review_status": "Technical Micro-PoC; generative model NOT_RUN",
+      "rights_evidence": "Owner requested incremental GitHub integration 2027-01-01",
+      "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/optigram-engine.txt",
+      "legacy_fallback": null,
+      "active_file": "optigram-engine.txt",
+      "active_sha256": "0cb517cab82df5538eeb33deb3344ee5872b368fb14ea46565a5c490acd9d361",
+      "active_bytes": 2855,
+      "active_git_blob_sha": "f6d0c018a2cbe767f4c39e264b77d97dc46669d0",
+      "created": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31",
-  "release": "Director Engine v5.8.6 (CINEGRAM/CTA + F-RHYTHM + CAEP + MOTIONGRAM v0.1) / Camera & Lens Knowledge Base v1.2 (Module 18-RIG + Invisible Camera Protocol) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0 / Viral Narrative Intelligence Engine v1.0 (Module 19) / Viral Concept Engine v1.0 (Module 19-C) / AI-IAP v1.0 (LinkedIn v2.2 + Blogger v1.1) / CONTINUUM v0.1",
+  "last_updated": "2027-01-01",
+  "release": "Director Engine v5.8.7 (CINEGRAM/CTA + F-RHYTHM + CAEP + MOTIONGRAM v0.1) / Camera & Lens Knowledge Base v1.2 (Module 18-RIG + Invisible Camera Protocol) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0 / Viral Narrative Intelligence Engine v1.0 (Module 19) / Viral Concept Engine v1.0 (Module 19-C) / AI-IAP v1.0 (LinkedIn v2.2 + Blogger v1.1) / CONTINUUM v0.1 / OPTIGRAM v0.1",
   "release_history": [
     "Cinematic Emotional Engine v1.0 / Director Engine v4.6",
     "Blogger HTML Article Engine v1.0 / original reference pack",
@@ -1223,7 +1276,8 @@
     "Director Engine v5.8 / Camera & Lens Knowledge Base v1.2 (Module 18-RIG + Invisible Camera Protocol) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0 / Viral Narrative Intelligence Engine v1.0 (Module 19)",
     "Director Engine v5.8 / Camera & Lens Knowledge Base v1.2 (Module 18-RIG + Invisible Camera Protocol) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0 / Viral Narrative Intelligence Engine v1.0 (Module 19) / Viral Concept Engine v1.0 (Module 19-C)",
     "Director Engine v5.8.2 (CINEGRAM v0.1 + CTA v0.1 Micro-PoC increment) / Camera & Lens Knowledge Base v1.2 (Module 18-RIG + Invisible Camera Protocol) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0 / Viral Narrative Intelligence Engine v1.0 (Module 19) / Viral Concept Engine v1.0 (Module 19-C) / AI-IAP v1.0 (LinkedIn v2.2 + Blogger v1.1)",
-    "Director Engine v5.8.5 (CINEGRAM/CTA + F-RHYTHM + CAEP + MOTIONGRAM v0.1) / Camera & Lens Knowledge Base v1.2 (Module 18-RIG + Invisible Camera Protocol) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0 / Viral Narrative Intelligence Engine v1.0 (Module 19) / Viral Concept Engine v1.0 (Module 19-C) / AI-IAP v1.0 (LinkedIn v2.2 + Blogger v1.1)"
+    "Director Engine v5.8.5 (CINEGRAM/CTA + F-RHYTHM + CAEP + MOTIONGRAM v0.1) / Camera & Lens Knowledge Base v1.2 (Module 18-RIG + Invisible Camera Protocol) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0 / Viral Narrative Intelligence Engine v1.0 (Module 19) / Viral Concept Engine v1.0 (Module 19-C) / AI-IAP v1.0 (LinkedIn v2.2 + Blogger v1.1)",
+    "Director Engine v5.8.6 (CINEGRAM/CTA + F-RHYTHM + CAEP + MOTIONGRAM v0.1) / Camera & Lens Knowledge Base v1.2 (Module 18-RIG + Invisible Camera Protocol) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0 / Viral Narrative Intelligence Engine v1.0 (Module 19) / Viral Concept Engine v1.0 (Module 19-C) / AI-IAP v1.0 (LinkedIn v2.2 + Blogger v1.1) / CONTINUUM v0.1"
   ],
   "visual_style_index": {
     "url": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/data/visual-styles.json",
@@ -2928,5 +2982,103 @@
       "frames": 1680,
       "full_suite": "NOT_RUN"
     }
+  },
+  "optigram": {
+    "version": "0.1.0",
+    "director_version": "5.8.7",
+    "activation": "CONTEXTUAL_OPTICAL_ONLY",
+    "budget_ntd": 0,
+    "status": "TECHNICAL_MICRO_POC_REVIEW_CANDIDATE",
+    "base_commit": "e16a779dff48a2563f7efa0e77efde62532579df",
+    "assets": [
+      {
+        "path": "engine/optigram.py",
+        "sha256": "802adf4005933f170e9cbada896a3de70d80473ad7b0470b4ee53ee5d2285071",
+        "bytes": 5151,
+        "git_blob_sha": "0a4f533788d52d6144a74bbb45d91d4ab3e22551"
+      },
+      {
+        "path": "engine/rights.py",
+        "sha256": "11410866ffccd5878f7995d6d3a1494c910f271dfbfc137f830355aff2456a61",
+        "bytes": 8485,
+        "git_blob_sha": "9f31782ee2ef1585e3dd29e2d0495c89e59b6b0e"
+      },
+      {
+        "path": "tests/test_optigram.py",
+        "sha256": "7e1c8cac84ea6fb45fc9e4e44c09237c17600a3a918241d68031ffbd48d804f0",
+        "bytes": 3054,
+        "git_blob_sha": "36592c5cb64b8d8fab3d500b817ec5c66afae368"
+      },
+      {
+        "path": "frameworks/optigram/README.md",
+        "sha256": "7efa0beb83428c579ed5d92fa7e93312531fdd5e866d7becba2bc060482ea2f4",
+        "bytes": 3852,
+        "git_blob_sha": "6d036641f8d0dd51e62992da299d3d783ce40324"
+      },
+      {
+        "path": "frameworks/optigram/AUDIT.md",
+        "sha256": "1b60936abf3418143355d39ab62e8e93617c4ea1a8d6f78d95948e0f5a2a25e8",
+        "bytes": 2050,
+        "git_blob_sha": "c35ddb025436055ee8f5c68b666957bb49ad7e8b"
+      },
+      {
+        "path": "frameworks/optigram/VALIDATION.md",
+        "sha256": "dc4893197ceaa8b6fba483949493ddf8a6c3547a3a065e352b46e4c702d1b6ae",
+        "bytes": 1496,
+        "git_blob_sha": "1983f34320a05faea8392a581eaa815f202ff3e7"
+      },
+      {
+        "path": "frameworks/optigram/render_poc.py",
+        "sha256": "637ef58f9494cc5ceb3550314e9b303e0ff3120d26049eb653455c9292fa4f37",
+        "bytes": 3041,
+        "git_blob_sha": "27113196e9d274667587b62c5f15d4701cfea5ed"
+      },
+      {
+        "path": "frameworks/optigram/measure_poc.py",
+        "sha256": "88a38829dc16bdfb7dbcd57c1df489b99dcc943f0649c4d6649d7ee7fa835e26",
+        "bytes": 1454,
+        "git_blob_sha": "8d884eff5ed6dc060c2bb822a2df7cff390176b3"
+      },
+      {
+        "path": "frameworks/optigram/EVIDENCE.json",
+        "sha256": "6e408ef1af5a66a202496abd7d6c98514f542ebd4e219fc026b582d97f927aaa",
+        "bytes": 2705,
+        "git_blob_sha": "a386d3e6ca1d413a5c42df04a067b50fbf2f7a6d"
+      },
+      {
+        "path": "raw/optigram-engine.txt",
+        "sha256": "0cb517cab82df5538eeb33deb3344ee5872b368fb14ea46565a5c490acd9d361",
+        "bytes": 2855,
+        "git_blob_sha": "f6d0c018a2cbe767f4c39e264b77d97dc46669d0"
+      },
+      {
+        "path": "raw/swift-hyena.txt",
+        "sha256": "37ec5355f3e743c11fecd9a743aba80470dac1b442d584dd7b56d4f86f2e8d94",
+        "bytes": 80021,
+        "git_blob_sha": "3c0730d3cd9a496aeb8475e88fe73783e8d08fe3"
+      },
+      {
+        "path": "raw/sharp-condor.txt",
+        "sha256": "9218d05b0665924e63a9c58ad03d905227f855348b00246ba203bb7c8f72dc7e",
+        "bytes": 13100,
+        "git_blob_sha": "a0bc499077122d3a4c83f40412c38b27a2abd9f3"
+      },
+      {
+        "path": "raw/camera-lens-engine.txt",
+        "sha256": "c504cf2375e7ab114a80da1468aa2d37dfe37669f5ef0d7779a8cf9fe50bb3a2",
+        "bytes": 23540,
+        "git_blob_sha": "66a6bc3b98a19292300c4fe7c2274ba90da91525"
+      }
+    ],
+    "validation": {
+      "unit_tests": 22,
+      "local_synthetic_renders": 4,
+      "plan_check": "PASS",
+      "full_suite": "NOT_RUN",
+      "baseline_release_validate": "FAIL_63_PREEXISTING",
+      "generative_model": "NOT_RUN",
+      "human_blind_test": "NOT_RUN"
+    },
+    "external_execution_enabled": false
   }
 }

@@ -153,6 +153,10 @@ def classify_path(rel: str) -> dict[str, Any]:
         return _knowledge("project_original_viral_narrative_design")
     if path == "raw/camera-lens-engine.txt":
         return _knowledge("project_original_camera_lens")
+    if path == "raw/optigram-engine.txt":
+        return _knowledge("project_original_optigram_design")
+    if path in {"frameworks/optigram/render_poc.py", "frameworks/optigram/measure_poc.py"}:
+        return _software("project_original_optigram_validation")
     if path.startswith("frameworks/") or path.startswith("prompts/modules/") or path.startswith("evals/"):
         return _knowledge()
     if path.startswith("tests/fixtures/"):

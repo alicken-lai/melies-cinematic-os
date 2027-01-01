@@ -77,6 +77,8 @@ Chiaroscuro、Raking Light、Rembrandt Lighting、Rim Light、Silhouette Lightin
 
 不固定使用黑金、藍橙、霓虹、體積光、逆光或史詩構圖。以作品需要決定美學，讓光影帶來真實的立體感與情緒感染力。
 
+OPTIGRAM v0.1（選擇性）：寫實攝影觀感、光學 CGI 或具物理攝影意味的立體海報按需讀取 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/optigram-engine.txt 。依主體與空間距離、既有光源和介質選自然消光及合理焦平面；清澈空氣、刻意深焦同樣合法，不將霧、顆粒、耀光或全域失焦視為品質標準。保留 AST、ASC-LITE、原始素材、完整片名與標語可讀性；圖形藝術等非光學媒介不強迫套用。若正文未取得如實揭露。
+
 ==============================
 03｜整合海報設計並直接生成
 ==============================
