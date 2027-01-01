@@ -2398,9 +2398,9 @@
       {
         "path": "engine/rights.py",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/engine/rights.py",
-        "sha256": "2d1a6acd555c51144ec02d3979d237ca7a05f8f64520d02ff67e13c2dd0a6b7d",
-        "bytes": 9440,
-        "git_blob_sha": "582414d6f6a2fa257f7ce13bf84c6a38fb756a27",
+        "sha256": "a75b140b3c73e5907edfa93a13de280cc455d8cc8289707a67ca52553ff9f743",
+        "bytes": 9712,
+        "git_blob_sha": "6e20bb6f27b27f8fb0438cd87b73d16f8c70d137",
         "prior_release_revision": {
           "sha256": "e76499368e2906d9db61540632c18b239ad12d322885d4abeaac2ebfa38bc089",
           "bytes": 7953,
@@ -2522,9 +2522,9 @@
       {
         "path": "engine/rights.py",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/engine/rights.py",
-        "sha256": "2d1a6acd555c51144ec02d3979d237ca7a05f8f64520d02ff67e13c2dd0a6b7d",
-        "bytes": 9440,
-        "git_blob_sha": "582414d6f6a2fa257f7ce13bf84c6a38fb756a27",
+        "sha256": "a75b140b3c73e5907edfa93a13de280cc455d8cc8289707a67ca52553ff9f743",
+        "bytes": 9712,
+        "git_blob_sha": "6e20bb6f27b27f8fb0438cd87b73d16f8c70d137",
         "closure_prior_recorded_digest": {
           "sha256": "bbdb487a3d29e7833a09ccf2ced527fa371ed658342c676fe98e0091655592c2",
           "bytes": 8224,
@@ -3181,9 +3181,9 @@
       },
       {
         "path": "engine/rights.py",
-        "sha256": "2d1a6acd555c51144ec02d3979d237ca7a05f8f64520d02ff67e13c2dd0a6b7d",
-        "bytes": 9440,
-        "git_blob_sha": "582414d6f6a2fa257f7ce13bf84c6a38fb756a27",
+        "sha256": "a75b140b3c73e5907edfa93a13de280cc455d8cc8289707a67ca52553ff9f743",
+        "bytes": 9712,
+        "git_blob_sha": "6e20bb6f27b27f8fb0438cd87b73d16f8c70d137",
         "closure_prior_recorded_digest": {
           "sha256": "11410866ffccd5878f7995d6d3a1494c910f271dfbfc137f830355aff2456a61",
           "bytes": 8485,

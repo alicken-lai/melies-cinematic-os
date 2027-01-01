@@ -1,0 +1,208 @@
+{
+  "project": "PREVISGRAM v0.1",
+  "status": "PASS_LOCAL_TECHNICAL_ONLY",
+  "base": "e9a25fc5ef1c04a49cd1ffa34acfae89a5ea66d5",
+  "upstream_tree": "aedf98ae7ea8787cd20e6144002f5281cd0f1a41",
+  "tests_passed": 16,
+  "tests_failed": 0,
+  "iterations": 100,
+  "iteration_elapsed_seconds": 0.04359137599999485,
+  "iteration_type": "plan edits only, no per-edit rendering",
+  "A": {
+    "status": "BLOCKED",
+    "issues": [
+      "REPEATED_PURPOSE",
+      "STATE_DRIFT"
+    ],
+    "provider_submission": "BLOCKED",
+    "provider_capability": "UNKNOWN"
+  },
+  "B": {
+    "status": "PASS_STATIC_ONLY",
+    "issues": [],
+    "provider_submission": "BLOCKED",
+    "provider_capability": "UNKNOWN"
+  },
+  "timeline": [
+    [
+      0,
+      72
+    ],
+    [
+      72,
+      144
+    ],
+    [
+      144,
+      216
+    ],
+    [
+      216,
+      288
+    ],
+    [
+      288,
+      360
+    ],
+    [
+      360,
+      456
+    ],
+    [
+      456,
+      552
+    ],
+    [
+      552,
+      648
+    ],
+    [
+      648,
+      720
+    ]
+  ],
+  "media": {
+    "A_baseline.mp4": {
+      "bytes": 532822,
+      "sha256": "67a0a25725253181108a745ec7ae5830718a43c6c84028c93f23ca2403b7c14d",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 480,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "30.000000",
+            "nb_frames": "720"
+          }
+        ]
+      }
+    },
+    "B_revised.mp4": {
+      "bytes": 594347,
+      "sha256": "392937385b6fe11a4f7e5ce854b4cecfced42c963eab9d2f351a1ea11e4fcdbc",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 480,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "30.000000",
+            "nb_frames": "720"
+          }
+        ]
+      }
+    },
+    "PREVISGRAM_v0.1_Comparison.mp4": {
+      "bytes": 937480,
+      "sha256": "123cfe3f47234d22d238ace944a2fcd8ab8f93a730e4452c221f0a032b14a595",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 960,
+            "height": 270,
+            "r_frame_rate": "24/1",
+            "duration": "30.000000",
+            "nb_frames": "720"
+          }
+        ]
+      }
+    },
+    "B_revised.blend": {
+      "bytes": 487060,
+      "sha256": "a471fcb875826b391ddc3fca95c6c5db3032f18f77c68194bc389a21dff75dcd"
+    }
+  },
+  "canonical_bridge": {
+    "status": "PASS_STATIC_ONLY",
+    "issues": [],
+    "provider_submission": "BLOCKED",
+    "provider_capability": "UNKNOWN",
+    "canonical_adapter": "PASS_STATIC_ONLY",
+    "shots": [
+      {
+        "id": "S01",
+        "motion": "The viewpoint travels along a straight path toward the subject, at a restrained pace, accelerating and then gently decelerating; it keeps its gaze on the established subject; keep the subject readable; maintain coherent simulated spatial relationships, with an unchanged field of view, with no visible residual shake; it settles into a readable hold.",
+        "optics_qa": [],
+        "frame_in": 0,
+        "sample_in": 0
+      },
+      {
+        "id": "S02",
+        "motion": "The viewpoint travels along a straight path toward the subject, at a restrained pace, accelerating and then gently decelerating; it keeps its gaze on the established subject; keep the subject readable; maintain coherent simulated spatial relationships, with an unchanged field of view, with no visible residual shake; it settles into a readable hold.",
+        "optics_qa": [],
+        "frame_in": 72,
+        "sample_in": 144000
+      },
+      {
+        "id": "S03",
+        "motion": "The viewpoint travels along a straight path upward, at a restrained pace, accelerating and then gently decelerating; it keeps its gaze on the established subject; keep the subject readable; maintain coherent simulated spatial relationships, with an unchanged field of view, with no visible residual shake; it settles into a readable hold.",
+        "optics_qa": [],
+        "frame_in": 144,
+        "sample_in": 288000
+      },
+      {
+        "id": "S04",
+        "motion": "The viewpoint travels along a straight path to the right, at a restrained pace, accelerating and then gently decelerating; it keeps its gaze on the established subject; keep the subject readable; maintain coherent simulated spatial relationships, with an unchanged field of view, with no visible residual shake; it settles into a readable hold.",
+        "optics_qa": [],
+        "frame_in": 216,
+        "sample_in": 432000
+      },
+      {
+        "id": "S05",
+        "motion": "The viewpoint holds its position; it keeps its gaze on the established subject; keep the subject readable; maintain coherent simulated spatial relationships, with an unchanged field of view, with no visible residual shake; it settles into a readable hold.",
+        "optics_qa": [],
+        "frame_in": 288,
+        "sample_in": 576000
+      },
+      {
+        "id": "S06",
+        "motion": "The viewpoint holds its position; it keeps its gaze on the established subject; keep the subject readable; maintain coherent simulated spatial relationships, with an unchanged field of view, with no visible residual shake; it settles into a readable hold.",
+        "optics_qa": [],
+        "frame_in": 360,
+        "sample_in": 720000
+      },
+      {
+        "id": "S07",
+        "motion": "The viewpoint travels along a straight path toward the subject, at a restrained pace, accelerating and then gently decelerating; it keeps its gaze on the established subject; keep the subject readable; maintain coherent simulated spatial relationships, with an unchanged field of view, with no visible residual shake; it settles into a readable hold.",
+        "optics_qa": [],
+        "frame_in": 456,
+        "sample_in": 912000
+      },
+      {
+        "id": "S08",
+        "motion": "The viewpoint travels along a straight path toward the subject, at a restrained pace, accelerating and then gently decelerating; it keeps its gaze on the established subject; keep the subject readable; maintain coherent simulated spatial relationships, with an unchanged field of view, with no visible residual shake; it settles into a readable hold.",
+        "optics_qa": [],
+        "frame_in": 552,
+        "sample_in": 1104000
+      },
+      {
+        "id": "S09",
+        "motion": "The viewpoint holds its position; it keeps its gaze on the established subject; keep the subject readable; maintain coherent simulated spatial relationships, with an unchanged field of view, with no visible residual shake; it settles into a readable hold.",
+        "optics_qa": [],
+        "frame_in": 648,
+        "sample_in": 1296000
+      }
+    ]
+  },
+  "external_model_calls": 0,
+  "paid_api_calls": 0,
+  "audio": "silent",
+  "independent_review": "NOT_RUN",
+  "github_ci": "PENDING",
+  "exomem_external_sync": "PENDING_AUTHENTICATED_WORKFLOW",
+  "limitations": [
+    "Controlled injected defects, not provider benchmark",
+    "Painter depth sort and light approximation; no true DOF or physical light",
+    "No real model adherence/identity/audio/PHOENIX validation",
+    "Full repo regression not yet run"
+  ]
+}

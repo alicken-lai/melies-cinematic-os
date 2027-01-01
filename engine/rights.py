@@ -172,6 +172,10 @@ def classify_path(rel: str) -> dict[str, Any]:
         return _knowledge("project_original_optigram_design")
     if path in {"frameworks/optigram/render_poc.py", "frameworks/optigram/measure_poc.py"}:
         return _software("project_original_optigram_validation")
+    if path in {"frameworks/previsgram/previs.py", "frameworks/previsgram/project_blender.py",
+                "frameworks/previsgram/render.py", "frameworks/previsgram/melies_bridge.py",
+                "frameworks/previsgram/test_previs.py"}:
+        return _software()
     if path.startswith("frameworks/") or path.startswith("prompts/modules/") or path.startswith("evals/"):
         return _knowledge()
     if path.startswith("tests/fixtures/"):
