@@ -636,6 +636,20 @@
       "spdx": "Apache-2.0"
     },
     {
+      "byte_length": 2169,
+      "license": "Apache-2.0",
+      "owner": "Eliyah Oren",
+      "path": "docs/melogram-v0.1.md",
+      "provenance": "authored_for_this_repository",
+      "publication_status": "licensed_publication",
+      "review_status": "verified_project_owned",
+      "rights_evidence": "D03",
+      "rights_status": "project_owned",
+      "sha256": "6e800a712b78372472430c7a5a8cd8cf4af922059f04d03c6a3d47752d721c14",
+      "source_id": "PROJECT",
+      "spdx": "Apache-2.0"
+    },
+    {
       "byte_length": 1919,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
@@ -842,6 +856,20 @@
       "rights_evidence": "D03",
       "rights_status": "project_owned",
       "sha256": "5f339a4b5a80911a26c272d81e3aabdd275d1dca320eba58f50b11b358f4ba97",
+      "source_id": "PROJECT",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "byte_length": 8389,
+      "license": "Apache-2.0",
+      "owner": "Eliyah Oren",
+      "path": "engine/melogram.py",
+      "provenance": "authored_for_this_repository",
+      "publication_status": "licensed_publication",
+      "review_status": "verified_project_owned",
+      "rights_evidence": "D03",
+      "rights_status": "project_owned",
+      "sha256": "c4f8b6a7eb74fca4a1aebfa6384ad54bd00217c5a0fec3998a868f88d6228d76",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
@@ -3194,6 +3222,20 @@
       "rights_evidence": "D03",
       "rights_status": "project_owned",
       "sha256": "2706e13876154f4eaaf74a5bb616b62df6e9de08849e4fd7bbfc3952a08b2548",
+      "source_id": "PROJECT",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "byte_length": 4548,
+      "license": "Apache-2.0",
+      "owner": "Eliyah Oren",
+      "path": "tests/test_melogram.py",
+      "provenance": "authored_for_this_repository",
+      "publication_status": "licensed_publication",
+      "review_status": "verified_project_owned",
+      "rights_evidence": "D03",
+      "rights_status": "project_owned",
+      "sha256": "0540aa99308b433aacdbe5fd5b88586954f593264aae0e1c815ce4af0ec482e1",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
