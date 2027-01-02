@@ -59,3 +59,55 @@ def test_public_rebuild_is_deterministic() -> None:
 def test_public_search_does_not_read_withheld_rows() -> None:
     catalog = load_json(ROOT / "knowledge" / "techniques" / "catalog.json")
     assert search_records(catalog["records"], "dolly") == []
+
+
+def test_awfr_rights_authorization_remains_exact_and_fail_closed() -> None:
+    from engine.legacy_rights import RESTRICTED_PUBLISHED
+    from engine.rights import classify_path
+
+    register = load_json(ROOT / "reports" / "owner-decision-register.json")
+    decisions = {item["id"]: item for item in register["decisions"]}
+    assert decisions["D05"]["status"] == "pending"
+    assert decisions["D05"]["publication_permission"] is False
+    assert decisions["D06"]["push_authorized"] is False
+    authorization = decisions["D07"]
+    assert authorization["status"] == "approved"
+    assert authorization["publication_permission"] is True
+    approved = {item["path"]: item for item in authorization["reviewed_files"]}
+    assert set(approved) == {"raw/tall-camel.txt", "raw/topaz-bass.txt", "raw/README.md"}
+    manifest = load_json(ROOT / "raw" / "manifest.json")
+    assets = {item["path"]: item for item in manifest["linkedin_writing"]["assets"]}
+    assert set(assets) == set(approved)
+    assert manifest["linkedin_writing"]["rights_review"]["decision"] == "D07"
+    for path, entry in approved.items():
+        actual = hashlib.sha256((ROOT / path).read_bytes()).hexdigest()
+        assert actual == entry["new_sha256"] == RESTRICTED_PUBLISHED[path][0]
+        assert actual == assets[path]["sha256"]
+        assert entry["old_sha256"] != actual
+        meta = classify_path(path)
+        assert meta["license"] is None
+        assert meta["rights_status"] == "restricted"
+        assert meta["publication_status"] == "existing_publication_only"
+        assert "D07" in meta["rights_evidence"]
+    assert {path for path, (_, evidence) in RESTRICTED_PUBLISHED.items() if "D07" in evidence} == set(approved)
+
+
+def test_awfr_selective_routing_and_editorial_gates() -> None:
+    import re
+
+    prompt = (ROOT / "raw" / "tall-camel.txt").read_text(encoding="utf-8")
+    ids = re.findall(r"^WF-(\d\d) ", prompt, re.MULTILINE)
+    assert sorted(ids) == [f"{i:02d}" for i in range(1, 21)]
+    for required in (
+        "CONTENT ENGINE VERSION: 2.3",
+        "FRAMEWORK ROUTER: AWFR v1.0 / 20 TOOLS / SELECTIVE",
+        "COMMERCIAL CONVERSION: EXPLICIT INTENT ONLY",
+        "READER-CENTRIC EDITING: ENABLED",
+        "FACTUAL FAIL-CLOSED: ENABLED",
+        "SOCIAL AUTO-PUBLISHING: DISABLED",
+        "CROSS-MEDIA GENERATION: DISABLED",
+        "AI-IAP v1.0",
+        "ANTI-STYLE-COLLAPSE: ENABLED",
+    ):
+        assert required in prompt
+    assert "圖卡原文、圖片、引用、前後對照範例" in prompt
