@@ -832,7 +832,7 @@
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 5288,
+      "byte_length": 5510,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "engine/legacy_rights.py",
@@ -841,7 +841,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "2ba30b5c0650d3083d7fa8c8e5b4a1f3c455f754e311d34235cc24cd00ad5e1b",
+      "sha256": "5f339a4b5a80911a26c272d81e3aabdd275d1dca320eba58f50b11b358f4ba97",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
@@ -1882,16 +1882,16 @@
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 22175,
+      "byte_length": 22745,
       "license": null,
       "owner": null,
       "path": "raw/README.md",
       "provenance": "historical_existing_public_bytes_only",
       "publication_status": "existing_publication_only",
       "review_status": "no_new_license_or_distribution_scope",
-      "rights_evidence": "existing mixed-source index/metadata; no new blanket license",
+      "rights_evidence": "existing mixed-source index/metadata; no new blanket license; D07 exact AWFR original increment reviewed 2027-01-02; no broader rights",
       "rights_status": "restricted",
-      "sha256": "f2a5fc36e19496f6dc58fdcb8a775247e72d7a5a6c10bd61165fb8fc20fc226d",
+      "sha256": "9d1fa2003876bfc89f286e7e75b4d2da9df6a484c969858bdb20d872493ac14c",
       "source_id": "LEGACY-PINNED",
       "spdx": null
     },
@@ -2120,7 +2120,7 @@
       "spdx": "CC-BY-4.0"
     },
     {
-      "byte_length": 176568,
+      "byte_length": 179049,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "raw/manifest.json",
@@ -2129,7 +2129,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "4824e83ca1140c380ff4bbcafd537fffed34406c0f80c12266162344dbd97553",
+      "sha256": "7e74c132feb37587bff0cb209b694a61b95374c2cd28a9c62a99ca9bc432841b",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
@@ -2372,16 +2372,16 @@
       "spdx": null
     },
     {
-      "byte_length": 14630,
+      "byte_length": 21467,
       "license": null,
       "owner": null,
       "path": "raw/tall-camel.txt",
       "provenance": "historical_existing_public_bytes_only",
       "publication_status": "existing_publication_only",
       "review_status": "no_new_license_or_distribution_scope",
-      "rights_evidence": "existing raw redistribution confirmed by owner 2026-12-21; no new blanket license",
+      "rights_evidence": "existing raw redistribution confirmed by owner 2026-12-21; no new blanket license; D07 exact AWFR original increment reviewed 2027-01-02; no broader rights",
       "rights_status": "restricted",
-      "sha256": "250c51d43ceb083082c8438f0eacf40ecb34946ed471bb0204fb44895f0e53d5",
+      "sha256": "37101b4d75d8ad38f633f970737cddddb3e9bf81f177c25ef8949a3a0eb1b1ef",
       "source_id": "LEGACY-PINNED",
       "spdx": null
     },
@@ -2400,16 +2400,16 @@
       "spdx": null
     },
     {
-      "byte_length": 15257,
+      "byte_length": 15297,
       "license": null,
       "owner": null,
       "path": "raw/topaz-bass.txt",
       "provenance": "historical_existing_public_bytes_only",
       "publication_status": "existing_publication_only",
       "review_status": "no_new_license_or_distribution_scope",
-      "rights_evidence": "existing raw redistribution confirmed by owner 2026-12-21; no new blanket license",
+      "rights_evidence": "existing raw redistribution confirmed by owner 2026-12-21; no new blanket license; D07 exact AWFR original increment reviewed 2027-01-02; no broader rights",
       "rights_status": "restricted",
-      "sha256": "21d8b8034db585ced2fd71efff2d5aae10727bcf1ca19a687097aa273b73dee1",
+      "sha256": "79d22245ccf12bbcb095f56e104adf2a274f546cb97ee6e08953977e067327eb",
       "source_id": "LEGACY-PINNED",
       "spdx": null
     },
@@ -2512,7 +2512,7 @@
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 1436,
+      "byte_length": 4163,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "reports/owner-decision-register.json",
@@ -2521,7 +2521,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "0f0ab60508509813ad7ad8df01c5fe137f7c3ea978c5e42f5dd89434cca723bf",
+      "sha256": "5498ac3f65fd0612b5babb215f09e231aed64ef69412920240acd667f7f4baef",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
@@ -3296,7 +3296,7 @@
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 2377,
+      "byte_length": 4895,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "tests/test_public.py",
@@ -3305,7 +3305,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "01d7dd27e42ee718e7112a97625afb4feb5a314df28dccf07c5a5a7e17a584b6",
+      "sha256": "ae7ef2487ff529140375733c68566650128c2c2f2670ab33b6378fdc7680a3ad",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
