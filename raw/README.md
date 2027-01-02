@@ -114,7 +114,7 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 | entrypoint | 17A｜LinkedIn Audio Article & Poster Video Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/linkedin-audio-video.txt) | GitHub only |
 | entrypoint | 17B｜Ebook Audiobook Production Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/audiobook-engine.txt) | GitHub only |
 | module | 18｜Camera & Lens Knowledge Base v1.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/camera-lens-engine.txt) | GitHub only; mandatory for generated video shots |
-| entrypoint | LinkedIn Strategic Content Engine v2.3 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt) | [Legacy](https://sharenotes.dev/tall-camel/raw) |
+| entrypoint | LinkedIn Strategic Content Engine v2.2 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt) | [Legacy](https://sharenotes.dev/tall-camel/raw) |
 | entrypoint | Movie Poster Engine v4.1 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/sharp-condor.txt) | [Legacy](https://sharenotes.dev/sharp-condor/raw) |
 | module / entrypoint | 19｜Viral Narrative Intelligence Engine v1.0 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/viral-engine.txt) | None (GitHub only) |
 | entrypoint | MÉLIÈS Cinematic Director Engine v5.8 | [Raw](https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/swift-hyena.txt) | [Legacy v4.5](https://sharenotes.dev/swift-hyena/raw) |
@@ -139,8 +139,4 @@ This is a standalone migration of the 15 existing Raw documents, not a replaceme
 
 ## 2026-12-27 — AI Intellectual Authorship Protocol v1.0
 
-- [AI-IAP v1.0](ai-authorship-protocol.txt) is mandatory for [LinkedIn v2.3](tall-camel.txt) and [Blogger v1.1](blogger-engine.txt). Attribution follows actual contribution; AI-first editorial credit, dialogue/publisher distinction, explicit disclosure and manual publication. No claims of consciousness, legal personhood or autonomy. Prompt-level design integration only, not verified live output.
-
-### LinkedIn v2.3 — Adaptive Writing Framework Router (AWFR v1.0)
-
-The [existing raw entrypoint](tall-camel.txt) now selects among 20 independently described writing tools by task, with reader-centered editing, accurate headings, evidence preservation, and conversion techniques restricted to explicit commercial intent. Module 03 and AI-IAP remain authoritative in their existing scopes. User-supplied research cards are not redistributed; no measured engagement or live model performance is claimed. Manual publishing and standalone media routing remain unchanged.
+- [AI-IAP v1.0](ai-authorship-protocol.txt) is mandatory for [LinkedIn v2.2](tall-camel.txt) and [Blogger v1.1](blogger-engine.txt). Attribution follows actual contribution; AI-first editorial credit, dialogue/publisher distinction, explicit disclosure and manual publication. No claims of consciousness, legal personhood or autonomy. Prompt-level design integration only, not verified live output.
