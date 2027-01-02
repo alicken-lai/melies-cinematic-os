@@ -40,6 +40,39 @@
       "push_authorized": false,
       "scope": "Local v0.2.0 AI Knowledge Interface development. No v0.2 commit or push.",
       "status": "approved"
+    },
+    {
+      "id": "D07",
+      "status": "approved",
+      "date": "2027-01-02",
+      "publication_permission": true,
+      "scope": "Exact AWFR v1.0 original incremental revisions to LinkedIn v2.3 and its two navigation files only; integrity baseline update, public CI and deployment to the existing authorized feature branch.",
+      "owner_authorization": "Owner explicitly approved the AWFR v1.0 original increment rights review, exact integrity baseline updates, CI and deployment; NT$0, fail-closed, no release of other third-party rights restrictions.",
+      "review": "Compared the previously published versions and reviewed the candidate increment against the user-supplied 20 research cards. Framework labels identify general methods; routing, editorial checks and supporting descriptions are independently drafted. Original card images, source wording, attributed quotations, before/after examples and unverified historical/performance claims are excluded. No third-party ownership or blanket license inferred; no independent legal opinion.",
+      "conditions": "Keep D05 pending with publication_permission=false. Retain historical restricted classification and null license for all three mixed files. Pin only the three exact reviewed revisions; other protected bytes and all unrelated permissions unchanged. Public CI must pass before fast-forwarding the authorized feature branch. No social posting, paid services, force push or release tag.",
+      "reviewed_files": [
+        {
+          "path": "raw/tall-camel.txt",
+          "old_sha256": "250c51d43ceb083082c8438f0eacf40ecb34946ed471bb0204fb44895f0e53d5",
+          "new_sha256": "37101b4d75d8ad38f633f970737cddddb3e9bf81f177c25ef8949a3a0eb1b1ef",
+          "git_blob_sha": "d905e840c132d7109d149fbb50341456470ac74b",
+          "scope": "Independently drafted AWFR routing, reader-centered editing, version and execution configuration."
+        },
+        {
+          "path": "raw/topaz-bass.txt",
+          "old_sha256": "21d8b8034db585ced2fd71efff2d5aae10727bcf1ca19a687097aa273b73dee1",
+          "new_sha256": "79d22245ccf12bbcb095f56e104adf2a274f546cb97ee6e08953977e067327eb",
+          "git_blob_sha": "5b94d56fc7dc20ef2eb38c9bf3a5aebcdb78f804",
+          "scope": "Version labels and original AWFR navigation/description only."
+        },
+        {
+          "path": "raw/README.md",
+          "old_sha256": "f2a5fc36e19496f6dc58fdcb8a775247e72d7a5a6c10bd61165fb8fc20fc226d",
+          "new_sha256": "9d1fa2003876bfc89f286e7e75b4d2da9df6a484c969858bdb20d872493ac14c",
+          "git_blob_sha": "ed87c3e93b3820d4b19bd794f267d3b1b5c8210b",
+          "scope": "Version labels and original AWFR navigation/description only."
+        }
+      ]
     }
   ],
   "project": "MÉLIÈS Cinematic OS",
