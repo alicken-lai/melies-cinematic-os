@@ -1098,6 +1098,20 @@
       "spdx": "CC-BY-4.0"
     },
     {
+      "byte_length": 6998,
+      "license": "CC-BY-4.0",
+      "owner": "Eliyah Oren",
+      "path": "frameworks/awfr/awfr-v1.0.txt",
+      "provenance": "authored_for_this_repository",
+      "publication_status": "licensed_publication",
+      "review_status": "verified_project_owned",
+      "rights_evidence": "D04",
+      "rights_status": "project_owned",
+      "sha256": "01b90dd881160805bf19dde222744e508b26e4734182f1d95f2df5b44a0dcd75",
+      "source_id": "PROJECT",
+      "spdx": "CC-BY-4.0"
+    },
+    {
       "byte_length": 3334,
       "license": "CC-BY-4.0",
       "owner": "Eliyah Oren",
@@ -1938,7 +1952,7 @@
       "spdx": null
     },
     {
-      "byte_length": 15966,
+      "byte_length": 22830,
       "license": "CC-BY-4.0",
       "owner": "Eliyah Oren",
       "path": "raw/blogger-engine.txt",
@@ -1947,7 +1961,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D04",
       "rights_status": "project_owned",
-      "sha256": "e8ee62544ab473ec276bc3355b8bdbd572d7632c7ca0af3be3b14f7225255035",
+      "sha256": "76d60999b7bbbaee3ae116d874cdc091a0b52d93e30493e270757d55af48f071",
       "source_id": "PROJECT",
       "spdx": "CC-BY-4.0"
     },
@@ -2120,7 +2134,7 @@
       "spdx": "CC-BY-4.0"
     },
     {
-      "byte_length": 179049,
+      "byte_length": 181918,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "raw/manifest.json",
@@ -2129,7 +2143,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "7e74c132feb37587bff0cb209b694a61b95374c2cd28a9c62a99ca9bc432841b",
+      "sha256": "454506028916238f8ee8ea15b760572f2f38ee77b77565d4c895b016897e2016",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
@@ -2512,7 +2526,7 @@
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 4163,
+      "byte_length": 5436,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "reports/owner-decision-register.json",
@@ -2521,7 +2535,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "5498ac3f65fd0612b5babb215f09e231aed64ef69412920240acd667f7f4baef",
+      "sha256": "44062991b9cf037250f0cf5512e860c382a84314e1787df17200b6842155b5e8",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
@@ -3296,7 +3310,7 @@
       "spdx": "Apache-2.0"
     },
     {
-      "byte_length": 4895,
+      "byte_length": 7289,
       "license": "Apache-2.0",
       "owner": "Eliyah Oren",
       "path": "tests/test_public.py",
@@ -3305,7 +3319,7 @@
       "review_status": "verified_project_owned",
       "rights_evidence": "D03",
       "rights_status": "project_owned",
-      "sha256": "ae7ef2487ff529140375733c68566650128c2c2f2670ab33b6378fdc7680a3ad",
+      "sha256": "b6371543a99be3a9a9a6d055be851d6a459b0605fb0eb73cb73d4a90be567ee1",
       "source_id": "PROJECT",
       "spdx": "Apache-2.0"
     },
