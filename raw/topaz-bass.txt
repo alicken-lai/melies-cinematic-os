@@ -83,7 +83,7 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 
 ACTIVATION ENTRYPOINTS
 
-LinkedIn Strategic Content Engine v2.3 (AWFR v1.0: 20 selective writing tools)
+LinkedIn Strategic Content Engine v2.2
 https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/tall-camel.txt
 
 Movie Poster Engine v4.1
@@ -216,4 +216,4 @@ https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/fea
 100 original VC concept operators, 10 families; selective ideation or direct plan-only activation. Existing Director v5.8, 10 VN, 20 STY, Module 18/ICP and three-piece workflow remain unchanged. No source material republication or performance claims.
 
 EDITORIAL GOVERNANCE｜AI-IAP v1.0 — https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/ai-authorship-protocol.txt
-Mandatory attribution gate for LinkedIn v2.3 and Blogger v1.1; distinguish AI-authored, co-authored, human-authored/AI-assisted and unknown. AI-first credit when justified; separate dialogue and publishing roles; no consciousness, legal or autonomous agency claim. No legacy fallback; no automatic publishing.
+Mandatory attribution gate for LinkedIn v2.2 and Blogger v1.1; distinguish AI-authored, co-authored, human-authored/AI-assisted and unknown. AI-first credit when justified; separate dialogue and publishing roles; no consciousness, legal or autonomous agency claim. No legacy fallback; no automatic publishing.
