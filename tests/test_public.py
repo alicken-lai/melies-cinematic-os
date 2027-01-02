@@ -111,3 +111,62 @@ def test_awfr_selective_routing_and_editorial_gates() -> None:
     ):
         assert required in prompt
     assert "圖卡原文、圖片、引用、前後對照範例" in prompt
+
+
+def test_blogger_adaptive_deep_writing_preserves_platform_contract() -> None:
+    import re
+    from engine.rights import classify_path
+
+    shared_path = "frameworks/awfr/awfr-v1.0.txt"
+    shared = (ROOT / shared_path).read_text(encoding="utf-8")
+    prompt = (ROOT / "raw" / "blogger-engine.txt").read_text(encoding="utf-8")
+    assert sorted(re.findall(r"^WF-(\d\d) ", shared, re.MULTILINE)) == [
+        f"{i:02d}" for i in range(1, 21)
+    ]
+    assert re.findall(r"^ADW-(\d\d)｜", prompt, re.MULTILINE) == [
+        f"{i:02d}" for i in range(1, 9)
+    ]
+    for required in (
+        "BLOGGER HTML ARTICLE ENGINE v1.2",
+        shared_path,
+        "This is not a request to call the LinkedIn engine",
+        "only for explicitly requested commercial intent",
+        "CSS ENTITY-SAFETY QA",
+        "AI-IAP v1.0 A1–A6",
+        "blogger_example.txt",
+        "blogger_visual_effects.txt",
+        "one semantic <article",
+        "No automatic publishing",
+        "HTML and TXT bytes match",
+        "NOT_RUN",
+        "Default 0 external libraries",
+    ):
+        assert required in prompt
+    meta = classify_path(shared_path)
+    assert meta["license"] == "CC-BY-4.0"
+    assert meta["rights_evidence"] == "D04"
+    manifest = load_json(ROOT / "raw" / "manifest.json")
+    release = manifest["blogger_adaptive_writing"]
+    assert release["version"] == "1.2"
+    assert release["framework_count"] == 20
+    assert release["module_count"] == 8
+    assert release["publication"] == "MANUAL_ONLY"
+    assert release["blogger_preview"] == "NOT_RUN"
+    assert release["model_output_validation"] == "NOT_RUN"
+    assert release["linkedin_entrypoint_changed"] is False
+    for asset in release["assets"]:
+        assert hashlib.sha256((ROOT / asset["path"]).read_bytes()).hexdigest() == asset["sha256"]
+
+
+def test_blogger_d08_does_not_extend_third_party_rights() -> None:
+    decisions = {
+        item["id"]: item for item in
+        load_json(ROOT / "reports" / "owner-decision-register.json")["decisions"]
+    }
+    assert decisions["D05"]["status"] == "pending"
+    assert decisions["D05"]["publication_permission"] is False
+    assert decisions["D08"]["status"] == "approved"
+    assert decisions["D08"]["publication_permission"] is True
+    assert set(decisions["D08"]["original_knowledge_paths"]) == {
+        "raw/blogger-engine.txt", "frameworks/awfr/awfr-v1.0.txt"
+    }
