@@ -73,6 +73,19 @@
           "scope": "Version labels and original AWFR navigation/description only."
         }
       ]
+    },
+    {
+      "id": "D08",
+      "status": "approved",
+      "date": "2027-01-02",
+      "publication_permission": true,
+      "scope": "Blogger v1.2 Adaptive Deep Writing Edition: platform-specific original increment and standalone AWFR original knowledge extraction; registry, integrity manifest, regression tests, candidate CI and deployment to the existing feature branch.",
+      "original_knowledge_paths": [
+        "raw/blogger-engine.txt",
+        "frameworks/awfr/awfr-v1.0.txt"
+      ],
+      "owner_authorization": "Owner expressly approved Blogger v1.2, AWFR v1.0 20 frameworks and eight deep writing modules, preservation of HTML, visual and rights governance, NT$0, incremental integration, fail-closed, and CI-gated publication to the existing original GitHub entrypoint.",
+      "conditions": "D03 and D04 apply only to project-original code/knowledge. D05 remains pending with publication_permission=false. D07 pinned revisions, LinkedIn v2.3, raw/topaz-bass.txt and raw/README.md remain byte-identical. No redistribution of third-party cards, quotes, example texts, images, code or other assets; no new blanket license, automatic publication, paid API, or claimed runtime/engagement performance. Public CI must pass before fast-forward deployment."
     }
   ],
   "project": "MÉLIÈS Cinematic OS",
