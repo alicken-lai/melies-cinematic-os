@@ -4,7 +4,7 @@
   "repository": "https://github.com/alicken-lai/melies-cinematic-os",
   "branch": "feat/v0.1-knowledge-foundation",
   "primary_manifest": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/topaz-bass.txt",
-  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11. Module 13 adds attributed visual style index and explicit MP-CODE planning. Changed files use verified Git blob SHA; SHA-256 pending independent calculation. Module 14 / formal Director v5.2 (2026-12-24): original CVL planning catalogs, selective routing, locked-element precedence, no third-party assets, runtime or model-output claims. Existing historical rights unchanged. Module 15 / formal Director v5.3 knowledge release: explicit programmatic or hybrid planning, candidate backends RESEARCH_ONLY, existing default and locks preserved; no execution, installation, publishing or upstream materials imported. Module 16 optional extension: explicitly requested standalone or embedded brand intro only, LI design index separate from STY, original source mark and final hold, no automatic output, audio, install, execution or publishing; original attachment withheld. Blogger v1.0 CSS entity-safety QA compatibility patch (2026-12-24): no CSS-generated visible markers; native lists; inspect scoped style blocks, retain legitimate DOM entities; actual Blogger retest NOT_RUN. Director v5.4 extends Module 15 v1.1 with original optional 15-SE v1.0 evidence/precision graphics/illustration/cutaway/annotation/mechanism/data/accuracy design contracts and optional Blogger asset handoff. DemoLab and Nano Banana 3 reference-only; no model, upstream code or assets, installation, execution, publishing, rendered results or engineering-validation claims. Existing Logo Intro and Blogger entity-safety remain in force. Independent Programmatic Explainer Cinema entrypoint v1.0: one-link explicit planning, actual module retrieval, conditional 15-SE, no changed default of swift-hyena or automatic runtime, uploads, audio or publishing. Module 17 / Cinematic Audio Experience v1.0 independent fourth creative deliverable: explicit audio/four-piece activation, original knowledge only, Director v5.4 and ordinary three-piece workflow unchanged. Sound capability and authorization gates; no automatic audio, API, offline capability, purchases or publication claims. Module 17 v1.1 routing update: 17A replaces generic short sound story as the explicit fourth deliverable (full LinkedIn narration + original poster MP4). 17B independent authorized long-form audiobook with chapter-based batches and checkpoints. Module 17 standalone sound story remains explicit-only. No change to ordinary three-piece or Director v5.4; no source assets, audio, video or runtime execution claimed. Module 18 / Director v5.5: mandatory camera gate for every generated video shot, explicit optical or graphic route, structured validation and no generation-ready prompt if incomplete; prior scopes and rights remain unchanged. No new automatic execution, audio, publishing or model verification. Module 18 v1.1 / Director v5.6: expand Camera Gate to ten mandatory dimensions including 24 camera supports (RIG-01–24) and independent qualitative stability (S0–S5) with visible cue. No extra user form or automatic execution; actual render validation NOT_RUN. Module 18 v1.2 / Director v5.7: mandatory Invisible Camera Protocol, internal rigging separated from visible story world, observable viewpoint translation, targeted structural/text regression, original equipment-leak case from user-supplied screenshot (private, not published), corrected render NOT_RUN. No change to schema, automatic execution or rights. Director v5.8 / Module 19 (2026-12-25): original narrative abstraction and design-only VPS, four modes, six purpose-driven subengines, 10 VN archetypes; selective audience-facing HYBRID; explicit SIGNATURE/CINEMATIC/VIRAL/OFF. Existing Module 18 v1.2 Camera Gate/ICP, Audio-First, lock precedence, DD-FAST, independent modules and user authorizations preserved. Third-party trend wording, examples, assets, metrics and unverified model claims withheld; no auto-execution, spend, posting or rendered/performance validation. Module 19-C extension (2026-12-25): 100 independently authored concept operators, 10 families, selective WHAT layer; source text/scenes and claims withheld, no change to Director v5.8 or VN count, rights/ICP/Audio-First/authorization gates preserved. AI-IAP v1.0 (2026-12-27): mandatory truthful editorial attribution for LinkedIn v2.2 and Blogger v1.1; distinct AI intellectual contribution without consciousness, personhood or autonomy claims; no automatic publication. Existing media and rights gates unchanged. Director v5.8.1 integrates CINEGRAM v0.1 original grammar into Module 12 in Micro-PoC mode: selective creative guidance and adaptive timing checks; no additional approval workflow, external services, third-party content import, automatic execution or verified performance claim. Director v5.8.2 adds an independently authored optional Cinematic Technique Atlas (120 applied design cards / 10 task families), not imported source records or a unique-technique count. Selectively retrieve 1–2 relevant family shards; no new mandatory workflow or capability claim. LinkedIn v2.3 / AWFR v1.0 (2027-01-02): original selective application of 20 writing tools, reader-centered editing and heading integrity; commercial routing explicit only. Module 03, AI-IAP, fail-closed and manual publication retained. Third-party research cards and their example content withheld; performance not measured.",
+  "policy": "GitHub Raw primary; ShareNotes legacy fallback. Original snapshots are archival, not canonical engine/catalog input. Do not infer new licensing rights. Module 10 is a newly authored GitHub-only original module; old migration snapshots and rights metadata are unchanged. Legacy entrypoints may be older versions. Blogger v1.0 adds an independently activated original engine and two curated reference files; no private input snapshots or third-party promotional copy are published. Module 11 and Director v5.0 add selective multimedia knowledge routing; external runtime is not installed or verified. Existing rights and historical revisions are preserved. Module 12 and Director v5.1 add a director decision layer with DD-FAST default and explicit DD-STUDIO; no external runtime, no copied upstream material, no changes to modules 01–11. Module 13 adds attributed visual style index and explicit MP-CODE planning. Changed files use verified Git blob SHA; SHA-256 pending independent calculation. Module 14 / formal Director v5.2 (2026-12-24): original CVL planning catalogs, selective routing, locked-element precedence, no third-party assets, runtime or model-output claims. Existing historical rights unchanged. Module 15 / formal Director v5.3 knowledge release: explicit programmatic or hybrid planning, candidate backends RESEARCH_ONLY, existing default and locks preserved; no execution, installation, publishing or upstream materials imported. Module 16 optional extension: explicitly requested standalone or embedded brand intro only, LI design index separate from STY, original source mark and final hold, no automatic output, audio, install, execution or publishing; original attachment withheld. Blogger v1.0 CSS entity-safety QA compatibility patch (2026-12-24): no CSS-generated visible markers; native lists; inspect scoped style blocks, retain legitimate DOM entities; actual Blogger retest NOT_RUN. Director v5.4 extends Module 15 v1.1 with original optional 15-SE v1.0 evidence/precision graphics/illustration/cutaway/annotation/mechanism/data/accuracy design contracts and optional Blogger asset handoff. DemoLab and Nano Banana 3 reference-only; no model, upstream code or assets, installation, execution, publishing, rendered results or engineering-validation claims. Existing Logo Intro and Blogger entity-safety remain in force. Independent Programmatic Explainer Cinema entrypoint v1.0: one-link explicit planning, actual module retrieval, conditional 15-SE, no changed default of swift-hyena or automatic runtime, uploads, audio or publishing. Module 17 / Cinematic Audio Experience v1.0 independent fourth creative deliverable: explicit audio/four-piece activation, original knowledge only, Director v5.4 and ordinary three-piece workflow unchanged. Sound capability and authorization gates; no automatic audio, API, offline capability, purchases or publication claims. Module 17 v1.1 routing update: 17A replaces generic short sound story as the explicit fourth deliverable (full LinkedIn narration + original poster MP4). 17B independent authorized long-form audiobook with chapter-based batches and checkpoints. Module 17 standalone sound story remains explicit-only. No change to ordinary three-piece or Director v5.4; no source assets, audio, video or runtime execution claimed. Module 18 / Director v5.5: mandatory camera gate for every generated video shot, explicit optical or graphic route, structured validation and no generation-ready prompt if incomplete; prior scopes and rights remain unchanged. No new automatic execution, audio, publishing or model verification. Module 18 v1.1 / Director v5.6: expand Camera Gate to ten mandatory dimensions including 24 camera supports (RIG-01–24) and independent qualitative stability (S0–S5) with visible cue. No extra user form or automatic execution; actual render validation NOT_RUN. Module 18 v1.2 / Director v5.7: mandatory Invisible Camera Protocol, internal rigging separated from visible story world, observable viewpoint translation, targeted structural/text regression, original equipment-leak case from user-supplied screenshot (private, not published), corrected render NOT_RUN. No change to schema, automatic execution or rights. Director v5.8 / Module 19 (2026-12-25): original narrative abstraction and design-only VPS, four modes, six purpose-driven subengines, 10 VN archetypes; selective audience-facing HYBRID; explicit SIGNATURE/CINEMATIC/VIRAL/OFF. Existing Module 18 v1.2 Camera Gate/ICP, Audio-First, lock precedence, DD-FAST, independent modules and user authorizations preserved. Third-party trend wording, examples, assets, metrics and unverified model claims withheld; no auto-execution, spend, posting or rendered/performance validation. Module 19-C extension (2026-12-25): 100 independently authored concept operators, 10 families, selective WHAT layer; source text/scenes and claims withheld, no change to Director v5.8 or VN count, rights/ICP/Audio-First/authorization gates preserved. AI-IAP v1.0 (2026-12-27): mandatory truthful editorial attribution for LinkedIn v2.2 and Blogger v1.1; distinct AI intellectual contribution without consciousness, personhood or autonomy claims; no automatic publication. Existing media and rights gates unchanged. Director v5.8.1 integrates CINEGRAM v0.1 original grammar into Module 12 in Micro-PoC mode: selective creative guidance and adaptive timing checks; no additional approval workflow, external services, third-party content import, automatic execution or verified performance claim. Director v5.8.2 adds an independently authored optional Cinematic Technique Atlas (120 applied design cards / 10 task families), not imported source records or a unique-technique count. Selectively retrieve 1–2 relevant family shards; no new mandatory workflow or capability claim. LinkedIn v2.3 / AWFR v1.0 (2027-01-02): original selective application of 20 writing tools, reader-centered editing and heading integrity; commercial routing explicit only. Module 03, AI-IAP, fail-closed and manual publication retained. Third-party research cards and their example content withheld; performance not measured. Blogger v1.2 Adaptive Deep Writing Edition (2027-01-02, D08): standalone project-original AWFR v1.0 reference with 20 selective writing tools and eight long-form modules, preserving all existing Blogger HTML, CSS ENTITY-SAFETY, visual index, AI-IAP, fail-closed and manual publishing contracts. LinkedIn v2.3 and D07-pinned navigation files unchanged; older navigation labels are historical, this manifest and the direct entrypoint are current. No third-party content imported, no new license of third-party materials, no model-output or Blogger preview validation claimed.",
   "documents": [
     {
       "id": "topaz-bass",
@@ -838,7 +838,7 @@
     },
     {
       "id": "blogger-engine",
-      "title": "Blogger HTML Article Engine v1.1",
+      "title": "Blogger HTML Article Engine v1.2 — Adaptive Deep Writing Edition",
       "kind": "entrypoint",
       "owner": "MÉLIÈS Cinematic OS project (original human-directed AI-assisted contribution)",
       "source_id": "MELIES-BLOGGER-001",
@@ -848,12 +848,12 @@
       "license_note": "Project knowledge license applies to original release content only. Existing third-party rights and marks remain separate; no license on external code or assets.",
       "publication_status": "approved_for_public_raw_release",
       "review_status": "Static design integration; runtime, render and scientific output NOT_VERIFIED",
-      "rights_evidence": "Repository owner requested public GitHub integration and explicitly selected a curated original layout and 16-tool index on 2026-12-23.",
+      "rights_evidence": "Repository owner requested public GitHub integration and explicitly selected a curated original layout and 16-tool index on 2026-12-23. D08 owner-approved original AWFR extraction and Blogger v1.2 integration on 2027-01-02.",
       "primary_raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt",
       "legacy_fallback": null,
       "active_file": "blogger-engine.txt",
-      "active_sha256": "e8ee62544ab473ec276bc3355b8bdbd572d7632c7ca0af3be3b14f7225255035",
-      "active_bytes": 15966,
+      "active_sha256": "76d60999b7bbbaee3ae116d874cdc091a0b52d93e30493e270757d55af48f071",
+      "active_bytes": 22830,
       "original_snapshot_file": "blogger-engine.txt",
       "original_sha256": "ff3ea8fcf00d0bccbb908ca3bfd109ba0796b63cf6f35ec13fec379cae8c863f",
       "original_bytes": 11404,
@@ -881,10 +881,17 @@
           "sha256": "e817690eea8b185d7d37c87d71b6bc2e2a89e0cbe04ee8ba1ca80be04749a69e",
           "bytes": 14333,
           "git_blob_sha": "4032f251b786d52e142d800d0b7b86b11bf1a77e"
+        },
+        {
+          "commit": "982b74075e2b774952197ba78e62cc3a8b6670a6",
+          "title": "Blogger HTML Article Engine v1.1",
+          "sha256": "e8ee62544ab473ec276bc3355b8bdbd572d7632c7ca0af3be3b14f7225255035",
+          "bytes": 15966,
+          "git_blob_sha": "38ea44fb523b7341c45abfa0d816d0fb518ab683"
         }
       ],
-      "active_git_blob_sha": "38ea44fb523b7341c45abfa0d816d0fb518ab683",
-      "last_updated": "2026-12-27",
+      "active_git_blob_sha": "309945dcca5ac426e0097dde86d7244b3336d0b3",
+      "last_updated": "2027-01-02",
       "content_updated_after_migration": true
     },
     {
@@ -1356,7 +1363,7 @@
     }
   ],
   "last_updated": "2027-01-02",
-  "release": "Director Engine v5.8.7 (CINEGRAM/CTA + F-RHYTHM + CAEP + MOTIONGRAM v0.1) / Camera & Lens Knowledge Base v1.2 (Module 18-RIG + Invisible Camera Protocol) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0 / Viral Narrative Intelligence Engine v1.0 (Module 19) / Viral Concept Engine v1.0 (Module 19-C) / AI-IAP v1.0 (LinkedIn v2.3 + Blogger v1.1) / CONTINUUM v0.1 / OPTIGRAM v0.1 / AWFR v1.0",
+  "release": "Director Engine v5.8.7 (CINEGRAM/CTA + F-RHYTHM + CAEP + MOTIONGRAM v0.1) / Camera & Lens Knowledge Base v1.2 (Module 18-RIG + Invisible Camera Protocol) / Programmatic Cinema Engine v1.1 / Scientific & Engineering Cinema Architecture / Logo Intro OS v1.0 / Viral Narrative Intelligence Engine v1.0 (Module 19) / Viral Concept Engine v1.0 (Module 19-C) / AI-IAP v1.0 (LinkedIn v2.3 + Blogger v1.2) / CONTINUUM v0.1 / OPTIGRAM v0.1 / AWFR v1.0 / Adaptive Deep Writing Edition",
   "release_history": [
     "Cinematic Emotional Engine v1.0 / Director Engine v4.6",
     "Blogger HTML Article Engine v1.0 / original reference pack",
@@ -1656,9 +1663,9 @@
       {
         "path": "raw/blogger-engine.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt",
-        "sha256": "e8ee62544ab473ec276bc3355b8bdbd572d7632c7ca0af3be3b14f7225255035",
-        "bytes": 15966,
-        "git_blob_sha": "38ea44fb523b7341c45abfa0d816d0fb518ab683",
+        "sha256": "76d60999b7bbbaee3ae116d874cdc091a0b52d93e30493e270757d55af48f071",
+        "bytes": 22830,
+        "git_blob_sha": "309945dcca5ac426e0097dde86d7244b3336d0b3",
         "prior_release_revision": {
           "commit": "56c8fbdcd5c6295be30372c185c8aa111553dd1d",
           "sha256": "cb0047b28591147151bc52695114f63432b4cbf00a1546abb0e90e4390c2e22f",
@@ -1813,9 +1820,9 @@
       {
         "path": "raw/blogger-engine.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt",
-        "sha256": "e8ee62544ab473ec276bc3355b8bdbd572d7632c7ca0af3be3b14f7225255035",
-        "bytes": 15966,
-        "git_blob_sha": "38ea44fb523b7341c45abfa0d816d0fb518ab683",
+        "sha256": "76d60999b7bbbaee3ae116d874cdc091a0b52d93e30493e270757d55af48f071",
+        "bytes": 22830,
+        "git_blob_sha": "309945dcca5ac426e0097dde86d7244b3336d0b3",
         "closure_prior_recorded_digest": {
           "sha256": "e817690eea8b185d7d37c87d71b6bc2e2a89e0cbe04ee8ba1ca80be04749a69e",
           "bytes": 14333,
@@ -2839,9 +2846,9 @@
       {
         "path": "raw/blogger-engine.txt",
         "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt",
-        "bytes": 15966,
-        "sha256": "e8ee62544ab473ec276bc3355b8bdbd572d7632c7ca0af3be3b14f7225255035",
-        "git_blob_sha": "38ea44fb523b7341c45abfa0d816d0fb518ab683"
+        "bytes": 22830,
+        "sha256": "76d60999b7bbbaee3ae116d874cdc091a0b52d93e30493e270757d55af48f071",
+        "git_blob_sha": "309945dcca5ac426e0097dde86d7244b3336d0b3"
       },
       {
         "path": "raw/topaz-bass.txt",
@@ -3339,5 +3346,52 @@
         "raw/README.md"
       ]
     }
+  },
+  "blogger_adaptive_writing": {
+    "version": "1.2",
+    "edition": "Adaptive Deep Writing Edition",
+    "decision": "D08",
+    "framework_count": 20,
+    "module_count": 8,
+    "modules": [
+      "AWFR",
+      "ARGUMENT",
+      "DEPTH",
+      "READABILITY",
+      "HEADLINE",
+      "COHERENCE",
+      "VISUAL-SEMANTIC",
+      "ORIGINALITY-QA"
+    ],
+    "router": "AWFR v1.0",
+    "core_ref": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/awfr/awfr-v1.0.txt",
+    "routing": "SELECTIVE",
+    "commercial_conversion": "EXPLICIT_INTENT_ONLY",
+    "publication": "MANUAL_ONLY",
+    "model_output_validation": "NOT_RUN",
+    "blogger_preview": "NOT_RUN",
+    "linkedin_entrypoint_changed": false,
+    "pinned_navigation_files_unchanged": [
+      "raw/topaz-bass.txt",
+      "raw/README.md"
+    ],
+    "rights": "D04 original knowledge only; D05 pending; D07 unchanged",
+    "baseline_commit": "982b74075e2b774952197ba78e62cc3a8b6670a6",
+    "assets": [
+      {
+        "path": "raw/blogger-engine.txt",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/raw/blogger-engine.txt",
+        "bytes": 22830,
+        "sha256": "76d60999b7bbbaee3ae116d874cdc091a0b52d93e30493e270757d55af48f071",
+        "git_blob_sha": "309945dcca5ac426e0097dde86d7244b3336d0b3"
+      },
+      {
+        "path": "frameworks/awfr/awfr-v1.0.txt",
+        "raw": "https://raw.githubusercontent.com/alicken-lai/melies-cinematic-os/refs/heads/feat/v0.1-knowledge-foundation/frameworks/awfr/awfr-v1.0.txt",
+        "bytes": 6998,
+        "sha256": "01b90dd881160805bf19dde222744e508b26e4734182f1d95f2df5b44a0dcd75",
+        "git_blob_sha": "7328e5adf81170ba664077291194db373c945670"
+      }
+    ]
   }
 }
