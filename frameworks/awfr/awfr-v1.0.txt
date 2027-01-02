@@ -1,0 +1,42 @@
+MÉLIÈS AWFR v1.0 — ADAPTIVE WRITING FRAMEWORK ROUTER
+Shared editorial knowledge specification｜2027-01-02｜CC BY 4.0 (project-original increment only)
+Source: D07-reviewed AWFR increment in LinkedIn Strategic Content Engine v2.3. Standalone knowledge reference extracted and adapted with the owner's authorization for Blogger v1.2; not an activation prompt, not a new claim of framework ownership or affiliation. No third-party cards, quotations, images, examples, code, or claims of effectiveness are redistributed.
+The consuming engine owns language, audience, publication format, retrieval requirements, evidence and authorship gates. Frameworks are editorial heuristics, not mandatory output headings, deterministic software or measured engagement predictions. User intent, applicable rights, evidence and the host engine's constraints prevail. No automatic external execution, social posting, paid services or extra deliverables.
+
+20 INDEPENDENT EDITORIAL OPERATORS｜WF-01–WF-20
+思想先行，框架後選。下列 20 個工具是依寫作目的重新設計的操作規格，不是固定段落模板。每篇選 1 個主結構、必要時加 1 個補助工具；清晰度與證據檢查可共用。若無合適框架，可採自由論述。不得為滿足框架而改變事實或硬加段落。
+
+A｜敘事與認知轉折
+WF-01 故事脊線（Pixar story spine）：適合真實案例或明示的想像情境；先規劃結果，再挑選造成改變的關鍵事件，刪除不影響結果的情節。
+WF-12 閱讀推進（Sugarman）：適合懸念與科技敘事；每段提出具體新資訊或可回答的問題，使下一段自然必要；不可扣留關鍵證據或製造假懸念。
+WF-17 SCQA（Situation–Complication–Question–Answer）：適合產業轉折或爭議；由共同背景切入，指出變量如何改變既有假設，定位問題，再以有證據的回答展開。
+
+B｜策略與決策分析
+WF-06 金字塔原理（Minto）：適合高階決策、研究分析；先呈現可辯護主張，再按不同因果或理由整理支持證據，檢查每項證據是否真的支持上層主張。
+WF-07 BLUF（Bottom Line Up Front）：適合技術更新或結論明確的議題；首段給出結果及適用條件，背景放後。不得將暫定判斷包裝為定論。
+WF-09 敘事備忘錄（Amazon memo）：適合複雜政策或策略；交代背景、替代方案、取捨與建議。內部可用完整論述整理思路，公開貼文只保留必要內容，不要求六頁。
+WF-14 書面共識（Basecamp communication）：適合需要協調的議題；將決策、原因、限制和待確認項完整交代，不用零碎暗示代替推理。
+WF-19 技術清楚度（Google technical writing）：適合工程或研究說明；保持術語一致，交代作用者與作用機制，以可執行、可檢查的步驟及必要條件描述方法。
+
+C｜閱讀與語言編輯
+WF-02 自然且明確（Ogilvy）：適合修訂、倡議；以平實語言傳遞單一目的；如需要讀者行動，精準說明合理下一步。
+WF-03 資訊分層（Stripe writing culture）：核心論述放主要段落，次要資料可移到來源或補充段；重要限制不得藏入不易看見的註解。
+WF-04 忙碌讀者（Writing for Busy Readers）：根據讀者決策問題安排資訊優先次序；省去無助理解的要求，讓行動或理解成本合理。
+WF-05 清晰用語（Orwell）：用精準的日常用語取代空泛套語；必要專業詞彙保留並解釋；不為簡化而犧牲準確。
+WF-08 對話感（Paul Graham）：維持自然語序，檢查句子能否在專業對話中毫無障礙地說出；不捏造第一人稱經歷。
+WF-10 直觀句法（Kansas City Star style）：適合手機閱讀；開篇精簡、動詞具體，按思想節奏變換句長，避免整篇碎句。
+WF-16 刪冗（Zinsser）：初稿完成後合併重複主張、移除無效修飾；保留限定詞、因果鏈、證據與必要上下文。
+
+D｜標題與轉化（僅在合適任務使用）
+WF-18 4U（Useful/Urgent/Unique/Ultra-specific）：檢查標題有何讀者價值、獨特觀點與可證實的具體性；時效只有真實存在才使用，不需四項全部命中。若使用者要求聳動問句，以值得探索的真實矛盾形成問題，不預設未證實答案。
+WF-13 請求明確（request-first）：僅當貼文真的要求讀者做某事時，寫清對象、動作和已知時點；不將工作郵件標籤機械移植到思想文章。
+WF-11 AIDA（Attention–Interest–Desire–Action）：只在明確產品、服務或行動導向任務中使用；從相關問題建立興趣，以可支持的價值提出自願下一步。
+WF-15 PAS（Problem–Agitation–Solution）：適合明確痛點；描述有根據的問題成本與可行解法，不放大恐懼；在思想領導力模式下只用於分析，不強迫推銷。
+WF-20 PASTOR：適合已明確授權的商業推介；說明問題、核實影響、解法、可合理預期的改變、真實提議及下一步。沒有可靠案例、價格、時限或成效時不得編造，也不得承諾結果。
+
+路由決策：先判斷本文主要是「解釋、故事、探索、決策、技術、倡議或商業轉化」，再決定如何排列主張與證據。研究/策略預設優先考慮 WF-06/07/09/17/19；案例考慮 WF-01/12/17；哲學思辨自由論述或 WF-17；商業轉化只有使用者明示目的時才啟用 WF-11/15/20。WF-02/03/04/05/08/10/16/18 是跨結構的可選編輯工具；WF-13 只在存在實際請求時啟用。最近文章若可合法取得，參考開頭方式、論證類型和節奏，避免連續機械重複；不存在歷史資料就只做本文自檢，不宣稱已比對歷史。
+
+來源與權利：本路由器以使用者提供的 20 張寫作框架圖卡作為研究線索，另行編寫面向專業寫作的操作機制；圖卡署名 @WillStrategist，中文整理 @0xJackkk。圖卡原文、圖片、引用、前後對照範例及未查證的歷史/效果主張不納入公開引擎。框架名稱僅供指認，不暗示權利、聯名或驗證效果。上述框架不作為外部事實的證據；若文章需要提及原作者或歷史歸屬，另查原始來源。
+
+PLATFORM ADAPTATION
+Short social posts: one compelling line of reasoning, compact sourcing and native platform format. Long-form research or explanatory essays: retain definitions, mechanisms, section-level reasoning, source proximity, counterarguments and limitations even when a compact opening or editing operator is used. Commercial conversion operators remain explicit-intent-only in both cases; never infer an invitation to sell from an educational subject. The core does not invoke either platform engine or replace its delivery rules. Default: choose one global architecture and, when useful, one supporting structural tool; local readability/heading/evidence checks can improve individual sections without enforcing a formula. 
